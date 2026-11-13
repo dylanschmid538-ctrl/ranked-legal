@@ -7,7 +7,7 @@ permalink: /privacy/
 
 # Privacy Policy · Calisthenics Skills – Ranked
 
-**Last updated: 2026-11-05**
+**Last updated: 2026-11-13**
 
 This policy describes what Ranked collects, where it goes, and what you can do about it.
 
@@ -19,9 +19,11 @@ contact **dylan.schmid538@gmail.com**. She is the controller for the processing 
 ## 1. The short version
 
 **Your age, sex, height and bodyweight never leave your device.** The rank formula uses them on
-your phone. They are not sent to us, and they are not sent to the analytics service.
+your phone. They are not sent to us, and they are not sent to the analytics service. The same
+applies to your body check-ins, photos, nutrition entries and the sleep data Ranked can show
+from Apple Health (§2).
 
-Four kinds of data can leave your device:
+Five kinds of data can leave your device:
 
 1. **Usage statistics**, only if you choose to share them during setup or later in Settings.
    Sharing is off unless you choose it, and you can withdraw your choice at any time.
@@ -29,9 +31,11 @@ Four kinds of data can leave your device:
    we never see your payment details.
 3. **Feedback and support messages**, only when you choose to send one. You may also give an email address or phone number with consent for a reply.
 4. **YouTube (§3.4)**
+5. **A product barcode**, only when you scan or enter one and the product is not already saved
+   on your device (§3.5).
 
-Ranked does not track you across other apps or websites, shows no advertising, and reads nothing
-from Apple Health.
+Ranked does not track you across other apps or websites and shows no advertising. It reads your
+sleep duration from Apple Health only if you turn this on, and it writes nothing to Health (§2.1).
 
 ---
 
@@ -42,16 +46,45 @@ Stored in the app's own database on your phone and never transmitted:
 - Every workout, set, repetition, hold and added weight you log
 - Your training plan, schedule, reminders and preferences
 - Your body measurements as you entered them (age, sex, height, bodyweight)
+- Your goal, including the starting and target body-fat level and activity level you chose
+- Your body check-ins: date, weight and body-fat level, plus where that level came from (picked
+  by you, "I don't know", or estimated from a photo and confirmed by you). The body-fat level is a
+  coarse band such as "Lean", never a measured percentage.
+- Your nutrition: meals and foods you log, meal plans, foods you save or scan (a scan is looked up as in §3.5),
+  and supplements you track. Calorie and protein targets are calculated on your phone from your profile and goal.
 - Your training notes
 
 The app does not exclude this database from your device backup. If you use iCloud Backup or a
-computer backup, your training data is part of that backup and comes back when you restore it — on
-Apple's terms, not ours.
+computer backup, your training, body check-in and nutrition data are part of that backup and come
+back when you restore it — on Apple's terms, not ours.
+
+Your name, profile photo, start (before) photo and progress photos are kept apart from that database, only
+on this device: with iOS's strongest file protection (readable only while the device is unlocked),
+excluded from iCloud and computer backups, and never synced or uploaded. A progress photo is
+re-encoded when saved, so location and other metadata of the original are not kept. Because they
+are not in a backup, these photos do not come back when you restore or move to a new device.
 
 Deleting the app deletes all of this from the device. We cannot recover it, because we never had
 it.
 
-Name, profile photo and before photo stay on this device.
+### 2.1 Apple Health (sleep, read only)
+
+If you turn on **Show sleep**, Ranked asks iOS for permission to read one type of Apple Health
+data: sleep analysis. It reads the time asleep for the last seven nights and shows last night's
+sleep and a seven-night average. These values are only shown: Ranked does not save them, and does
+not send them to us, to the analytics service or to anyone else. Ranked writes nothing to Apple
+Health. While the switch is off, nothing is read. You can withdraw access at any time in the Health
+app (Profile ▸ Apps ▸ Ranked).
+
+### 2.2 Photo analysis on your device
+
+If available on your device, Ranked can suggest a body-fat level from a photo of your upper body,
+and recognise the foods on a photo of a meal. Both use Apple's on-device model (Apple Intelligence
+on a supported device). The photo is analysed in your phone's memory and is not saved by this step,
+and it is not sent to us or to any third party. You see the suggestion and decide: only the
+body-fat level you confirm is saved (noted as estimated from a photo), and only the food entries
+you confirm are saved, with calories taken from the app's food list. Whether these features are
+offered depends on your app version and device.
 
 ---
 
@@ -127,13 +160,25 @@ If you choose to send feedback or a support request, Ranked sends the message, i
 
 Exercise pages show a local preview image. Only when you tap **Watch video** does Ranked load the embedded YouTube player. That request gives Google/YouTube your network address and browser/player request data, the fixed video ID, and an app referer identifying Ranked. Ranked does not add your name, body measurements, workout log, training plan, PostHog identifier or RevenueCat identifier. You can use the exercise without loading the video. The separate **Watch on YouTube** link leaves Ranked. [Google's privacy policy](https://policies.google.com/privacy) describes its processing and retention; Ranked cannot erase data held by YouTube.
 
+### 3.5 Barcode lookup (Open Food Facts)
+
+When you scan a barcode on food packaging or type one in, Ranked first looks among the foods saved
+on your device. Only if the product is not there does the app send one request to **Open Food
+Facts** (world.openfoodfacts.org), an open food database. The request contains the barcode number,
+the product fields the app needs (name, nutrition values, serving size and unit) and a generic app
+label with the app version. Like any internet request, it also gives Open Food Facts your network
+address. It contains no identifier, no body data and nothing from your logs. The camera image used
+for scanning is not sent. A product that is found is saved on your device, so scanning it again
+needs no request. Open Food Facts' own privacy policy applies to its servers.
+
 ---
 
 ## 4. What Ranked does not do
 
 - **No app accounts.** You never sign in. If you opt in, PostHog holds a pseudonymous
   usage profile; Ranked does not hold an account with your name or contact details.
-- **No Apple Health.** Ranked neither reads from nor writes to the Health app.
+- **No writing to Apple Health.** Ranked only reads sleep duration, only after you turn it on, and
+  keeps none of it (§2.1).
 - **No tracking across apps or websites**, no advertising identifier, no advertising inside the
   app, no data sold or given to data brokers.
 - **No push server.** The reminders Ranked can send are scheduled locally on your phone; nothing
@@ -148,6 +193,7 @@ Exercise pages show a local preview image. Only when you tap **Watch video** doe
 |---|---|
 | Purchases and subscription verification (§3.2) | Performance of a contract |
 | Usage statistics (§3.1) | Your consent, which you can withdraw at any time in Settings, see §8 |
+| Barcode lookup (§3.5) | Performance of a contract: the lookup you ask for |
 
 **Two laws apply here, not one.** Ranked is operated from Switzerland, so the revised Swiss
 Federal Act on Data Protection (**revDSG**, in force since September 2023) governs this
@@ -162,6 +208,7 @@ the same core rights listed in §8 under Article 25 ff. revDSG.
 - **PostHog** processes the usage statistics in the European Union.
 - **RevenueCat, Inc.** is based in the United States and processes the purchase data described in
   §3.2 there.
+- **Open Food Facts** receives barcode lookups (§3.5) on its own servers.
 
 ---
 
@@ -187,7 +234,8 @@ You can, at any time:
   stops new linked events while usage sharing remains on. Neither action cancels your subscription
   or automatically erases events already sent.
 - **Delete local training data** in Settings ▸ Data & privacy ▸ *Delete local training data*, or delete the
-  app. This removes the app's local records; it does not cancel your App Store subscription.
+  app. This removes the app's local records, including body check-ins, nutrition entries and your
+  photos; it does not cancel your App Store subscription.
 - **Ask us about data already sent to PostHog.** Ranked has no in-app user account, but the
   optional stable purchase reference can connect events to the same subscription. An approximate
   date or device model alone may not let us identify
