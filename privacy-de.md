@@ -8,7 +8,7 @@ permalink: /privacy/de/
 
 # Datenschutzerklärung · Calisthenics Skills – Ranked
 
-**Zuletzt aktualisiert: 2026-11-18**
+**Zuletzt aktualisiert: 2026-11-19**
 
 Diese Erklärung beschreibt, was Ranked erhebt, wohin es geht und was Sie dagegen tun können.
 
@@ -256,9 +256,10 @@ Datenschutzerklärung.
 
 Wenn der Bereich Ernährung eingeschaltet ist, können Sie eine Mahlzeit mit **Mit Foto erfassen**
 über ein Foto eintragen. Vor dem ersten Foto sagt Ranked Ihnen: «Dein Foto wird an Claude, den
-KI-Dienst von Anthropic, gesendet, um das Essen zu erkennen. Ranked speichert es nicht.» Ein Foto
-wird erst gesendet, wenn Sie auf **Weiter** tippen. Wenn Sie auf **Abbrechen** tippen, wird nichts
-gesendet.
+KI-Dienst von Anthropic, gesendet, um das Essen zu erkennen. Ranked speichert es nicht. Du kannst
+deine Zustimmung in den Einstellungen widerrufen.» Ein Foto wird erst gesendet, wenn Sie auf
+**Foto senden** tippen. Wenn Sie auf **Abbrechen** tippen, wird nichts gesendet. Wie Sie diese
+Zustimmung widerrufen, steht in §8.
 
 Was mit einem Foto einer Mahlzeit geschieht:
 
@@ -269,23 +270,37 @@ Was mit einem Foto einer Mahlzeit geschieht:
   App anonym bei Supabase an, mit einer zufälligen Nutzerkennung, die Supabase erzeugt. Das ist
   kein Konto: Es enthält keinen Namen, keine E-Mail-Adresse und keinen Apple-Account. Die Anmeldung
   liegt im Schlüsselbund des iPhones und kann dort bleiben, nachdem die App gelöscht wurde.
-- Die Serverfunktion gibt das Foto an **Anthropic** und dessen KI-Modell Claude weiter, mit einer
-  festen Anweisung, die sichtbaren Lebensmittel aufzulisten und ihr Gewicht in Gramm zu schätzen.
-  Anthropic erhält das Foto, aber weder Ihre Nutzerkennung noch Ihre Netzwerkadresse noch andere
-  Daten von Ranked.
+- Jede Anfrage an Supabase kommt zuerst im Netzwerk von **Cloudflare** an und wird von dort an
+  Supabase weitergeleitet. Die App legt die Serverfunktion auf die Region von Supabase in
+  **Frankfurt, Deutschland (EU)** fest; nach Angaben von Supabase wird eine so festgelegte Funktion
+  nicht in eine andere Region verlegt, auch nicht bei einem Ausfall. Die Datenbank von Supabase,
+  in der die unten beschriebenen Zähler und die anonyme Nutzerkennung liegen, steht ebenfalls in
+  Frankfurt.
+- Von Frankfurt aus gibt die Serverfunktion das Foto an **Anthropic** und dessen KI-Modell Claude
+  weiter, mit einer festen Anweisung, die sichtbaren Lebensmittel aufzulisten und ihr Gewicht in
+  Gramm zu schätzen. Anthropic erhält das Foto, aber weder Ihre Nutzerkennung noch Ihre
+  Netzwerkadresse noch andere Daten von Ranked.
 - Anthropic antwortet mit Namen von Lebensmitteln, geschätzten Gramm und einem Wert für die
   Sicherheit der Schätzung. Ranked zeigt sie an, und Sie korrigieren und bestätigen sie. Gespeichert
   werden nur die Einträge, die Sie bestätigen, auf Ihrem Telefon und mit den Kalorien aus der
   eigenen Lebensmittelliste der App.
 - Die Serverfunktion speichert weder das Foto noch die Antwort und schreibt beides nicht in ihr
-  Protokoll. Ihr Protokoll enthält nur den Status des Ergebnisses, die Dauer und die Anzahl der
-  Lebensmittel.
+  Protokoll. Pro Aufruf enthält ihr Protokoll nur den Status des Ergebnisses, die Dauer, die Anzahl
+  der erkannten Lebensmittel und den Umfang der KI-Verarbeitung (Token für Eingabe und Ausgabe).
+  Es enthält kein Foto, keine Antwort der KI und keine Nutzerkennung.
 - Für ein Tageslimit pro Nutzer und eines über alle Nutzer speichert Supabase Ihre zufällige
-  Nutzerkennung, das Datum und die Anzahl der an diesem Tag gesendeten Fotos. Diese Zähler und der
-  anonyme Nutzer werden derzeit nicht automatisch gelöscht.
-- Wie jede Internetanfrage übermittelt die Anfrage Supabase Ihre Netzwerkadresse. Für ihre
-  technischen Protokolle und dafür, wie lange Anthropic eine Anfrage aufbewahrt, gelten die eigenen
-  Bedingungen von Supabase und Anthropic.
+  Nutzerkennung, das Datum und die Anzahl der an diesem Tag gesendeten Fotos. Wie lange diese
+  Zähler aufbewahrt werden, steht in §7.
+- Bei jeder anonymen Anmeldung speichert Supabase die IP-Adresse und den User-Agent der Anfrage
+  (Name und Version der App und eine Kennung des iOS-Systems). Sie werden höchstens so lange
+  aufbewahrt wie die anonyme Nutzerkennung (§7).
+- Wie jede Internetanfrage übermittelt die Anfrage Supabase Ihre Netzwerkadresse. Supabase führt
+  zudem technische Protokolle seiner Plattform, von denen einige die IP-Adresse enthalten, zum
+  Beispiel zu eingehenden Anfragen und zu Anmeldungen. Für unseren derzeitigen Tarif nennt
+  Supabase für seine API und Datenbank eine Aufbewahrung der Protokolle von 1 Tag; ob dieselbe
+  Frist für seine übrigen Protokolle gilt, etwa die zu Anmeldungen und Serverfunktionen, gibt
+  Supabase nicht an. Wie lange Anthropic eine Anfrage aufbewahrt, regeln die Bedingungen von
+  Anthropic.
   [Datenschutzerklärung von Anthropic](https://www.anthropic.com/legal/privacy) ·
   [Datenschutzerklärung von Supabase](https://supabase.com/privacy).
 
@@ -323,7 +338,7 @@ ohne Foto erfassen: indem Sie sie suchen oder einen Barcode scannen.
 | Barcode-Suche (§3.5) | Vertragserfüllung: die Suche, die Sie auslösen |
 | Daten aus Apple Health (§2.1) | Ihre Einwilligung, die Sie in der Abfrage von iOS geben und dort jederzeit widerrufen können. Die Daten werden nur auf Ihrem Gerät bearbeitet. |
 | Kamera (§2.2) | Ihre Anfrage: Sie starten die Kamera selbst und erlauben sie in iOS. Ein Barcode-Bild wird nur auf Ihrem Gerät bearbeitet. |
-| Foto einer Mahlzeit (§3.6) | Ihre Einwilligung, die Sie vor dem ersten Foto geben |
+| Foto einer Mahlzeit (§3.6) | Ihre Einwilligung, die Sie vor dem ersten Foto geben und jederzeit in den Einstellungen widerrufen können, siehe §8 |
 
 **Hier gelten zwei Rechtsordnungen, nicht eine.** Ranked wird aus der Schweiz betrieben, daher
 regelt das revidierte Schweizer Datenschutzgesetz (**revDSG**, in Kraft seit September 2023) diese
@@ -340,10 +355,13 @@ revDSG.
 - **RevenueCat, Inc.** hat seinen Sitz in den Vereinigten Staaten und bearbeitet die in §3.2
   beschriebenen Kaufdaten dort.
 - **Open Food Facts** erhält Barcode-Anfragen (§3.5) auf seinen eigenen Servern.
-- **Supabase, Inc.** hat seinen Sitz in den Vereinigten Staaten und betreibt die Serverfunktion
-  für das Foto einer Mahlzeit (§3.6).
+- **Supabase, Inc.** hat seinen Sitz in den Vereinigten Staaten. Es betreibt die Serverfunktion
+  für das Foto einer Mahlzeit (§3.6) in seiner Region in Frankfurt, Deutschland (EU); die
+  Datenbank mit den Zählern und der anonymen Nutzerkennung steht ebenfalls in Frankfurt.
+- Bei **Cloudflare** kommt jede Anfrage an Supabase zuerst an; Cloudflare leitet sie an Supabase
+  weiter (§3.6).
 - **Anthropic, PBC** hat seinen Sitz in den Vereinigten Staaten und wertet das Foto einer Mahlzeit
-  aus (§3.6).
+  aus, das es aus der Region Frankfurt von Supabase erhält (§3.6).
 
 ---
 
@@ -359,9 +377,18 @@ genau das verlangt die Überprüfung eines Abonnements.
 Schlaf- und Herzwerte aus Apple Health werden nicht aufbewahrt: Sie sind weg, wenn die App
 geschlossen wird.
 
-Fotos von Mahlzeiten bewahren weder Ranked noch seine Serverfunktion auf. Die Zähler für das
-tägliche Foto-Limit und die anonyme Nutzerkennung bei Supabase werden derzeit ohne feste
-Löschfrist aufbewahrt. Wie lange Anthropic eine Anfrage aufbewahrt, regeln die Bedingungen von
+Fotos von Mahlzeiten bewahren weder Ranked noch seine Serverfunktion auf. Bei Supabase löscht ein
+automatischer Lauf einmal am Tag:
+
+- die Zähler für die täglichen Foto-Limits, sobald sie älter als 30 Tage sind;
+- die anonyme Nutzerkennung samt ihren Anmeldungen (IP-Adresse und User-Agent) spätestens 91 Tage
+  nach dem letzten Foto einer Mahlzeit, das mit ihr gesendet wurde; eine anonyme Nutzerkennung, mit
+  der nie ein Foto gesendet wurde, 90 bis 91 Tage nach ihrem Anlegen.
+
+Diese Fristen setzen voraus, dass der tägliche Lauf gelingt; fällt einer aus, löscht der nächste,
+was fällig ist. Wenn Sie *Lokale Trainingsdaten löschen* wählen, versucht Ranked, die anonyme
+Nutzerkennung früher zu löschen (§8). Die technischen Protokolle von Supabase werden wie in §3.6
+beschrieben aufbewahrt. Wie lange Anthropic eine Anfrage aufbewahrt, regeln die Bedingungen von
 Anthropic.
 
 Alles andere auf Ihrem Gerät bleibt dort, bis Sie es in der App löschen oder die App löschen.
@@ -377,12 +404,21 @@ Sie können jederzeit:
   die Verknüpfung von Nutzung und Abonnement ausschalten; dann werden keine neuen verknüpften
   Ereignisse mehr gesendet, das Teilen der Nutzung bleibt an. Keines von beidem kündigt Ihr
   Abonnement oder löscht bereits gesendete Ereignisse automatisch.
+- **Ihre Zustimmung zu Fotos von Mahlzeiten widerrufen** unter Einstellungen ▸ Konto und Daten ▸
+  Datenschutz mit dem Schalter **Essensfotos an Claude senden**. Wenn Sie ihn ausschalten, wird kein
+  Foto einer Mahlzeit mehr gesendet, und Ranked fragt vor dem nächsten Foto wieder. Ein Foto, das
+  in diesem Moment hochgeladen wird, wird noch gesendet. Ihre anonyme Nutzerkennung bei Supabase
+  bleibt bestehen und wird nach den Fristen in §7 gelöscht.
 - **Den Zugriff auf Apple Health beenden** unter Einstellungen ▸ Apple Health oder in der
   Health-App (§2.1), und **den Kamerazugriff beenden** in den iOS-Einstellungen.
 - **Lokale Trainingsdaten löschen** unter Einstellungen ▸ Konto und Daten ▸ *Lokale Trainingsdaten
   löschen*, oder die App löschen. Das entfernt die lokalen Daten der App, einschliesslich Ihrer
   Körperzahlen, Körper-Check-ins, Ernährungseinträge und Ihrer Fotos; Ihr App-Store-Abonnement wird
-  dadurch nicht gekündigt.
+  dadurch nicht gekündigt. *Lokale Trainingsdaten löschen* entfernt ausserdem Ihre Zustimmung zu
+  Fotos von Mahlzeiten und die anonyme Anmeldung bei Supabase vom Gerät, und Ranked versucht, die
+  anonyme Nutzerkennung bei Supabase sofort zu löschen. Gelingt das nicht, zum Beispiel ohne
+  Netzverbindung, gelten die Fristen in §7. Wenn Sie nur die App löschen, wird die anonyme
+  Nutzerkennung bei Supabase nach den Fristen in §7 gelöscht.
 - **Uns zu Daten fragen, die bereits an PostHog gesendet wurden.** Ranked hat kein Nutzerkonto in
   der App, aber der freiwillige, stabile Kaufwert kann Ereignisse mit demselben Abonnement
   verbinden. Ein ungefähres Datum oder ein Gerätemodell allein reicht möglicherweise nicht, um Ihr

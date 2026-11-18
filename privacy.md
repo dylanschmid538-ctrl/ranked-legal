@@ -7,7 +7,7 @@ permalink: /privacy/
 
 # Privacy Policy · Calisthenics Skills – Ranked
 
-**Last updated: 2026-11-18**
+**Last updated: 2026-11-19**
 
 This policy describes what Ranked collects, where it goes, and what you can do about it.
 
@@ -231,9 +231,10 @@ so scanning it again needs no request. Open Food Facts' own privacy policy appli
 ### 3.6 Meal photo (Supabase and Anthropic)
 
 If the nutrition area is on, you can log a meal from a photo with **Log from photo**. Before the
-first photo, Ranked tells you: "Your photo is sent to Anthropic's AI service Claude to recognize
-the food. Ranked does not save it." A photo is only sent after you tap **Continue**. If you tap
-**Cancel**, nothing is sent.
+first photo, Ranked tells you: "Your photo is sent to Anthropic’s AI service Claude to recognize
+the food. Ranked does not save it. You can withdraw consent in Settings." A photo is only sent
+after you tap **Send photo**. If you tap **Cancel**, nothing is sent. How to withdraw this consent
+is described in §8.
 
 What happens with a meal photo:
 
@@ -244,19 +245,32 @@ What happens with a meal photo:
   in to Supabase anonymously, with a random user ID that Supabase creates. This is not an account:
   it holds no name, no email address and no Apple Account. The sign-in is kept in the iPhone's
   keychain and can remain there after the app is deleted.
-- The server function passes the photo to **Anthropic** and its AI model Claude, with a fixed
-  instruction to list the visible foods and estimate their weight in grams. Anthropic receives the
-  photo, but not your user ID, your network address or any other data from Ranked.
+- Every request to Supabase first arrives in the network of **Cloudflare** and is passed on from
+  there to Supabase. The app fixes the server function to Supabase's region in **Frankfurt,
+  Germany (EU)**; according to Supabase, a function fixed to a region is not moved to another
+  region, not even during an outage. Supabase's database, which holds the counters and the
+  anonymous user ID described below, is also in Frankfurt.
+- From Frankfurt, the server function passes the photo to **Anthropic** and its AI model Claude,
+  with a fixed instruction to list the visible foods and estimate their weight in grams. Anthropic
+  receives the photo, but not your user ID, your network address or any other data from Ranked.
 - Anthropic answers with food names, estimated grams and a confidence value. Ranked shows them, and
   you correct and confirm them. Only the entries you confirm are saved on your phone, with calories
   from the app's own food list.
 - The server function does not save the photo or the answer and does not write them to its log.
-  Its log holds only the result status, the duration and the number of foods.
+  For each call, its log holds only the result status, the duration, the number of foods
+  recognised and the amount of AI processing used (tokens for input and output). It holds no
+  photo, no answer from the AI and no user ID.
 - For a daily limit per user and one over all users, Supabase stores your random user ID, the date
-  and the number of photos sent that day. These counters and the anonymous user are currently not
-  deleted automatically.
-- Like any internet request, the request gives Supabase your network address. Supabase's and
-  Anthropic's own terms govern their technical logs and how long Anthropic keeps a request.
+  and the number of photos sent that day. How long these counters are kept is described in §7.
+- With each anonymous sign-in, Supabase stores the IP address and the user agent of the request
+  (the app's name and version and an identifier of the iOS system). These are kept at most as long
+  as the anonymous user ID (§7).
+- Like any internet request, the request gives Supabase your network address. Supabase also keeps
+  technical logs of its platform, some of which contain the IP address, for example of incoming
+  requests and of sign-ins. For our current plan, Supabase states a log retention of 1 day for its
+  API and database; Supabase does not state whether the same period applies to its other logs,
+  such as those of sign-ins and server functions. How long Anthropic keeps a request is governed
+  by Anthropic's terms.
   [Anthropic's privacy policy](https://www.anthropic.com/legal/privacy) ·
   [Supabase's privacy policy](https://supabase.com/privacy).
 
@@ -292,7 +306,7 @@ search for it or scan a barcode.
 | Barcode lookup (§3.5) | Performance of a contract: the lookup you ask for |
 | Apple Health data (§2.1) | Your consent, which you give in the iOS permission and can withdraw there at any time. The data is processed only on your device. |
 | Camera (§2.2) | Your request: you start the camera yourself and allow it in iOS. A barcode picture is processed only on your device. |
-| Meal photo (§3.6) | Your consent, which you give before the first photo |
+| Meal photo (§3.6) | Your consent, which you give before the first photo and can withdraw at any time in Settings, see §8 |
 
 **Two laws apply here, not one.** Ranked is operated from Switzerland, so the revised Swiss
 Federal Act on Data Protection (**revDSG**, in force since September 2023) governs this
@@ -308,9 +322,13 @@ the same core rights listed in §8 under Article 25 ff. revDSG.
 - **RevenueCat, Inc.** is based in the United States and processes the purchase data described in
   §3.2 there.
 - **Open Food Facts** receives barcode lookups (§3.5) on its own servers.
-- **Supabase, Inc.** is based in the United States and runs the server function for the meal
-  photo (§3.6).
-- **Anthropic, PBC** is based in the United States and analyses the meal photo (§3.6).
+- **Supabase, Inc.** is based in the United States. It runs the server function for the meal
+  photo (§3.6) in its region in Frankfurt, Germany (EU); the database with the counters and the
+  anonymous user ID is also in Frankfurt.
+- **Cloudflare** is where every request to Supabase arrives first; it passes the request on to
+  Supabase (§3.6).
+- **Anthropic, PBC** is based in the United States and analyses the meal photo, which it receives
+  from Supabase's Frankfurt region (§3.6).
 
 ---
 
@@ -325,9 +343,18 @@ which is what verifying a subscription requires.
 
 Sleep and heart values from Apple Health are not kept: they are gone when the app is closed.
 
-Meal photos are not kept by Ranked or by its server function. The counters for the daily photo
-limit and the anonymous user ID at Supabase are currently kept without a fixed deletion period.
-How long Anthropic keeps a request is governed by Anthropic's terms.
+Meal photos are not kept by Ranked or by its server function. At Supabase, an automatic run once
+a day deletes:
+
+- the counters for the daily photo limits once they are older than 30 days;
+- the anonymous user ID, together with its sign-ins (IP address and user agent), at the latest
+  91 days after the last meal photo sent with it; an anonymous user ID that never sent a photo is
+  deleted 90 to 91 days after it was created.
+
+These periods assume that the daily run succeeds; if one fails, the next run deletes what is due.
+If you choose *Delete local training data*, Ranked tries to delete the anonymous user ID sooner
+(§8). Supabase's technical logs are kept as described in §3.6. How long Anthropic keeps a request
+is governed by Anthropic's terms.
 
 Everything else on your device stays there until you delete it in the app or delete the app.
 
@@ -341,11 +368,19 @@ You can, at any time:
   immediately without requiring a reason. You can instead turn off only the usage-to-subscription
   link; that stops new linked events while usage sharing remains on. Neither action cancels your
   subscription or automatically erases events already sent.
+- **Withdraw your consent to meal photos** in Settings ▸ Account and data ▸ Privacy with the
+  switch **Send meal photos to Claude**. When you turn it off, no meal photo is sent any more, and
+  Ranked asks again before the next photo. A photo that is being uploaded at that moment is still
+  sent. Your anonymous user ID at Supabase remains and is deleted after the periods in §7.
 - **Stop Apple Health access** in Settings ▸ Apple Health or in the Health app (§2.1), and
   **stop camera access** in iOS Settings.
 - **Delete local training data** in Settings ▸ Account and data ▸ *Delete local training data*,
   or delete the app. This removes the app's local records, including your body numbers, body
   check-ins, nutrition entries and your photos; it does not cancel your App Store subscription.
+  *Delete local training data* also removes your consent to meal photos and the anonymous Supabase
+  sign-in from the device, and Ranked tries to delete the anonymous user ID at Supabase right away.
+  If that does not succeed, for example without a network connection, the periods in §7 apply. If
+  you only delete the app, the anonymous user ID at Supabase is deleted after the periods in §7.
 - **Ask us about data already sent to PostHog.** Ranked has no in-app user account, but the
   optional stable purchase reference can connect events to the same subscription. An approximate
   date or device model alone may not let us identify your profile reliably. Contact us and we
