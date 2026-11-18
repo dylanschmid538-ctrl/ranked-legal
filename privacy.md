@@ -23,7 +23,7 @@ your phone. They are not sent to us, and they are not sent to the analytics serv
 applies to your body check-ins, your photos, your nutrition entries and everything Ranked reads
 from Apple Health (§2).
 
-Five kinds of data can leave your device:
+Six kinds of data can leave your device:
 
 1. **Usage statistics**, only if you choose to share them. Sharing is off unless you choose it,
    and you can withdraw your choice at any time (§3.1).
@@ -34,10 +34,12 @@ Five kinds of data can leave your device:
 4. **A video request to YouTube**, only when you start a tutorial video (§3.4).
 5. **A product barcode**, only when you scan or enter one and the product is not already saved
    on your device (§3.5).
+6. **A meal photo**, only when you log a meal from a photo and have agreed to this before the
+   first photo (§3.6).
 
 Ranked does not track you across other apps or websites and shows no advertising. It reads data
 from Apple Health only after you ask it to, and it writes nothing to Health (§2.1). It uses the
-camera only when you scan a barcode or take a progress photo (§2.2).
+camera only when you scan a barcode, take a progress photo or photograph a meal (§2.2).
 
 ---
 
@@ -108,9 +110,12 @@ first time:
   in §3.5. You can also type the number instead.
 - **To take a progress photo** during a body check-in. The photo is stored only on your device, as
   described in §2. You can also choose a photo from your library instead.
+- **To photograph a meal**, if you use **Log from photo** in the nutrition area. The photo is sent
+  for analysis as described in §3.6 and is not saved. You can also choose a photo from your library
+  instead.
 
-This version of Ranked does not analyse photos of your body or your meals. You can withdraw camera
-access at any time in iOS Settings.
+This version of Ranked does not analyse photos of your body. You can withdraw camera access at any
+time in iOS Settings.
 
 ---
 
@@ -223,15 +228,53 @@ address. It contains no identifier, no body data and nothing from your logs. The
 used for scanning is not sent. When you log a product found this way, it is saved on your device,
 so scanning it again needs no request. Open Food Facts' own privacy policy applies to its servers.
 
+### 3.6 Meal photo (Supabase and Anthropic)
+
+If the nutrition area is on, you can log a meal from a photo with **Log from photo**. Before the
+first photo, Ranked tells you: "Your photo is sent to Anthropic's AI service Claude to recognize
+the food. Ranked does not save it." A photo is only sent after you tap **Continue**. If you tap
+**Cancel**, nothing is sent.
+
+What happens with a meal photo:
+
+- Ranked makes the photo smaller on your phone (at most 1,024 pixels on the long side) and turns
+  it into a new image without location or other metadata. Ranked does not store the photo on your
+  phone.
+- The app sends the photo to a server function of Ranked at **Supabase**. For this, the app signs
+  in to Supabase anonymously, with a random user ID that Supabase creates. This is not an account:
+  it holds no name, no email address and no Apple Account. The sign-in is kept in the iPhone's
+  keychain and can remain there after the app is deleted.
+- The server function passes the photo to **Anthropic** and its AI model Claude, with a fixed
+  instruction to list the visible foods and estimate their weight in grams. Anthropic receives the
+  photo, but not your user ID, your network address or any other data from Ranked.
+- Anthropic answers with food names, estimated grams and a confidence value. Ranked shows them, and
+  you correct and confirm them. Only the entries you confirm are saved on your phone, with calories
+  from the app's own food list.
+- The server function does not save the photo or the answer and does not write them to its log.
+  Its log holds only the result status, the duration and the number of foods.
+- For a daily limit per user and one over all users, Supabase stores your random user ID, the date
+  and the number of photos sent that day. These counters and the anonymous user are currently not
+  deleted automatically.
+- Like any internet request, the request gives Supabase your network address. Supabase's and
+  Anthropic's own terms govern their technical logs and how long Anthropic keeps a request.
+  [Anthropic's privacy policy](https://www.anthropic.com/legal/privacy) ·
+  [Supabase's privacy policy](https://supabase.com/privacy).
+
+Meal photos are not sent to PostHog or RevenueCat. You can log food without a photo at any time:
+search for it or scan a barcode.
+
 ---
 
 ## 4. What Ranked does not do
 
-- **No app accounts.** You never sign in. If you opt in, PostHog holds a pseudonymous
-  usage profile; Ranked does not hold an account with your name or contact details.
+- **No app accounts.** You never create an account or sign in. If you opt in, PostHog holds a
+  pseudonymous usage profile; for the meal photo, Supabase holds an anonymous random user ID
+  (§3.6). Ranked does not hold an account with your name or contact details.
 - **No writing to Apple Health.** Ranked only reads the data listed in §2.1, only after you ask
   for it, and keeps none of the sleep and heart values.
-- **No photo analysis and no photo upload.** Your photos stay on your device (§2, §2.2).
+- **No upload of your saved photos.** Your profile, start and progress photos stay on your device
+  (§2). Only a meal photo you choose to analyse is sent, as described in §3.6, and it is not saved.
+- **No body analysis from photos.** This version does not analyse photos of your body.
 - **No tracking across apps or websites**, no advertising identifier, no advertising inside the
   app, no data sold or given to data brokers.
 - **No push server.** The reminders Ranked can send are scheduled locally on your phone; nothing
@@ -248,7 +291,8 @@ so scanning it again needs no request. Open Food Facts' own privacy policy appli
 | Usage statistics (§3.1) | Your consent, which you can withdraw at any time in Settings, see §8 |
 | Barcode lookup (§3.5) | Performance of a contract: the lookup you ask for |
 | Apple Health data (§2.1) | Your consent, which you give in the iOS permission and can withdraw there at any time. The data is processed only on your device. |
-| Camera (§2.2) | Your request: you start the camera yourself and allow it in iOS. The picture is processed only on your device. |
+| Camera (§2.2) | Your request: you start the camera yourself and allow it in iOS. A barcode picture is processed only on your device. |
+| Meal photo (§3.6) | Your consent, which you give before the first photo |
 
 **Two laws apply here, not one.** Ranked is operated from Switzerland, so the revised Swiss
 Federal Act on Data Protection (**revDSG**, in force since September 2023) governs this
@@ -264,6 +308,9 @@ the same core rights listed in §8 under Article 25 ff. revDSG.
 - **RevenueCat, Inc.** is based in the United States and processes the purchase data described in
   §3.2 there.
 - **Open Food Facts** receives barcode lookups (§3.5) on its own servers.
+- **Supabase, Inc.** is based in the United States and runs the server function for the meal
+  photo (§3.6).
+- **Anthropic, PBC** is based in the United States and analyses the meal photo (§3.6).
 
 ---
 
@@ -277,6 +324,10 @@ Purchase records are kept by RevenueCat for as long as the subscription and its 
 which is what verifying a subscription requires.
 
 Sleep and heart values from Apple Health are not kept: they are gone when the app is closed.
+
+Meal photos are not kept by Ranked or by its server function. The counters for the daily photo
+limit and the anonymous user ID at Supabase are currently kept without a fixed deletion period.
+How long Anthropic keeps a request is governed by Anthropic's terms.
 
 Everything else on your device stays there until you delete it in the app or delete the app.
 
