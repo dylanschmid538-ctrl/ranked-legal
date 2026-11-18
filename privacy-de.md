@@ -22,7 +22,7 @@ Bearbeitung.
 
 **Ihr Alter, Ihr Geschlecht, Ihre Grösse und Ihr Körpergewicht verlassen Ihr Gerät nie.** Die
 Rangformel verwendet sie auf Ihrem Telefon. Sie werden weder an uns noch an den Analysedienst
-gesendet. Dasselbe gilt für Ihre Körper-Check-ins, Ihre Fotos, Ihre Ernährungseinträge und alles,
+gesendet. Dasselbe gilt für Ihre Körper-Check-ins, Ihre gespeicherten Fotos (Profil-, Start- und Fortschrittsfotos), Ihre Ernährungseinträge und alles,
 was Ranked aus Apple Health liest (§2).
 
 Sechs Arten von Daten können Ihr Gerät verlassen:

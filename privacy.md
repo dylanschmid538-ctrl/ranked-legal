@@ -20,7 +20,7 @@ contact **dylan.schmid538@gmail.com**. She is the controller for the processing 
 
 **Your age, sex, height and bodyweight never leave your device.** The rank formula uses them on
 your phone. They are not sent to us, and they are not sent to the analytics service. The same
-applies to your body check-ins, your photos, your nutrition entries and everything Ranked reads
+applies to your body check-ins, your saved photos (profile, start and progress photos), your nutrition entries and everything Ranked reads
 from Apple Health (§2).
 
 Six kinds of data can leave your device:
