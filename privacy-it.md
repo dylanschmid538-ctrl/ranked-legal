@@ -7,7 +7,7 @@ permalink: /privacy/it/
 
 # Informativa sulla privacy · Calisthenics Skills – Ranked
 
-**Ultimo aggiornamento: 2026-11-18**
+**Ultimo aggiornamento: 2026-11-19**
 
 La presente informativa descrive quali dati Ranked raccoglie, dove vanno a finire e cosa puoi fare al riguardo.
 
@@ -232,9 +232,9 @@ quindi scansionarlo di nuovo non richiede alcuna richiesta. L'informativa sulla 
 ### 3.6 Foto di un pasto (Supabase e Anthropic)
 
 Se l'area dell'alimentazione è attiva, puoi registrare un pasto da una foto con **Registra da foto**. Prima
-della prima foto, Ranked ti dice: «La tua foto viene inviata a Claude, il servizio di IA di Anthropic, per riconoscere l’alimento. Ranked non la salva.»
-Una foto viene inviata solo dopo che tocchi **Continua**. Se tocchi
-**Annulla**, non viene inviato nulla.
+della prima foto, Ranked ti dice: «La tua foto viene inviata a Claude, il servizio di IA di Anthropic, per riconoscere l’alimento. Ranked non la salva. Puoi revocare il consenso nelle Impostazioni.»
+Una foto viene inviata solo dopo che tocchi **Invia foto**. Se tocchi
+**Annulla**, non viene inviato nulla. Come revocare questo consenso è descritto al §8.
 
 Cosa succede con la foto di un pasto:
 
@@ -245,19 +245,33 @@ Cosa succede con la foto di un pasto:
   a Supabase in modo anonimo, con un identificativo utente casuale creato da Supabase. Non è un account:
   non contiene alcun nome, alcun indirizzo email e alcun Apple Account. L'accesso è conservato nel
   portachiavi dell'iPhone e può restarvi anche dopo l'eliminazione dell'app.
-- La funzione server passa la foto ad **Anthropic** e al suo modello di IA Claude, con un'istruzione
-  fissa di elencare gli alimenti visibili e di stimarne il peso in grammi. Anthropic riceve la
-  foto, ma non il tuo identificativo utente, il tuo indirizzo di rete né altri dati di Ranked.
+- Ogni richiesta a Supabase arriva prima nella rete di **Cloudflare** e da lì viene inoltrata a
+  Supabase. L'app vincola la funzione server alla regione di Supabase a **Francoforte, Germania
+  (UE)**; secondo Supabase, una funzione vincolata a una regione non viene spostata in un'altra
+  regione, nemmeno durante un'interruzione. Anche il database di Supabase, che contiene i contatori e
+  l'identificativo utente anonimo descritti di seguito, si trova a Francoforte.
+- Da Francoforte, la funzione server passa la foto ad **Anthropic** e al suo modello di IA Claude,
+  con un'istruzione fissa di elencare gli alimenti visibili e di stimarne il peso in grammi.
+  Anthropic riceve la foto, ma non il tuo identificativo utente, il tuo indirizzo di rete né altri
+  dati di Ranked.
 - Anthropic risponde con nomi di alimenti, grammi stimati e un valore di affidabilità. Ranked li mostra e
   tu li correggi e li confermi. Solo le voci che confermi vengono salvate sul tuo telefono, con le calorie
   tratte dall'elenco degli alimenti dell'app.
 - La funzione server non salva la foto né la risposta e non le scrive nel proprio registro.
-  Il suo registro contiene solo lo stato dell'esito, la durata e il numero di alimenti.
+  Per ogni chiamata, il suo registro contiene solo lo stato dell'esito, la durata, il numero di
+  alimenti riconosciuti e la quantità di elaborazione di IA utilizzata (token in ingresso e in
+  uscita). Non contiene alcuna foto, alcuna risposta dell'IA e alcun identificativo utente.
 - Per un limite giornaliero per utente e uno su tutti gli utenti, Supabase conserva il tuo identificativo utente casuale,
-  la data e il numero di foto inviate quel giorno. Questi contatori e l'utente anonimo al momento non vengono
-  eliminati automaticamente.
-- Come qualsiasi richiesta internet, la richiesta fornisce a Supabase il tuo indirizzo di rete. Le condizioni di Supabase e di
-  Anthropic regolano i rispettivi registri tecnici e per quanto tempo Anthropic conserva una richiesta.
+  la data e il numero di foto inviate quel giorno. Per quanto tempo questi contatori vengono conservati è descritto al §7.
+- A ogni accesso anonimo, Supabase memorizza l'indirizzo IP e lo user agent della richiesta
+  (il nome e la versione dell'app e un identificativo del sistema iOS). Vengono conservati al massimo
+  per tutto il tempo in cui viene conservato l'identificativo utente anonimo (§7).
+- Come qualsiasi richiesta internet, la richiesta fornisce a Supabase il tuo indirizzo di rete. Supabase conserva inoltre
+  registri tecnici della propria piattaforma, alcuni dei quali contengono l'indirizzo IP, ad esempio delle richieste in
+  arrivo e degli accessi. Per il nostro piano attuale, Supabase indica un periodo di conservazione dei registri di 1 giorno per le
+  proprie API e per il database; Supabase non indica se lo stesso periodo si applichi ai suoi altri registri,
+  come quelli degli accessi e delle funzioni server. Per quanto tempo Anthropic conserva una richiesta è regolato
+  dalle condizioni di Anthropic.
   [L'informativa sulla privacy di Anthropic](https://www.anthropic.com/legal/privacy) ·
   [L'informativa sulla privacy di Supabase](https://supabase.com/privacy).
 
@@ -293,7 +307,7 @@ cercalo oppure scansiona un codice a barre.
 | Ricerca del codice a barre (§3.5) | Esecuzione di un contratto: la ricerca che richiedi |
 | Dati di Apple Health (§2.1) | Il tuo consenso, che dai nell'autorizzazione di iOS e che puoi revocare lì in qualsiasi momento. I dati sono trattati solo sul tuo dispositivo. |
 | Fotocamera (§2.2) | La tua richiesta: avvii tu stesso la fotocamera e la autorizzi in iOS. L'immagine di un codice a barre è trattata solo sul tuo dispositivo. |
-| Foto di un pasto (§3.6) | Il tuo consenso, che dai prima della prima foto |
+| Foto di un pasto (§3.6) | Il tuo consenso, che dai prima della prima foto e che puoi revocare in qualsiasi momento in Impostazioni, vedi §8 |
 
 **Si applicano due leggi, non una sola.** Ranked è gestita dalla Svizzera, quindi la legge federale svizzera
 riveduta sulla protezione dei dati (**revDSG**, in vigore da settembre 2023) disciplina questo
@@ -309,9 +323,13 @@ gli stessi diritti fondamentali elencati al §8 ai sensi dell'articolo 25 e segu
 - **RevenueCat, Inc.** ha sede negli Stati Uniti e vi tratta i dati di acquisto descritti al
   §3.2.
 - **Open Food Facts** riceve le ricerche di codici a barre (§3.5) sui propri server.
-- **Supabase, Inc.** ha sede negli Stati Uniti e gestisce la funzione server per la foto di un
-  pasto (§3.6).
-- **Anthropic, PBC** ha sede negli Stati Uniti e analizza la foto di un pasto (§3.6).
+- **Supabase, Inc.** ha sede negli Stati Uniti. Gestisce la funzione server per la foto di un
+  pasto (§3.6) nella propria regione di Francoforte, Germania (UE); anche il database con i contatori e
+  l'identificativo utente anonimo si trova a Francoforte.
+- **Cloudflare** è dove arriva per prima ogni richiesta a Supabase; inoltra poi la richiesta a
+  Supabase (§3.6).
+- **Anthropic, PBC** ha sede negli Stati Uniti e analizza la foto di un pasto, che riceve
+  dalla regione di Francoforte di Supabase (§3.6).
 
 ---
 
@@ -326,9 +344,18 @@ cosa necessaria per verificare un abbonamento.
 
 I valori del sonno e del cuore provenienti da Apple Health non vengono conservati: scompaiono alla chiusura dell'app.
 
-Le foto dei pasti non vengono conservate da Ranked né dalla sua funzione server. I contatori del limite
-giornaliero delle foto e l'identificativo utente anonimo presso Supabase al momento sono conservati senza un periodo
-fisso di cancellazione. Per quanto tempo Anthropic conserva una richiesta è regolato dalle condizioni di Anthropic.
+Le foto dei pasti non vengono conservate da Ranked né dalla sua funzione server. Presso Supabase, un'esecuzione automatica una volta
+al giorno elimina:
+
+- i contatori dei limiti giornalieri delle foto, una volta che hanno più di 30 giorni;
+- l'identificativo utente anonimo, insieme ai suoi accessi (indirizzo IP e user agent), al più tardi
+  91 giorni dopo l'ultima foto di un pasto inviata con esso; un identificativo utente anonimo che non ha mai inviato una foto viene
+  eliminato da 90 a 91 giorni dopo la sua creazione.
+
+Questi periodi presuppongono che l'esecuzione giornaliera vada a buon fine; se una esecuzione fallisce, la successiva elimina quanto è dovuto.
+Se scegli *Elimina i dati locali di allenamento*, Ranked cerca di eliminare prima l'identificativo utente anonimo
+(§8). I registri tecnici di Supabase sono conservati come descritto al §3.6. Per quanto tempo Anthropic conserva una richiesta
+è regolato dalle condizioni di Anthropic.
 
 Tutto il resto sul tuo dispositivo vi rimane finché non lo elimini nell'app o non elimini l'app.
 
@@ -342,11 +369,19 @@ Puoi, in qualsiasi momento:
   eventi di analisi, senza che sia necessario indicare un motivo. In alternativa puoi disattivare solo il collegamento
   tra uso e abbonamento; questo interrompe i nuovi eventi collegati mentre la condivisione dell'uso resta attiva. Nessuna
   delle due azioni annulla il tuo abbonamento né cancella automaticamente gli eventi già inviati.
+- **Revocare il consenso alle foto dei pasti** in Impostazioni ▸ Account e dati ▸ Privacy con l'interruttore
+  **Invia le foto dei pasti a Claude**. Quando lo disattivi, nessuna foto di un pasto viene più inviata e
+  Ranked lo chiede di nuovo prima della foto successiva. Una foto che in quel momento è in fase di caricamento viene comunque
+  inviata. Il tuo identificativo utente anonimo presso Supabase resta e viene eliminato dopo i periodi indicati al §7.
 - **Interrompere l'accesso ad Apple Health** in Impostazioni ▸ Salute o nell'app Salute (§2.1), e
   **interrompere l'accesso alla fotocamera** in Impostazioni di iOS.
 - **Eliminare i dati di allenamento locali** in Impostazioni ▸ Account e dati ▸ *Elimina i dati locali di allenamento*,
   oppure eliminare l'app. Questo rimuove i registri locali dell'app, compresi i tuoi dati corporei, i check-in
   corporei, le voci di alimentazione e le tue foto; non annulla il tuo abbonamento all'App Store.
+  *Elimina i dati locali di allenamento* rimuove inoltre dal dispositivo il tuo consenso alle foto dei pasti e l'accesso anonimo a Supabase,
+  e Ranked cerca di eliminare subito l'identificativo utente anonimo presso Supabase.
+  Se non ci riesce, ad esempio senza connessione di rete, si applicano i periodi indicati al §7. Se
+  elimini soltanto l'app, l'identificativo utente anonimo presso Supabase viene eliminato dopo i periodi indicati al §7.
 - **Chiederci dei dati già inviati a PostHog.** Ranked non ha un account utente nell'app, ma il
   riferimento di acquisto stabile facoltativo può collegare gli eventi allo stesso abbonamento. Una data
   approssimativa o il solo modello del dispositivo potrebbero non permetterci di identificare in modo affidabile il tuo profilo. Contattaci e

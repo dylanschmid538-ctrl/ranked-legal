@@ -8,7 +8,7 @@ permalink: /privacy/sk/
 
 # Zásady ochrany osobných údajov · Calisthenics Skills – Ranked
 
-**Posledná aktualizácia: 2026-11-18**
+**Posledná aktualizácia: 2026-11-19**
 
 Tieto zásady opisujú, čo Ranked zbiera, kam to ide a čo s tým môžete urobiť.
 
@@ -238,8 +238,9 @@ zásady ochrany súkromia.
 
 Ak je oblasť výživy zapnutá, môžete zapísať jedlo z fotky pomocou **Zapísať z fotky**. Pred prvou
 fotkou vám Ranked oznámi: „Tvoja fotka sa odošle do Claude, AI služby spoločnosti Anthropic, ktorá
-rozpozná jedlo. Ranked ju neukladá.“ Fotka sa odošle, až keď klepnete na **Pokračovať**. Ak
-klepnete na **Zrušiť**, nič sa neodošle.
+rozpozná jedlo. Ranked ju neukladá. Súhlas môžeš odvolať v Nastaveniach.“ Fotka sa odošle, až keď
+klepnete na **Odoslať fotku**. Ak klepnete na **Zrušiť**, nič sa neodošle. Ako tento súhlas odvolať,
+je opísané v §8.
 
 Čo sa s fotkou jedla deje:
 
@@ -249,20 +250,33 @@ klepnete na **Zrušiť**, nič sa neodošle.
   anonymne prihlási do Supabase s náhodným ID používateľa, ktoré vytvorí Supabase. Nejde o účet:
   neobsahuje žiadne meno, žiadnu e-mailovú adresu ani účet Apple. Prihlásenie sa uchováva v kľúčenke
   (keychain) iPhonu a môže tam zostať aj po odstránení aplikácie.
-- Serverová funkcia odovzdá fotku spoločnosti **Anthropic** a jej AI modelu Claude s pevným pokynom
-  vymenovať viditeľné potraviny a odhadnúť ich hmotnosť v gramoch. Anthropic dostane fotku, ale nie
-  vaše ID používateľa, vašu sieťovú adresu ani žiadne iné údaje z Ranked.
+- Každá požiadavka na Supabase najprv prichádza do siete **Cloudflare** a odtiaľ sa odovzdáva
+  Supabase. Aplikácia pevne viaže serverovú funkciu na región Supabase vo **Frankfurte, Nemecko
+  (EÚ)**; podľa Supabase sa funkcia pevne viazaná na región nepresúva do iného regiónu, ani počas
+  výpadku. Databáza Supabase, ktorá obsahuje nižšie opísané počítadlá a anonymné ID používateľa, je
+  tiež vo Frankfurte.
+- Z Frankfurtu serverová funkcia odovzdá fotku spoločnosti **Anthropic** a jej AI modelu Claude s
+  pevným pokynom vymenovať viditeľné potraviny a odhadnúť ich hmotnosť v gramoch. Anthropic dostane
+  fotku, ale nie vaše ID používateľa, vašu sieťovú adresu ani žiadne iné údaje z Ranked.
 - Anthropic odpovie názvami potravín, odhadovanými gramami a hodnotou istoty. Ranked ich zobrazí a
   vy ich opravíte a potvrdíte. Vo vašom telefóne sa uložia len záznamy, ktoré potvrdíte, s kalóriami
   z vlastného zoznamu potravín aplikácie.
 - Serverová funkcia fotku ani odpoveď neukladá a nezapisuje ich do svojho protokolu. Jej protokol
-  obsahuje len stav výsledku, trvanie a počet potravín.
+  Pri každom volaní obsahuje jej protokol len stav výsledku, trvanie, počet rozpoznaných potravín a
+  množstvo použitého spracovania AI (tokeny na vstupe a na výstupe). Neobsahuje žiadnu fotku,
+  žiadnu odpoveď AI ani žiadne ID používateľa.
 - Na dennú kvótu pre každého používateľa a jednu pre všetkých používateľov uchováva Supabase vaše
-  náhodné ID používateľa, dátum a počet fotiek odoslaných v daný deň. Tieto počítadlá a anonymný
-  používateľ sa momentálne automaticky nemažú.
-- Ako každá internetová požiadavka dáva aj táto požiadavka Supabase vašu sieťovú adresu. Vlastné
-  podmienky Supabase a Anthropic upravujú ich technické protokoly a to, ako dlho Anthropic uchováva
-  požiadavku.
+  náhodné ID používateľa, dátum a počet fotiek odoslaných v daný deň. Ako dlho sa tieto počítadlá
+  uchovávajú, je opísané v §7.
+- Pri každom anonymnom prihlásení uchováva Supabase IP adresu a user agent požiadavky (názov a
+  verziu aplikácie a identifikátor systému iOS). Uchovávajú sa najviac tak dlho ako anonymné ID
+  používateľa (§7).
+- Ako každá internetová požiadavka dáva aj táto požiadavka Supabase vašu sieťovú adresu. Supabase
+  tiež uchováva technické protokoly svojej platformy, z ktorých niektoré obsahujú IP adresu,
+  napríklad prichádzajúcich požiadaviek a prihlásení. Pre náš aktuálny plán Supabase uvádza lehotu
+  uchovávania protokolov 1 deň pre svoje API a databázu; Supabase neuvádza, či rovnaká lehota platí
+  aj pre jej ostatné protokoly, napríklad protokoly prihlásení a serverových funkcií. Ako dlho
+  Anthropic uchováva požiadavku, upravujú podmienky Anthropic.
   [Zásady ochrany súkromia spoločnosti Anthropic](https://www.anthropic.com/legal/privacy) ·
   [Zásady ochrany súkromia spoločnosti Supabase](https://supabase.com/privacy).
 
@@ -299,7 +313,7 @@ kedykoľvek: vyhľadajte ich alebo naskenujte čiarový kód.
 | Vyhľadanie čiarového kódu (§3.5) | Plnenie zmluvy: vyhľadanie, o ktoré požiadate |
 | Údaje z Apple Health (§2.1) | Váš súhlas, ktorý udeľujete v povolení systému iOS a môžete ho tam kedykoľvek odvolať. Údaje sa spracúvajú len vo vašom zariadení. |
 | Kamera (§2.2) | Vaša požiadavka: kameru spúšťate sami a povoľujete ju v systéme iOS. Obraz čiarového kódu sa spracúva len vo vašom zariadení. |
-| Fotka jedla (§3.6) | Váš súhlas, ktorý udeľujete pred prvou fotkou |
+| Fotka jedla (§3.6) | Váš súhlas, ktorý udeľujete pred prvou fotkou a môžete ho kedykoľvek odvolať v Nastaveniach, pozri §8 |
 
 **Platia tu dva právne poriadky, nie jeden.** Ranked sa prevádzkuje zo Švajčiarska, takže toto
 spracúvanie upravuje revidovaný švajčiarsky federálny zákon o ochrane údajov (**revDSG**, účinný od
@@ -314,9 +328,13 @@ majú tie isté základné práva uvedené v §8 podľa čl. 25 a nasl. revDSG.
 - **PostHog** spracúva štatistiky používania v Európskej únii.
 - **RevenueCat, Inc.** sídli v Spojených štátoch a tam spracúva údaje o nákupe opísané v §3.2.
 - **Open Food Facts** prijíma vyhľadávania čiarových kódov (§3.5) na vlastných serveroch.
-- **Supabase, Inc.** sídli v Spojených štátoch a prevádzkuje serverovú funkciu pre fotku jedla
-  (§3.6).
-- **Anthropic, PBC** sídli v Spojených štátoch a analyzuje fotku jedla (§3.6).
+- **Supabase, Inc.** sídli v Spojených štátoch. Serverovú funkciu pre fotku jedla (§3.6) prevádzkuje
+  vo svojom regióne vo Frankfurte, Nemecko (EÚ); databáza s počítadlami a anonymným ID používateľa
+  je tiež vo Frankfurte.
+- **Cloudflare** je miesto, kam každá požiadavka na Supabase prichádza ako prvé; odovzdáva ju ďalej
+  Supabase (§3.6).
+- **Anthropic, PBC** sídli v Spojených štátoch a analyzuje fotku jedla, ktorú dostáva z regiónu
+  Supabase vo Frankfurte (§3.6).
 
 ---
 
@@ -331,9 +349,17 @@ si overovanie predplatného vyžaduje.
 
 Hodnoty spánku a srdca z Apple Health sa neuchovávajú: zmiznú, keď sa aplikácia zatvorí.
 
-Fotky jedla neuchováva Ranked ani jeho serverová funkcia. Počítadlá dennej kvóty fotiek a anonymné
-ID používateľa v Supabase sa momentálne uchovávajú bez pevnej lehoty vymazania. Ako dlho Anthropic
-uchováva požiadavku, upravujú podmienky Anthropic.
+Fotky jedla neuchováva Ranked ani jeho serverová funkcia. V Supabase automatický denný beh maže:
+
+- počítadlá dennej kvóty fotiek, keď sú staršie ako 30 dní;
+- anonymné ID používateľa spolu s jeho prihláseniami (IP adresa a user agent) najneskôr 91 dní po
+  poslednej fotke jedla odoslanej s ním; anonymné ID používateľa, s ktorým sa nikdy neodoslala
+  žiadna fotka, sa maže 90 až 91 dní po jeho vytvorení.
+
+Tieto lehoty predpokladajú, že denný beh prebehne úspešne; ak jeden zlyhá, nasledujúci beh vymaže, čo
+je na rade. Ak zvolíte *Odstrániť miestne tréningové údaje*, Ranked sa pokúsi anonymné ID používateľa
+vymazať skôr (§8). Technické protokoly Supabase sa uchovávajú tak, ako je opísané v §3.6. Ako dlho
+Anthropic uchováva požiadavku, upravujú podmienky Anthropic.
 
 Všetko ostatné vo vašom zariadení tam zostáva, kým to neodstránite v aplikácii alebo neodstránite
 aplikáciu.
@@ -349,12 +375,20 @@ Kedykoľvek môžete:
   predplatným; tým sa zastavia nové prepojené udalosti, zatiaľ čo zdieľanie používania zostane
   zapnuté. Ani jedna z týchto akcií nezruší vaše predplatné ani automaticky nevymaže už odoslané
   udalosti.
+- **Odvolať súhlas s fotkami jedla** v Nastaveniach ▸ Účet a údaje ▸ Súkromie prepínačom **Odosielať
+  fotky jedla do Claude**. Keď ho vypnete, žiadna fotka jedla sa už neodošle a Ranked sa pred
+  ďalšou fotkou znova opýta. Fotka, ktorá sa v tej chvíli nahráva, sa ešte odošle. Vaše anonymné ID
+  používateľa v Supabase zostáva a maže sa po lehotách uvedených v §7.
 - **Zastaviť prístup k Apple Health** v Nastaveniach ▸ Apple Health alebo v aplikácii Zdravie
   (§2.1) a **zastaviť prístup ku kamere** v Nastaveniach systému iOS.
 - **Odstrániť miestne tréningové údaje** v Nastaveniach ▸ Účet a údaje ▸ *Odstrániť miestne
   tréningové údaje* alebo odstrániť aplikáciu. Tým sa odstránia miestne záznamy aplikácie vrátane
   vašich telesných čísel, telesných kontrol, záznamov o výžive a vašich fotiek; nezruší sa tým vaše
-  predplatné z App Store.
+  predplatné z App Store. *Odstrániť miestne tréningové údaje* odstráni aj váš súhlas s fotkami
+  jedla a anonymné prihlásenie do Supabase zo zariadenia a Ranked sa pokúsi anonymné ID používateľa
+  v Supabase vymazať hneď. Ak sa to nepodarí, napríklad bez sieťového pripojenia, platia lehoty
+  uvedené v §7. Ak odstránite iba aplikáciu, anonymné ID používateľa v Supabase sa vymaže po
+  lehotách uvedených v §7.
 - **Obrátiť sa na nás ohľadom údajov už odoslaných PostHogu.** Ranked nemá používateľský účet v
   aplikácii, ale nepovinná stabilná referencia nákupu môže prepojiť udalosti s tým istým
   predplatným. Približný dátum alebo model zariadenia samy osebe nemusia stačiť na spoľahlivé

@@ -8,7 +8,7 @@ permalink: /privacy/lv/
 
 # Privātuma politika · Calisthenics Skills – Ranked
 
-**Pēdējoreiz atjaunināts: 2026-11-18**
+**Pēdējoreiz atjaunināts: 2026-11-19**
 
 Šī politika apraksta, ko Ranked vāc, kurp tas nonāk un ko Jūs varat ar to darīt.
 
@@ -243,10 +243,11 @@ privātuma politika.
 
 Ja uztura sadaļa ir ieslēgta, varat reģistrēt ēdienreizi no fotoattēla ar **Ierakstīt no foto**
 (Log from photo). Pirms pirmā fotoattēla Ranked Jums paziņo: „Jūsu fotoattēls tiek nosūtīts
-Anthropic mākslīgā intelekta pakalpojumam Claude, lai atpazītu ēdienu. Ranked to nesaglabā.”
-(“Your photo is sent to Anthropic’s AI service Claude to recognize the food. Ranked does not save
-it.”) Fotoattēls tiek nosūtīts tikai pēc tam, kad pieskaraties **Turpināt** (Continue). Ja
-pieskaraties **Atcelt** (Cancel), nekas netiek nosūtīts.
+Anthropic mākslīgā intelekta pakalpojumam Claude, lai atpazītu ēdienu. Ranked to nesaglabā.
+Piekrišanu varat atsaukt Iestatījumos.” (“Your photo is sent to Anthropic’s AI service Claude to
+recognize the food. Ranked does not save it. You can withdraw consent in Settings.”) Fotoattēls
+tiek nosūtīts tikai pēc tam, kad pieskaraties **Sūtīt foto** (Send photo). Ja pieskaraties
+**Atcelt** (Cancel), nekas netiek nosūtīts. Kā šo piekrišanu atsaukt, aprakstīts §8.
 
 Kas notiek ar ēdienreizes fotoattēlu:
 
@@ -257,20 +258,33 @@ Kas notiek ar ēdienreizes fotoattēlu:
   anonīmi pierakstās Supabase ar nejaušu lietotāja ID, ko izveido Supabase. Tas nav konts: tajā nav
   ne vārda, ne e-pasta adreses, ne Apple konta. Pieteikšanās tiek glabāta iPhone atslēgu saišķī
   (keychain) un var tur palikt arī pēc lietotnes dzēšanas.
-- Servera funkcija nodod fotoattēlu **Anthropic** un tā mākslīgā intelekta modelim Claude ar fiksētu
-  norādījumu uzskaitīt redzamos ēdienus un novērtēt to svaru gramos. Anthropic saņem fotoattēlu,
-  bet ne Jūsu lietotāja ID, ne Jūsu tīkla adresi, ne citus datus no Ranked.
+- Katrs pieprasījums Supabase vispirms nonāk **Cloudflare** tīklā un no turienes tiek nodots
+  tālāk Supabase. Lietotne servera funkciju piesaista Supabase reģionam **Frankfurtē, Vācijā
+  (ES)**; saskaņā ar Supabase datiem funkcija, kas piesaistīta reģionam, netiek pārcelta uz citu
+  reģionu, pat ne pārtraukuma laikā. Supabase datubāze, kurā glabājas turpmāk aprakstītie
+  skaitītāji un anonīmais lietotāja ID, arī atrodas Frankfurtē.
+- No Frankfurtes servera funkcija nodod fotoattēlu **Anthropic** un tā mākslīgā intelekta modelim
+  Claude ar fiksētu norādījumu uzskaitīt redzamos ēdienus un novērtēt to svaru gramos. Anthropic
+  saņem fotoattēlu, bet ne Jūsu lietotāja ID, ne Jūsu tīkla adresi, ne citus datus no Ranked.
 - Anthropic atbild ar ēdienu nosaukumiem, novērtētiem gramiem un ticamības vērtību. Ranked tos
   parāda, un Jūs tos labojat un apstiprināt. Tikai apstiprinātie ieraksti tiek saglabāti Jūsu
   tālrunī, ar kalorijām no lietotnes pašas ēdienu saraksta.
-- Servera funkcija nesaglabā ne fotoattēlu, ne atbildi un neraksta tos savā žurnālā. Tās žurnālā ir
-  tikai rezultāta statuss, ilgums un ēdienu skaits.
+- Servera funkcija nesaglabā ne fotoattēlu, ne atbildi un neraksta tos savā žurnālā.
+  Par katru izsaukumu tās žurnālā ir tikai rezultāta statuss, ilgums, atpazīto ēdienu skaits un
+  izmantotais mākslīgā intelekta apstrādes apjoms (tokeni ievadei un izvadei). Tajā nav ne
+  fotoattēla, ne mākslīgā intelekta atbildes, ne lietotāja ID.
 - Dienas ierobežojumam katram lietotājam un vienam visiem lietotājiem Supabase glabā Jūsu nejaušo
-  lietotāja ID, datumu un tajā dienā nosūtīto fotoattēlu skaitu. Šie skaitītāji un anonīmais
-  lietotājs pašlaik netiek dzēsti automātiski.
-- Tāpat kā jebkurš interneta pieprasījums, tas nodod Supabase Jūsu tīkla adresi. Supabase un
-  Anthropic paša noteikumi regulē to tehniskos žurnālus un to, cik ilgi Anthropic glabā
-  pieprasījumu.
+  lietotāja ID, datumu un tajā dienā nosūtīto fotoattēlu skaitu. Cik ilgi šie skaitītāji tiek
+  glabāti, aprakstīts §7.
+- Katrā anonīmajā pieteikšanās reizē Supabase glabā pieprasījuma IP adresi un lietotāja aģentu
+  (user agent; lietotnes nosaukumu un versiju un iOS sistēmas identifikatoru). Tie tiek glabāti
+  ne ilgāk kā anonīmais lietotāja ID (§7).
+- Tāpat kā jebkurš interneta pieprasījums, tas nodod Supabase Jūsu tīkla adresi. Supabase glabā arī
+  savas platformas tehniskos žurnālus, no kuriem daži satur IP adresi, piemēram, ienākošo
+  pieprasījumu un pieteikšanās žurnālus. Mūsu pašreizējam plānam Supabase norāda žurnālu glabāšanas
+  termiņu 1 diena savam API un datubāzei; Supabase nenorāda, vai tas pats termiņš attiecas uz tā
+  citiem žurnāliem, piemēram, pieteikšanās un servera funkciju žurnāliem. To, cik ilgi Anthropic
+  glabā pieprasījumu, regulē Anthropic noteikumi.
   [Anthropic privātuma politika](https://www.anthropic.com/legal/privacy) ·
   [Supabase privātuma politika](https://supabase.com/privacy).
 
@@ -307,7 +321,7 @@ jebkurā brīdī: meklējiet to vai skenējiet svītrkodu.
 | Svītrkoda meklēšana (§3.5) | Līguma izpilde: meklēšana, ko Jūs pieprasāt |
 | Apple Health dati (§2.1) | Jūsu piekrišana, ko sniedzat iOS atļaujā un ko tur varat jebkurā brīdī atsaukt. Dati tiek apstrādāti tikai Jūsu ierīcē. |
 | Kamera (§2.2) | Jūsu pieprasījums: kameru palaižat paši un atļaujat iOS. Svītrkoda attēls tiek apstrādāts tikai Jūsu ierīcē. |
-| Ēdienreizes fotoattēls (§3.6) | Jūsu piekrišana, ko sniedzat pirms pirmā fotoattēla |
+| Ēdienreizes fotoattēls (§3.6) | Jūsu piekrišana, ko sniedzat pirms pirmā fotoattēla un ko varat jebkurā brīdī atsaukt Iestatījumos, skatīt §8 |
 
 **Šeit piemēro divas tiesību sistēmas, ne vienu.** Ranked tiek pārvaldīta no Šveices, tāpēc šo
 apstrādi regulē pārskatītais Šveices federālais datu aizsardzības likums (**revDSG**, spēkā kopš
@@ -324,9 +338,13 @@ pantiem.
 - **RevenueCat, Inc.** atrodas Amerikas Savienotajās Valstīs un tur apstrādā §3.2 aprakstītos
   pirkuma datus.
 - **Open Food Facts** saņem svītrkodu meklēšanas pieprasījumus (§3.5) savos serveros.
-- **Supabase, Inc.** atrodas Amerikas Savienotajās Valstīs un darbina servera funkciju ēdienreizes
-  fotoattēlam (§3.6).
-- **Anthropic, PBC** atrodas Amerikas Savienotajās Valstīs un analizē ēdienreizes fotoattēlu (§3.6).
+- **Supabase, Inc.** atrodas Amerikas Savienotajās Valstīs. Tā darbina servera funkciju ēdienreizes
+  fotoattēlam (§3.6) savā reģionā Frankfurtē, Vācijā (ES); datubāze ar skaitītājiem un anonīmo
+  lietotāja ID arī atrodas Frankfurtē.
+- **Cloudflare** ir vieta, kur vispirms nonāk katrs pieprasījums Supabase; tas nodod pieprasījumu
+  tālāk Supabase (§3.6).
+- **Anthropic, PBC** atrodas Amerikas Savienotajās Valstīs un analizē ēdienreizes fotoattēlu, ko tā
+  saņem no Supabase Frankfurtes reģiona (§3.6).
 
 ---
 
@@ -341,9 +359,18 @@ abonementa pārbaude.
 
 Miega un sirds vērtības no Apple Health netiek glabātas: tās pazūd, kad lietotne tiek aizvērta.
 
-Ēdienreižu fotoattēlus neglabā ne Ranked, ne tā servera funkcija. Skaitītāji dienas fotoattēlu
-ierobežojumam un anonīmais lietotāja ID pakalpojumā Supabase pašlaik tiek glabāti bez fiksēta
-dzēšanas termiņa. To, cik ilgi Anthropic glabā pieprasījumu, regulē Anthropic noteikumi.
+Ēdienreižu fotoattēlus neglabā ne Ranked, ne tā servera funkcija. Pakalpojumā Supabase automātiska
+palaide reizi dienā dzēš:
+
+- skaitītājus dienas fotoattēlu ierobežojumiem, tiklīdz tie ir vecāki par 30 dienām;
+- anonīmo lietotāja ID kopā ar tā pieteikšanās reizēm (IP adresi un lietotāja aģentu) ne vēlāk kā
+  91 dienu pēc pēdējā ar to nosūtītā ēdienreizes fotoattēla; anonīmais lietotāja ID, kas nekad
+  nav nosūtījis fotoattēlu, tiek dzēsts 90 līdz 91 dienu pēc tā izveides.
+
+Šie termiņi paredz, ka ikdienas palaide izdodas; ja kāda neizdodas, nākamā palaide izdzēš to, kam
+pienācis laiks. Ja izvēlaties *Dzēst vietējos treniņu datus*, Ranked mēģina anonīmo lietotāja ID
+izdzēst agrāk (§8). Supabase tehniskie žurnāli tiek glabāti, kā aprakstīts §3.6. To, cik ilgi
+Anthropic glabā pieprasījumu, regulē Anthropic noteikumi.
 
 Viss pārējais Jūsu ierīcē tur paliek, līdz to izdzēšat lietotnē vai izdzēšat lietotni.
 
@@ -358,12 +385,21 @@ Jūs varat jebkurā brīdī:
   varat izslēgt tikai lietojuma saiti ar abonementu; tas aptur jaunus sasaistītos notikumus, kamēr
   lietojuma kopīgošana paliek ieslēgta. Neviena darbība neatceļ Jūsu abonementu un automātiski
   neizdzēš jau nosūtītos notikumus.
+- **Atsaukt piekrišanu ēdienreižu fotoattēliem** sadaļā Iestatījumi ▸ Konts un dati ▸ Privātums
+  (Privacy) ar slēdzi **Sūtīt ēdienreižu fotoattēlus Claude** (Send meal photos to Claude). Kad to
+  izslēdzat, ēdienreižu fotoattēli vairs netiek sūtīti, un Ranked pirms nākamā fotoattēla jautā
+  vēlreiz. Fotoattēls, kas tieši tobrīd tiek augšupielādēts, tomēr tiek nosūtīts. Jūsu anonīmais
+  lietotāja ID pakalpojumā Supabase paliek un tiek dzēsts pēc §7 minētajiem termiņiem.
 - **Apturēt piekļuvi Apple Health** sadaļā Iestatījumi ▸ Apple Health vai lietotnē Veselība
   (Health) (§2.1) un **apturēt piekļuvi kamerai** iOS iestatījumos.
 - **Dzēst vietējos treniņu datus** sadaļā Iestatījumi ▸ Konts un dati ▸ *Dzēst vietējos treniņu
   datus*, vai izdzēst lietotni. Tas noņem lietotnes vietējos ierakstus, ieskaitot Jūsu ķermeņa
   rādītājus, ķermeņa reģistrācijas, uztura ierakstus un Jūsu fotoattēlus; tas neatceļ Jūsu App Store
-  abonementu.
+  abonementu. *Dzēst vietējos treniņu datus* noņem arī Jūsu piekrišanu ēdienreižu fotoattēliem un
+  anonīmo Supabase pieteikšanos no ierīces, un Ranked mēģina nekavējoties izdzēst anonīmo
+  lietotāja ID pakalpojumā Supabase. Ja tas neizdodas, piemēram, ja nav tīkla savienojuma, piemēro
+  §7 minētos termiņus. Ja izdzēšat tikai lietotni, anonīmais lietotāja ID pakalpojumā Supabase
+  tiek dzēsts pēc §7 minētajiem termiņiem.
 - **Pajautāt mums par datiem, kas jau nosūtīti PostHog.** Ranked nav lietotnes lietotāja konta,
   taču neobligātā stabilā pirkuma atsauce var sasaistīt notikumus ar to pašu abonementu.
   Aptuvens datums vai ierīces modelis vien var neļaut mums droši identificēt Jūsu profilu.

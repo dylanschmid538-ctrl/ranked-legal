@@ -7,7 +7,7 @@ permalink: /privacy/ro/
 
 # Politica de confidențialitate · Calisthenics Skills – Ranked
 
-**Ultima actualizare: 2026-11-18**
+**Ultima actualizare: 2026-11-19**
 
 Această politică descrie ce date colectează Ranked, unde ajung și ce puteți face în privința lor.
 
@@ -231,8 +231,8 @@ astfel încât o nouă scanare nu necesită nicio solicitare. Politica de confid
 ### 3.6 Fotografia unei mese (Supabase și Anthropic)
 
 Dacă zona de nutriție este activată, puteți înregistra o masă dintr-o fotografie cu **Înregistrează din fotografie**. Înainte de
-prima fotografie, Ranked vă spune: „Fotografia ta este trimisă către Claude, serviciul AI al Anthropic, pentru a recunoaște alimentul. Ranked nu o salvează.” O fotografie este trimisă numai după ce atingeți **Continuă**. Dacă atingeți
-**Anulează**, nu se trimite nimic.
+prima fotografie, Ranked vă spune: „Fotografia ta este trimisă către Claude, serviciul AI al Anthropic, pentru a recunoaște alimentul. Ranked nu o salvează. Poți retrage consimțământul în Setări.” O fotografie este trimisă numai după ce atingeți **Trimite fotografia**. Dacă atingeți
+**Anulează**, nu se trimite nimic. Cum puteți retrage acest consimțământ este descris la §8.
 
 Ce se întâmplă cu fotografia unei mese:
 
@@ -243,19 +243,32 @@ Ce se întâmplă cu fotografia unei mese:
   conectează anonim la Supabase, cu un ID de utilizator aleatoriu creat de Supabase. Acesta nu este un cont:
   nu conține niciun nume, nicio adresă de e-mail și niciun Cont Apple. Autentificarea este păstrată în keychain-ul iPhone-ului
   și poate rămâne acolo după ștergerea aplicației.
-- Funcția de server transmite fotografia către **Anthropic** și modelul său AI Claude, cu o instrucțiune fixă
-  de a enumera alimentele vizibile și de a estima greutatea lor în grame. Anthropic primește
-  fotografia, dar nu ID-ul dvs. de utilizator, adresa dvs. de rețea sau alte date de la Ranked.
+- Fiecare solicitare către Supabase ajunge mai întâi în rețeaua **Cloudflare** și este transmisă de acolo
+  către Supabase. Aplicația fixează funcția de server în regiunea Supabase din **Frankfurt,
+  Germania (UE)**; potrivit Supabase, o funcție fixată într-o regiune nu este mutată în altă
+  regiune, nici măcar în timpul unei întreruperi. Baza de date a Supabase, care conține contoarele și
+  ID-ul de utilizator anonim descris mai jos, se află, de asemenea, în Frankfurt.
+- Din Frankfurt, funcția de server transmite fotografia către **Anthropic** și modelul său AI Claude,
+  cu o instrucțiune fixă de a enumera alimentele vizibile și de a estima greutatea lor în grame.
+  Anthropic primește fotografia, dar nu ID-ul dvs. de utilizator, adresa dvs. de rețea sau alte date de la Ranked.
 - Anthropic răspunde cu denumiri de alimente, grame estimate și o valoare de încredere. Ranked le afișează, iar
   dvs. le corectați și le confirmați. Numai intrările pe care le confirmați sunt salvate pe telefonul dvs., cu caloriile
   din lista proprie de alimente a aplicației.
 - Funcția de server nu salvează fotografia sau răspunsul și nu le scrie în jurnalul său.
-  Jurnalul său conține numai starea rezultatului, durata și numărul de alimente.
+  Pentru fiecare apel, jurnalul său conține numai starea rezultatului, durata, numărul de alimente
+  recunoscute și volumul de procesare AI utilizat (tokeni de intrare și de ieșire). Nu conține nicio
+  fotografie, niciun răspuns al AI și niciun ID de utilizator.
 - Pentru o limită zilnică per utilizator și una pentru toți utilizatorii, Supabase stochează ID-ul dvs. de utilizator aleatoriu, data
-  și numărul de fotografii trimise în ziua respectivă. Aceste contoare și utilizatorul anonim nu sunt în prezent
-  șterse automat.
-- Ca orice solicitare de internet, solicitarea furnizează către Supabase adresa dvs. de rețea. Termenii proprii ai Supabase și
-  ai Anthropic reglementează jurnalele lor tehnice și durata cât păstrează Anthropic o solicitare.
+  și numărul de fotografii trimise în ziua respectivă. Cât timp sunt păstrate aceste contoare este descris la §7.
+- La fiecare conectare anonimă, Supabase stochează adresa IP și user agent-ul solicitării
+  (numele și versiunea aplicației și un identificator al sistemului iOS). Acestea sunt păstrate cel mult cât
+  ID-ul de utilizator anonim (§7).
+- Ca orice solicitare de internet, solicitarea furnizează către Supabase adresa dvs. de rețea. Supabase păstrează, de asemenea,
+  jurnale tehnice ale platformei sale, dintre care unele conțin adresa IP, de exemplu cele ale solicitărilor primite
+  și ale conectărilor. Pentru planul nostru actual, Supabase indică o perioadă de păstrare a jurnalelor de 1 zi pentru API-ul și
+  baza sa de date; Supabase nu indică dacă aceeași perioadă se aplică și celorlalte jurnale ale sale,
+  precum cele ale conectărilor și ale funcțiilor de server. Cât timp păstrează Anthropic o solicitare este reglementat
+  de termenii Anthropic.
   [Politica de confidențialitate a Anthropic](https://www.anthropic.com/legal/privacy) ·
   [Politica de confidențialitate a Supabase](https://supabase.com/privacy).
 
@@ -291,7 +304,7 @@ căutați-le sau scanați un cod de bare.
 | Căutarea codului de bare (§3.5) | Executarea unui contract: căutarea pe care o solicitați |
 | Date din Apple Health (§2.1) | Consimțământul dvs., pe care îl dați în permisiunea iOS și pe care îl puteți retrage acolo oricând. Datele sunt prelucrate numai pe dispozitivul dvs. |
 | Camera (§2.2) | Solicitarea dvs.: porniți camera dvs. înșivă și o permiteți în iOS. Imaginea unui cod de bare este prelucrată numai pe dispozitivul dvs. |
-| Fotografia unei mese (§3.6) | Consimțământul dvs., pe care îl dați înainte de prima fotografie |
+| Fotografia unei mese (§3.6) | Consimțământul dvs., pe care îl dați înainte de prima fotografie și pe care îl puteți retrage oricând în Setări, a se vedea §8 |
 
 **Se aplică două legi, nu una.** Ranked este operată din Elveția, deci Legea federală elvețiană
 revizuită privind protecția datelor (**revDSG**, în vigoare din septembrie 2023) guvernează această
@@ -307,9 +320,13 @@ aceleași drepturi de bază enumerate la §8 potrivit art. 25 și următoarele d
 - **RevenueCat, Inc.** are sediul în Statele Unite și prelucrează acolo datele despre cumpărături descrise la
   §3.2.
 - **Open Food Facts** primește căutările de coduri de bare (§3.5) pe propriile servere.
-- **Supabase, Inc.** are sediul în Statele Unite și rulează funcția de server pentru fotografia
-  unei mese (§3.6).
-- **Anthropic, PBC** are sediul în Statele Unite și analizează fotografia unei mese (§3.6).
+- **Supabase, Inc.** are sediul în Statele Unite. Rulează funcția de server pentru fotografia
+  unei mese (§3.6) în regiunea sa din Frankfurt, Germania (UE); baza de date cu contoarele și ID-ul de utilizator
+  anonim se află, de asemenea, în Frankfurt.
+- **Cloudflare** este locul în care ajunge mai întâi fiecare solicitare către Supabase; transmite solicitarea
+  către Supabase (§3.6).
+- **Anthropic, PBC** are sediul în Statele Unite și analizează fotografia unei mese, pe care o primește
+  din regiunea Frankfurt a Supabase (§3.6).
 
 ---
 
@@ -324,9 +341,18 @@ ceea ce este necesar pentru verificarea unui abonament.
 
 Valorile de somn și de puls din Apple Health nu sunt păstrate: dispar când aplicația este închisă.
 
-Fotografiile meselor nu sunt păstrate nici de Ranked, nici de funcția sa de server. Contoarele pentru limita zilnică
-de fotografii și ID-ul de utilizator anonim de la Supabase sunt în prezent păstrate fără o perioadă fixă de ștergere.
-Cât timp păstrează Anthropic o solicitare este reglementat de termenii Anthropic.
+Fotografiile meselor nu sunt păstrate nici de Ranked, nici de funcția sa de server. La Supabase, o rulare
+automată o dată pe zi șterge:
+
+- contoarele pentru limitele zilnice de fotografii, după ce depășesc 30 de zile;
+- ID-ul de utilizator anonim, împreună cu conectările sale (adresa IP și user agent-ul), cel târziu
+  la 91 de zile după ultima fotografie a unei mese trimisă cu acesta; un ID de utilizator anonim care nu a trimis
+  niciodată o fotografie este șters la 90 până la 91 de zile după crearea sa.
+
+Aceste perioade presupun că rularea zilnică reușește; dacă una eșuează, următoarea rulare șterge ce este scadent.
+Dacă alegeți *Șterge datele locale de antrenament*, Ranked încearcă să șteargă mai devreme ID-ul de utilizator anonim
+(§8). Jurnalele tehnice ale Supabase sunt păstrate așa cum este descris la §3.6. Cât timp păstrează Anthropic o solicitare
+este reglementat de termenii Anthropic.
 
 Tot restul de pe dispozitivul dvs. rămâne acolo până când îl ștergeți în aplicație sau ștergeți aplicația.
 
@@ -340,11 +366,19 @@ Puteți, oricând:
   noi de analiză, fără a fi necesar un motiv. Puteți în schimb să dezactivați numai asocierea
   dintre utilizare și abonament; aceasta oprește noile evenimente asociate, în timp ce partajarea utilizării rămâne activată. Niciuna dintre acțiuni nu anulează
   abonamentul dvs. și nu șterge automat evenimentele deja trimise.
+- **Să retrageți consimțământul pentru fotografiile meselor** în Setări ▸ Cont și date ▸ Confidențialitate cu
+  comutatorul **Trimite fotografiile cu mâncare către Claude**. Când îl dezactivați, nicio fotografie a unei mese nu mai este trimisă, iar
+  Ranked întreabă din nou înainte de următoarea fotografie. O fotografie care este încărcată în acel moment este
+  totuși trimisă. ID-ul dvs. de utilizator anonim de la Supabase rămâne și este șters după perioadele de la §7.
 - **Să opriți accesul la Apple Health** în Setări ▸ Apple Health sau în aplicația Health (§2.1) și
   **să opriți accesul la cameră** în Setări iOS.
 - **Să ștergeți datele locale de antrenament** în Setări ▸ Cont și date ▸ *Șterge datele locale de antrenament*,
   sau să ștergeți aplicația. Aceasta elimină înregistrările locale ale aplicației, inclusiv numerele dvs. corporale, evaluările
   corporale periodice, înregistrările de nutriție și fotografiile dvs.; nu anulează abonamentul dvs. App Store.
+  *Șterge datele locale de antrenament* elimină, de asemenea, consimțământul dvs. pentru fotografiile meselor și conectarea anonimă la Supabase
+  de pe dispozitiv, iar Ranked încearcă să șteargă imediat ID-ul de utilizator anonim de la Supabase.
+  Dacă aceasta nu reușește, de exemplu fără conexiune la rețea, se aplică perioadele de la §7. Dacă
+  ștergeți doar aplicația, ID-ul de utilizator anonim de la Supabase este șters după perioadele de la §7.
 - **Să ne întrebați despre datele deja trimise către PostHog.** Ranked nu are un cont de utilizator în aplicație, dar
   referința stabilă opțională de cumpărare poate lega evenimentele de același abonament. O dată
   aproximativă sau modelul dispozitivului singure pot să nu ne permită să identificăm profilul dvs. în mod sigur. Contactați-ne și

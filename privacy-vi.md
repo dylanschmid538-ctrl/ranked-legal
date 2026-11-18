@@ -7,7 +7,7 @@ permalink: /privacy/vi/
 
 # Chính sách quyền riêng tư · Calisthenics Skills – Ranked
 
-**Cập nhật lần cuối: 2026-11-18**
+**Cập nhật lần cuối: 2026-11-19**
 
 Chính sách này mô tả Ranked thu thập dữ liệu gì, dữ liệu được gửi đến đâu và bạn có thể làm gì.
 
@@ -119,17 +119,19 @@ Khi bạn quét mã vạch trên bao bì thực phẩm hoặc nhập một mã, 
 
 ### 3.6 Ảnh bữa ăn (Supabase và Anthropic)
 
-Nếu phần dinh dưỡng đang bật, bạn có thể ghi một bữa ăn từ ảnh bằng **Ghi từ ảnh**. Trước ảnh đầu tiên, Ranked cho bạn biết: “Ảnh của bạn được gửi đến Claude, dịch vụ AI của Anthropic, để nhận diện món ăn. Ranked không lưu ảnh này.” Ảnh chỉ được gửi sau khi bạn nhấn **Tiếp tục**. Nếu bạn nhấn **Hủy**, không có gì được gửi.
+Nếu phần dinh dưỡng đang bật, bạn có thể ghi một bữa ăn từ ảnh bằng **Ghi từ ảnh**. Trước ảnh đầu tiên, Ranked cho bạn biết: “Ảnh của bạn được gửi đến Claude, dịch vụ AI của Anthropic, để nhận diện món ăn. Ranked không lưu ảnh này. Bạn có thể rút lại sự đồng ý trong Cài đặt.” Ảnh chỉ được gửi sau khi bạn nhấn **Gửi ảnh**. Nếu bạn nhấn **Hủy**, không có gì được gửi. Cách rút lại sự đồng ý này được mô tả ở §8.
 
 Điều gì xảy ra với một ảnh bữa ăn:
 
 - Ranked thu nhỏ ảnh trên điện thoại của bạn (tối đa 1.024 pixel ở cạnh dài) và biến nó thành một ảnh mới không có vị trí hay siêu dữ liệu khác. Ranked không lưu ảnh trên điện thoại của bạn.
 - Ứng dụng gửi ảnh đến một hàm máy chủ của Ranked tại **Supabase**. Để làm việc này, ứng dụng đăng nhập ẩn danh vào Supabase, với một mã người dùng ngẫu nhiên do Supabase tạo. Đây không phải là tài khoản: nó không chứa tên, địa chỉ email hay Tài khoản Apple. Thông tin đăng nhập được giữ trong chuỗi khóa (keychain) của iPhone và có thể vẫn còn ở đó sau khi ứng dụng bị xóa.
-- Hàm máy chủ chuyển ảnh cho **Anthropic** và mô hình AI Claude của họ, kèm một chỉ dẫn cố định là liệt kê các thực phẩm nhìn thấy được và ước tính khối lượng của chúng theo gam. Anthropic nhận ảnh, nhưng không nhận mã người dùng của bạn, địa chỉ mạng của bạn hay bất kỳ dữ liệu nào khác từ Ranked.
+- Mọi yêu cầu gửi đến Supabase trước tiên đến mạng của **Cloudflare** và được chuyển tiếp từ đó đến Supabase. Ứng dụng cố định hàm máy chủ ở vùng của Supabase tại **Frankfurt, Đức (EU)**; theo Supabase, một hàm được cố định ở một vùng sẽ không bị chuyển sang vùng khác, kể cả khi xảy ra sự cố. Cơ sở dữ liệu của Supabase, nơi chứa các bộ đếm và mã người dùng ẩn danh được mô tả bên dưới, cũng nằm ở Frankfurt.
+- Từ Frankfurt, hàm máy chủ chuyển ảnh cho **Anthropic** và mô hình AI Claude của họ, kèm một chỉ dẫn cố định là liệt kê các thực phẩm nhìn thấy được và ước tính khối lượng của chúng theo gam. Anthropic nhận ảnh, nhưng không nhận mã người dùng của bạn, địa chỉ mạng của bạn hay bất kỳ dữ liệu nào khác từ Ranked.
 - Anthropic trả lời bằng tên thực phẩm, số gam ước tính và một giá trị độ tin cậy. Ranked hiển thị chúng, và bạn chỉnh sửa rồi xác nhận. Chỉ các mục bạn xác nhận mới được lưu trên điện thoại của bạn, với lượng calo lấy từ danh sách thực phẩm riêng của ứng dụng.
-- Hàm máy chủ không lưu ảnh hay câu trả lời và không ghi chúng vào nhật ký của nó. Nhật ký của nó chỉ chứa trạng thái kết quả, thời lượng và số lượng thực phẩm.
-- Để áp dụng giới hạn hằng ngày cho mỗi người dùng và một giới hạn trên tất cả người dùng, Supabase lưu mã người dùng ngẫu nhiên của bạn, ngày và số ảnh đã gửi trong ngày đó. Các bộ đếm này và người dùng ẩn danh hiện không được tự động xóa.
-- Như mọi yêu cầu internet, yêu cầu này cung cấp cho Supabase địa chỉ mạng của bạn. Các điều khoản riêng của Supabase và Anthropic chi phối nhật ký kỹ thuật của họ và thời gian Anthropic giữ một yêu cầu. [Chính sách quyền riêng tư của Anthropic](https://www.anthropic.com/legal/privacy) · [Chính sách quyền riêng tư của Supabase](https://supabase.com/privacy).
+- Hàm máy chủ không lưu ảnh hay câu trả lời và không ghi chúng vào nhật ký của nó. Với mỗi lần gọi, nhật ký của nó chỉ chứa trạng thái kết quả, thời lượng, số lượng thực phẩm được nhận diện và lượng xử lý AI đã dùng (token đầu vào và đầu ra). Nhật ký không chứa ảnh, không chứa câu trả lời của AI và không chứa mã người dùng.
+- Để áp dụng giới hạn hằng ngày cho mỗi người dùng và một giới hạn trên tất cả người dùng, Supabase lưu mã người dùng ngẫu nhiên của bạn, ngày và số ảnh đã gửi trong ngày đó. Thời gian lưu giữ các bộ đếm này được mô tả ở §7.
+- Với mỗi lần đăng nhập ẩn danh, Supabase lưu địa chỉ IP và user agent của yêu cầu (tên và phiên bản của ứng dụng cùng một mã nhận diện hệ thống iOS). Các dữ liệu này được giữ tối đa bằng thời gian giữ mã người dùng ẩn danh (§7).
+- Như mọi yêu cầu internet, yêu cầu này cung cấp cho Supabase địa chỉ mạng của bạn. Supabase cũng lưu nhật ký kỹ thuật của nền tảng của họ, một số nhật ký chứa địa chỉ IP, chẳng hạn của các yêu cầu đến và của các lần đăng nhập. Với gói hiện tại của chúng tôi, Supabase nêu thời gian lưu nhật ký là 1 ngày cho API và cơ sở dữ liệu của họ; Supabase không nêu liệu cùng thời hạn đó có áp dụng cho các nhật ký khác của họ hay không, chẳng hạn nhật ký đăng nhập và nhật ký hàm máy chủ. Thời gian Anthropic giữ một yêu cầu do các điều khoản của Anthropic chi phối. [Chính sách quyền riêng tư của Anthropic](https://www.anthropic.com/legal/privacy) · [Chính sách quyền riêng tư của Supabase](https://supabase.com/privacy).
 
 Ảnh bữa ăn không được gửi đến PostHog hoặc RevenueCat. Bạn có thể ghi thực phẩm mà không cần ảnh bất cứ lúc nào: tìm kiếm nó hoặc quét mã vạch.
 
@@ -155,7 +157,7 @@ Nếu phần dinh dưỡng đang bật, bạn có thể ghi một bữa ăn từ
 | Tra cứu mã vạch (§3.5) | Thực hiện hợp đồng: việc tra cứu mà bạn yêu cầu |
 | Dữ liệu Apple Health (§2.1) | Sự đồng ý của bạn, được đưa ra trong quyền truy cập của iOS và có thể rút lại tại đó bất cứ lúc nào. Dữ liệu chỉ được xử lý trên thiết bị của bạn. |
 | Camera (§2.2) | Yêu cầu của bạn: bạn tự khởi động camera và cho phép trong iOS. Hình ảnh mã vạch chỉ được xử lý trên thiết bị của bạn. |
-| Ảnh bữa ăn (§3.6) | Sự đồng ý của bạn, được đưa ra trước ảnh đầu tiên |
+| Ảnh bữa ăn (§3.6) | Sự đồng ý của bạn, được đưa ra trước ảnh đầu tiên và có thể rút lại bất cứ lúc nào trong Cài đặt, xem §8 |
 
 **Ở đây áp dụng hai luật, không phải một.** Ranked được vận hành từ Thụy Sĩ, vì vậy Đạo luật Liên bang Thụy Sĩ về Bảo vệ Dữ liệu đã sửa đổi (**revDSG**, có hiệu lực từ tháng 9 năm 2023) điều chỉnh việc xử lý này. **GDPR** cũng áp dụng khi ứng dụng được dùng từ Liên minh Châu Âu hoặc Vương quốc Anh. Khi hai luật khác nhau, chúng tôi tuân theo quy định nghiêm ngặt hơn. Cư dân Thụy Sĩ có các quyền cốt lõi tương tự được nêu ở §8 theo Điều 25 và các điều tiếp theo của revDSG.
 
@@ -166,8 +168,9 @@ Nếu phần dinh dưỡng đang bật, bạn có thể ghi một bữa ăn từ
 - **PostHog** xử lý thống kê sử dụng tại Liên minh Châu Âu.
 - **RevenueCat, Inc.** có trụ sở tại Hoa Kỳ và xử lý dữ liệu mua hàng mô tả ở §3.2 tại đó.
 - **Open Food Facts** nhận các yêu cầu tra cứu mã vạch (§3.5) trên các máy chủ của riêng họ.
-- **Supabase, Inc.** có trụ sở tại Hoa Kỳ và vận hành hàm máy chủ cho ảnh bữa ăn (§3.6).
-- **Anthropic, PBC** có trụ sở tại Hoa Kỳ và phân tích ảnh bữa ăn (§3.6).
+- **Supabase, Inc.** có trụ sở tại Hoa Kỳ. Công ty vận hành hàm máy chủ cho ảnh bữa ăn (§3.6) tại vùng của họ ở Frankfurt, Đức (EU); cơ sở dữ liệu chứa các bộ đếm và mã người dùng ẩn danh cũng nằm ở Frankfurt.
+- **Cloudflare** là nơi mọi yêu cầu gửi đến Supabase đến trước tiên; Cloudflare chuyển tiếp yêu cầu đến Supabase (§3.6).
+- **Anthropic, PBC** có trụ sở tại Hoa Kỳ và phân tích ảnh bữa ăn, mà họ nhận từ vùng Frankfurt của Supabase (§3.6).
 
 ---
 
@@ -179,7 +182,13 @@ RevenueCat giữ hồ sơ mua hàng trong khi gói đăng ký và lịch sử c�
 
 Các giá trị giấc ngủ và nhịp tim từ Apple Health không được giữ lại: chúng biến mất khi ứng dụng được đóng.
 
-Ảnh bữa ăn không được Ranked hay hàm máy chủ của Ranked giữ lại. Các bộ đếm cho giới hạn ảnh hằng ngày và mã người dùng ẩn danh tại Supabase hiện được giữ mà không có thời hạn xóa cố định. Thời gian Anthropic giữ một yêu cầu do các điều khoản của Anthropic chi phối.
+Ảnh bữa ăn không được Ranked hay hàm máy chủ của Ranked giữ lại. Tại Supabase, một lần chạy tự động mỗi ngày một lần sẽ xóa:
+
+- các bộ đếm cho giới hạn ảnh hằng ngày khi chúng đã quá 30 ngày;
+- mã người dùng ẩn danh, cùng các lần đăng nhập của nó (địa chỉ IP và user agent), chậm nhất 91 ngày sau ảnh bữa ăn cuối cùng được gửi bằng mã đó; một mã người dùng ẩn danh chưa từng gửi ảnh sẽ bị xóa sau 90 đến 91 ngày kể từ khi được tạo.
+
+Các thời hạn này giả định rằng lần chạy hằng ngày thành công; nếu một lần chạy thất bại, lần chạy tiếp theo sẽ xóa những gì đã đến hạn.
+Nếu bạn chọn *Xóa dữ liệu tập luyện trên thiết bị*, Ranked sẽ cố gắng xóa mã người dùng ẩn danh sớm hơn (§8). Nhật ký kỹ thuật của Supabase được giữ như mô tả ở §3.6. Thời gian Anthropic giữ một yêu cầu do các điều khoản của Anthropic chi phối.
 
 Mọi thứ khác trên thiết bị của bạn vẫn ở đó cho đến khi bạn xóa nó trong ứng dụng hoặc xóa ứng dụng.
 
@@ -190,8 +199,9 @@ Mọi thứ khác trên thiết bị của bạn vẫn ở đó cho đến khi b
 Bạn có thể, bất cứ lúc nào:
 
 - **Rút lại sự đồng ý phân tích** trong Cài đặt ▸ Dữ liệu và quyền riêng tư. Việc này dừng ngay các sự kiện phân tích mới mà không cần nêu lý do. Thay vào đó, bạn có thể chỉ tắt liên kết giữa việc sử dụng và gói đăng ký; việc đó dừng các sự kiện được liên kết mới trong khi việc chia sẻ sử dụng vẫn bật. Cả hai thao tác đều không hủy gói đăng ký của bạn và không tự động xóa các sự kiện đã gửi.
+- **Rút lại sự đồng ý đối với ảnh bữa ăn** trong Cài đặt ▸ Dữ liệu và quyền riêng tư ▸ Quyền riêng tư bằng công tắc **Gửi ảnh bữa ăn đến Claude**. Khi bạn tắt công tắc, không còn ảnh bữa ăn nào được gửi nữa, và Ranked sẽ hỏi lại trước ảnh tiếp theo. Một ảnh đang được tải lên vào đúng lúc đó vẫn được gửi. Mã người dùng ẩn danh của bạn tại Supabase vẫn còn và bị xóa sau các thời hạn nêu ở §7.
 - **Dừng quyền truy cập Apple Health** trong Cài đặt ▸ Apple Health hoặc trong ứng dụng Sức khỏe (§2.1), và **dừng quyền truy cập camera** trong Cài đặt iOS.
-- **Xóa dữ liệu tập luyện trên thiết bị** trong Cài đặt ▸ Dữ liệu và quyền riêng tư ▸ *Xóa dữ liệu tập luyện trên thiết bị*, hoặc xóa ứng dụng. Việc này xóa các bản ghi cục bộ của ứng dụng, gồm các số đo cơ thể, các lần kiểm tra cơ thể, dữ liệu dinh dưỡng và ảnh của bạn; nó không hủy gói đăng ký App Store của bạn.
+- **Xóa dữ liệu tập luyện trên thiết bị** trong Cài đặt ▸ Dữ liệu và quyền riêng tư ▸ *Xóa dữ liệu tập luyện trên thiết bị*, hoặc xóa ứng dụng. Việc này xóa các bản ghi cục bộ của ứng dụng, gồm các số đo cơ thể, các lần kiểm tra cơ thể, dữ liệu dinh dưỡng và ảnh của bạn; nó không hủy gói đăng ký App Store của bạn. *Xóa dữ liệu tập luyện trên thiết bị* cũng xóa khỏi thiết bị sự đồng ý của bạn đối với ảnh bữa ăn và thông tin đăng nhập Supabase ẩn danh, và Ranked cố gắng xóa ngay mã người dùng ẩn danh tại Supabase. Nếu việc đó không thành công, chẳng hạn khi không có kết nối mạng, các thời hạn nêu ở §7 sẽ áp dụng. Nếu bạn chỉ xóa ứng dụng, mã người dùng ẩn danh tại Supabase sẽ bị xóa sau các thời hạn nêu ở §7.
 - **Hỏi chúng tôi về dữ liệu đã gửi cho PostHog.** Ranked không có tài khoản người dùng trong ứng dụng, nhưng giá trị tham chiếu mua hàng ổn định tùy chọn có thể kết nối các sự kiện với cùng một gói đăng ký. Một ngày gần đúng hoặc mẫu thiết bị đơn lẻ có thể không đủ để chúng tôi xác định hồ sơ của bạn một cách đáng tin cậy. Hãy liên hệ chúng tôi, chúng tôi sẽ giải thích những gì chúng tôi có thể xác định và xử lý mọi yêu cầu truy cập, chỉnh sửa hoặc xóa có thể xác minh. Đừng gửi email thông tin đăng nhập Tài khoản Apple của bạn.
 - **Yêu cầu một bản sao** dữ liệu mà một dịch vụ lưu giữ dưới mã định danh của bạn, yêu cầu chúng tôi **chỉnh sửa** dữ liệu đó, hoặc yêu cầu chúng tôi **hạn chế** việc xử lý trong khi một yêu cầu đang được xem xét.
 - **Khiếu nại với cơ quan giám sát** tại quốc gia của bạn — ở Thụy Sĩ là Ủy viên Liên bang về Bảo vệ Dữ liệu và Thông tin (FDPIC).

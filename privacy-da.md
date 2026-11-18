@@ -7,7 +7,7 @@ permalink: /privacy/da/
 
 # Privatlivspolitik · Calisthenics Skills – Ranked
 
-**Senest opdateret: 2026-11-18**
+**Senest opdateret: 2026-11-19**
 
 Denne politik beskriver, hvilke oplysninger Ranked indsamler, hvor de sendes hen, og hvad du kan gøre ved det.
 
@@ -119,17 +119,19 @@ Når du scanner en stregkode på fødevareemballage eller indtaster en, søger R
 
 ### 3.6 Måltidsfoto (Supabase og Anthropic)
 
-Hvis ernæringsområdet er slået til, kan du registrere et måltid ud fra et foto med **Registrér fra foto**. Før det første foto fortæller Ranked dig: "Dit foto sendes til Claude, Anthropics AI-tjeneste, for at genkende maden. Ranked gemmer det ikke." Et foto sendes først, når du trykker på **Fortsæt**. Hvis du trykker på **Annuller**, sendes intet.
+Hvis ernæringsområdet er slået til, kan du registrere et måltid ud fra et foto med **Registrér fra foto**. Før det første foto fortæller Ranked dig: "Dit foto sendes til Claude, Anthropics AI-tjeneste, for at genkende maden. Ranked gemmer det ikke. Du kan trække samtykket tilbage under Indstillinger." Et foto sendes først, når du trykker på **Send foto**. Hvis du trykker på **Annuller**, sendes intet. Hvordan du trækker dette samtykke tilbage, er beskrevet i §8.
 
 Hvad der sker med et måltidsfoto:
 
 - Ranked gør fotoet mindre på din telefon (højst 1.024 pixel på den lange led) og omdanner det til et nyt billede uden placering eller andre metadata. Ranked gemmer ikke fotoet på din telefon.
 - Appen sender fotoet til en serverfunktion, som Ranked har hos **Supabase**. Til dette logger appen anonymt ind hos Supabase med et tilfældigt bruger-id, som Supabase opretter. Det er ikke en konto: det indeholder intet navn, ingen e-mailadresse og ingen Apple-konto. Indlogningen opbevares i iPhones nøglering og kan blive der, også efter at appen er slettet.
-- Serverfunktionen videregiver fotoet til **Anthropic** og dets AI-model Claude med en fast instruktion om at opregne de synlige fødevarer og anslå deres vægt i gram. Anthropic modtager fotoet, men ikke dit bruger-id, din netværksadresse eller andre data fra Ranked.
+- Hver anmodning til Supabase ankommer først i **Cloudflares** netværk og videresendes derfra til Supabase. Appen fastlåser serverfunktionen til Supabases region i **Frankfurt, Tyskland (EU)**; ifølge Supabase flyttes en funktion, der er fastlåst til en region, ikke til en anden region, heller ikke under et udfald. Supabases database, der rummer tællerne og det anonyme bruger-id beskrevet nedenfor, ligger også i Frankfurt.
+- Fra Frankfurt videregiver serverfunktionen fotoet til **Anthropic** og dets AI-model Claude med en fast instruktion om at opregne de synlige fødevarer og anslå deres vægt i gram. Anthropic modtager fotoet, men ikke dit bruger-id, din netværksadresse eller andre data fra Ranked.
 - Anthropic svarer med fødevarenavne, anslåede gram og en sikkerhedsværdi. Ranked viser dem, og du retter og bekræfter dem. Kun de poster, du bekræfter, gemmes på din telefon, med kalorier fra appens egen fødevareliste.
-- Serverfunktionen gemmer hverken fotoet eller svaret og skriver dem ikke i sin log. Dens log indeholder kun resultatstatus, varighed og antallet af fødevarer.
-- Til en daglig grænse pr. bruger og en samlet grænse for alle brugere gemmer Supabase dit tilfældige bruger-id, datoen og antallet af fotos, der er sendt den dag. Disse tællere og den anonyme bruger slettes i øjeblikket ikke automatisk.
-- Som enhver internetanmodning giver anmodningen Supabase din netværksadresse. Supabases og Anthropics egne vilkår gælder for deres tekniske logs og for, hvor længe Anthropic opbevarer en anmodning. [Anthropics privatlivspolitik](https://www.anthropic.com/legal/privacy) · [Supabases privatlivspolitik](https://supabase.com/privacy).
+- Serverfunktionen gemmer hverken fotoet eller svaret og skriver dem ikke i sin log. For hvert kald indeholder dens log kun resultatstatus, varighed, antallet af genkendte fødevarer og den anvendte mængde AI-behandling (tokens for input og output). Den indeholder intet foto, intet svar fra AI'en og intet bruger-id.
+- Til en daglig grænse pr. bruger og en samlet grænse for alle brugere gemmer Supabase dit tilfældige bruger-id, datoen og antallet af fotos, der er sendt den dag. Hvor længe disse tællere opbevares, er beskrevet i §7.
+- Ved hver anonym indlogning gemmer Supabase anmodningens IP-adresse og user agent (appens navn og version og en identifikator for iOS-systemet). De opbevares højst så længe som det anonyme bruger-id (§7).
+- Som enhver internetanmodning giver anmodningen Supabase din netværksadresse. Supabase opbevarer også tekniske logs fra sin platform, hvoraf nogle indeholder IP-adressen, for eksempel for indgående anmodninger og indlogninger. For vores nuværende abonnement oplyser Supabase en logopbevaring på 1 dag for sin API og database; Supabase oplyser ikke, om den samme periode gælder for dets øvrige logs, såsom dem for indlogninger og serverfunktioner. Hvor længe Anthropic opbevarer en anmodning, afgøres af Anthropics vilkår. [Anthropics privatlivspolitik](https://www.anthropic.com/legal/privacy) · [Supabases privatlivspolitik](https://supabase.com/privacy).
 
 Måltidsfotos sendes ikke til PostHog eller RevenueCat. Du kan til enhver tid registrere mad uden foto: søg efter den eller scan en stregkode.
 
@@ -155,7 +157,7 @@ Måltidsfotos sendes ikke til PostHog eller RevenueCat. Du kan til enhver tid re
 | Stregkodeopslag (§3.5) | Opfyldelse af en kontrakt: det opslag, du selv beder om |
 | Apple Health-data (§2.1) | Dit samtykke, som du giver i iOS-tilladelsen og til enhver tid kan trække tilbage dér. Dataene behandles kun på din enhed. |
 | Kamera (§2.2) | Din anmodning: du starter selv kameraet og tillader det i iOS. Et stregkodebillede behandles kun på din enhed. |
-| Måltidsfoto (§3.6) | Dit samtykke, som du giver før det første foto |
+| Måltidsfoto (§3.6) | Dit samtykke, som du giver før det første foto og til enhver tid kan trække tilbage i Indstillinger, se §8 |
 
 **To love gælder her, ikke kun én.** Ranked drives fra Schweiz, så den reviderede schweiziske føderale databeskyttelseslov (**revDSG**, i kraft siden september 2023) regulerer behandlingen. **GDPR** gælder derudover, hvor appen bruges fra Den Europæiske Union eller Storbritannien. Hvis reglerne er forskellige, følger vi den strengere. Personer bosat i Schweiz har de samme grundlæggende rettigheder som anført i §8 efter artikel 25 ff. i revDSG.
 
@@ -166,8 +168,9 @@ Måltidsfotos sendes ikke til PostHog eller RevenueCat. Du kan til enhver tid re
 - **PostHog** behandler brugsstatistikken i Den Europæiske Union.
 - **RevenueCat, Inc.** har hjemsted i USA og behandler købsoplysningerne beskrevet i §3.2 dér.
 - **Open Food Facts** modtager stregkodeopslag (§3.5) på sine egne servere.
-- **Supabase, Inc.** har hjemsted i USA og driver serverfunktionen til måltidsfotoet (§3.6).
-- **Anthropic, PBC** har hjemsted i USA og analyserer måltidsfotoet (§3.6).
+- **Supabase, Inc.** har hjemsted i USA. Selskabet driver serverfunktionen til måltidsfotoet (§3.6) i sin region i Frankfurt, Tyskland (EU); databasen med tællerne og det anonyme bruger-id ligger også i Frankfurt.
+- **Cloudflare** er det sted, hvor hver anmodning til Supabase først ankommer; den videresender anmodningen til Supabase (§3.6).
+- **Anthropic, PBC** har hjemsted i USA og analyserer måltidsfotoet, som det modtager fra Supabases region i Frankfurt (§3.6).
 
 ---
 
@@ -179,7 +182,12 @@ Købsposter opbevares af RevenueCat, så længe abonnementet og dets historik fi
 
 Søvn- og hjerteværdier fra Apple Health gemmes ikke: de er væk, når appen lukkes.
 
-Måltidsfotos opbevares hverken af Ranked eller af dets serverfunktion. Tællerne til den daglige fotogrænse og det anonyme bruger-id hos Supabase opbevares i øjeblikket uden en fast sletningsfrist. Hvor længe Anthropic opbevarer en anmodning, afgøres af Anthropics vilkår.
+Måltidsfotos opbevares hverken af Ranked eller af dets serverfunktion. Hos Supabase sletter en automatisk kørsel én gang om dagen:
+
+- tællerne til de daglige fotogrænser, når de er mere end 30 dage gamle;
+- det anonyme bruger-id sammen med dets indlogninger (IP-adresse og user agent) senest 91 dage efter det sidste måltidsfoto, der er sendt med det; et anonymt bruger-id, der aldrig har sendt et foto, slettes 90 til 91 dage efter, at det blev oprettet.
+
+Disse perioder forudsætter, at den daglige kørsel lykkes; hvis en kørsel mislykkes, sletter den næste det, der skal slettes. Hvis du vælger *Slet lokale træningsdata*, forsøger Ranked at slette det anonyme bruger-id hurtigere (§8). Supabases tekniske logs opbevares som beskrevet i §3.6. Hvor længe Anthropic opbevarer en anmodning, afgøres af Anthropics vilkår.
 
 Alt andet på din enhed bliver der, indtil du sletter det i appen eller sletter appen.
 
@@ -190,8 +198,9 @@ Alt andet på din enhed bliver der, indtil du sletter det i appen eller sletter 
 Du kan til enhver tid:
 
 - **Trække samtykket til analyse tilbage** i Indstillinger ▸ Konto og data (Account and data). Det stopper straks nye analysehændelser uden krav om en begrundelse. Du kan i stedet slå kun koblingen mellem brug og abonnement fra; det stopper nye koblede hændelser, mens deling af brugsdata forbliver slået til. Ingen af handlingerne opsiger dit abonnement eller sletter automatisk hændelser, der allerede er sendt.
+- **Trække dit samtykke til måltidsfotos tilbage** i Indstillinger ▸ Konto og data (Account and data) ▸ Privatliv med kontakten **Send madfotos til Claude**. Når du slår den fra, sendes der ikke flere måltidsfotos, og Ranked spørger igen før næste foto. Et foto, der netop uploades, sendes stadig. Dit anonyme bruger-id hos Supabase består og slettes efter perioderne i §7.
 - **Stoppe adgangen til Apple Health** i Indstillinger ▸ Apple Health eller i appen Sundhed (Health) (§2.1), og **stoppe kameraadgangen** i iOS-indstillinger.
-- **Slette lokale træningsdata** i Indstillinger ▸ Konto og data ▸ *Slet lokale træningsdata* eller slette appen. Det fjerner appens lokale poster, herunder dine kropsmål, kropstjek, ernæringsregistreringer og dine fotos; det opsiger ikke dit App Store-abonnement.
+- **Slette lokale træningsdata** i Indstillinger ▸ Konto og data ▸ *Slet lokale træningsdata* eller slette appen. Det fjerner appens lokale poster, herunder dine kropsmål, kropstjek, ernæringsregistreringer og dine fotos; det opsiger ikke dit App Store-abonnement. *Slet lokale træningsdata* fjerner også dit samtykke til måltidsfotos og den anonyme Supabase-indlogning fra enheden, og Ranked forsøger straks at slette det anonyme bruger-id hos Supabase. Hvis det ikke lykkes, for eksempel uden netforbindelse, gælder perioderne i §7. Hvis du kun sletter appen, slettes det anonyme bruger-id hos Supabase efter perioderne i §7.
 - **Spørge os om data, der allerede er sendt til PostHog.** Ranked har ingen brugerkonto i appen, men den valgfri, stabile købsreference kan knytte hændelser til det samme abonnement. En omtrentlig dato eller enhedsmodel alene giver os muligvis ikke mulighed for sikkert at finde din profil. Kontakt os, så forklarer vi, hvad vi kan identificere, og behandler enhver verificerbar anmodning om indsigt, rettelse eller sletning. Send ikke dine Apple-konto-loginoplysninger i en e-mail.
 - **Anmode om en kopi** af de data, en tjeneste har under din identifikator, bede os **rette** dem eller bede os **begrænse** behandlingen, mens en anmodning behandles.
 - **Klage til en tilsynsmyndighed** i dit land — i Schweiz den føderale databeskyttelses- og informationskommissær (FDPIC).

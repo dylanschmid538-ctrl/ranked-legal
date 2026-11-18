@@ -7,7 +7,7 @@ permalink: /privacy/fi/
 
 # Tietosuojaseloste · Calisthenics Skills – Ranked
 
-**Päivitetty viimeksi: 2026-11-18**
+**Päivitetty viimeksi: 2026-11-19**
 
 Tässä selosteessa kerrotaan, mitä tietoja Ranked kerää, minne ne siirtyvät ja mitä voit tehdä asialle.
 
@@ -119,17 +119,19 @@ Kun skannaat viivakoodin ruoan pakkauksesta tai kirjoitat sellaisen, Ranked etsi
 
 ### 3.6 Ateriakuva (Supabase ja Anthropic)
 
-Jos ravintoalue on käytössä, voit kirjata aterian kuvasta toiminnolla **Kirjaa kuvasta**. Ennen ensimmäistä kuvaa Ranked kertoo sinulle: ”Kuvasi lähetetään Anthropicin tekoälypalvelulle Claudelle ruoan tunnistamista varten. Ranked ei tallenna sitä.” Kuva lähetetään vasta, kun napautat **Jatka**. Jos napautat **Peruuta**, mitään ei lähetetä.
+Jos ravintoalue on käytössä, voit kirjata aterian kuvasta toiminnolla **Kirjaa kuvasta**. Ennen ensimmäistä kuvaa Ranked kertoo sinulle: ”Kuvasi lähetetään Anthropicin tekoälypalvelulle Claudelle ruoan tunnistamista varten. Ranked ei tallenna sitä. Voit perua suostumuksen Asetuksissa.” Kuva lähetetään vasta, kun napautat **Lähetä kuva**. Jos napautat **Peruuta**, mitään ei lähetetä. Suostumuksen peruuttaminen on kuvattu kohdassa §8.
 
 Mitä ateriakuvalle tapahtuu:
 
 - Ranked pienentää kuvan puhelimellasi (enintään 1 024 pikseliä pitkältä sivulta) ja muuntaa sen uudeksi kuvaksi ilman sijainti- tai muita metatietoja. Ranked ei tallenna kuvaa puhelimellesi.
 - Sovellus lähettää kuvan Rankedin palvelinfunktiolle **Supabasessa**. Tätä varten sovellus kirjautuu Supabaseen anonyymisti satunnaisella käyttäjätunnuksella, jonka Supabase luo. Tämä ei ole tili: siinä ei ole nimeä, sähköpostiosoitetta eikä Apple-tiliä. Kirjautuminen säilytetään iPhonen avainnipussa, ja se voi jäädä sinne sovelluksen poistamisen jälkeenkin.
-- Palvelinfunktio välittää kuvan **Anthropicille** ja sen tekoälymallille Claudelle kiinteän ohjeen kanssa: luettele näkyvät ruoat ja arvioi niiden paino grammoina. Anthropic saa kuvan, mutta ei käyttäjätunnustasi, verkko-osoitettasi eikä muuta Rankedin tietoa.
+- Jokainen Supabaseen tuleva pyyntö saapuu ensin **Cloudflaren** verkkoon ja välitetään sieltä Supabaselle. Sovellus kiinnittää palvelinfunktion Supabasen **Frankfurtin**, **Saksan (EU)** alueelle; Supabasen mukaan alueelle kiinnitettyä funktiota ei siirretä toiselle alueelle edes häiriötilanteessa. Supabasen tietokanta, jossa ovat jäljempänä kuvatut laskurit ja anonyymi käyttäjätunnus, sijaitsee myös Frankfurtissa.
+- Palvelinfunktio välittää kuvan Frankfurtista **Anthropicille** ja sen tekoälymallille Claudelle kiinteän ohjeen kanssa: luettele näkyvät ruoat ja arvioi niiden paino grammoina. Anthropic saa kuvan, mutta ei käyttäjätunnustasi, verkko-osoitettasi eikä muuta Rankedin tietoa.
 - Anthropic vastaa ruokien nimillä, arvioiduilla grammamäärillä ja luottamusarvolla. Ranked näyttää ne, ja sinä korjaat ja vahvistat ne. Vain vahvistamasi merkinnät tallennetaan puhelimellesi, kaloreineen sovelluksen oman ruokaluettelon mukaan.
-- Palvelinfunktio ei tallenna kuvaa eikä vastausta eikä kirjoita niitä lokiinsa. Sen lokiin tallentuvat vain tuloksen tila, kesto ja ruokien lukumäärä.
-- Käyttäjäkohtaista päivärajaa ja kaikkien käyttäjien yhteistä rajaa varten Supabase tallentaa satunnaisen käyttäjätunnuksesi, päivämäärän ja sinä päivänä lähetettyjen kuvien määrän. Näitä laskureita ja anonyymiä käyttäjää ei tällä hetkellä poisteta automaattisesti.
-- Kuten mikä tahansa internetpyyntö, pyyntö antaa Supabaselle verkko-osoitteesi. Supabasen ja Anthropicin omat ehdot koskevat niiden teknisiä lokeja ja sitä, kuinka kauan Anthropic säilyttää pyyntöä. [Anthropicin tietosuojakäytäntö](https://www.anthropic.com/legal/privacy) · [Supabasen tietosuojakäytäntö](https://supabase.com/privacy).
+- Palvelinfunktio ei tallenna kuvaa eikä vastausta eikä kirjoita niitä lokiinsa. Sen loki sisältää kutakin kutsua kohden vain tuloksen tilan, keston, tunnistettujen ruokien lukumäärän ja käytetyn tekoälykäsittelyn määrän (syöte- ja tulostetokenit). Siinä ei ole kuvaa, tekoälyn vastausta eikä käyttäjätunnusta.
+- Käyttäjäkohtaista päivärajaa ja kaikkien käyttäjien yhteistä rajaa varten Supabase tallentaa satunnaisen käyttäjätunnuksesi, päivämäärän ja sinä päivänä lähetettyjen kuvien määrän. Se, kuinka kauan näitä laskureita säilytetään, on kuvattu kohdassa §7.
+- Jokaisen anonyymin kirjautumisen yhteydessä Supabase tallentaa pyynnön IP-osoitteen ja user agentin (sovelluksen nimen ja version sekä iOS-järjestelmän tunnisteen). Niitä säilytetään enintään yhtä kauan kuin anonyymiä käyttäjätunnusta (§7).
+- Kuten mikä tahansa internetpyyntö, pyyntö antaa Supabaselle verkko-osoitteesi. Supabase säilyttää myös alustansa teknisiä lokeja, joista osa sisältää IP-osoitteen, esimerkiksi saapuvista pyynnöistä ja kirjautumisista. Nykyisen tilauksemme osalta Supabase ilmoittaa API:n ja tietokannan lokien säilytysajaksi 1 päivän; Supabase ei ilmoita, koskeeko sama aika sen muita lokeja, kuten kirjautumisten ja palvelinfunktioiden lokeja. Sen, kuinka kauan Anthropic säilyttää pyyntöä, määrittävät Anthropicin ehdot. [Anthropicin tietosuojakäytäntö](https://www.anthropic.com/legal/privacy) · [Supabasen tietosuojakäytäntö](https://supabase.com/privacy).
 
 Ateriakuvia ei lähetetä PostHogille tai RevenueCatille. Voit kirjata ruokaa ilman kuvaa milloin tahansa: hae se tai skannaa viivakoodi.
 
@@ -155,7 +157,7 @@ Ateriakuvia ei lähetetä PostHogille tai RevenueCatille. Voit kirjata ruokaa il
 | Viivakoodihaku (§3.5) | Sopimuksen täytäntöönpano: pyytämäsi haku |
 | Apple Health -tiedot (§2.1) | Suostumuksesi, jonka annat iOS-käyttöoikeudessa ja jonka voit peruuttaa siellä milloin tahansa. Tietoja käsitellään vain laitteellasi. |
 | Kamera (§2.2) | Pyyntösi: käynnistät kameran itse ja sallit sen iOS:ssä. Viivakoodin kuva käsitellään vain laitteellasi. |
-| Ateriakuva (§3.6) | Suostumuksesi, jonka annat ennen ensimmäistä kuvaa |
+| Ateriakuva (§3.6) | Suostumuksesi, jonka annat ennen ensimmäistä kuvaa ja jonka voit peruuttaa milloin tahansa asetuksissa, ks. §8 |
 
 **Tässä sovelletaan kahta lakia, ei vain yhtä.** Rankedia ylläpidetään Sveitsistä, joten käsittelyä säätelee Sveitsin uudistettu liittovaltion tietosuojalaki (**revDSG**, voimassa syyskuusta 2023). **GDPR** soveltuu lisäksi, kun sovellusta käytetään Euroopan unionista tai Yhdistyneestä kuningaskunnasta. Jos säännöt eroavat, noudatamme tiukempaa. Sveitsissä asuvilla on samat §8:ssa luetellut keskeiset oikeudet revDSG:n Article 25 ff. mukaisesti.
 
@@ -166,8 +168,9 @@ Ateriakuvia ei lähetetä PostHogille tai RevenueCatille. Voit kirjata ruokaa il
 - **PostHog** käsittelee käyttötilastot Euroopan unionissa.
 - **RevenueCat, Inc.** sijaitsee Yhdysvalloissa ja käsittelee siellä §3.2:ssa kuvatut ostotiedot.
 - **Open Food Facts** vastaanottaa viivakoodihaut (§3.5) omilla palvelimillaan.
-- **Supabase, Inc.** sijaitsee Yhdysvalloissa ja ylläpitää ateriakuvan palvelinfunktiota (§3.6).
-- **Anthropic, PBC** sijaitsee Yhdysvalloissa ja analysoi ateriakuvan (§3.6).
+- **Supabase, Inc.** sijaitsee Yhdysvalloissa. Se ylläpitää ateriakuvan palvelinfunktiota (§3.6) alueellaan Frankfurtissa, Saksassa (EU); laskurit ja anonyymin käyttäjätunnuksen sisältävä tietokanta sijaitsee myös Frankfurtissa.
+- **Cloudflare** on se, mihin jokainen Supabaseen tuleva pyyntö saapuu ensin; se välittää pyynnön Supabaselle (§3.6).
+- **Anthropic, PBC** sijaitsee Yhdysvalloissa ja analysoi ateriakuvan, jonka se saa Supabasen Frankfurtin alueelta (§3.6).
 
 ---
 
@@ -179,7 +182,12 @@ RevenueCat säilyttää ostotiedot niin kauan kuin tilaus ja sen historia ovat o
 
 Apple Healthista saatuja uni- ja sykearvoja ei säilytetä: ne katoavat, kun sovellus suljetaan.
 
-Ranked tai sen palvelinfunktio ei säilytä ateriakuvia. Päiväkohtaisen kuvarajan laskureita ja Supabasen anonyymiä käyttäjätunnusta säilytetään tällä hetkellä ilman kiinteää poistoaikaa. Sen, kuinka kauan Anthropic säilyttää pyyntöä, määrittävät Anthropicin ehdot.
+Ranked tai sen palvelinfunktio ei säilytä ateriakuvia. Supabasessa automaattinen ajo poistaa kerran päivässä:
+
+- päiväkohtaisen kuvarajan laskurit, kun ne ovat yli 30 päivää vanhoja;
+- anonyymin käyttäjätunnuksen sekä siihen liittyvät kirjautumiset (IP-osoitteen ja user agentin) viimeistään 91 päivää sen kanssa viimeksi lähetetyn ateriakuvan jälkeen; anonyymi käyttäjätunnus, jolla ei koskaan lähetetty kuvaa, poistetaan 90–91 päivää sen luomisen jälkeen.
+
+Nämä ajat edellyttävät, että päivittäinen ajo onnistuu; jos jokin ajo epäonnistuu, seuraava ajo poistaa erääntyneet tiedot. Jos valitset *Poista paikalliset harjoitustiedot*, Ranked yrittää poistaa anonyymin käyttäjätunnuksen aikaisemmin (§8). Supabasen tekniset lokit säilytetään kohdassa §3.6 kuvatulla tavalla. Sen, kuinka kauan Anthropic säilyttää pyyntöä, määrittävät Anthropicin ehdot.
 
 Kaikki muu laitteellasi pysyy siellä, kunnes poistat sen sovelluksessa tai poistat sovelluksen.
 
@@ -190,8 +198,9 @@ Kaikki muu laitteellasi pysyy siellä, kunnes poistat sen sovelluksessa tai pois
 Voit milloin tahansa:
 
 - **Peruuttaa analytiikkasuostumuksen** kohdassa Asetukset ▸ Tiedot ja tietosuoja (Account and data). Tämä lopettaa uudet analytiikkatapahtumat heti ilman, että sinun tarvitsee antaa syytä. Voit sen sijaan poistaa käytöstä vain käytön ja tilauksen yhdistämisen; tällöin uudet yhdistetyt tapahtumat loppuvat, kun käyttötietojen jakaminen pysyy päällä. Kumpikaan toimenpide ei peruuta tilaustasi eikä poista automaattisesti jo lähetettyjä tapahtumia.
+- **Peruuttaa suostumuksesi ateriakuviin** kohdassa Asetukset ▸ Tiedot ja tietosuoja (Account and data) ▸ Yksityisyys kytkimellä **Lähetä ruokakuvat Claudelle**. Kun poistat sen käytöstä, ateriakuvia ei enää lähetetä, ja Ranked kysyy uudelleen ennen seuraavaa kuvaa. Kuva, jota juuri sillä hetkellä ladataan, lähetetään silti. Anonyymi käyttäjätunnuksesi Supabasessa säilyy, ja se poistetaan kohdassa §7 mainittujen aikojen kuluttua.
 - **Lopettaa Apple Health -käyttöoikeuden** kohdassa Asetukset ▸ Apple Health tai Terveys-sovelluksessa (§2.1) ja **lopettaa kameran käyttöoikeuden** iOS-asetuksissa.
-- **Poistaa paikalliset harjoitustiedot** kohdassa Asetukset ▸ Tiedot ja tietosuoja ▸ *Poista paikalliset harjoitustiedot* tai poistamalla sovelluksen. Tämä poistaa sovelluksen paikalliset tietueet, mukaan lukien kehon lukemasi, kehotarkastuksesi, ravintomerkintäsi ja kuvasi; se ei peruuta App Store -tilaustasi.
+- **Poistaa paikalliset harjoitustiedot** kohdassa Asetukset ▸ Tiedot ja tietosuoja ▸ *Poista paikalliset harjoitustiedot* tai poistamalla sovelluksen. Tämä poistaa sovelluksen paikalliset tietueet, mukaan lukien kehon lukemasi, kehotarkastuksesi, ravintomerkintäsi ja kuvasi; se ei peruuta App Store -tilaustasi. *Poista paikalliset harjoitustiedot* poistaa laitteelta myös suostumuksesi ateriakuviin ja anonyymin Supabase-kirjautumisen, ja Ranked yrittää poistaa anonyymin käyttäjätunnuksen Supabasesta heti. Jos se ei onnistu, esimerkiksi verkkoyhteyden puuttuessa, sovelletaan kohdassa §7 mainittuja aikoja. Jos poistat vain sovelluksen, anonyymi käyttäjätunnus Supabasessa poistetaan kohdassa §7 mainittujen aikojen kuluttua.
 - **Kysyä meiltä PostHogille jo lähetetyistä tiedoista.** Rankedissa ei ole sovelluksen käyttäjätiliä, mutta valinnainen vakaa ostoviite voi yhdistää tapahtumia samaan tilaukseen. Likimääräinen päivämäärä tai laitemalli yksinään ei välttämättä riitä profiilisi luotettavaan tunnistamiseen. Ota meihin yhteyttä, niin kerromme, mitä voimme tunnistaa, ja käsittelemme todennettavissa olevat tietojen tarkastelu-, oikaisu- tai poistopyynnöt. Älä lähetä Apple-tilisi tunnuksia sähköpostitse.
 - **Pyytää jäljennöksen** tiedoista, joita palvelu säilyttää tunnisteellasi, pyytää meitä **oikaisemaan** ne tai pyytää meitä **rajoittamaan** niiden käsittelyä, kunnes pyyntöä käsitellään.
 - **Tehdä valituksen valvontaviranomaiselle** maassasi — Sveitsissä liittovaltion tietosuoja- ja tiedonsaantivaltuutetulle (FDPIC).

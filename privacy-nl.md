@@ -7,7 +7,7 @@ permalink: /privacy/nl/
 
 # Privacyverklaring · Calisthenics Skills – Ranked
 
-**Laatst bijgewerkt: 2026-11-18**
+**Laatst bijgewerkt: 2026-11-19**
 
 Deze verklaring beschrijft welke gegevens Ranked verzamelt, waar ze naartoe gaan en wat u eraan kunt doen.
 
@@ -233,8 +233,9 @@ Het eigen privacybeleid van Open Food Facts is van toepassing op zijn servers.
 
 Als het voedingsgedeelte is ingeschakeld, kunt u met **Vastleggen met foto** een maaltijd vastleggen aan de
 hand van een foto. Vóór de eerste foto laat Ranked u weten: "Je foto wordt naar Claude, de AI-dienst van
-Anthropic, gestuurd om het eten te herkennen. Ranked bewaart hem niet." Een foto wordt pas verzonden nadat
-u op **Doorgaan** hebt getikt. Als u op **Annuleren** tikt, wordt er niets verzonden.
+Anthropic, gestuurd om het eten te herkennen. Ranked bewaart hem niet. Je kunt je toestemming intrekken in Instellingen." Een foto wordt pas verzonden nadat
+u op **Foto versturen** hebt getikt. Als u op **Annuleren** tikt, wordt er niets verzonden. Hoe u deze
+toestemming intrekt, staat beschreven in §8.
 
 Wat er met een maaltijdfoto gebeurt:
 
@@ -244,19 +245,33 @@ Wat er met een maaltijdfoto gebeurt:
   anoniem aan bij Supabase, met een willekeurige gebruikers-ID die Supabase aanmaakt. Dit is geen account:
   er staan geen naam, geen e-mailadres en geen Apple Account in. De aanmelding wordt bewaard in de
   sleutelhanger van de iPhone en kan daar blijven staan nadat de app is verwijderd.
-- De serverfunctie geeft de foto door aan **Anthropic** en zijn AI-model Claude, met een vaste opdracht om
+- Elk verzoek aan Supabase komt eerst binnen in het netwerk van **Cloudflare** en wordt van daaruit
+  doorgegeven aan Supabase. De app legt de serverfunctie vast op de regio van Supabase in **Frankfurt,
+  Duitsland (EU)**; volgens Supabase wordt een functie die aan een regio is vastgelegd niet naar een andere
+  regio verplaatst, ook niet tijdens een storing. De database van Supabase, waarin de hieronder beschreven
+  tellers en de anonieme gebruikers-ID staan, bevindt zich ook in Frankfurt.
+- Vanuit Frankfurt geeft de serverfunctie de foto door aan **Anthropic** en zijn AI-model Claude, met een vaste opdracht om
   de zichtbare voedingsmiddelen op te sommen en hun gewicht in gram te schatten. Anthropic ontvangt de foto,
   maar niet uw gebruikers-ID, uw netwerkadres of andere gegevens van Ranked.
 - Anthropic antwoordt met namen van voedingsmiddelen, geschatte grammen en een betrouwbaarheidswaarde.
   Ranked toont ze, en u corrigeert en bevestigt ze. Alleen de registraties die u bevestigt, worden op uw
   telefoon opgeslagen, met calorieën uit de eigen voedingsmiddelenlijst van de app.
 - De serverfunctie bewaart de foto en het antwoord niet en schrijft ze niet naar haar logboek. Het logboek
-  bevat alleen de resultaatstatus, de duur en het aantal voedingsmiddelen.
+  bevat per aanroep alleen de resultaatstatus, de duur, het aantal herkende voedingsmiddelen en de
+  hoeveelheid AI-verwerking die is gebruikt (tokens voor invoer en uitvoer). Het bevat geen foto, geen
+  antwoord van de AI en geen gebruikers-ID.
 - Voor een daglimiet per gebruiker en een limiet over alle gebruikers samen slaat Supabase uw willekeurige
-  gebruikers-ID, de datum en het aantal die dag verzonden foto's op. Deze tellers en de anonieme gebruiker
-  worden momenteel niet automatisch verwijderd.
-- Zoals bij elk internetverzoek geeft het verzoek Supabase uw netwerkadres. De eigen voorwaarden van
-  Supabase en Anthropic gelden voor hun technische logboeken en voor hoe lang Anthropic een verzoek bewaart.
+  gebruikers-ID, de datum en het aantal die dag verzonden foto's op. Hoe lang deze tellers worden bewaard,
+  staat beschreven in §7.
+- Bij elke anonieme aanmelding slaat Supabase het IP-adres en de user agent van het verzoek op (de naam en
+  versie van de app en een aanduiding van het iOS-systeem). Deze worden hooguit zolang bewaard als de
+  anonieme gebruikers-ID (§7).
+- Zoals bij elk internetverzoek geeft het verzoek Supabase uw netwerkadres. Supabase bewaart daarnaast
+  technische logboeken van zijn platform, waarvan sommige het IP-adres bevatten, bijvoorbeeld van binnenkomende
+  verzoeken en van aanmeldingen. Voor ons huidige abonnement vermeldt Supabase een bewaartermijn van 1 dag
+  voor zijn API en database; Supabase vermeldt niet of dezelfde termijn geldt voor zijn andere logboeken,
+  zoals die van aanmeldingen en serverfuncties. Hoe lang Anthropic een verzoek bewaart, wordt bepaald door
+  de voorwaarden van Anthropic.
   [Het privacybeleid van Anthropic](https://www.anthropic.com/legal/privacy) ·
   [Het privacybeleid van Supabase](https://supabase.com/privacy).
 
@@ -293,7 +308,7 @@ zonder foto: zoek het op of scan een barcode.
 | Barcode opzoeken (§3.5) | Uitvoering van een overeenkomst: het opzoeken waarom u vraagt |
 | Apple Health-gegevens (§2.1) | Uw toestemming, die u geeft in de iOS-toestemmingsvraag en daar op elk moment kunt intrekken. De gegevens worden uitsluitend op uw apparaat verwerkt. |
 | Camera (§2.2) | Uw verzoek: u start de camera zelf en staat dit toe in iOS. Een barcodebeeld wordt uitsluitend op uw apparaat verwerkt. |
-| Maaltijdfoto (§3.6) | Uw toestemming, die u geeft vóór de eerste foto |
+| Maaltijdfoto (§3.6) | Uw toestemming, die u geeft vóór de eerste foto en op elk moment in Instellingen kunt intrekken, zie §8 |
 
 **Hier gelden twee wetten, niet één.** Ranked wordt vanuit Zwitserland beheerd; daarom valt deze verwerking
 onder de herziene Zwitserse federale wet inzake gegevensbescherming (**revDSG**, van kracht sinds september
@@ -308,9 +323,13 @@ dezelfde kernrechten die in §8 staan, op grond van artikel 25 en volgende van d
 - **PostHog** verwerkt de gebruiksstatistieken in de Europese Unie.
 - **RevenueCat, Inc.** is gevestigd in de Verenigde Staten en verwerkt daar de aankoopgegevens uit §3.2.
 - **Open Food Facts** ontvangt barcodeverzoeken (§3.5) op zijn eigen servers.
-- **Supabase, Inc.** is gevestigd in de Verenigde Staten en draait de serverfunctie voor de maaltijdfoto
-  (§3.6).
-- **Anthropic, PBC** is gevestigd in de Verenigde Staten en analyseert de maaltijdfoto (§3.6).
+- **Supabase, Inc.** is gevestigd in de Verenigde Staten. Het draait de serverfunctie voor de maaltijdfoto
+  (§3.6) in zijn regio in Frankfurt, Duitsland (EU); de database met de tellers en de anonieme
+  gebruikers-ID bevindt zich ook in Frankfurt.
+- **Cloudflare** is waar elk verzoek aan Supabase het eerst binnenkomt; het geeft het verzoek door aan
+  Supabase (§3.6).
+- **Anthropic, PBC** is gevestigd in de Verenigde Staten en analyseert de maaltijdfoto, die het ontvangt
+  van de regio van Supabase in Frankfurt (§3.6).
 
 ---
 
@@ -325,9 +344,18 @@ bestaan, zoals nodig is om een abonnement te verifiëren.
 
 Slaap- en hartwaarden uit Apple Health worden niet bewaard: ze zijn weg zodra de app wordt gesloten.
 
-Maaltijdfoto's worden niet bewaard door Ranked of door zijn serverfunctie. De tellers voor de daglimiet van
-foto's en de anonieme gebruikers-ID bij Supabase worden momenteel bewaard zonder vaste verwijdertermijn.
-Hoe lang Anthropic een verzoek bewaart, wordt bepaald door de voorwaarden van Anthropic.
+Maaltijdfoto's worden niet bewaard door Ranked of door zijn serverfunctie. Bij Supabase verwijdert een
+automatische run die eenmaal per dag plaatsvindt:
+
+- de tellers voor de daglimieten van foto's, zodra ze ouder zijn dan 30 dagen;
+- de anonieme gebruikers-ID, samen met zijn aanmeldingen (IP-adres en user agent), uiterlijk
+  91 dagen na de laatste maaltijdfoto die ermee is verzonden; een anonieme gebruikers-ID die nooit een foto
+  heeft verzonden, wordt 90 tot 91 dagen nadat hij is aangemaakt verwijderd.
+
+Deze termijnen gaan ervan uit dat de dagelijkse run slaagt; mislukt er een, dan verwijdert de volgende run
+wat aan de beurt is. Als u *Lokale trainingsgegevens verwijderen* kiest, probeert Ranked de anonieme
+gebruikers-ID eerder te verwijderen (§8). De technische logboeken van Supabase worden bewaard zoals
+beschreven in §3.6. Hoe lang Anthropic een verzoek bewaart, wordt bepaald door de voorwaarden van Anthropic.
 
 Al het andere op uw apparaat blijft daar totdat u het in de app verwijdert of de app verwijdert.
 
@@ -342,11 +370,20 @@ U kunt op elk moment:
   koppeling tussen gebruik en abonnement uitschakelen; dat stopt nieuwe gekoppelde gebeurtenissen terwijl het
   delen van gebruik ingeschakeld blijft. Geen van beide handelingen zegt uw abonnement op of wist
   automatisch reeds verzonden gebeurtenissen.
+- **Uw toestemming voor maaltijdfoto's intrekken** bij Instellingen ▸ Account en gegevens ▸ Privacy met de
+  schakelaar **Maaltijdfoto’s naar Claude sturen**. Wanneer u die uitzet, wordt er geen maaltijdfoto meer
+  verzonden en vraagt Ranked het opnieuw vóór de volgende foto. Een foto die op dat moment wordt geüpload,
+  wordt nog wel verzonden. Uw anonieme gebruikers-ID bij Supabase blijft bestaan en wordt verwijderd na de
+  termijnen in §7.
 - **De toegang tot Apple Health stopzetten** bij Instellingen ▸ Apple Health of in de Gezondheid-app (§2.1),
   en **de cameratoegang stopzetten** in de iOS-instellingen.
 - **Lokale trainingsgegevens verwijderen** bij Instellingen ▸ Account en gegevens ▸ *Lokale trainingsgegevens verwijderen*,
   of de app verwijderen. Dit verwijdert de lokale gegevens van de app, inclusief uw lichaamscijfers,
   lichaamscheck-ins, voedingsregistraties en uw foto's; het zegt uw App Store-abonnement niet op.
+  *Lokale trainingsgegevens verwijderen* verwijdert ook uw toestemming voor maaltijdfoto's en de anonieme
+  Supabase-aanmelding van het apparaat, en Ranked probeert de anonieme gebruikers-ID bij Supabase meteen te
+  verwijderen. Lukt dat niet, bijvoorbeeld zonder netwerkverbinding, dan gelden de termijnen in §7. Als u
+  alleen de app verwijdert, wordt de anonieme gebruikers-ID bij Supabase verwijderd na de termijnen in §7.
 - **Ons vragen naar gegevens die al naar PostHog zijn gestuurd.** Ranked heeft geen gebruikersaccount in de
   app, maar de optionele stabiele aankoopreferentie kan gebeurtenissen aan hetzelfde abonnement koppelen.
   Een geschatte datum of apparaatmodel alleen stelt ons mogelijk niet in staat uw profiel betrouwbaar te

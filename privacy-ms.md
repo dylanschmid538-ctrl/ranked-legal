@@ -7,7 +7,7 @@ permalink: /privacy/ms/
 
 # Dasar Privasi · Calisthenics Skills – Ranked
 
-**Kemas kini terakhir: 2026-11-18**
+**Kemas kini terakhir: 2026-11-19**
 
 Dasar ini menerangkan data yang dikumpul oleh Ranked, ke mana data itu pergi, dan tindakan yang boleh anda ambil.
 
@@ -119,17 +119,19 @@ Apabila anda mengimbas kod bar pada pembungkusan makanan atau menaipnya, Ranked 
 
 ### 3.6 Foto hidangan (Supabase dan Anthropic)
 
-Jika bahagian pemakanan dihidupkan, anda boleh merekodkan hidangan daripada foto dengan **Catat daripada foto**. Sebelum foto pertama, Ranked memberitahu anda: "Foto anda dihantar kepada Claude, perkhidmatan AI Anthropic, untuk mengecam makanan. Ranked tidak menyimpannya." Foto hanya dihantar selepas anda mengetik **Teruskan**. Jika anda mengetik **Batal**, tiada apa-apa dihantar.
+Jika bahagian pemakanan dihidupkan, anda boleh merekodkan hidangan daripada foto dengan **Catat daripada foto**. Sebelum foto pertama, Ranked memberitahu anda: "Foto anda dihantar kepada Claude, perkhidmatan AI Anthropic, untuk mengecam makanan. Ranked tidak menyimpannya. Anda boleh menarik balik persetujuan dalam Tetapan." Foto hanya dihantar selepas anda mengetik **Hantar foto**. Jika anda mengetik **Batal**, tiada apa-apa dihantar. Cara menarik balik persetujuan ini diterangkan dalam §8.
 
 Apa yang berlaku dengan foto hidangan:
 
 - Ranked mengecilkan foto pada telefon anda (paling banyak 1,024 piksel pada sisi yang terpanjang) dan menukarnya menjadi imej baharu tanpa lokasi atau metadata lain. Ranked tidak menyimpan foto itu pada telefon anda.
 - Aplikasi menghantar foto kepada fungsi pelayan Ranked di **Supabase**. Untuk ini, aplikasi log masuk ke Supabase secara tanpa nama, dengan ID pengguna rawak yang dicipta oleh Supabase. Ini bukan akaun: ia tidak mengandungi nama, alamat e-mel atau Akaun Apple. Log masuk itu disimpan dalam rantai kunci (*keychain*) iPhone dan boleh kekal di sana selepas aplikasi dipadamkan.
-- Fungsi pelayan itu menyerahkan foto kepada **Anthropic** dan model AI-nya Claude, dengan arahan tetap untuk menyenaraikan makanan yang kelihatan dan menganggar beratnya dalam gram. Anthropic menerima foto itu, tetapi tidak menerima ID pengguna anda, alamat rangkaian anda atau sebarang data lain daripada Ranked.
+- Setiap permintaan kepada Supabase mula-mula tiba dalam rangkaian **Cloudflare** dan dari sana diteruskan kepada Supabase. Aplikasi menetapkan fungsi pelayan itu pada wilayah Supabase di **Frankfurt, Jerman (EU)**; menurut Supabase, fungsi yang ditetapkan pada sesuatu wilayah tidak dipindahkan ke wilayah lain, walaupun semasa gangguan. Pangkalan data Supabase, yang menyimpan pembilang dan ID pengguna tanpa nama yang diterangkan di bawah, juga terletak di Frankfurt.
+- Dari Frankfurt, fungsi pelayan itu menyerahkan foto kepada **Anthropic** dan model AI-nya Claude, dengan arahan tetap untuk menyenaraikan makanan yang kelihatan dan menganggar beratnya dalam gram. Anthropic menerima foto itu, tetapi tidak menerima ID pengguna anda, alamat rangkaian anda atau sebarang data lain daripada Ranked.
 - Anthropic menjawab dengan nama makanan, anggaran gram dan nilai keyakinan. Ranked memaparkannya, dan anda membetulkan serta mengesahkannya. Hanya entri yang anda sahkan disimpan pada telefon anda, dengan kalori daripada senarai makanan aplikasi sendiri.
-- Fungsi pelayan itu tidak menyimpan foto atau jawapan itu dan tidak menulisnya ke lognya. Lognya hanya mengandungi status hasil, tempoh dan bilangan makanan.
-- Bagi had harian bagi setiap pengguna dan satu lagi merentas semua pengguna, Supabase menyimpan ID pengguna rawak anda, tarikh dan bilangan foto yang dihantar pada hari itu. Pembilang ini dan pengguna tanpa nama itu pada masa ini tidak dipadamkan secara automatik.
-- Seperti mana-mana permintaan internet, permintaan itu memberikan alamat rangkaian anda kepada Supabase. Terma Supabase dan Anthropic sendiri mengawal log teknikal mereka dan tempoh Anthropic menyimpan sesuatu permintaan. [Dasar privasi Anthropic](https://www.anthropic.com/legal/privacy) · [Dasar privasi Supabase](https://supabase.com/privacy).
+- Fungsi pelayan itu tidak menyimpan foto atau jawapan itu dan tidak menulisnya ke lognya. Bagi setiap panggilan, lognya hanya mengandungi status hasil, tempoh, bilangan makanan yang dikenali dan jumlah pemprosesan AI yang digunakan (token untuk input dan output). Ia tidak mengandungi foto, jawapan daripada AI atau ID pengguna.
+- Bagi had harian bagi setiap pengguna dan satu lagi merentas semua pengguna, Supabase menyimpan ID pengguna rawak anda, tarikh dan bilangan foto yang dihantar pada hari itu. Tempoh pembilang ini disimpan diterangkan dalam §7.
+- Pada setiap log masuk tanpa nama, Supabase menyimpan alamat IP dan *user agent* bagi permintaan itu (nama dan versi aplikasi serta pengecam sistem iOS). Ini disimpan paling lama selagi ID pengguna tanpa nama itu disimpan (§7).
+- Seperti mana-mana permintaan internet, permintaan itu memberikan alamat rangkaian anda kepada Supabase. Supabase juga menyimpan log teknikal platformnya, sebahagiannya mengandungi alamat IP, contohnya bagi permintaan masuk dan log masuk. Bagi pelan kami sekarang, Supabase menyatakan tempoh penyimpanan log selama 1 hari untuk API dan pangkalan datanya; Supabase tidak menyatakan sama ada tempoh yang sama terpakai pada lognya yang lain, seperti log bagi log masuk dan fungsi pelayan. Tempoh Anthropic menyimpan sesuatu permintaan dikawal oleh terma Anthropic. [Dasar privasi Anthropic](https://www.anthropic.com/legal/privacy) · [Dasar privasi Supabase](https://supabase.com/privacy).
 
 Foto hidangan tidak dihantar kepada PostHog atau RevenueCat. Anda boleh merekodkan makanan tanpa foto pada bila-bila masa: cari makanan itu atau imbas kod bar.
 
@@ -155,7 +157,7 @@ Foto hidangan tidak dihantar kepada PostHog atau RevenueCat. Anda boleh merekodk
 | Carian kod bar (§3.5) | Pelaksanaan kontrak: carian yang anda minta |
 | Data Apple Health (§2.1) | Persetujuan anda, yang anda berikan dalam kebenaran iOS dan boleh ditarik balik di sana pada bila-bila masa. Data diproses hanya pada peranti anda. |
 | Kamera (§2.2) | Permintaan anda: anda sendiri memulakan kamera dan membenarkannya dalam iOS. Gambar kod bar diproses hanya pada peranti anda. |
-| Foto hidangan (§3.6) | Persetujuan anda, yang anda berikan sebelum foto pertama |
+| Foto hidangan (§3.6) | Persetujuan anda, yang anda berikan sebelum foto pertama dan boleh anda tarik balik pada bila-bila masa dalam Tetapan, lihat §8 |
 
 **Dua undang-undang terpakai di sini, bukan satu.** Ranked dikendalikan dari Switzerland, maka Akta Perlindungan Data Persekutuan Switzerland yang disemak (**revDSG**, berkuat kuasa sejak September 2023) mengawal pemprosesan ini. **GDPR** terpakai sebagai tambahan di mana-mana aplikasi digunakan dari Kesatuan Eropah atau United Kingdom. Jika kedua-duanya berbeza, kami mengikut yang lebih ketat. Penduduk Switzerland mempunyai hak teras yang sama seperti yang disenaraikan dalam §8 di bawah Artikel 25 dan seterusnya revDSG.
 
@@ -166,8 +168,9 @@ Foto hidangan tidak dihantar kepada PostHog atau RevenueCat. Anda boleh merekodk
 - **PostHog** memproses statistik penggunaan di Kesatuan Eropah.
 - **RevenueCat, Inc.** berpangkalan di Amerika Syarikat dan memproses data pembelian yang diterangkan dalam §3.2 di sana.
 - **Open Food Facts** menerima carian kod bar (§3.5) pada pelayannya sendiri.
-- **Supabase, Inc.** berpangkalan di Amerika Syarikat dan menjalankan fungsi pelayan untuk foto hidangan (§3.6).
-- **Anthropic, PBC** berpangkalan di Amerika Syarikat dan menganalisis foto hidangan (§3.6).
+- **Supabase, Inc.** berpangkalan di Amerika Syarikat. Ia menjalankan fungsi pelayan untuk foto hidangan (§3.6) di wilayahnya di Frankfurt, Jerman (EU); pangkalan data yang menyimpan pembilang dan ID pengguna tanpa nama juga terletak di Frankfurt.
+- **Cloudflare** ialah tempat setiap permintaan kepada Supabase tiba dahulu; ia meneruskan permintaan itu kepada Supabase (§3.6).
+- **Anthropic, PBC** berpangkalan di Amerika Syarikat dan menganalisis foto hidangan, yang diterimanya daripada wilayah Supabase di Frankfurt (§3.6).
 
 ---
 
@@ -179,7 +182,12 @@ Rekod pembelian disimpan oleh RevenueCat selagi langganan dan sejarahnya wujud, 
 
 Nilai tidur dan jantung daripada Apple Health tidak disimpan: ia hilang apabila aplikasi ditutup.
 
-Foto hidangan tidak disimpan oleh Ranked atau oleh fungsi pelayannya. Pembilang bagi had harian foto dan ID pengguna tanpa nama di Supabase pada masa ini disimpan tanpa tempoh pemadaman yang tetap. Tempoh Anthropic menyimpan sesuatu permintaan dikawal oleh terma Anthropic.
+Foto hidangan tidak disimpan oleh Ranked atau oleh fungsi pelayannya. Di Supabase, satu larian automatik sekali sehari memadamkan:
+
+- pembilang bagi had harian foto sebaik sahaja ia berusia lebih daripada 30 hari;
+- ID pengguna tanpa nama, bersama log masuknya (alamat IP dan *user agent*), selewat-lewatnya 91 hari selepas foto hidangan terakhir yang dihantar dengannya; ID pengguna tanpa nama yang tidak pernah menghantar foto dipadamkan 90 hingga 91 hari selepas ia dicipta.
+
+Tempoh ini menganggap bahawa larian harian itu berjaya; jika satu larian gagal, larian seterusnya memadamkan apa yang sudah sampai masanya. Jika anda memilih *Padam data latihan setempat*, Ranked cuba memadamkan ID pengguna tanpa nama itu lebih awal (§8). Log teknikal Supabase disimpan seperti yang diterangkan dalam §3.6. Tempoh Anthropic menyimpan sesuatu permintaan dikawal oleh terma Anthropic.
 
 Segala yang lain pada peranti anda kekal di situ sehingga anda memadamkannya dalam aplikasi atau memadamkan aplikasi.
 
@@ -190,8 +198,9 @@ Segala yang lain pada peranti anda kekal di situ sehingga anda memadamkannya dal
 Anda boleh, pada bila-bila masa:
 
 - **Menarik balik persetujuan analitik** dalam Tetapan ▸ Akaun dan data. Ini menghentikan peristiwa analitik baharu serta-merta tanpa memerlukan sebab. Sebagai ganti, anda boleh mematikan hanya pautan penggunaan-ke-langganan; itu menghentikan peristiwa berpaut yang baharu sementara perkongsian penggunaan kekal dihidupkan. Kedua-dua tindakan tidak membatalkan langganan anda atau memadamkan secara automatik peristiwa yang telah dihantar.
+- **Menarik balik persetujuan anda untuk foto hidangan** dalam Tetapan ▸ Akaun dan data ▸ Privasi dengan suis **Hantar foto makanan kepada Claude**. Apabila anda mematikannya, tiada foto hidangan dihantar lagi, dan Ranked bertanya semula sebelum foto seterusnya. Foto yang sedang dimuat naik pada saat itu masih dihantar. ID pengguna tanpa nama anda di Supabase kekal dan dipadamkan selepas tempoh dalam §7.
 - **Menghentikan akses Apple Health** dalam Tetapan ▸ Apple Health atau dalam aplikasi Health (§2.1), dan **menghentikan akses kamera** dalam Tetapan iOS.
-- **Memadam data latihan setempat** dalam Tetapan ▸ Akaun dan data ▸ *Padam data latihan setempat*, atau memadamkan aplikasi. Ini membuang rekod setempat aplikasi, termasuk nombor badan, semakan badan, catatan pemakanan dan foto anda; ia tidak membatalkan langganan App Store anda.
+- **Memadam data latihan setempat** dalam Tetapan ▸ Akaun dan data ▸ *Padam data latihan setempat*, atau memadamkan aplikasi. Ini membuang rekod setempat aplikasi, termasuk nombor badan, semakan badan, catatan pemakanan dan foto anda; ia tidak membatalkan langganan App Store anda. *Padam data latihan setempat* juga membuang persetujuan anda untuk foto hidangan dan log masuk Supabase tanpa nama daripada peranti, dan Ranked cuba memadamkan ID pengguna tanpa nama di Supabase serta-merta. Jika itu tidak berjaya, contohnya tanpa sambungan rangkaian, tempoh dalam §7 terpakai. Jika anda hanya memadamkan aplikasi, ID pengguna tanpa nama di Supabase dipadamkan selepas tempoh dalam §7.
 - **Bertanya kepada kami tentang data yang sudah dihantar kepada PostHog.** Ranked tidak mempunyai akaun pengguna dalam aplikasi, tetapi rujukan pembelian stabil yang bersifat pilihan boleh menghubungkan peristiwa dengan langganan yang sama. Tarikh anggaran atau model peranti sahaja mungkin tidak membolehkan kami mengenal pasti profil anda dengan pasti. Hubungi kami dan kami akan menerangkan apa yang dapat kami kenal pasti serta memproses sebarang permintaan akses, pembetulan atau pemadaman yang boleh disahkan. Jangan e-melkan bukti kelayakan Akaun Apple anda.
 - **Meminta salinan** data yang dipegang oleh sesuatu perkhidmatan di bawah pengecam anda, meminta kami **membetulkannya**, atau meminta kami **menyekat** pemprosesannya semasa permintaan sedang diteliti.
 - **Membuat aduan kepada pihak berkuasa penyeliaan** di negara anda — di Switzerland kepada Pesuruhjaya Perlindungan Data dan Maklumat Persekutuan (FDPIC).

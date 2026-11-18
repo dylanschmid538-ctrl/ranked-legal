@@ -7,7 +7,7 @@ permalink: /privacy/ca/
 
 # Política de privacitat · Calisthenics Skills – Ranked
 
-**Última actualització: 2026-11-18**
+**Última actualització: 2026-11-19**
 
 Aquesta política explica quines dades recull Ranked, on van i què podeu fer al respecte.
 
@@ -119,17 +119,19 @@ Quan escanegeu un codi de barres d'un envàs d'aliments o n'escriviu un, Ranked 
 
 ### 3.6 Foto d'un àpat (Supabase i Anthropic)
 
-Si l'àrea d'alimentació és activada, podeu registrar un àpat a partir d'una foto amb **Registra amb una foto**. Abans de la primera foto, Ranked us diu: «La teva foto s’envia a Claude, el servei d’IA d’Anthropic, per reconèixer l’aliment. Ranked no la desa.» Una foto només s'envia després que toqueu **Continua**. Si toqueu **Cancel·la**, no s'envia res.
+Si l'àrea d'alimentació és activada, podeu registrar un àpat a partir d'una foto amb **Registra amb una foto**. Abans de la primera foto, Ranked us diu: «La teva foto s’envia a Claude, el servei d’IA d’Anthropic, per reconèixer l’aliment. Ranked no la desa. Pots retirar el consentiment a Configuració.» Una foto només s'envia després que toqueu **Envia la foto**. Si toqueu **Cancel·la**, no s'envia res. Com retirar aquest consentiment es descriu al §8.
 
 Què passa amb la foto d'un àpat:
 
 - Ranked fa la foto més petita al telèfon (com a màxim 1.024 píxels al costat llarg) i en fa una imatge nova sense ubicació ni altres metadades. Ranked no desa la foto al telèfon.
 - L'aplicació envia la foto a una funció de servidor de Ranked a **Supabase**. Per això, l'aplicació inicia sessió a Supabase de manera anònima, amb un identificador d'usuari aleatori que crea Supabase. No és un compte: no conté cap nom, cap adreça electrònica ni cap Compte d'Apple. L'inici de sessió es conserva al clauer de l'iPhone i hi pot continuar després d'esborrar l'aplicació.
-- La funció de servidor passa la foto a **Anthropic** i al seu model d'IA Claude, amb una instrucció fixa de llistar els aliments visibles i estimar-ne el pes en grams. Anthropic rep la foto, però no el vostre identificador d'usuari, la vostra adreça de xarxa ni cap altra dada de Ranked.
+- Cada sol·licitud a Supabase arriba primer a la xarxa de **Cloudflare** i d'allà es passa a Supabase. L'aplicació fixa la funció de servidor a la regió de Supabase a **Frankfurt, Alemanya (UE)**; segons Supabase, una funció fixada a una regió no es trasllada a una altra regió, ni tan sols durant una interrupció del servei. La base de dades de Supabase, que conté els comptadors i l'identificador d'usuari anònim descrits més avall, també és a Frankfurt.
+- Des de Frankfurt, la funció de servidor passa la foto a **Anthropic** i al seu model d'IA Claude, amb una instrucció fixa de llistar els aliments visibles i estimar-ne el pes en grams. Anthropic rep la foto, però no el vostre identificador d'usuari, la vostra adreça de xarxa ni cap altra dada de Ranked.
 - Anthropic respon amb noms d'aliments, grams estimats i un valor de confiança. Ranked els mostra, i vosaltres els corregiu i els confirmeu. Només les entrades que confirmeu es desen al telèfon, amb les calories de la llista d'aliments pròpia de l'aplicació.
-- La funció de servidor no desa la foto ni la resposta i no les escriu al seu registre. El registre només conté l'estat del resultat, la durada i el nombre d'aliments.
-- Per a un límit diari per usuari i un altre sobre tots els usuaris, Supabase desa el vostre identificador d'usuari aleatori, la data i el nombre de fotos enviades aquell dia. Aquests comptadors i l'usuari anònim actualment no s'esborren automàticament.
-- Com qualsevol sol·licitud d'internet, la sol·licitud facilita a Supabase la vostra adreça de xarxa. Les condicions pròpies de Supabase i d'Anthropic regeixen els seus registres tècnics i quant de temps Anthropic conserva una sol·licitud. [Política de privadesa d'Anthropic](https://www.anthropic.com/legal/privacy) · [Política de privadesa de Supabase](https://supabase.com/privacy).
+- La funció de servidor no desa la foto ni la resposta i no les escriu al seu registre. Per a cada crida, el registre només conté l'estat del resultat, la durada, el nombre d'aliments reconeguts i la quantitat de processament d'IA utilitzada (tokens d'entrada i de sortida). No conté cap foto, cap resposta de la IA ni cap identificador d'usuari.
+- Per a un límit diari per usuari i un altre sobre tots els usuaris, Supabase desa el vostre identificador d'usuari aleatori, la data i el nombre de fotos enviades aquell dia. Quant de temps es conserven aquests comptadors es descriu al §7.
+- En cada inici de sessió anònim, Supabase desa l'adreça IP i l'agent d'usuari (user agent) de la sol·licitud (el nom i la versió de l'aplicació i un identificador del sistema iOS). Es conserven com a màxim tant de temps com l'identificador d'usuari anònim (§7).
+- Com qualsevol sol·licitud d'internet, la sol·licitud facilita a Supabase la vostra adreça de xarxa. Supabase també conserva registres tècnics de la seva plataforma, alguns dels quals contenen l'adreça IP, per exemple de les sol·licituds entrants i dels inicis de sessió. Per al nostre pla actual, Supabase indica una retenció de registres d'1 dia per a la seva API i base de dades; Supabase no indica si el mateix període s'aplica als seus altres registres, com ara els dels inicis de sessió i de les funcions de servidor. Les condicions d'Anthropic regeixen quant de temps Anthropic conserva una sol·licitud. [Política de privadesa d'Anthropic](https://www.anthropic.com/legal/privacy) · [Política de privadesa de Supabase](https://supabase.com/privacy).
 
 Les fotos dels àpats no s'envien a PostHog ni a RevenueCat. Podeu registrar aliments sense foto en qualsevol moment: cerqueu-los o escanegeu un codi de barres.
 
@@ -155,7 +157,7 @@ Les fotos dels àpats no s'envien a PostHog ni a RevenueCat. Podeu registrar ali
 | Consulta de codis de barres (§3.5) | Execució d'un contracte: la consulta que demaneu |
 | Dades d'Apple Health (§2.1) | El vostre consentiment, que atorgueu en el permís d'iOS i que hi podeu retirar en qualsevol moment. Les dades es tracten només al dispositiu. |
 | Càmera (§2.2) | La vostra sol·licitud: inicieu la càmera vosaltres mateixos i la permeteu a iOS. La imatge d'un codi de barres es tracta només al dispositiu. |
-| Foto d'un àpat (§3.6) | El vostre consentiment, que atorgueu abans de la primera foto |
+| Foto d'un àpat (§3.6) | El vostre consentiment, que atorgueu abans de la primera foto i que podeu retirar en qualsevol moment a Configuració, vegeu el §8 |
 
 **Aquí s'apliquen dues lleis, no una.** Ranked s'opera des de Suïssa; per tant, la Llei federal suïssa de protecció de dades revisada (**revDSG**, vigent des del setembre de 2023) regeix aquest tractament. L'**RGPD** també s'aplica quan l'aplicació s'utilitza des de la Unió Europea o el Regne Unit. Si divergeixen, seguim la norma més estricta. Els residents a Suïssa tenen els mateixos drets bàsics indicats al §8 en virtut de l'article 25 i següents de la revDSG.
 
@@ -166,8 +168,9 @@ Les fotos dels àpats no s'envien a PostHog ni a RevenueCat. Podeu registrar ali
 - **PostHog** tracta les estadístiques d'ús a la Unió Europea.
 - **RevenueCat, Inc.** té la seu als Estats Units i hi tracta les dades de compra descrites al §3.2.
 - **Open Food Facts** rep les consultes de codis de barres (§3.5) als seus propis servidors.
-- **Supabase, Inc.** té la seu als Estats Units i hi executa la funció de servidor per a la foto d'un àpat (§3.6).
-- **Anthropic, PBC** té la seu als Estats Units i hi analitza la foto d'un àpat (§3.6).
+- **Supabase, Inc.** té la seu als Estats Units. Executa la funció de servidor per a la foto d'un àpat (§3.6) a la seva regió de Frankfurt, Alemanya (UE); la base de dades amb els comptadors i l'identificador d'usuari anònim també és a Frankfurt.
+- **Cloudflare** és on arriba primer cada sol·licitud a Supabase; la passa a Supabase (§3.6).
+- **Anthropic, PBC** té la seu als Estats Units i hi analitza la foto d'un àpat, que rep de la regió de Supabase a Frankfurt (§3.6).
 
 ---
 
@@ -179,7 +182,12 @@ RevenueCat conserva els registres de compra mentre existeixen la subscripció i 
 
 Els valors de son i de freqüència cardíaca d'Apple Health no es conserven: desapareixen quan es tanca l'aplicació.
 
-Ranked i la seva funció de servidor no conserven les fotos dels àpats. Els comptadors del límit diari de fotos i l'identificador d'usuari anònim a Supabase actualment es conserven sense un termini de supressió fix. Quant de temps Anthropic conserva una sol·licitud ho regeixen les condicions d'Anthropic.
+Ranked i la seva funció de servidor no conserven les fotos dels àpats. A Supabase, una execució automàtica un cop al dia esborra:
+
+- els comptadors dels límits diaris de fotos quan tenen més de 30 dies;
+- l'identificador d'usuari anònim, juntament amb els seus inicis de sessió (adreça IP i agent d'usuari), com a molt tard 91 dies després de l'última foto d'un àpat enviada amb ell; un identificador d'usuari anònim que no ha enviat mai cap foto s'esborra entre 90 i 91 dies després d'haver-se creat.
+
+Aquests períodes pressuposen que l'execució diària té èxit; si una falla, la següent esborra el que toca. Si trieu *Suprimeix les dades locals d'entrenament*, Ranked intenta esborrar abans l'identificador d'usuari anònim (§8). Els registres tècnics de Supabase es conserven tal com descriu el §3.6. Quant de temps Anthropic conserva una sol·licitud ho regeixen les condicions d'Anthropic.
 
 Tota la resta que hi ha al dispositiu s'hi queda fins que ho esborreu a l'aplicació o esborreu l'aplicació.
 
@@ -190,8 +198,9 @@ Tota la resta que hi ha al dispositiu s'hi queda fins que ho esborreu a l'aplica
 En qualsevol moment, podeu:
 
 - **Retirar el consentiment per a l'anàlisi** a Configuració ▸ Compte i dades (Settings ▸ Account and data). Això atura immediatament els nous esdeveniments d'anàlisi sense que calgui donar cap motiu. En lloc d'això, podeu desactivar només el vincle entre l'ús i la subscripció; això atura els nous esdeveniments vinculats mentre la compartició d'ús continua activada. Cap de les dues accions cancel·la la vostra subscripció ni esborra automàticament els esdeveniments ja enviats.
+- **Retirar el consentiment per a les fotos d'àpats** a Configuració ▸ Compte i dades ▸ Privacitat amb l'interruptor **Envia les fotos d’àpats a Claude**. Quan el desactiveu, ja no s'envia cap foto d'un àpat i Ranked torna a preguntar abans de la propera foto. Una foto que s'està pujant en aquell moment s'envia igualment. El vostre identificador d'usuari anònim a Supabase es manté i s'esborra després dels períodes del §7.
 - **Aturar l'accés a Apple Health** a Configuració ▸ Apple Health o a l'aplicació Salut (Health) (§2.1), i **aturar l'accés a la càmera** a Configuració d'iOS (iOS Settings).
-- **Suprimir les dades locals d'entrenament** a Configuració ▸ Compte i dades ▸ *Suprimeix les dades locals d'entrenament*, o esborrar l'aplicació. Això elimina els registres locals de l'aplicació, inclosos els vostres números corporals, els seguiments corporals, les entrades d'alimentació i les vostres fotos; no cancel·la la vostra subscripció de l'App Store.
+- **Suprimir les dades locals d'entrenament** a Configuració ▸ Compte i dades ▸ *Suprimeix les dades locals d'entrenament*, o esborrar l'aplicació. Això elimina els registres locals de l'aplicació, inclosos els vostres números corporals, els seguiments corporals, les entrades d'alimentació i les vostres fotos; no cancel·la la vostra subscripció de l'App Store. *Suprimeix les dades locals d'entrenament* també elimina del dispositiu el vostre consentiment per a les fotos d'àpats i l'inici de sessió anònim a Supabase, i Ranked intenta esborrar de seguida l'identificador d'usuari anònim a Supabase. Si no s'aconsegueix, per exemple sense connexió a la xarxa, s'apliquen els períodes del §7. Si només esborreu l'aplicació, l'identificador d'usuari anònim a Supabase s'esborra després dels períodes del §7.
 - **Preguntar-nos per les dades ja enviades a PostHog.** Ranked no té cap compte d'usuari a l'aplicació, però la referència de compra estable opcional pot connectar esdeveniments amb una mateixa subscripció. Una data aproximada o un model de dispositiu per si sols poden no permetre'ns identificar el vostre perfil de manera fiable. Poseu-vos en contacte amb nosaltres i us explicarem què podem identificar i atendrem qualsevol sol·licitud verificable d'accés, rectificació o supressió. No envieu per correu electrònic les credencials del vostre Compte d'Apple.
 - **Sol·licitar una còpia** de les dades que un servei conserva sota el vostre identificador, demanar-nos que les **rectifiquem**, o demanar-nos que **limitem** el seu tractament mentre s'examina una sol·licitud.
 - **Presentar una reclamació davant una autoritat de control** del vostre país — a Suïssa, el Comissionat Federal de Protecció de Dades i Transparència (FDPIC).

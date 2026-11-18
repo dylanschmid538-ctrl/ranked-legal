@@ -7,7 +7,7 @@ permalink: /privacy/id/
 
 # Kebijakan Privasi · Calisthenics Skills – Ranked
 
-**Terakhir diperbarui: 2026-11-18**
+**Terakhir diperbarui: 2026-11-19**
 
 Kebijakan ini menjelaskan data apa yang dikumpulkan Ranked, ke mana data tersebut dikirim, dan apa yang dapat Anda lakukan.
 
@@ -232,8 +232,9 @@ sehingga memindainya lagi tidak memerlukan permintaan. Kebijakan privasi Open Fo
 
 Jika bagian nutrisi aktif, Anda dapat mencatat makanan dari foto dengan **Catat dari foto**. Sebelum
 foto pertama, Ranked memberi tahu Anda: "Fotomu dikirim ke Claude, layanan AI dari Anthropic, untuk
-mengenali makanannya. Ranked tidak menyimpannya." Foto baru dikirim setelah Anda mengetuk **Lanjut**.
-Jika Anda mengetuk **Batal**, tidak ada yang dikirim.
+mengenali makanannya. Ranked tidak menyimpannya. Kamu bisa menarik persetujuan di Pengaturan." Foto baru dikirim
+setelah Anda mengetuk **Kirim foto**. Jika Anda mengetuk **Batal**, tidak ada yang dikirim. Cara menarik
+persetujuan ini dijelaskan pada §8.
 
 Yang terjadi pada foto makanan:
 
@@ -244,19 +245,33 @@ Yang terjadi pada foto makanan:
   ke Supabase secara anonim, dengan ID pengguna acak yang dibuat oleh Supabase. Ini bukan akun:
   tidak berisi nama, alamat email, maupun Akun Apple. Status masuk itu disimpan di keychain
   iPhone dan dapat tetap ada di sana setelah aplikasi dihapus.
-- Fungsi server meneruskan foto ke **Anthropic** dan model AI-nya, Claude, dengan instruksi tetap
-  untuk mendaftar makanan yang terlihat dan memperkirakan beratnya dalam gram. Anthropic menerima
-  foto, tetapi tidak menerima ID pengguna Anda, alamat jaringan Anda, atau data lain dari Ranked.
+- Setiap permintaan ke Supabase lebih dulu tiba di jaringan **Cloudflare** dan diteruskan dari sana
+  ke Supabase. Aplikasi menetapkan fungsi server pada wilayah Supabase di **Frankfurt,
+  Jerman (UE)**; menurut Supabase, fungsi yang ditetapkan pada suatu wilayah tidak dipindahkan ke
+  wilayah lain, bahkan saat terjadi gangguan. Basis data Supabase, yang menyimpan penghitung dan
+  ID pengguna anonim yang dijelaskan di bawah, juga berada di Frankfurt.
+- Dari Frankfurt, fungsi server meneruskan foto ke **Anthropic** dan model AI-nya, Claude, dengan
+  instruksi tetap untuk mendaftar makanan yang terlihat dan memperkirakan beratnya dalam gram.
+  Anthropic menerima foto, tetapi tidak menerima ID pengguna Anda, alamat jaringan Anda, atau data
+  lain dari Ranked.
 - Anthropic menjawab dengan nama makanan, perkiraan gram, dan nilai tingkat keyakinan. Ranked
   menampilkannya, lalu Anda mengoreksi dan mengonfirmasinya. Hanya entri yang Anda konfirmasi yang disimpan
   di ponsel Anda, dengan kalori dari daftar makanan milik aplikasi sendiri.
 - Fungsi server tidak menyimpan foto maupun jawabannya dan tidak menuliskannya ke lognya.
-  Lognya hanya berisi status hasil, durasi, dan jumlah makanan.
+  Untuk setiap panggilan, lognya hanya berisi status hasil, durasi, jumlah makanan yang
+  dikenali, dan jumlah pemrosesan AI yang digunakan (token untuk masukan dan keluaran). Log itu tidak
+  berisi foto, jawaban dari AI, maupun ID pengguna.
 - Untuk batas harian per pengguna dan satu batas untuk semua pengguna, Supabase menyimpan ID pengguna acak Anda,
-  tanggal, dan jumlah foto yang dikirim pada hari itu. Penghitung ini dan pengguna anonim tersebut saat ini tidak
-  dihapus secara otomatis.
-- Seperti permintaan internet lainnya, permintaan ini memberikan alamat jaringan Anda kepada Supabase. Ketentuan
-  Supabase dan Anthropic sendiri mengatur log teknis mereka dan berapa lama Anthropic menyimpan suatu permintaan.
+  tanggal, dan jumlah foto yang dikirim pada hari itu. Berapa lama penghitung ini disimpan dijelaskan pada §7.
+- Pada setiap proses masuk anonim, Supabase menyimpan alamat IP dan user agent dari permintaan tersebut
+  (nama dan versi aplikasi serta pengenal sistem iOS). Data ini disimpan paling lama selama
+  ID pengguna anonim (§7).
+- Seperti permintaan internet lainnya, permintaan ini memberikan alamat jaringan Anda kepada Supabase. Supabase juga menyimpan
+  log teknis platformnya, sebagian di antaranya berisi alamat IP, misalnya dari permintaan masuk
+  dan proses masuk. Untuk paket kami saat ini, Supabase menyatakan masa retensi log selama 1 hari untuk
+  API dan basis datanya; Supabase tidak menyatakan apakah jangka waktu yang sama berlaku untuk log lainnya,
+  seperti log proses masuk dan fungsi server. Berapa lama Anthropic menyimpan suatu permintaan diatur
+  oleh ketentuan Anthropic.
   [Kebijakan privasi Anthropic](https://www.anthropic.com/legal/privacy) ·
   [Kebijakan privasi Supabase](https://supabase.com/privacy).
 
@@ -292,7 +307,7 @@ cari makanannya atau pindai barcode.
 | Pencarian barcode (§3.5) | Pelaksanaan kontrak: pencarian yang Anda minta |
 | Data Apple Health (§2.1) | Persetujuan Anda, yang Anda berikan pada izin iOS dan dapat Anda tarik di sana kapan saja. Data hanya diproses di perangkat Anda. |
 | Kamera (§2.2) | Permintaan Anda: Anda sendiri memulai kamera dan mengizinkannya di iOS. Gambar barcode hanya diproses di perangkat Anda. |
-| Foto makanan (§3.6) | Persetujuan Anda, yang Anda berikan sebelum foto pertama |
+| Foto makanan (§3.6) | Persetujuan Anda, yang Anda berikan sebelum foto pertama dan dapat Anda tarik kapan saja di Pengaturan, lihat §8 |
 
 **Dua hukum berlaku di sini, bukan satu.** Ranked dioperasikan dari Swiss, sehingga Undang-Undang
 Federal Swiss tentang Perlindungan Data yang direvisi (**revDSG**, berlaku sejak September 2023) mengatur
@@ -308,9 +323,13 @@ hak-hak pokok yang sama sebagaimana tercantum pada §8 berdasarkan Pasal 25 dan 
 - **RevenueCat, Inc.** berkedudukan di Amerika Serikat dan memproses data pembelian sebagaimana dijelaskan pada
   §3.2 di sana.
 - **Open Food Facts** menerima pencarian barcode (§3.5) di servernya sendiri.
-- **Supabase, Inc.** berkedudukan di Amerika Serikat dan menjalankan fungsi server untuk foto
-  makanan (§3.6).
-- **Anthropic, PBC** berkedudukan di Amerika Serikat dan menganalisis foto makanan (§3.6).
+- **Supabase, Inc.** berkedudukan di Amerika Serikat. Perusahaan ini menjalankan fungsi server untuk foto
+  makanan (§3.6) di wilayahnya di Frankfurt, Jerman (UE); basis data dengan penghitung dan
+  ID pengguna anonim juga berada di Frankfurt.
+- **Cloudflare** adalah tempat setiap permintaan ke Supabase tiba lebih dulu; Cloudflare meneruskan permintaan itu ke
+  Supabase (§3.6).
+- **Anthropic, PBC** berkedudukan di Amerika Serikat dan menganalisis foto makanan, yang diterimanya
+  dari wilayah Supabase di Frankfurt (§3.6).
 
 ---
 
@@ -325,9 +344,18 @@ sebagaimana diperlukan untuk memverifikasi langganan.
 
 Nilai tidur dan detak jantung dari Apple Health tidak disimpan: nilai tersebut hilang saat aplikasi ditutup.
 
-Foto makanan tidak disimpan oleh Ranked maupun oleh fungsi servernya. Penghitung untuk batas foto harian
-dan ID pengguna anonim di Supabase saat ini disimpan tanpa jangka waktu penghapusan yang tetap.
-Berapa lama Anthropic menyimpan suatu permintaan diatur oleh ketentuan Anthropic.
+Foto makanan tidak disimpan oleh Ranked maupun oleh fungsi servernya. Di Supabase, proses otomatis yang berjalan
+sekali sehari menghapus:
+
+- penghitung untuk batas foto harian setelah berusia lebih dari 30 hari;
+- ID pengguna anonim, beserta proses masuknya (alamat IP dan user agent), paling lambat
+  91 hari setelah foto makanan terakhir yang dikirim dengannya; ID pengguna anonim yang tidak pernah mengirim foto
+  dihapus 90 hingga 91 hari setelah dibuat.
+
+Jangka waktu ini mengasumsikan bahwa proses harian berhasil dijalankan; jika satu proses gagal, proses berikutnya menghapus apa yang sudah jatuh tempo.
+Jika Anda memilih *Hapus data latihan lokal*, Ranked mencoba menghapus ID pengguna anonim lebih cepat
+(§8). Log teknis Supabase disimpan sebagaimana dijelaskan pada §3.6. Berapa lama Anthropic menyimpan suatu permintaan
+diatur oleh ketentuan Anthropic.
 
 Semua data lainnya di perangkat Anda tetap di sana hingga Anda menghapusnya di aplikasi atau menghapus aplikasi.
 
@@ -341,11 +369,19 @@ Anda dapat, kapan saja:
   segera tanpa memerlukan alasan. Sebagai gantinya, Anda dapat menonaktifkan hanya tautan penggunaan-ke-langganan;
   itu menghentikan peristiwa tertaut yang baru sementara berbagi penggunaan tetap aktif. Kedua tindakan tersebut tidak membatalkan
   langganan Anda dan tidak otomatis menghapus peristiwa yang sudah dikirim.
+- **Menarik persetujuan foto makanan** di Pengaturan ▸ Akun dan data ▸ Privasi dengan sakelar
+  **Kirim foto makanan ke Claude**. Saat Anda mematikannya, tidak ada lagi foto makanan yang dikirim, dan
+  Ranked bertanya lagi sebelum foto berikutnya. Foto yang sedang diunggah pada saat itu tetap
+  dikirim. ID pengguna anonim Anda di Supabase tetap ada dan dihapus setelah jangka waktu pada §7.
 - **Menghentikan akses Apple Health** di Pengaturan ▸ Apple Health atau di aplikasi Kesehatan (§2.1), dan
   **menghentikan akses kamera** di Pengaturan iOS.
 - **Hapus data latihan lokal** di Pengaturan ▸ Akun dan data ▸ *Hapus data latihan lokal*,
   atau hapus aplikasi. Ini menghapus catatan lokal aplikasi, termasuk angka tubuh Anda, check-in
   tubuh, catatan nutrisi, dan foto Anda; ini tidak membatalkan langganan App Store Anda.
+  *Hapus data latihan lokal* juga menghapus persetujuan Anda untuk foto makanan dan proses masuk Supabase anonim
+  dari perangkat, dan Ranked mencoba menghapus ID pengguna anonim di Supabase saat itu juga.
+  Jika tidak berhasil, misalnya tanpa koneksi jaringan, jangka waktu pada §7 berlaku. Jika
+  Anda hanya menghapus aplikasi, ID pengguna anonim di Supabase dihapus setelah jangka waktu pada §7.
 - **Bertanya kepada kami tentang data yang sudah dikirim ke PostHog.** Ranked tidak memiliki akun pengguna dalam aplikasi, tetapi
   referensi pembelian stabil yang opsional dapat menghubungkan peristiwa dengan langganan yang sama. Tanggal perkiraan
   atau model perangkat saja mungkin tidak memungkinkan kami mengidentifikasi profil Anda secara andal. Hubungi kami dan kami

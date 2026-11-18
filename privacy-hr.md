@@ -7,7 +7,7 @@ permalink: /privacy/hr/
 
 # Pravila o privatnosti · Calisthenics Skills – Ranked
 
-**Posljednje ažuriranje: 2026-11-18**
+**Posljednje ažuriranje: 2026-11-19**
 
 Ova pravila opisuju koje podatke Ranked prikuplja, kamo odlaze i što možete učiniti u vezi s njima.
 
@@ -119,17 +119,19 @@ Kad skenirate barkod na pakiranju hrane ili ga upišete, Ranked najprije traži 
 
 ### 3.6 Fotografija obroka (Supabase i Anthropic)
 
-Ako je područje prehrane uključeno, obrok možete unijeti s fotografije pomoću **Unesi s fotografije**. Prije prve fotografije Ranked vam kaže: „Tvoja fotografija šalje se Claudeu, Anthropicovoj usluzi umjetne inteligencije, radi prepoznavanja namirnice. Ranked je ne sprema." Fotografija se šalje tek nakon što dodirnete **Nastavi**. Ako dodirnete **Odustani**, ništa se ne šalje.
+Ako je područje prehrane uključeno, obrok možete unijeti s fotografije pomoću **Unesi s fotografije**. Prije prve fotografije Ranked vam kaže: „Tvoja fotografija šalje se Claudeu, Anthropicovoj usluzi umjetne inteligencije, radi prepoznavanja namirnice. Ranked je ne sprema. Privolu možeš povući u Postavkama." Fotografija se šalje tek nakon što dodirnete **Pošalji fotografiju**. Ako dodirnete **Odustani**, ništa se ne šalje. Kako povući ovu privolu opisano je u §8.
 
 Što se događa s fotografijom obroka:
 
 - Ranked smanjuje fotografiju na vašem telefonu (najviše 1.024 piksela po duljoj stranici) i pretvara je u novu sliku bez lokacije i drugih metapodataka. Ranked fotografiju ne pohranjuje na vašem telefonu.
 - Aplikacija šalje fotografiju serverskoj funkciji aplikacije Ranked kod usluge **Supabase**. U tu se svrhu aplikacija anonimno prijavljuje u Supabase, s nasumičnim korisničkim ID-jem koji stvara Supabase. To nije račun: ne sadrži ime, adresu e-pošte ni Apple račun. Prijava se čuva u privjesku ključeva (keychain) iPhonea i može ondje ostati nakon brisanja aplikacije.
-- Serverska funkcija prosljeđuje fotografiju usluzi **Anthropic** i njezinu modelu umjetne inteligencije Claude, uz fiksnu uputu da navede vidljive namirnice i procijeni njihovu težinu u gramima. Anthropic prima fotografiju, ali ne i vaš korisnički ID, vašu mrežnu adresu ni druge podatke iz aplikacije Ranked.
+- Svaki zahtjev prema Supabaseu najprije stiže u mrežu usluge **Cloudflare** i odande se prosljeđuje Supabaseu. Aplikacija određuje da se serverska funkcija izvodi u Supabaseovoj regiji u **Frankfurtu, Njemačka (EU)**; prema navodima Supabasea, funkcija vezana uz regiju ne premješta se u drugu regiju, čak ni tijekom ispada. Supabaseova baza podataka, u kojoj su brojači i anonimni korisnički ID opisani u nastavku, također je u Frankfurtu.
+- Iz Frankfurta serverska funkcija prosljeđuje fotografiju usluzi **Anthropic** i njezinu modelu umjetne inteligencije Claude, uz fiksnu uputu da navede vidljive namirnice i procijeni njihovu težinu u gramima. Anthropic prima fotografiju, ali ne i vaš korisnički ID, vašu mrežnu adresu ni druge podatke iz aplikacije Ranked.
 - Anthropic odgovara nazivima namirnica, procijenjenim gramima i vrijednošću pouzdanosti. Ranked ih prikazuje, a vi ih ispravljate i potvrđujete. Na vašem se telefonu spremaju samo unosi koje potvrdite, s kalorijama iz popisa namirnica same aplikacije.
-- Serverska funkcija ne sprema fotografiju ni odgovor i ne zapisuje ih u svoj dnevnik. Njezin dnevnik sadrži samo status rezultata, trajanje i broj namirnica.
-- Za dnevno ograničenje po korisniku i ograničenje za sve korisnike zajedno Supabase sprema vaš nasumični korisnički ID, datum i broj fotografija poslanih tog dana. Ti brojači i anonimni korisnik trenutačno se ne brišu automatski.
-- Kao i svaki internetski zahtjev, zahtjev Supabaseu daje vašu mrežnu adresu. Vlastiti uvjeti usluga Supabase i Anthropic određuju njihove tehničke dnevnike i koliko dugo Anthropic čuva zahtjev. [Anthropicova pravila o privatnosti](https://www.anthropic.com/legal/privacy) · [Supabaseova pravila o privatnosti](https://supabase.com/privacy).
+- Serverska funkcija ne sprema fotografiju ni odgovor i ne zapisuje ih u svoj dnevnik. Za svaki poziv njezin dnevnik sadrži samo status rezultata, trajanje, broj prepoznatih namirnica i količinu iskorištene AI obrade (tokeni za ulaz i izlaz). Ne sadrži fotografiju, odgovor umjetne inteligencije ni korisnički ID.
+- Za dnevno ograničenje po korisniku i ograničenje za sve korisnike zajedno Supabase sprema vaš nasumični korisnički ID, datum i broj fotografija poslanih tog dana. Koliko dugo se ti brojači čuvaju opisano je u §7.
+- Pri svakoj anonimnoj prijavi Supabase sprema IP adresu i korisnički agent (user agent) zahtjeva (naziv i verziju aplikacije te oznaku iOS sustava). Čuvaju se najdulje koliko i anonimni korisnički ID (§7).
+- Kao i svaki internetski zahtjev, zahtjev Supabaseu daje vašu mrežnu adresu. Supabase uz to vodi tehničke dnevnike svoje platforme, od kojih neki sadrže IP adresu, na primjer dolaznih zahtjeva i prijava. Za naš trenutačni paket Supabase navodi rok čuvanja dnevnika od 1 dana za svoj API i bazu podataka; Supabase ne navodi vrijedi li isto razdoblje i za njegove ostale dnevnike, poput onih prijava i serverskih funkcija. Koliko dugo Anthropic čuva zahtjev određuju Anthropicovi uvjeti. [Anthropicova pravila o privatnosti](https://www.anthropic.com/legal/privacy) · [Supabaseova pravila o privatnosti](https://supabase.com/privacy).
 
 Fotografije obroka ne šalju se PostHogu ni RevenueCatu. Hranu možete unijeti i bez fotografije u bilo kojem trenutku: potražite je ili skenirajte barkod.
 
@@ -155,7 +157,7 @@ Fotografije obroka ne šalju se PostHogu ni RevenueCatu. Hranu možete unijeti i
 | Pretraživanje barkoda (§3.5) | Izvršavanje ugovora: pretraživanje koje sami tražite |
 | Podaci iz Apple Healtha (§2.1) | Vaš pristanak, koji dajete u iOS dopuštenju i možete ga ondje povući u bilo kojem trenutku. Podaci se obrađuju samo na vašem uređaju. |
 | Kamera (§2.2) | Vaš zahtjev: kameru pokrećete sami i dopuštate je u iOS-u. Slika barkoda obrađuje se samo na vašem uređaju. |
-| Fotografija obroka (§3.6) | Vaš pristanak, koji dajete prije prve fotografije |
+| Fotografija obroka (§3.6) | Vaš pristanak, koji dajete prije prve fotografije i možete ga povući u bilo kojem trenutku u Postavkama, vidi §8 |
 
 **Ovdje se primjenjuju dva zakona, ne jedan.** Ranked se vodi iz Švicarske, pa ovu obradu uređuje revidirani švicarski Savezni zakon o zaštiti podataka (**revDSG**, na snazi od rujna 2023.). **GDPR** se dodatno primjenjuje gdje god se aplikacija koristi iz Europske unije ili Ujedinjene Kraljevine. Ako se zakoni razlikuju, slijedimo stroži. Stanovnici Švicarske imaju ista temeljna prava navedena u §8 prema članku 25. i sljedećima revDSG-a.
 
@@ -166,8 +168,9 @@ Fotografije obroka ne šalju se PostHogu ni RevenueCatu. Hranu možete unijeti i
 - **PostHog** obrađuje statistiku korištenja u Europskoj uniji.
 - **RevenueCat, Inc.** ima sjedište u Sjedinjenim Američkim Državama i ondje obrađuje podatke o kupnji opisane u §3.2.
 - **Open Food Facts** prima upite za barkodove (§3.5) na vlastitim poslužiteljima.
-- **Supabase, Inc.** ima sjedište u Sjedinjenim Američkim Državama i pokreće serversku funkciju za fotografiju obroka (§3.6).
-- **Anthropic, PBC** ima sjedište u Sjedinjenim Američkim Državama i analizira fotografiju obroka (§3.6).
+- **Supabase, Inc.** ima sjedište u Sjedinjenim Američkim Državama. Serversku funkciju za fotografiju obroka (§3.6) pokreće u svojoj regiji u Frankfurtu, Njemačka (EU); baza podataka s brojačima i anonimnim korisničkim ID-jem također je u Frankfurtu.
+- **Cloudflare** je mjesto na koje najprije stiže svaki zahtjev prema Supabaseu; zahtjev prosljeđuje Supabaseu (§3.6).
+- **Anthropic, PBC** ima sjedište u Sjedinjenim Američkim Državama i analizira fotografiju obroka, koju prima iz Supabaseove regije u Frankfurtu (§3.6).
 
 ---
 
@@ -179,7 +182,12 @@ RevenueCat čuva zapise o kupnjama dok god postoje pretplata i njezina povijest,
 
 Vrijednosti sna i srca iz Apple Healtha ne čuvaju se: nestaju kad se aplikacija zatvori.
 
-Fotografije obroka ne čuvaju ni Ranked ni njegova serverska funkcija. Brojači za dnevno ograničenje fotografija i anonimni korisnički ID kod usluge Supabase trenutačno se čuvaju bez određenog roka brisanja. Koliko dugo Anthropic čuva zahtjev određuju Anthropicovi uvjeti.
+Fotografije obroka ne čuvaju ni Ranked ni njegova serverska funkcija. Kod usluge Supabase automatsko pokretanje jednom dnevno briše:
+
+- brojače za dnevna ograničenja fotografija nakon što budu stariji od 30 dana;
+- anonimni korisnički ID zajedno s njegovim prijavama (IP adresa i korisnički agent) najkasnije 91 dan nakon posljednje fotografije obroka poslane s njim; anonimni korisnički ID koji nikad nije poslao fotografiju briše se 90 do 91 dan nakon što je stvoren.
+
+Ta razdoblja pretpostavljaju da dnevno pokretanje uspije; ako neko ne uspije, sljedeće briše ono što je na redu. Ako odaberete *Izbriši lokalne podatke treninga*, Ranked pokušava ranije izbrisati anonimni korisnički ID (§8). Supabaseovi tehnički dnevnici čuvaju se kako je opisano u §3.6. Koliko dugo Anthropic čuva zahtjev određuju Anthropicovi uvjeti.
 
 Sve ostalo na vašem uređaju ostaje ondje dok to ne izbrišete u aplikaciji ili dok ne izbrišete aplikaciju.
 
@@ -190,8 +198,9 @@ Sve ostalo na vašem uređaju ostaje ondje dok to ne izbrišete u aplikaciji ili
 U bilo kojem trenutku možete:
 
 - **Povući pristanak za analitiku** u Postavke ▸ Račun i podaci (Settings ▸ Account and data). Time se novi analitički događaji odmah zaustavljaju, bez obveze navođenja razloga. Umjesto toga možete isključiti samo vezu između korištenja i pretplate; time se zaustavljaju novi povezani događaji, dok dijeljenje korištenja ostaje uključeno. Nijedna od tih radnji ne otkazuje vašu pretplatu niti automatski briše događaje koji su već poslani.
+- **Povući privolu za fotografije obroka** u Postavke ▸ Račun i podaci ▸ Privatnost prekidačem **Šalji fotografije obroka Claudeu**. Kad ga isključite, više se ne šalje nijedna fotografija obroka, a Ranked ponovno pita prije sljedeće fotografije. Fotografija koja se u tom trenutku učitava ipak se šalje. Vaš anonimni korisnički ID kod usluge Supabase ostaje i briše se nakon razdoblja iz §7.
 - **Zaustaviti pristup Apple Healthu** u Postavke ▸ Apple Health ili u aplikaciji Zdravlje (Health) (§2.1), te **zaustaviti pristup kameri** u iOS postavkama (iOS Settings).
-- **Izbrisati lokalne podatke treninga** u Postavke ▸ Račun i podaci ▸ *Izbriši lokalne podatke treninga* ili izbrisati aplikaciju. Time se uklanjaju lokalni zapisi aplikacije, uključujući vaše tjelesne brojke, tjelesne provjere, unose o prehrani i vaše fotografije; time se ne otkazuje vaša pretplata u App Storeu.
+- **Izbrisati lokalne podatke treninga** u Postavke ▸ Račun i podaci ▸ *Izbriši lokalne podatke treninga* ili izbrisati aplikaciju. Time se uklanjaju lokalni zapisi aplikacije, uključujući vaše tjelesne brojke, tjelesne provjere, unose o prehrani i vaše fotografije; time se ne otkazuje vaša pretplata u App Storeu. *Izbriši lokalne podatke treninga* također s uređaja uklanja vašu privolu za fotografije obroka i anonimnu prijavu u Supabase, a Ranked pokušava odmah izbrisati anonimni korisnički ID kod usluge Supabase. Ako to ne uspije, na primjer bez mrežne veze, primjenjuju se razdoblja iz §7. Ako samo izbrišete aplikaciju, anonimni korisnički ID kod usluge Supabase briše se nakon razdoblja iz §7.
 - **Pitati nas o podacima koji su već poslani PostHogu.** Ranked nema korisnički račun u aplikaciji, ali neobavezna stabilna referenca kupnje može povezati događaje s istom pretplatom. Približan datum ili model uređaja sami možda nam ne omogućuju pouzdano utvrditi vaš profil. Javite nam se i objasnit ćemo što možemo utvrditi te obraditi svaki provjerljiv zahtjev za pristup, ispravak ili brisanje. Ne šaljite e-poštom vjerodajnice svojeg Apple računa.
 - **Zatražiti kopiju** podataka koje usluga drži pod vašim identifikatorom, zatražiti od nas njihov **ispravak** ili zatražiti da **ograničimo** njihovu obradu dok se zahtjev razmatra.
 - **Podnijeti pritužbu nadzornom tijelu** u svojoj zemlji — u Švicarskoj je to savezni povjerenik za zaštitu podataka i informiranje (FDPIC).

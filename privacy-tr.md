@@ -7,7 +7,7 @@ permalink: /privacy/tr/
 
 # Gizlilik Politikası · Calisthenics Skills – Ranked
 
-**Son güncelleme: 2026-11-18**
+**Son güncelleme: 2026-11-19**
 
 Bu politika, Ranked'in hangi verileri topladığını, bunların nereye gittiğini ve bu konuda neler yapabileceğinizi açıklar.
 
@@ -119,17 +119,19 @@ Gıda ambalajındaki bir barkodu taradığınızda veya elle girdiğinizde Ranke
 
 ### 3.6 Yemek fotoğrafı (Supabase ve Anthropic)
 
-Beslenme alanı açıksa bir öğünü **Fotoğraftan kaydet** ile fotoğraftan kaydedebilirsiniz. İlk fotoğraftan önce Ranked size şunu söyler: “Fotoğrafın, yiyeceği tanımak için Anthropic’in yapay zekâ hizmeti Claude’a gönderilir. Ranked onu kaydetmez.” Bir fotoğraf yalnızca **Devam**'a dokunduktan sonra gönderilir. **İptal**'e dokunursanız hiçbir şey gönderilmez.
+Beslenme alanı açıksa bir öğünü **Fotoğraftan kaydet** ile fotoğraftan kaydedebilirsiniz. İlk fotoğraftan önce Ranked size şunu söyler: “Fotoğrafın, yiyeceği tanımak için Anthropic’in yapay zekâ hizmeti Claude’a gönderilir. Ranked onu kaydetmez. Onayı Ayarlar’dan geri çekebilirsin.” Bir fotoğraf yalnızca **Fotoğrafı gönder**'e dokunduktan sonra gönderilir. **İptal**'e dokunursanız hiçbir şey gönderilmez. Bu onayın nasıl geri çekileceği §8'de açıklanmıştır.
 
 Bir yemek fotoğrafıyla olanlar:
 
 - Ranked fotoğrafı telefonunuzda küçültür (uzun kenarda en fazla 1.024 piksel) ve konum veya başka üst veri içermeyen yeni bir görüntüye dönüştürür. Ranked fotoğrafı telefonunuzda saklamaz.
 - Uygulama fotoğrafı, **Supabase** üzerindeki Ranked'e ait bir sunucu işlevine gönderir. Bunun için uygulama, Supabase'in oluşturduğu rastgele bir kullanıcı kimliğiyle Supabase'e anonim olarak oturum açar. Bu bir hesap değildir: ad, e-posta adresi veya Apple Hesabı içermez. Oturum açma bilgisi iPhone'un Anahtar Zinciri'nde tutulur ve uygulama silindikten sonra da orada kalabilir.
-- Sunucu işlevi fotoğrafı, görünen yiyecekleri sıralaması ve ağırlıklarını gram olarak tahmin etmesi yönünde sabit bir talimatla **Anthropic**'e ve yapay zekâ modeli Claude'a iletir. Anthropic fotoğrafı alır, ancak kullanıcı kimliğinizi, ağ adresinizi veya Ranked'ten başka hiçbir veriyi almaz.
+- Supabase'e gelen her istek önce **Cloudflare**'in ağına ulaşır ve oradan Supabase'e iletilir. Uygulama, sunucu işlevini Supabase'in **Frankfurt, Almanya (AB)** bölgesine sabitler; Supabase'e göre bir bölgeye sabitlenmiş bir işlev, kesinti sırasında bile başka bir bölgeye taşınmaz. Aşağıda açıklanan sayaçları ve anonim kullanıcı kimliğini tutan Supabase veritabanı da Frankfurt'tadır.
+- Sunucu işlevi, Frankfurt'tan fotoğrafı, görünen yiyecekleri sıralaması ve ağırlıklarını gram olarak tahmin etmesi yönünde sabit bir talimatla **Anthropic**'e ve yapay zekâ modeli Claude'a iletir. Anthropic fotoğrafı alır, ancak kullanıcı kimliğinizi, ağ adresinizi veya Ranked'ten başka hiçbir veriyi almaz.
 - Anthropic, yiyecek adları, tahmini gram değerleri ve bir güven değeriyle yanıt verir. Ranked bunları gösterir; siz bunları düzeltir ve onaylarsınız. Yalnızca onayladığınız kayıtlar, kalorileri uygulamanın kendi yiyecek listesinden alınarak telefonunuza kaydedilir.
-- Sunucu işlevi fotoğrafı veya yanıtı kaydetmez ve günlüğüne yazmaz. Günlüğünde yalnızca sonuç durumu, süre ve yiyecek sayısı bulunur.
-- Kullanıcı başına bir günlük sınır ve tüm kullanıcılar için bir sınır uygulanabilmesi için Supabase rastgele kullanıcı kimliğinizi, tarihi ve o gün gönderilen fotoğraf sayısını saklar. Bu sayaçlar ve anonim kullanıcı şu anda otomatik olarak silinmemektedir.
-- Her internet isteği gibi bu istek de Supabase'e ağ adresinizi verir. Teknik günlükleri ve Anthropic'in bir isteği ne kadar süre sakladığı Supabase'in ve Anthropic'in kendi koşullarına tabidir. [Anthropic gizlilik politikası](https://www.anthropic.com/legal/privacy) · [Supabase gizlilik politikası](https://supabase.com/privacy).
+- Sunucu işlevi fotoğrafı veya yanıtı kaydetmez ve günlüğüne yazmaz. Her çağrı için günlüğünde yalnızca sonuç durumu, süre, tanınan yiyecek sayısı ve kullanılan yapay zekâ işleme miktarı (girdi ve çıktı için token) bulunur. Günlükte fotoğraf, yapay zekâdan gelen yanıt ve kullanıcı kimliği yoktur.
+- Kullanıcı başına bir günlük sınır ve tüm kullanıcılar için bir sınır uygulanabilmesi için Supabase rastgele kullanıcı kimliğinizi, tarihi ve o gün gönderilen fotoğraf sayısını saklar. Bu sayaçların ne kadar süre saklandığı §7'de açıklanmıştır.
+- Her anonim oturum açmada Supabase, isteğin IP adresini ve kullanıcı aracısını (user agent; uygulamanın adı ve sürümü ile iOS sisteminin bir tanımlayıcısı) saklar. Bunlar en fazla anonim kullanıcı kimliği (§7) kadar saklanır.
+- Her internet isteği gibi bu istek de Supabase'e ağ adresinizi verir. Supabase ayrıca platformunun, bir kısmı IP adresini içeren teknik günlüklerini de tutar; örneğin gelen isteklere ve oturum açmalara ilişkin olanları. Güncel planımız için Supabase, API ve veritabanı günlükleri için 1 gün saklama süresi belirtmektedir; Supabase, aynı sürenin oturum açmalara ve sunucu işlevlerine ilişkin günlükler gibi diğer günlükleri için de geçerli olup olmadığını belirtmemektedir. Anthropic'in bir isteği ne kadar süre sakladığı Anthropic'in koşullarına tabidir. [Anthropic gizlilik politikası](https://www.anthropic.com/legal/privacy) · [Supabase gizlilik politikası](https://supabase.com/privacy).
 
 Yemek fotoğrafları PostHog'a veya RevenueCat'e gönderilmez. Yiyecekleri istediğiniz zaman fotoğraf olmadan da kaydedebilirsiniz: arayarak veya bir barkod tarayarak.
 
@@ -155,7 +157,7 @@ Yemek fotoğrafları PostHog'a veya RevenueCat'e gönderilmez. Yiyecekleri isted
 | Barkod sorgusu (§3.5) | Sözleşmenin ifası: talep ettiğiniz sorgu |
 | Apple Health verileri (§2.1) | Onayınız; iOS izninde verirsiniz ve orada her zaman geri çekebilirsiniz. Veriler yalnızca cihazınızda işlenir. |
 | Kamera (§2.2) | Talebiniz: kamerayı kendiniz başlatır ve iOS'ta izin verirsiniz. Bir barkod görüntüsü yalnızca cihazınızda işlenir. |
-| Yemek fotoğrafı (§3.6) | Onayınız; ilk fotoğraftan önce verirsiniz |
+| Yemek fotoğrafı (§3.6) | Onayınız; ilk fotoğraftan önce verirsiniz ve Ayarlar'dan her zaman geri çekebilirsiniz, bkz. §8 |
 
 **Burada tek değil, iki yasa geçerlidir.** Ranked İsviçre'den işletildiğinden, Eylül 2023'ten beri yürürlükte olan gözden geçirilmiş İsviçre Federal Veri Koruma Yasası (**revDSG**) bu işlemeyi düzenler. Uygulama Avrupa Birliği veya Birleşik Krallık'tan kullanıldığında **GDPR** ayrıca uygulanır. İkisi farklıysa daha sıkı olanı izleriz. İsviçre'de yaşayanlar revDSG Madde 25 ve devamı uyarınca §8'deki aynı temel haklara sahiptir.
 
@@ -166,8 +168,9 @@ Yemek fotoğrafları PostHog'a veya RevenueCat'e gönderilmez. Yiyecekleri isted
 - **PostHog**, kullanım istatistiklerini Avrupa Birliği'nde işler.
 - **RevenueCat, Inc.**, Amerika Birleşik Devletleri'nde yerleşiktir ve §3.2'de açıklanan satın alma verilerini orada işler.
 - **Open Food Facts**, barkod sorgularını (§3.5) kendi sunucularında alır.
-- **Supabase, Inc.**, Amerika Birleşik Devletleri'nde yerleşiktir ve yemek fotoğrafı için sunucu işlevini (§3.6) çalıştırır.
-- **Anthropic, PBC**, Amerika Birleşik Devletleri'nde yerleşiktir ve yemek fotoğrafını (§3.6) analiz eder.
+- **Supabase, Inc.**, Amerika Birleşik Devletleri'nde yerleşiktir. Yemek fotoğrafı için sunucu işlevini (§3.6) Frankfurt, Almanya (AB) bölgesinde çalıştırır; sayaçları ve anonim kullanıcı kimliğini tutan veritabanı da Frankfurt'tadır.
+- **Cloudflare**, Supabase'e gelen her isteğin ilk ulaştığı yerdir; isteği Supabase'e iletir (§3.6).
+- **Anthropic, PBC**, Amerika Birleşik Devletleri'nde yerleşiktir ve yemek fotoğrafını, Supabase'in Frankfurt bölgesinden alarak (§3.6) analiz eder.
 
 ---
 
@@ -179,7 +182,12 @@ Satın alma kayıtları, RevenueCat tarafından, abonelik ve geçmişi var oldu�
 
 Apple Health'ten gelen uyku ve kalp değerleri saklanmaz: uygulama kapatıldığında silinmiş olurlar.
 
-Yemek fotoğrafları Ranked tarafından veya sunucu işlevi tarafından saklanmaz. Günlük fotoğraf sınırına ait sayaçlar ve Supabase'deki anonim kullanıcı kimliği şu anda sabit bir silme süresi olmadan tutulmaktadır. Anthropic'in bir isteği ne kadar süre sakladığı Anthropic'in koşullarına tabidir.
+Yemek fotoğrafları Ranked tarafından veya sunucu işlevi tarafından saklanmaz. Supabase'de günde bir kez otomatik bir çalışma şunları siler:
+
+- günlük fotoğraf sınırlarına ait sayaçları, 30 günden eski olduklarında;
+- anonim kullanıcı kimliğini, oturum açmalarıyla (IP adresi ve kullanıcı aracısı) birlikte, onunla gönderilen son yemek fotoğrafından en geç 91 gün sonra; hiç fotoğraf göndermemiş bir anonim kullanıcı kimliği ise oluşturulmasından 90 ila 91 gün sonra silinir.
+
+Bu süreler, günlük çalışmanın başarılı olduğunu varsayar; biri başarısız olursa bir sonraki çalışma, süresi dolanları siler. *Yerel antrenman verilerini sil* seçeneğini seçerseniz Ranked, anonim kullanıcı kimliğini daha erken silmeye çalışır (§8). Supabase'in teknik günlükleri §3.6'da açıklandığı gibi saklanır. Anthropic'in bir isteği ne kadar süre sakladığı Anthropic'in koşullarına tabidir.
 
 Cihazınızdaki diğer her şey, uygulamada silene veya uygulamayı silene kadar orada kalır.
 
@@ -190,8 +198,9 @@ Cihazınızdaki diğer her şey, uygulamada silene veya uygulamayı silene kadar
 İstediğiniz zaman şunları yapabilirsiniz:
 
 - **Analiz onayını geri çekin**: Ayarlar ▸ Hesap ve veriler (Account and data). Bu, gerekçe göstermenizi gerektirmeden yeni analiz olaylarını hemen durdurur. Bunun yerine yalnızca kullanım-abonelik bağlantısını kapatabilirsiniz; bu, kullanım paylaşımı açık kalırken yeni ilişkilendirilmiş olayları durdurur. Bu eylemlerden hiçbiri aboneliğinizi iptal etmez veya önceden gönderilmiş olayları otomatik olarak silmez.
+- **Yemek fotoğraflarına verdiğiniz onayı geri çekin**: Ayarlar ▸ Hesap ve veriler (Account and data) ▸ Gizlilik bölümünde **Yemek fotoğraflarını Claude’a gönder** anahtarıyla. Bunu kapattığınızda hiçbir yemek fotoğrafı artık gönderilmez ve Ranked bir sonraki fotoğraftan önce yeniden sorar. O sırada yüklenmekte olan bir fotoğraf yine de gönderilir. Supabase'deki anonim kullanıcı kimliğiniz kalır ve §7'deki sürelerin ardından silinir.
 - **Apple Health erişimini durdurun**: Ayarlar ▸ Apple Health içinde veya Sağlık uygulamasında (§2.1); **kamera erişimini durdurun**: iOS Ayarları'nda.
-- **Yerel antrenman verilerini silin**: Ayarlar ▸ Hesap ve veriler ▸ *Yerel antrenman verilerini sil* bölümünden veya uygulamayı silerek. Bu, vücut ölçüleriniz, vücut check-in'leriniz, beslenme kayıtlarınız ve fotoğraflarınız dâhil uygulamanın yerel kayıtlarını kaldırır; App Store aboneliğinizi iptal etmez.
+- **Yerel antrenman verilerini silin**: Ayarlar ▸ Hesap ve veriler ▸ *Yerel antrenman verilerini sil* bölümünden veya uygulamayı silerek. Bu, vücut ölçüleriniz, vücut check-in'leriniz, beslenme kayıtlarınız ve fotoğraflarınız dâhil uygulamanın yerel kayıtlarını kaldırır; App Store aboneliğinizi iptal etmez. *Yerel antrenman verilerini sil* ayrıca yemek fotoğraflarına verdiğiniz onayı ve anonim Supabase oturum açma bilgisini cihazdan kaldırır; Ranked ayrıca Supabase'deki anonim kullanıcı kimliğini hemen silmeye çalışır. Bu başarılı olmazsa, örneğin ağ bağlantısı yoksa, §7'deki süreler geçerlidir. Yalnızca uygulamayı silerseniz Supabase'deki anonim kullanıcı kimliği §7'deki sürelerin ardından silinir.
 - **PostHog'a önceden gönderilmiş veriler hakkında bize sorun.** Ranked'te uygulama içi kullanıcı hesabı yoktur, ancak isteğe bağlı sabit satın alma referansı olayları aynı abonelikle ilişkilendirebilir. Yaklaşık bir tarih veya cihaz modeli tek başına profilinizi güvenilir biçimde belirlememize yetmeyebilir. Bizimle iletişime geçin; neleri belirleyebildiğimizi açıklayacak ve doğrulanabilir erişim, düzeltme veya silme taleplerini işleyeceğiz. Apple Hesabınızın giriş bilgilerini e-postayla göndermeyin.
 - **Bir hizmetin tanımlayıcınız altında tuttuğu verilerin bir kopyasını isteyin**, bunları **düzeltmemizi** isteyin veya bir talep incelenirken işlenmelerinin **kısıtlanmasını** isteyin.
 - **Ülkenizdeki bir denetim makamına şikâyette bulunun** — İsviçre'de bu makam Federal Veri Koruma ve Bilgi Komiseridir (FDPIC).

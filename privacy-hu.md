@@ -7,7 +7,7 @@ permalink: /privacy/hu/
 
 # Adatvédelmi tájékoztató · Calisthenics Skills – Ranked
 
-**Utolsó frissítés: 2026-11-18**
+**Utolsó frissítés: 2026-11-19**
 
 Ez a tájékoztató ismerteti, hogy a Ranked milyen adatokat gyűjt, azok hová kerülnek, és milyen lehetőségei vannak velük kapcsolatban.
 
@@ -120,17 +120,19 @@ Amikor élelmiszer-csomagoláson lévő vonalkódot olvas be vagy ír be, a Rank
 
 ### 3.6 Étkezésfotó (Supabase és Anthropic)
 
-Ha a táplálkozási terület be van kapcsolva, a **Rögzítés fotóról** lehetőséggel fotóról rögzíthet étkezést. Az első fotó előtt a Ranked ezt közli Önnel: „A fotódat elküldjük az Anthropic MI-szolgáltatásának, a Claude-nak, hogy felismerje az ételt. A Ranked nem menti el." A fotó csak azután kerül elküldésre, hogy Ön a **Tovább** gombra koppint. Ha a **Mégse** gombra koppint, semmi nem kerül elküldésre.
+Ha a táplálkozási terület be van kapcsolva, a **Rögzítés fotóról** lehetőséggel fotóról rögzíthet étkezést. Az első fotó előtt a Ranked ezt közli Önnel: „A fotódat elküldjük az Anthropic MI-szolgáltatásának, a Claude-nak, hogy felismerje az ételt. A Ranked nem menti el. A hozzájárulást a Beállításokban vonhatod vissza." A fotó csak azután kerül elküldésre, hogy Ön a **Fotó küldése** gombra koppint. Ha a **Mégse** gombra koppint, semmi nem kerül elküldésre. A hozzájárulás visszavonásának módját a §8 ismerteti.
 
 Mi történik az étkezésfotóval:
 
 - A Ranked a telefonján lekicsinyíti a fotót (a hosszabbik oldalon legfeljebb 1 024 pixelre), és helyadatok vagy egyéb metaadatok nélküli új képet készít belőle. A Ranked nem tárolja a fotót a telefonján.
 - Az alkalmazás a fotót a Ranked egy **Supabase**-en futó szerverfüggvényének küldi el. Ehhez az alkalmazás névtelenül jelentkezik be a Supabase-be, egy véletlenszerű, a Supabase által létrehozott felhasználói azonosítóval. Ez nem fiók: nem tartalmaz nevet, e-mail-címet és Apple-fiókot. A bejelentkezés az iPhone kulcskarikáján (keychain) marad, és az alkalmazás törlése után is ott maradhat.
-- A szerverfüggvény továbbítja a fotót az **Anthropicnak** és MI-modelljének, a Claude-nak, rögzített utasítással, hogy sorolja fel a látható ételeket, és becsülje meg a súlyukat grammban. Az Anthropic megkapja a fotót, de az Ön felhasználói azonosítóját, hálózati címét és a Rankedtől származó egyéb adatot nem.
+- A Supabase-nek szánt minden kérés először a **Cloudflare** hálózatába érkezik, onnan kerül továbbításra a Supabase-hez. Az alkalmazás a szerverfüggvényt a Supabase **németországi (EU), frankfurti** régiójához rögzíti; a Supabase szerint a régióhoz rögzített függvényt nem helyezik át másik régióba, még üzemzavar esetén sem. A Supabase adatbázisa, amely az alábbiakban leírt számlálókat és a névtelen felhasználói azonosítót tartalmazza, szintén Frankfurtban van.
+- Frankfurtból a szerverfüggvény továbbítja a fotót az **Anthropicnak** és MI-modelljének, a Claude-nak, rögzített utasítással, hogy sorolja fel a látható ételeket, és becsülje meg a súlyukat grammban. Az Anthropic megkapja a fotót, de az Ön felhasználói azonosítóját, hálózati címét és a Rankedtől származó egyéb adatot nem.
 - Az Anthropic ételneveket, becsült grammokat és megbízhatósági értéket ad vissza. A Ranked megjeleníti őket, Ön pedig kijavítja és megerősíti őket. Csak az Ön által megerősített bejegyzések kerülnek mentésre a telefonján, a kalóriákkal az alkalmazás saját étellistájából.
-- A szerverfüggvény nem menti el a fotót és a választ, és nem írja őket a naplójába. A naplója csak az eredmény állapotát, az időtartamot és az ételek számát tartalmazza.
-- A felhasználónkénti és az összes felhasználóra érvényes napi korlát érdekében a Supabase eltárolja az Ön véletlenszerű felhasználói azonosítóját, a dátumot és az aznap elküldött fotók számát. Ezek a számlálók és a névtelen felhasználó jelenleg nem törlődnek automatikusan.
-- Mint minden internetes kérés, ez is megadja a Supabase-nek az Ön hálózati címét. A technikai naplóikra, valamint arra, hogy az Anthropic mennyi ideig őriz meg egy kérést, a Supabase és az Anthropic saját feltételei vonatkoznak. [Az Anthropic adatvédelmi irányelvei](https://www.anthropic.com/legal/privacy) · [A Supabase adatvédelmi irányelvei](https://supabase.com/privacy).
+- A szerverfüggvény nem menti el a fotót és a választ, és nem írja őket a naplójába. A naplója minden híváshoz csak az eredmény állapotát, az időtartamot, a felismert ételek számát és a felhasznált MI-feldolgozás mennyiségét (a bemenet és a kimenet tokenjei) tartalmazza. Nem tartalmaz fotót, MI-választ és felhasználói azonosítót.
+- A felhasználónkénti és az összes felhasználóra érvényes napi korlát érdekében a Supabase eltárolja az Ön véletlenszerű felhasználói azonosítóját, a dátumot és az aznap elküldött fotók számát. Azt, hogy ezeket a számlálókat mennyi ideig őrizzük meg, a §7 ismerteti.
+- Minden névtelen bejelentkezéskor a Supabase eltárolja a kérés IP-címét és user agentjét (az alkalmazás nevét és verzióját, valamint az iOS-rendszer azonosítóját). Ezeket legfeljebb ugyanolyan hosszan őrizzük meg, mint a névtelen felhasználói azonosítót (§7).
+- Mint minden internetes kérés, ez is megadja a Supabase-nek az Ön hálózati címét. A Supabase emellett a platformjáról technikai naplókat is vezet, amelyek egy része tartalmazza az IP-címet, például a beérkező kérésekről és a bejelentkezésekről. A jelenlegi csomagunkra a Supabase az API és az adatbázis naplóinak 1 napos megőrzését közli; a Supabase nem közli, hogy ugyanez az időtartam vonatkozik-e a többi naplójára, például a bejelentkezésekére és a szerverfüggvényekére. Azt, hogy az Anthropic mennyi ideig őriz meg egy kérést, az Anthropic feltételei szabályozzák. [Az Anthropic adatvédelmi irányelvei](https://www.anthropic.com/legal/privacy) · [A Supabase adatvédelmi irányelvei](https://supabase.com/privacy).
 
 Az étkezésfotókat nem küldjük el a PostHognak vagy a RevenueCatnek. Ételt fotó nélkül is bármikor rögzíthet: keressen rá, vagy olvasson be egy vonalkódot.
 
@@ -156,7 +158,7 @@ Az étkezésfotókat nem küldjük el a PostHognak vagy a RevenueCatnek. Ételt 
 | Vonalkód-keresés (§3.5) | Szerződés teljesítése: az Ön által kért keresés |
 | Apple Health-adatok (§2.1) | Az Ön hozzájárulása, amelyet az iOS engedélykérésében ad meg, és ott bármikor visszavonhat. Az adatokat csak az Ön eszközén kezeljük. |
 | Kamera (§2.2) | Az Ön kérése: a kamerát Ön maga indítja el, és az iOS-ben engedélyezi. A vonalkódképet csak az Ön eszközén dolgozzuk fel. |
-| Étkezésfotó (§3.6) | Az Ön hozzájárulása, amelyet az első fotó előtt ad meg |
+| Étkezésfotó (§3.6) | Az Ön hozzájárulása, amelyet az első fotó előtt ad meg, és amelyet bármikor visszavonhat a Beállításokban, lásd §8 |
 
 **Itt két jogszabály alkalmazandó, nem csak egy.** A Rankedet Svájcból üzemeltetik, ezért az adatkezelést a felülvizsgált svájci szövetségi adatvédelmi törvény (**revDSG**, 2023 szeptembere óta hatályos) szabályozza. A **GDPR** emellett akkor is alkalmazandó, ha az alkalmazást az Európai Unióból vagy az Egyesült Királyságból használják. Ahol a kettő eltér, a szigorúbbat követjük. A svájci lakosokat a revDSG 25. és következő cikke (Article 25 ff.) alapján ugyanazok a §8-ban felsorolt alapvető jogok illetik meg.
 
@@ -167,8 +169,9 @@ Az étkezésfotókat nem küldjük el a PostHognak vagy a RevenueCatnek. Ételt 
 - A **PostHog** az Európai Unióban kezeli a használati statisztikákat.
 - A **RevenueCat, Inc.** székhelye az Egyesült Államokban van, és ott kezeli a §3.2-ben leírt vásárlási adatokat.
 - Az **Open Food Facts** a vonalkód-kereséseket (§3.5) a saját szervereken fogadja.
-- A **Supabase, Inc.** székhelye az Egyesült Államokban van, és ott futtatja az étkezésfotó szerverfüggvényét (§3.6).
-- Az **Anthropic, PBC** székhelye az Egyesült Államokban van, és ott elemzi az étkezésfotót (§3.6).
+- A **Supabase, Inc.** székhelye az Egyesült Államokban van. Az étkezésfotó szerverfüggvényét (§3.6) frankfurti, németországi (EU) régiójában futtatja; a számlálókat és a névtelen felhasználói azonosítót tartalmazó adatbázis szintén Frankfurtban van.
+- A **Cloudflare** az a hely, ahová a Supabase-nek szánt minden kérés először érkezik; a kérést továbbítja a Supabase-hez (§3.6).
+- Az **Anthropic, PBC** székhelye az Egyesült Államokban van, és elemzi az étkezésfotót, amelyet a Supabase frankfurti régiójától kap (§3.6).
 
 ---
 
@@ -180,7 +183,12 @@ A vásárlási rekordokat a RevenueCat addig őrzi meg, amíg az előfizetés é
 
 Az Apple Healthből származó alvási és pulzusértékeket nem őrizzük meg: az alkalmazás bezárásakor eltűnnek.
 
-Az étkezésfotókat sem a Ranked, sem a szerverfüggvénye nem őrzi meg. A napi fotókorlát számlálóit és a Supabase-nél lévő névtelen felhasználói azonosítót jelenleg rögzített törlési határidő nélkül őrizzük. Azt, hogy az Anthropic mennyi ideig őriz meg egy kérést, az Anthropic feltételei szabályozzák.
+Az étkezésfotókat sem a Ranked, sem a szerverfüggvénye nem őrzi meg. A Supabase-nél egy naponta egyszer lefutó automatikus folyamat törli:
+
+- a napi fotókorlátok számlálóit, amint azok 30 napnál régebbiek;
+- a névtelen felhasználói azonosítót a bejelentkezéseivel (IP-cím és user agent) együtt legkésőbb 91 nappal az azzal küldött utolsó étkezésfotó után; az a névtelen felhasználói azonosító, amellyel soha nem küldtek fotót, a létrehozása után 90–91 nappal törlődik.
+
+Ezek az időtartamok feltételezik, hogy a napi futás sikeres; ha egy futás sikertelen, a következő futás törli, ami esedékes. Ha a *Helyi edzésadatok törlése* lehetőséget választja, a Ranked megpróbálja korábban törölni a névtelen felhasználói azonosítót (§8). A Supabase technikai naplóit a §3.6-ban leírtak szerint őrzik meg. Azt, hogy az Anthropic mennyi ideig őriz meg egy kérést, az Anthropic feltételei szabályozzák.
 
 Minden más az eszközén marad, amíg Ön ki nem törli az alkalmazásban, vagy törli az alkalmazást.
 
@@ -191,8 +199,9 @@ Minden más az eszközén marad, amíg Ön ki nem törli az alkalmazásban, vagy
 Ön bármikor:
 
 - **Visszavonhatja az elemzéshez adott hozzájárulását** a Beállítások ▸ Fiók és adatok (Account and data) alatt. Ez indoklás megkövetelése nélkül azonnal leállítja az új elemzési eseményeket. Ehelyett csak a használat és az előfizetés összekapcsolását is kikapcsolhatja; ez leállítja az új összekapcsolt eseményeket, miközben a használat megosztása bekapcsolva marad. Egyik művelet sem mondja le az előfizetését, és egyik sem törli automatikusan a már elküldött eseményeket.
+- **Visszavonhatja az étkezésfotókhoz adott hozzájárulását** a Beállítások ▸ Fiók és adatok (Account and data) ▸ Adatvédelem alatt az **Ételfotók küldése a Claude-nak** kapcsolóval. Ha kikapcsolja, többé nem kerül elküldésre étkezésfotó, és a Ranked a következő fotó előtt újra rákérdez. Az a fotó, amelyet éppen abban a pillanatban töltenek fel, még elküldésre kerül. A Supabase-nél lévő névtelen felhasználói azonosítója megmarad, és a §7-ben szereplő időtartamok elteltével törlődik.
 - **Leállíthatja az Apple Health-hozzáférést** a Beállítások ▸ Apple Health alatt vagy az Egészség alkalmazásban (§2.1), és **leállíthatja a kamerahozzáférést** az iOS Beállításaiban.
-- **Törölheti a helyi edzésadatokat** a Beállítások ▸ Fiók és adatok ▸ *Helyi edzésadatok törlése* pontban, vagy törölheti az alkalmazást. Ez eltávolítja az alkalmazás helyi rekordjait, beleértve a testadatait, a testi ellenőrzéseit (check-in), a táplálkozási bejegyzéseit és a fotóit; nem mondja le az App Store-előfizetését.
+- **Törölheti a helyi edzésadatokat** a Beállítások ▸ Fiók és adatok ▸ *Helyi edzésadatok törlése* pontban, vagy törölheti az alkalmazást. Ez eltávolítja az alkalmazás helyi rekordjait, beleértve a testadatait, a testi ellenőrzéseit (check-in), a táplálkozási bejegyzéseit és a fotóit; nem mondja le az App Store-előfizetését. A *Helyi edzésadatok törlése* az étkezésfotókhoz adott hozzájárulását és a névtelen Supabase-bejelentkezést is eltávolítja az eszközről, és a Ranked megpróbálja azonnal törölni a névtelen felhasználói azonosítót a Supabase-nél. Ha ez nem sikerül, például hálózati kapcsolat hiányában, a §7-ben szereplő időtartamok érvényesek. Ha csak az alkalmazást törli, a Supabase-nél lévő névtelen felhasználói azonosító a §7-ben szereplő időtartamok elteltével törlődik.
 - **Kérdezhet minket a PostHognak már elküldött adatokról.** A Rankednek nincs alkalmazásbeli felhasználói fiókja, de az opcionális, stabil vásárlási hivatkozás ugyanahhoz az előfizetéshez kapcsolhatja az eseményeket. Hozzávetőleges dátum vagy eszközmodell önmagában nem feltétlenül elegendő a profilja megbízható azonosításához. Lépjen velünk kapcsolatba, és elmagyarázzuk, mit tudunk azonosítani, és feldolgozzuk a hitelesíthető hozzáférési, helyesbítési vagy törlési kérelmeket. Ne küldje el e-mailben az Apple-fiókja belépési adatait.
 - **Másolatot kérhet** a szolgáltatás által az Ön azonosítója alatt tárolt adatokról, kérheti azok **helyesbítését**, vagy kérheti az adatkezelés **korlátozását** a kérelem elbírálásának idejére.
 - **Panaszt tehet a felügyeleti hatóságnál** az országában — Svájcban ez a szövetségi adatvédelmi és információs biztos (FDPIC).
