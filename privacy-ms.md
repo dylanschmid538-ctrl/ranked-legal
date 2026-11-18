@@ -7,7 +7,7 @@ permalink: /privacy/ms/
 
 # Dasar Privasi · Calisthenics Skills – Ranked
 
-**Kemas kini terakhir: 2026-11-05**
+**Kemas kini terakhir: 2026-11-18**
 
 Dasar ini menerangkan data yang dikumpul oleh Ranked, ke mana data itu pergi, dan tindakan yang boleh anda ambil.
 
@@ -17,33 +17,58 @@ Ranked dikendalikan oleh **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, 
 
 ## 1. Ringkasan
 
-**Umur, jantina, tinggi dan berat badan anda tidak pernah meninggalkan peranti anda.** Formula kedudukan menggunakan maklumat ini pada telefon anda. Maklumat ini tidak dihantar kepada kami atau perkhidmatan analitik.
+**Umur, jantina, tinggi dan berat badan anda tidak pernah meninggalkan peranti anda.** Formula kedudukan menggunakannya pada telefon anda. Maklumat ini tidak dihantar kepada kami, dan tidak dihantar kepada perkhidmatan analitik. Perkara yang sama terpakai kepada semakan badan anda, foto anda, catatan pemakanan anda dan segala yang dibaca oleh Ranked daripada Apple Health (§2).
 
-Empat jenis data boleh meninggalkan peranti anda:
+Lima jenis data boleh meninggalkan peranti anda:
 
-1. **Statistik penggunaan** supaya kami dapat memahami cara aplikasi digunakan. Anda boleh mematikannya dalam aplikasi pada bila-bila masa.
-2. **Data pembelian** supaya langganan App Store dapat disahkan. Apple mengendalikan pembayaran; kami tidak pernah melihat butiran pembayaran anda.
-3. **Mesej maklum balas dan sokongan**, hanya jika anda memilih untuk menghantarnya. Dengan persetujuan berasingan, anda boleh beri e-mel atau nombor telefon untuk balasan.
-4. **YouTube (§3.4)**
+1. **Statistik penggunaan**, hanya jika anda memilih untuk berkongsinya. Perkongsian dimatikan kecuali anda memilihnya, dan anda boleh menarik balik pilihan anda pada bila-bila masa (§3.1).
+2. **Data pembelian**, supaya langganan App Store dapat disahkan. Apple mengendalikan pembayaran; kami tidak pernah melihat butiran pembayaran anda (§3.2).
+3. **Mesej maklum balas dan sokongan**, hanya apabila anda memilih untuk menghantarnya. Anda juga boleh memberikan alamat e-mel atau nombor telefon dengan persetujuan untuk balasan (§3.3).
+4. **Permintaan video kepada YouTube**, hanya apabila anda memulakan video tutorial (§3.4).
+5. **Kod bar produk**, hanya apabila anda mengimbas atau memasukkannya dan produk itu belum disimpan pada peranti anda (§3.5).
 
-Ranked tidak menjejaki anda merentas aplikasi atau laman web lain, tidak memaparkan iklan, dan tidak membaca apa-apa daripada Apple Health.
+Ranked tidak menjejaki anda merentas aplikasi atau laman web lain dan tidak memaparkan iklan. Ranked membaca data daripada Apple Health hanya selepas anda memintanya, dan tidak menulis apa-apa ke Health (§2.1). Ranked menggunakan kamera hanya apabila anda mengimbas kod bar atau mengambil foto kemajuan (§2.2).
 
 ---
 
 ## 2. Perkara yang kekal pada peranti anda
 
-Perkara berikut disimpan dalam pangkalan data aplikasi pada telefon anda dan tidak pernah dihantar:
+Disimpan dalam pangkalan data aplikasi pada telefon anda dan tidak pernah dihantar:
 
 - Setiap latihan, set, ulangan, tahanan dan berat tambahan yang anda rekodkan
-- Pelan dan jadual latihan, peringatan dan pilihan anda
-- Ukuran badan yang anda masukkan (umur, jantina, tinggi, berat badan)
+- Pelan latihan, jadual, peringatan dan pilihan anda
+- Jawapan anda daripada persediaan, seperti matlamat, pengalaman, peralatan dan hari latihan anda
+- Ukuran badan anda (umur, jantina, tinggi, berat badan), sama ada anda menaipnya sendiri atau mengambilnya daripada Apple Health (§2.1)
+- Matlamat anda, termasuk tahap lemak badan permulaan dan sasaran serta tahap aktiviti yang anda pilih
+- Semakan badan anda: tarikh, berat dan tahap lemak badan, serta sumber tahap itu (dipilih oleh anda, atau "Tidak tahu" (*I don't know*)). Tahap lemak badan ialah jalur kasar seperti "Terbentuk" (*Lean*), bukan peratusan yang diukur.
+- Pemakanan anda, jika anda menghidupkan bahagian pemakanan: hidangan dan makanan yang anda rekodkan, pelan hidangan, makanan yang anda simpan atau imbas (imbasan dicari seperti dalam §3.5), dan suplemen yang anda jejaki. Sasaran kalori dan protein dikira pada telefon anda daripada profil dan matlamat anda.
 - Nota latihan anda
 
-Aplikasi tidak mengecualikan pangkalan data ini daripada sandaran peranti. Jika anda menggunakan iCloud Backup atau sandaran komputer, data latihan anda termasuk dalam sandaran dan kembali apabila dipulihkan — tertakluk kepada terma Apple, bukan terma kami.
+Aplikasi tidak mengecualikan pangkalan data ini daripada sandaran peranti. Jika anda menggunakan iCloud Backup atau sandaran komputer, data latihan, semakan badan dan pemakanan anda termasuk dalam sandaran itu dan kembali apabila anda memulihkannya — tertakluk kepada terma Apple, bukan terma kami.
 
-Memadamkan aplikasi akan memadamkan semua data ini daripada peranti. Kami tidak boleh memulihkannya kerana kami tidak pernah memilikinya.
+Nama, foto profil, foto permulaan (sebelum) dan foto kemajuan anda disimpan berasingan daripada pangkalan data itu, hanya pada peranti ini: dengan perlindungan fail terkuat iOS (hanya boleh dibaca semasa peranti dibuka kunci), dikecualikan daripada sandaran iCloud dan komputer, dan tidak pernah disegerakkan atau dimuat naik. Setiap foto dikodkan semula semasa disimpan, jadi lokasi dan metadata lain bagi foto asal tidak dikekalkan. Oleh sebab foto ini tidak termasuk dalam sandaran, ia tidak kembali apabila anda memulihkan atau berpindah ke peranti baharu.
 
-Nama, foto profil dan foto sebelum kekal pada peranti ini.
+Widget pada Skrin Utama dan Skrin Kunci anda memaparkan beberapa nilai daripada aplikasi, contohnya kedudukan anda, minggu latihan anda atau kalori dan protein hari ini. Widget membacanya daripada ringkasan pendek yang disimpan oleh aplikasi pada peranti anda. Ringkasan ini tidak mengandungi apa-apa daripada Apple Health, tiada berat badan, tiada tahap lemak badan dan tiada foto.
+
+Memadamkan aplikasi akan memadamkan semua ini daripada peranti. Kami tidak boleh memulihkannya, kerana kami tidak pernah memilikinya.
+
+### 2.1 Apple Health (baca sahaja)
+
+Ranked boleh membaca data daripada Apple Health di dua tempat. Ranked meminta kebenaran anda daripada iOS terlebih dahulu, dan tidak menulis apa-apa ke Apple Health.
+
+- **Semasa persediaan.** Jika anda mengetik **Import daripada Apple Health** pada skrin untuk nombor anda, Ranked meminta untuk membaca tarikh lahir, tinggi dan berat anda. Ranked membacanya sekali sahaja, mengira umur anda dalam tahun penuh, dan mengisi nombor anda. Anda masih boleh mengubahnya. Nombor yang anda sahkan disimpan seperti nombor yang anda taip sendiri (§2). Tarikh lahir anda sendiri tidak disimpan.
+- **Di bawah Badan (*Body*).** Jika anda menyambungkan Apple Health di sana, atau menghidupkan **Baca nilai daripada Apple Health** (*Read values from Apple Health*) dalam Tetapan ▸ Apple Health, Ranked meminta untuk membaca tidur anda (tempoh dan masa), kadar denyutan jantung rehat anda dan variasi kadar denyutan jantung (HRV) anda. Ranked membaca nilai kira-kira enam minggu yang lalu dan memaparkannya, bersama anggaran pemulihan yang dikira pada telefon anda. Nilai ini disimpan hanya dalam memori aplikasi semasa ia berjalan: Ranked tidak menyimpannya, dan widget tidak memaparkannya. Selagi suis dimatikan, tiada apa-apa dibaca.
+
+Ranked tidak menghantar sebarang data Apple Health kepada kami, kepada perkhidmatan analitik atau kepada sesiapa pun, dan tidak menyimpannya dalam iCloud. Anda boleh menarik balik akses pada bila-bila masa dalam aplikasi Health (Profile ▸ Apps ▸ Ranked), dan anda boleh mematikan bacaan dalam Tetapan ▸ Apple Health.
+
+### 2.2 Kamera
+
+Ranked menggunakan kamera hanya apabila anda sendiri memulakannya, dan iOS meminta kebenaran anda pada kali pertama:
+
+- **Untuk mengimbas kod bar** pada pembungkusan makanan. Gambar kamera diproses pada telefon anda untuk membaca nombor itu. Gambar itu tidak disimpan dan tidak dihantar; hanya nombor itu yang boleh dicari seperti yang diterangkan dalam §3.5. Anda juga boleh menaip nombor itu sebagai ganti.
+- **Untuk mengambil foto kemajuan** semasa semakan badan. Foto itu disimpan hanya pada peranti anda, seperti yang diterangkan dalam §2. Anda juga boleh memilih foto daripada pustaka anda sebagai ganti.
+
+Versi Ranked ini tidak menganalisis foto badan atau hidangan anda. Anda boleh menarik balik akses kamera pada bila-bila masa dalam Tetapan iOS.
 
 ---
 
@@ -51,51 +76,68 @@ Nama, foto profil dan foto sebelum kekal pada peranti ini.
 
 ### 3.1 Statistik penggunaan (PostHog)
 
-Analitik dimatikan secara lalai. Hanya jika anda memberi persetujuan nyata semasa persediaan atau kemudian dalam Tetapan, Ranked menghantar peristiwa kepada PostHog yang dihoskan di EU: persediaan, penilaian awal, perubahan pangkat dan peringkat (berserta kemahiran dan peringkat), skrin pembelian, pembelian dan skrin yang dibuka. Peristiwa latihan langsung merangkumi mula, selesai atau ditinggalkan, saat yang berlalu, bilangan set dicatat, bilangan kemahiran berlainan dan sama ada itu latihan pertama yang selesai. Ia tidak merangkumi senaman individu, ulangan, beban atau nota. Umur, jantina, tinggi dan berat badan tidak dihantar. PostHog juga menerima maklumat teknikal lazim tentang peranti, iOS, aplikasi dan bahasa serta alamat IP yang boleh menunjukkan lokasi anggaran. ID analitik rawak dicipta selepas persetujuan. Anda boleh menariknya balik dalam Tetapan ▸ Data & privasi; peristiwa baharu berhenti, tetapi data terdahulu tidak dipadam secara automatik.
+Kami menggunakan **PostHog**, yang dihoskan di **Kesatuan Eropah**, untuk memahami cara aplikasi digunakan. Aplikasi menghantar senarai peristiwa yang tetap kepadanya:
 
-Aplikasi juga boleh melaporkan fasa langganan, akses semasa, status pembaharuan dan sama ada pembatalan atau isu pengebilan dikesan. Pemerhatian ini bukan bukti caj dan hanya dihantar ketika analitik diaktifkan.
+- langkah persediaan yang anda capai, selesaikan atau kembali daripadanya, dan berapa lama setiap satu mengambil masa;
+- beberapa jawapan persediaan, hanya sebagai pilihan tetap atau bilangan: jenis matlamat, tahap peralatan anda, hari latihan seminggu, senaman setiap sesi, halangan utama anda, sama ada anda menjawab soalan perbandingan dan kekuatan, sesi pertama yang anda pilih, dan sama ada anda menghidupkan peringatan. Ukuran badan dan teks bebas tidak pernah menjadi sebahagian daripadanya;
+- hasil penilaian awal: berapa banyak barisan kemahiran dan peringkat yang anda tuntut, kemahiran yang anda pilih sebagai matlamat, kedudukan permulaan anda dan kedudukan bagi setiap satu daripada enam kawasan badan anda;
+- apabila skrin pembelian dipaparkan atau ditutup, versi yang mana, pelan, harga, mata wang dan negara App Store yang dipaparkannya, dan apabila pembelian dimulakan, diselesaikan atau dipulihkan — bersama produk dan tawaran yang berkenaan; apabila aplikasi kemudian memerhatikan tempoh percubaan aktif atau langganan berbayar, sama ada akses aktif atau tamat tempoh, pilihan pembaharuan, dan sama ada pembatalan atau isu pengebilan dikesan, bersama produk dan sama ada ia pembelian sandbox (ini bukan rekod bagi setiap caj, dan ia tidak dihantar semasa aplikasi ditutup). Peristiwa tentang pembelian dan keadaan langganan hanya dihantar apabila pautan dengan langganan anda (di bawah) juga dihidupkan;
+- apabila kedudukan anda berubah, dan kemahiran mana yang mencetuskannya;
+- apabila anda melepasi satu peringkat — kemahiran mana, peringkat mana, dan sama ada ia datang daripada set yang direkodkan, latihan yang diisi semula atau tuntutan manual;
+- apabila anda memilih pelan latihan (hanya bilangan hari latihan seminggu dan senaman) dan apabila anda membuka sesi latihan (hanya sama ada ia disambung semula, dari mana anda membukanya dan bilangan senaman yang dirancang);
+- skrin dan ciri yang anda buka, dan apabila latihan langsung bermula, tamat atau ditinggalkan. Peristiwa latihan ini merangkumi saat yang berlalu, bilangan set yang direkodkan, bilangan kemahiran berlainan yang digunakan, dan sama ada ini latihan langsung pertama anda yang selesai. Ia tidak merangkumi nama senaman individu, ulangan, tahanan, berat tambahan atau nota.
 
-Dengan persetujuan anda, peristiwa penggunaan turut merekodkan apabila anda memilih pelan latihan dan membuka sesi senaman. Pemilihan pelan hanya merangkumi bilangan hari latihan seminggu dan senaman; pembukaan sesi hanya merangkumi sama ada ia disambung semula, sumber kemasukan dan bilangan senaman yang ditetapkan. Kandungan penuh pelan, jadual, senaman individu dan nota senaman kekal pada peranti anda.
+Perisian PostHog di dalam aplikasi juga melampirkan maklumat teknikal standard pada setiap peristiwa — seperti model peranti, versi iOS, versi aplikasi, bahasa dan zon waktu anda. Aplikasi menambah bahasa yang anda pilih dalam Ranked dan sama ada ia dipasang daripada App Store atau versi ujian. Seperti mana-mana perkhidmatan internet, PostHog menerima alamat IP permintaan itu; ia boleh menerbitkan lokasi anggaran (negara atau bandar) daripadanya.
 
-Selepas anda memberi persetujuan secara sukarela, PostHog mencipta pengecam rawak yang kekal untuk peristiwa penggunaan. Jika anda juga bersetuju untuk mengaitkan penggunaan dengan langganan, Ranked menghantar nilai cincangan stabil yang terbit daripada pengecam pemasangan rawak RevenueCat kepada PostHog supaya penggunaan aplikasi dapat dikaitkan dengan hasil percubaan dan langganan. Data ini berpseudonim, bukan tanpa nama. Ranked tidak menghantar nama, alamat e-mel, Apple ID, resit pembelian atau nota senaman kepada PostHog. Anda boleh menarik balik persetujuan untuk analitik penggunaan dan pengaitan langganan secara berasingan dalam Tetapan ▸ Data & privasi. Penarikan balik menghentikan pengaitan baharu tetapi tidak memadam data terdahulu secara automatik.
+**Apa yang tidak ada di dalamnya:** tiada nama, tiada butiran hubungan daripada borang maklum balas, tiada pengecam Akaun Apple, tiada umur, jantina, tinggi atau berat badan, tiada data Apple Health, tiada foto, tiada catatan pemakanan dan tiada catatan latihan individu.
 
-> Pilihan: Kongsi penggunaan aplikasi, kemahiran yang dinilai, kedudukan, aktiviti senaman dengan PostHog untuk menambah baik Ranked. Kami juga menghubungkan penggunaan ini dengan percubaan dan langganan anda melalui rujukan pembelian rawak. Tiada nama atau nota senaman. Ubah bila-bila masa dalam Tetapan.
+**Cara peristiwa dikumpulkan:** Selepas anda memilih untuk berkongsi data penggunaan, PostHog menjana pengecam rawak yang kekal pada peranti anda dan mengumpulkan peristiwa di bawahnya. Jika anda juga bersetuju untuk mengaitkan penggunaan dengan percubaan dan langganan anda, Ranked menghantar kepada PostHog satu rujukan stabil yang dicincang, yang diterbitkan daripada pengecam pemasangan rawak RevenueCat. Ini membolehkan kami mengaitkan penggunaan produk dengan hasil langganan tanpa menghantar nama, alamat e-mel, Akaun Apple, resit pembelian atau nota latihan. Rujukan itu berpseudonim, bukan tanpa nama: peristiwa yang dikaitkan dengannya masih boleh berkaitan dengan orang yang sama. Butiran hubungan daripada maklum balas tidak diserahkan kepada PostHog.
+
+**Pilihan anda:** Analitik dimatikan secara lalai. Apabila anda mula-mula membuka aplikasi, dan sekali untuk atlet sedia ada yang belum membuat pilihan, Ranked bertanya kepada anda sekali. Pilihan tunggal itu meliputi kedua-dua perkongsian aktiviti aplikasi dan pengaitannya dengan percubaan dan langganan anda, dan skrin menyatakannya. Anda boleh mengubah perkongsian penggunaan dan pautan langganan secara berasingan kemudian dalam Tetapan ▸ Akaun dan data (*Account and data*). Mematikan perkongsian penggunaan menghentikan peristiwa baharu dan menutup sambungan analitik; mematikan pautan langganan sahaja menghentikan peristiwa berpaut yang baharu. Pilihan itu disimpan pada peranti anda dan kekal selepas kemas kini aplikasi. Penarikan balik tidak memadamkan secara automatik peristiwa yang telah dihantar.
 
 ### 3.2 Pembelian (Apple dan RevenueCat)
 
 Langganan dijual dan dibilkan oleh **Apple** melalui App Store. Kami tidak pernah melihat butiran pembayaran, Akaun Apple atau nama anda.
 
-Untuk mengesahkan sama ada langganan anda aktif, aplikasi menggunakan **RevenueCat**. RevenueCat menerima rekod pembelian langganan daripada App Store — produk yang dibeli, masa ia bermula dan tamat — bersama maklumat teknikal lazim seperti versi iOS dan versi aplikasi. Ia mengenal pasti pemasangan anda melalui pengecam rawak yang dijananya sendiri dan disimpan pada peranti anda. Kami tidak memberikan nama, alamat e-mel atau maklumat pengenalan langsung yang lain kepada RevenueCat. Ranked tidak mempunyai akaun aplikasi; pengecam pemasangan rawak itu dikaitkan dengan langganan.
+Untuk memaparkan tawaran semasa dan menyemak sama ada langganan anda aktif, aplikasi menggunakan **RevenueCat**. Aplikasi menghubungi RevenueCat apabila ia dimulakan, juga sebelum sebarang pembelian. RevenueCat menerima rekod pembelian App Store bagi langganan anda — produk yang dibeli, bila ia bermula dan bila ia tamat — bersama maklumat teknikal standard seperti versi iOS dan versi aplikasi anda. Ia mengenal pasti pemasangan anda melalui pengecam rawak yang dijananya sendiri dan disimpan pada peranti anda. Kami tidak memberikan nama, alamat e-mel atau sebarang identiti lain anda kepada RevenueCat, dan oleh sebab Ranked tidak mempunyai akaun, tiada identiti untuk diberikan.
 
-Apabila anda mengetik **Pulihkan Pembelian**, aplikasi meminta daripada Apple pembelian yang dibuat menggunakan Akaun Apple yang dilog masuk pada peranti, lalu menghantar hasilnya kepada RevenueCat dengan cara yang sama.
+Apabila anda mengetik **Pulihkan pembelian**, aplikasi meminta daripada Apple pembelian yang dibuat dengan Akaun Apple yang dilog masuk pada peranti dan menyerahkan hasilnya kepada RevenueCat dengan cara yang sama.
 
-### 3.3 Mesej maklum balas dan sokongan (Cloudflare dan CloudKit)
+### 3.3 Maklum balas dan sokongan (Cloudflare dan CloudKit)
 
-Jika anda menghantar maklum balas atau permintaan sokongan, Ranked menghantar mesej, kategori dan sumber kepada Cloudflare Worker. Perkhidmatan itu menyimpannya dalam pangkalan data awam Apple CloudKit menggunakan kunci pelayan peribadi. Anda tidak perlu log masuk ke iCloud untuk menghantar mesej. Cloudflare Worker menggunakan alamat rangkaian permintaan untuk had teknikal terhadap penyalahgunaan; alamat asal atau cincangannya tidak disimpan dalam rekod maklum balas CloudKit. Anda boleh memberikan persetujuan secara berasingan untuk menyertakan alamat e-mel atau nombor telefon supaya kami boleh membalas di luar aplikasi. Mesej dan maklumat hubungan tidak dihantar kepada PostHog atau RevenueCat dan tidak dipautkan kepada akaun aplikasi. Kami memproses mesej untuk menjawab permintaan anda dan maklumat hubungan pilihan dengan persetujuan anda. Pada masa ini, tiada tempoh tetap untuk pemadaman automatik mesej atau maklumat hubungan. Anda boleh meminta akses atau pemadaman melalui **dylan.schmid538@gmail.com**.
+Jika anda memilih untuk menghantar maklum balas atau permintaan sokongan, Ranked menghantar mesej, kategori dan sumbernya kepada Cloudflare Worker. Worker itu menyimpannya dalam pangkalan data awam CloudKit Apple menggunakan kunci pelayan peribadi. Anda tidak perlu log masuk ke iCloud untuk menghantar mesej. Cloudflare Worker menggunakan alamat rangkaian permintaan itu untuk had teknikal terhadap penyalahgunaan; alamat mentah mahupun cincangannya tidak disimpan dalam rekod maklum balas CloudKit. Anda boleh bersetuju secara berasingan untuk menyertakan alamat e-mel atau nombor telefon supaya kami boleh membalas di luar aplikasi. Mesej dan butiran hubungan tidak dihantar kepada PostHog atau RevenueCat dan tidak dikaitkan dengan akaun aplikasi. Kami memproses mesej untuk menjawab permintaan anda dan butiran hubungan pilihan dengan persetujuan anda. Pada masa ini tiada tempoh pemadaman automatik yang tetap dikuatkuasakan untuk mesej atau butiran hubungan. Anda boleh meminta akses atau pemadaman dengan menghantar e-mel ke **dylan.schmid538@gmail.com**.
 
-### 3.4 Video panduan (YouTube)
+### 3.4 Video tutorial (YouTube)
 
-Halaman senaman mula-mula memaparkan imej pratonton yang disimpan pada peranti. Ranked hanya memuatkan pemain YouTube terbenam apabila anda mengetik **Tonton video**. Permintaan itu memberikan alamat rangkaian anda, data permintaan pelayar dan pemain, ID video yang tertentu serta maklumat perujuk aplikasi yang mengenal pasti Ranked kepada Google/YouTube. Ranked tidak menambahkan nama, ukuran badan, rekod senaman, pelan latihan, pengecam PostHog atau pengecam RevenueCat anda. Anda boleh menggunakan senaman tanpa memuatkan video. Pautan berasingan **Tonton di YouTube** membawa anda keluar daripada Ranked. [Dasar privasi Google](https://policies.google.com/privacy) menerangkan pemprosesan dan penyimpanan datanya; Ranked tidak dapat memadamkan data yang disimpan oleh YouTube.
+Halaman senaman memaparkan imej pratonton setempat. Hanya apabila anda mengetiknya untuk memainkan video barulah Ranked memuatkan pemain YouTube terbenam. Permintaan itu memberikan Google/YouTube alamat rangkaian anda dan data permintaan pelayar/pemain, ID video yang tetap, dan perujuk aplikasi yang mengenal pasti Ranked. Ranked tidak menambahkan nama, ukuran badan, log latihan, pelan latihan, pengecam PostHog atau pengecam RevenueCat anda. Anda boleh menggunakan senaman tanpa memuatkan video. Pautan berasingan **Tonton di YouTube** membawa anda keluar daripada Ranked. [Dasar privasi Google](https://policies.google.com/privacy) menerangkan pemprosesan dan penyimpanannya; Ranked tidak dapat memadamkan data yang dipegang oleh YouTube.
+
+### 3.5 Carian kod bar (Open Food Facts)
+
+Apabila anda mengimbas kod bar pada pembungkusan makanan atau menaipnya, Ranked mula-mula mencari dalam kalangan makanan yang disimpan pada peranti anda. Hanya jika produk itu tiada di sana, aplikasi menghantar satu permintaan kepada **Open Food Facts** (world.openfoodfacts.org), pangkalan data makanan terbuka. Permintaan itu mengandungi nombor kod bar, medan produk yang diperlukan aplikasi (nama, nilai pemakanan, saiz hidangan dan unit) dan label aplikasi generik bersama versi aplikasi. Seperti mana-mana permintaan internet, ia juga memberikan alamat rangkaian anda kepada Open Food Facts. Ia tidak mengandungi pengecam, tiada data badan dan tiada apa-apa daripada log anda. Gambar kamera yang digunakan untuk pengimbasan tidak dihantar. Apabila anda merekodkan produk yang ditemui dengan cara ini, ia disimpan pada peranti anda, jadi mengimbasnya semula tidak memerlukan permintaan. Dasar privasi Open Food Facts sendiri terpakai pada pelayannya.
 
 ---
 
 ## 4. Perkara yang Ranked tidak lakukan
 
-- **Tiada akaun.** Anda tidak perlu log masuk. Tiada profil anda pada mana-mana pelayan.
-- **Tiada Apple Health.** Ranked tidak membaca atau menulis pada aplikasi Health.
-- **Tiada penjejakan merentas aplikasi atau laman web**, pengecam pengiklanan, iklan dalam aplikasi, atau data yang dijual atau diberikan kepada broker data.
-- **Tiada pelayan pemberitahuan tolak.** Peringatan dijadualkan secara setempat pada telefon anda; tiada maklumat mengenainya meninggalkan peranti. Anda ditanya sebelum peringatan pertama dijadualkan dan boleh mematikannya dalam Tetapan iOS pada bila-bila masa.
+- **Tiada akaun aplikasi.** Anda tidak pernah log masuk. Jika anda memilih untuk menyertai, PostHog menyimpan profil penggunaan berpseudonim; Ranked tidak menyimpan akaun yang mengandungi nama atau butiran hubungan anda.
+- **Tiada penulisan ke Apple Health.** Ranked hanya membaca data yang disenaraikan dalam §2.1, hanya selepas anda memintanya, dan tidak menyimpan mana-mana nilai tidur dan jantung.
+- **Tiada analisis foto dan tiada muat naik foto.** Foto anda kekal pada peranti anda (§2, §2.2).
+- **Tiada penjejakan merentas aplikasi atau laman web**, tiada pengecam pengiklanan, tiada iklan dalam aplikasi, tiada data yang dijual atau diberikan kepada broker data.
+- **Tiada pelayan tolak.** Peringatan yang boleh dihantar oleh Ranked dijadualkan secara setempat pada telefon anda; tiada apa-apa mengenainya meninggalkan peranti. Anda ditanya sebelum yang pertama dijadualkan, dan anda boleh mematikannya dalam Tetapan iOS pada bila-bila masa.
 
 ---
 
 ## 5. Asas undang-undang (GDPR dan revDSG Switzerland)
 
-| Pemprosesan | Asas |
+| Perkara | Asas |
 |---|---|
 | Pembelian dan pengesahan langganan (§3.2) | Pelaksanaan kontrak |
-| Statistik penggunaan (§3.1) | Persetujuan anda; boleh ditarik balik bila-bila masa dalam Tetapan ▸ Data & privasi |
+| Statistik penggunaan (§3.1) | Persetujuan anda, yang boleh anda tarik balik pada bila-bila masa dalam Tetapan, lihat §8 |
+| Carian kod bar (§3.5) | Pelaksanaan kontrak: carian yang anda minta |
+| Data Apple Health (§2.1) | Persetujuan anda, yang anda berikan dalam kebenaran iOS dan boleh ditarik balik di sana pada bila-bila masa. Data diproses hanya pada peranti anda. |
+| Kamera (§2.2) | Permintaan anda: anda sendiri memulakan kamera dan membenarkannya dalam iOS. Gambar diproses hanya pada peranti anda. |
 
-**Dua undang-undang terpakai di sini, bukan satu.** Ranked dikendalikan dari Switzerland, maka Akta Perlindungan Data Persekutuan Switzerland yang disemak (**revDSG**, berkuat kuasa sejak September 2023) mengawal pemprosesan ini. **GDPR** turut terpakai apabila aplikasi digunakan dari Kesatuan Eropah atau United Kingdom. Jika kedua-duanya berbeza, kami mengikut peraturan yang lebih ketat. Penduduk Switzerland mempunyai hak asas yang sama seperti yang disenaraikan dalam §8 di bawah Artikel 25 dan seterusnya revDSG.
+**Dua undang-undang terpakai di sini, bukan satu.** Ranked dikendalikan dari Switzerland, maka Akta Perlindungan Data Persekutuan Switzerland yang disemak (**revDSG**, berkuat kuasa sejak September 2023) mengawal pemprosesan ini. **GDPR** terpakai sebagai tambahan di mana-mana aplikasi digunakan dari Kesatuan Eropah atau United Kingdom. Jika kedua-duanya berbeza, kami mengikut yang lebih ketat. Penduduk Switzerland mempunyai hak teras yang sama seperti yang disenaraikan dalam §8 di bawah Artikel 25 dan seterusnya revDSG.
 
 ---
 
@@ -103,39 +145,45 @@ Halaman senaman mula-mula memaparkan imej pratonton yang disimpan pada peranti. 
 
 - **PostHog** memproses statistik penggunaan di Kesatuan Eropah.
 - **RevenueCat, Inc.** berpangkalan di Amerika Syarikat dan memproses data pembelian yang diterangkan dalam §3.2 di sana.
+- **Open Food Facts** menerima carian kod bar (§3.5) pada pelayannya sendiri.
 
 ---
 
 ## 7. Tempoh penyimpanan
 
-Statistik penggunaan disimpan selama tempoh pengekalan PostHog yang terpakai pada pelan kami. Kami tidak menjanjikan bilangan bulan yang tetap kerana PostHog tidak membenarkan kami menetapkannya; tempoh yang tidak boleh ditepati lebih buruk dalam dasar privasi daripada tidak menyatakan tempoh.
+Statistik penggunaan disimpan selama tempoh pengekalan PostHog bagi pelan kami terpakai. Kami tidak menjanjikan bilangan bulan yang tetap, kerana PostHog tidak membenarkan kami menetapkannya — dan nombor yang tidak dapat ditepati oleh sesiapa lebih buruk dalam dasar privasi daripada tiada nombor.
 
-RevenueCat menyimpan rekod pembelian selagi langganan dan sejarahnya wujud, sebagaimana yang diperlukan untuk mengesahkan langganan.
+Rekod pembelian disimpan oleh RevenueCat selagi langganan dan sejarahnya wujud, iaitu apa yang diperlukan untuk mengesahkan langganan.
 
-Segala data pada peranti anda kekal di situ sehingga anda memadamkan aplikasi.
+Nilai tidur dan jantung daripada Apple Health tidak disimpan: ia hilang apabila aplikasi ditutup.
+
+Segala yang lain pada peranti anda kekal di situ sehingga anda memadamkannya dalam aplikasi atau memadamkan aplikasi.
 
 ---
 
 ## 8. Hak anda
 
-Anda boleh menarik balik persetujuan analitik pada bila-bila masa dalam Tetapan ▸ Data & privasi tanpa sebab. Peristiwa baharu berhenti serta-merta, tetapi data yang sudah dihantar tidak dipadam secara automatik dan langganan App Store tidak dibatalkan.
+Anda boleh, pada bila-bila masa:
 
-Anda boleh memadam data latihan setempat dalam Tetapan ▸ Data & privasi ▸ *Padam data latihan setempat* atau dengan memadam aplikasi. Langganan diurus dan dibatalkan berasingan dalam Akaun Apple anda.
+- **Menarik balik persetujuan analitik** dalam Tetapan ▸ Akaun dan data. Ini menghentikan peristiwa analitik baharu serta-merta tanpa memerlukan sebab. Sebagai ganti, anda boleh mematikan hanya pautan penggunaan-ke-langganan; itu menghentikan peristiwa berpaut yang baharu sementara perkongsian penggunaan kekal dihidupkan. Kedua-dua tindakan tidak membatalkan langganan anda atau memadamkan secara automatik peristiwa yang telah dihantar.
+- **Menghentikan akses Apple Health** dalam Tetapan ▸ Apple Health atau dalam aplikasi Health (§2.1), dan **menghentikan akses kamera** dalam Tetapan iOS.
+- **Memadam data latihan setempat** dalam Tetapan ▸ Akaun dan data ▸ *Padam data latihan setempat*, atau memadamkan aplikasi. Ini membuang rekod setempat aplikasi, termasuk nombor badan, semakan badan, catatan pemakanan dan foto anda; ia tidak membatalkan langganan App Store anda.
+- **Bertanya kepada kami tentang data yang sudah dihantar kepada PostHog.** Ranked tidak mempunyai akaun pengguna dalam aplikasi, tetapi rujukan pembelian stabil yang bersifat pilihan boleh menghubungkan peristiwa dengan langganan yang sama. Tarikh anggaran atau model peranti sahaja mungkin tidak membolehkan kami mengenal pasti profil anda dengan pasti. Hubungi kami dan kami akan menerangkan apa yang dapat kami kenal pasti serta memproses sebarang permintaan akses, pembetulan atau pemadaman yang boleh disahkan. Jangan e-melkan bukti kelayakan Akaun Apple anda.
+- **Meminta salinan** data yang dipegang oleh sesuatu perkhidmatan di bawah pengecam anda, meminta kami **membetulkannya**, atau meminta kami **menyekat** pemprosesannya semasa permintaan sedang diteliti.
+- **Membuat aduan kepada pihak berkuasa penyeliaan** di negara anda — di Switzerland kepada Pesuruhjaya Perlindungan Data dan Maklumat Persekutuan (FDPIC).
 
-Bagi data yang sudah dihantar kepada PostHog, tulis kepada **dylan.schmid538@gmail.com**. Ranked tidak mempunyai akaun aplikasi, tetapi dengan persetujuan anda, ID analitik boleh dikaitkan secara berpseudonim dengan hasil percubaan dan langganan. Tarikh anggaran atau model peranti mungkin tidak mencukupi untuk mencari profil dengan pasti. Kami akan menerangkan apa yang dapat dikenal pasti dan memproses permintaan akses, pembetulan atau pemadaman yang boleh disahkan. Jangan hantar butiran log masuk Akaun Apple.
-
-Anda boleh meminta had pemprosesan dan membuat aduan kepada pihak berkuasa penyeliaan negara anda; di Switzerland kepada Pesuruhjaya Perlindungan Data dan Maklumat Persekutuan (FDPIC).
+Tulis kepada **dylan.schmid538@gmail.com** untuk mana-mana daripada ini.
 
 ---
 
 ## 9. Kanak-kanak
 
-Ranked adalah untuk mereka yang berumur **16 tahun ke atas**. Aplikasi meminta umur anda semasa persediaan kerana formula kedudukan bergantung padanya, dan tidak ditujukan kepada mereka yang lebih muda. Kami tidak dengan sengaja mengumpul data daripada sesiapa di bawah umur 16 tahun.
+Ranked adalah untuk mereka yang berumur **16 tahun ke atas**. Aplikasi meminta umur anda semasa persediaan kerana formula kedudukan bergantung padanya, dan tidak ditujukan kepada sesiapa yang lebih muda. Kami tidak dengan sengaja mengumpul data daripada sesiapa di bawah umur 16 tahun.
 
 ---
 
 ## 10. Perubahan
 
-Versi yang diterbitkan di alamat ini ialah versi semasa; tarikh di atas menunjukkan bila ia kali terakhir berubah. Versi terdahulu kekal kelihatan dalam sejarah awam repositori tempat halaman ini diterbitkan supaya anda boleh melihat apa yang berubah dan bila.
+Versi yang diterbitkan di alamat ini ialah versi semasa, dan tarikh di bahagian atas memberitahu anda bila ia kali terakhir berubah. Versi terdahulu kekal kelihatan dalam sejarah awam repositori tempat halaman ini diterbitkan, supaya anda boleh melihat apa yang berubah dan bila.
 
 ---

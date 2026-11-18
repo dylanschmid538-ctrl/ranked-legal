@@ -7,7 +7,7 @@ permalink: /privacy/fi/
 
 # Tietosuojaseloste · Calisthenics Skills – Ranked
 
-**Päivitetty viimeksi: 2026-11-05**
+**Päivitetty viimeksi: 2026-11-18**
 
 Tässä selosteessa kerrotaan, mitä tietoja Ranked kerää, minne ne siirtyvät ja mitä voit tehdä asialle.
 
@@ -17,16 +17,17 @@ Ranked-sovellusta ylläpitää **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Lu
 
 ## 1. Lyhyesti
 
-**Ikäsi, sukupuolesi, pituutesi ja painosi eivät koskaan poistu laitteeltasi.** Tasolaskenta käyttää niitä puhelimessasi. Niitä ei lähetetä meille eikä analytiikkapalveluun.
+**Ikäsi, sukupuolesi, pituutesi ja kehonpainosi eivät koskaan poistu laitteeltasi.** Tasolaskenta käyttää niitä puhelimessasi. Niitä ei lähetetä meille eikä analytiikkapalveluun. Sama pätee kehotarkastuksiisi, valokuviisi, ravintomerkintöihisi ja kaikkeen, mitä Ranked lukee Apple Healthista (§2).
 
-Laitteeltasi voi poistua neljänlaisia tietoja:
+Laitteeltasi voi poistua viidenlaisia tietoja:
 
-1. **Käyttötilastot**, joiden avulla näemme, miten sovellusta käytetään. Voit poistaa ne käytöstä sovelluksessa milloin tahansa.
-2. **Ostotiedot**, jotta App Store -tilaus voidaan vahvistaa. Apple käsittelee maksun; me emme koskaan näe maksutietojasi.
-3. **Palaute- ja tukiviestit**, vain jos päätät lähettää ne. Voit erikseen suostua antamaan sähköpostin tai puhelinnumeron vastausta varten.
-4. **YouTube (§3.4)**
+1. **Käyttötilastot**, vain jos päätät jakaa ne. Jakaminen on pois päältä, ellet valitse sitä, ja voit peruuttaa valintasi milloin tahansa (§3.1).
+2. **Ostotiedot**, jotta App Store -tilaus voidaan vahvistaa. Apple käsittelee maksun; me emme koskaan näe maksutietojasi (§3.2).
+3. **Palaute- ja tukiviestit**, vain kun päätät lähettää sellaisen. Voit myös antaa sähköpostiosoitteen tai puhelinnumeron suostumuksella vastausta varten (§3.3).
+4. **Videopyyntö YouTubeen**, vain kun käynnistät ohjevideon (§3.4).
+5. **Tuotteen viivakoodi**, vain kun skannaat tai syötät sellaisen eikä tuotetta ole jo tallennettu laitteellesi (§3.5).
 
-Ranked ei seuraa sinua muissa sovelluksissa tai verkkosivustoilla, ei näytä mainoksia eikä lue tietoja Apple Healthista.
+Ranked ei seuraa sinua muissa sovelluksissa tai verkkosivustoilla eikä näytä mainoksia. Se lukee tietoja Apple Healthista vasta, kun pyydät sitä, eikä se kirjoita Healthiin mitään (§2.1). Se käyttää kameraa vain, kun skannaat viivakoodin tai otat edistymiskuvan (§2.2).
 
 ---
 
@@ -36,14 +37,38 @@ Seuraavat tiedot tallennetaan sovelluksen omaan tietokantaan puhelimessasi eikä
 
 - Jokainen kirjaamasi harjoitus, sarja, toisto, pito ja lisäpaino
 - Harjoitussuunnitelmasi, aikataulusi, muistutuksesi ja asetuksesi
-- Ilmoittamasi kehon mitat (ikä, sukupuoli, pituus ja paino)
+- Käyttöönoton vastauksesi, kuten tavoitteesi, kokemuksesi, välineesi ja harjoituspäiväsi
+- Kehon mittasi (ikä, sukupuoli, pituus, kehonpaino), olitpa kirjoittanut ne itse tai ottanut ne Apple Healthista (§2.1)
+- Tavoitteesi, mukaan lukien valitsemasi rasvaprosentin lähtö- ja tavoitetaso sekä aktiivisuustaso
+- Kehotarkastuksesi: päivämäärä, paino ja rasvaprosenttitaso sekä se, mistä taso on peräisin (valitsit sen itse tai "En tiedä"). Rasvaprosenttitaso on karkea luokka, kuten "Selkeärajainen", ei koskaan mitattu prosenttiluku.
+- Ravintosi, jos otat ravintoalueen käyttöön: kirjaamasi ateriat ja ruoat, ateriasuunnitelmat, tallentamasi tai skannaamasi ruoat (skannaus haetaan kuten §3.5:ssä) sekä seuraamasi ravintolisät. Kalori- ja proteiinitavoitteet lasketaan puhelimessasi profiilisi ja tavoitteesi perusteella.
 - Harjoitusmuistiinpanosi
 
-Sovellus ei jätä tätä tietokantaa pois laitteen varmuuskopiosta. Jos käytät iCloud-varmuuskopiointia tai tietokoneen varmuuskopiota, harjoitustietosi sisältyvät siihen ja palautuvat varmuuskopiota palautettaessa — Applen, eivät meidän, ehtojen mukaisesti.
+Sovellus ei jätä tätä tietokantaa pois laitteen varmuuskopiosta. Jos käytät iCloud-varmuuskopiointia (iCloud Backup) tai tietokoneen varmuuskopiota, harjoitus-, kehotarkastus- ja ravintotietosi sisältyvät siihen ja palautuvat varmuuskopiota palautettaessa — Applen, eivät meidän, ehtojen mukaisesti.
 
-Sovelluksen poistaminen poistaa nämä tiedot laitteelta. Emme voi palauttaa niitä, koska ne eivät koskaan olleet meillä.
+Nimesi, profiilikuvasi, lähtökuvasi (ennen-kuva) ja edistymiskuvasi säilytetään erillään tästä tietokannasta, vain tällä laitteella: iOS:n vahvimmalla tiedostosuojauksella (luettavissa vain, kun laite on avattu), suljettuina pois iCloud- ja tietokonevarmuuskopioista, eikä niitä koskaan synkronoida tai lähetetä. Jokainen kuva koodataan uudelleen tallennettaessa, joten alkuperäisen sijainti- ja muita metatietoja ei säilytetä. Koska kuvat eivät ole varmuuskopiossa, ne eivät palaudu, kun palautat tiedot tai siirryt uuteen laitteeseen.
 
-Nimi, profiilikuva ja ennen-kuva säilyvät tällä laitteella.
+Koti- ja lukitusnäytön widgetit näyttävät muutamia sovelluksen arvoja, esimerkiksi tasosi, harjoitusviikkosi tai päivän kalorit ja proteiinit. Ne lukevat arvot lyhyestä yhteenvedosta, jota sovellus pitää laitteellasi. Tämä yhteenveto ei sisällä mitään Apple Healthista, ei painoa, ei rasvaprosenttitasoa eikä kuvia.
+
+Sovelluksen poistaminen poistaa kaiken tämän laitteelta. Emme voi palauttaa sitä, koska se ei koskaan ollut meillä.
+
+### 2.1 Apple Health (vain luku)
+
+Ranked voi lukea tietoja Apple Healthista kahdessa kohdassa. Se pyytää ensin lupaasi iOS:ltä, eikä se kirjoita Apple Healthiin mitään.
+
+- **Käyttöönoton aikana.** Jos napautat mittojesi näkymässä **Tuo Apple Healthista**, Ranked pyytää lupaa lukea syntymäaikasi, pituutesi ja painosi. Se lukee ne kerran, laskee ikäsi täysinä vuosina ja täyttää mittasi. Voit silti muuttaa niitä. Vahvistamasi mitat tallennetaan kuten itse kirjoittamasi mitat (§2). Syntymäaikaasi sellaisenaan ei tallenneta.
+- **Kohdassa Body (Vartalo).** Jos yhdistät Apple Healthin siellä tai otat käyttöön kytkimen **Read values from Apple Health (Lue arvot Apple Healthista)** kohdassa Asetukset ▸ Apple Health, Ranked pyytää lupaa lukea untasi (kesto ja ajat), leposykkeesi ja sykevälivaihtelusi (HRV). Se lukee noin kuuden viime viikon arvot ja näyttää ne yhdessä puhelimessasi lasketun palautumisarvion kanssa. Näitä arvoja pidetään vain sovelluksen muistissa sen ollessa käynnissä: Ranked ei tallenna niitä, eivätkä widgetit näytä niitä. Kun kytkin on pois päältä, mitään ei lueta.
+
+Ranked ei lähetä mitään Apple Health -tietoja meille, analytiikkapalveluun tai kenellekään muulle eikä tallenna niitä iCloudiin. Voit peruuttaa käyttöoikeuden milloin tahansa Terveys-sovelluksessa (Health app; Profile ▸ Apps ▸ Ranked), ja voit poistaa lukemisen käytöstä kohdassa Asetukset ▸ Apple Health.
+
+### 2.2 Kamera
+
+Ranked käyttää kameraa vain, kun käynnistät sen itse, ja iOS kysyy lupaasi ensimmäisellä kerralla:
+
+- **Viivakoodin skannaamiseen** ruoan pakkauksesta. Kamerakuva käsitellään puhelimessasi numeron lukemiseksi. Kuvaa ei tallenneta eikä lähetetä; vain numeron voi hakea §3.5:ssä kuvatulla tavalla. Voit myös kirjoittaa numeron itse.
+- **Edistymiskuvan ottamiseen** kehotarkastuksen yhteydessä. Kuva tallennetaan vain laitteellesi §2:ssa kuvatulla tavalla. Voit myös valita kuvan kuvakirjastostasi.
+
+Tämä Rankedin versio ei analysoi kehostasi tai aterioistasi otettuja kuvia. Voit peruuttaa kameran käyttöoikeuden milloin tahansa iOS-asetuksissa.
 
 ---
 
@@ -51,52 +76,68 @@ Nimi, profiilikuva ja ennen-kuva säilyvät tällä laitteella.
 
 ### 3.1 Käyttötilastot (PostHog)
 
-Analytiikka on oletusarvoisesti pois käytöstä. Vain jos annat siihen nimenomaisen suostumuksen käyttöönotossa tai myöhemmin asetuksissa, Ranked lähettää EU:ssa toimivalle PostHogille tapahtumia käyttöönotosta, alkuarviosta, tason ja vaiheen muutoksista (taito ja vaihe mukana), maksunäkymästä, ostoista ja avatuista näkymistä. Reaaliaikaisen harjoituksen tapahtumissa ovat aloitus, valmistuminen tai keskeytys, kuluneet sekunnit, kirjattujen sarjojen määrä, eri taitojen määrä ja tieto ensimmäisestä valmiista harjoituksesta. Niissä ei ole yksittäisiä liikkeitä, toistoja, painoja tai muistiinpanoja. Ikää, sukupuolta, pituutta ja painoa ei lähetetä. PostHog saa myös tavanomaiset laite-, iOS-, sovellus- ja kielitiedot sekä IP-osoitteen, josta voi päätellä likimääräisen sijainnin. Satunnainen analytiikkatunnus luodaan vasta suostumuksen jälkeen. Voit peruuttaa suostumuksen kohdassa Asetukset ▸ Tiedot ja tietosuoja; uudet tapahtumat loppuvat, mutta aiemmin lähetettyjä tietoja ei poisteta automaattisesti.
+Käytämme **PostHogia**, joka sijaitsee **Euroopan unionissa**, ymmärtääksemme, miten sovellusta käytetään. Sovellus lähettää sille kiinteän luettelon tapahtumia:
 
-Sovellus voi myös ilmoittaa tilauksen vaiheen, nykyisen käyttöoikeuden, uusimisen tilan sekä sen, havaittiinko peruutus tai laskutusongelma. Nämä havainnot eivät ole todiste veloituksesta, ja ne lähetetään vain, kun analytiikka on käytössä.
+- mihin käyttöönoton vaiheeseen pääsit, minkä suoritit tai mistä palasit takaisin ja kuinka kauan kukin kesti;
+- joitakin käyttöönoton vastauksia, vain kiinteinä vaihtoehtoina tai lukumäärinä: tavoitteen laatu, välinetasosi, harjoituspäivät viikossa, harjoitteet harjoituskertaa kohden, pääasiallinen esteesi, vastasitko vertailu- ja voimakysymyksiin, minkä ensimmäisen harjoituskerran valitsit ja otitko muistutukset käyttöön. Kehon mittoja ja vapaata tekstiä ei koskaan lähetetä;
+- mitä alkuarvio tuotti: kuinka monta taitolinjaa ja vaihetta vaadit itsellesi, minkä taidon valitsit tavoitteeksesi, lähtötasosi ja kunkin kuuden kehonosasi taso;
+- milloin maksunäkymä näytettiin tai suljettiin, mikä sen versio oli, mitä paketteja, hintoja, valuuttaa ja App Store -maata se näytti, sekä milloin osto aloitettiin, saatettiin päätökseen tai palautettiin — tuotteen ja tarjouksen kanssa, jota se koski; kun sovellus myöhemmin havaitsee voimassa olevan kokeilu- tai maksullisen tilausjakson, onko käyttöoikeus voimassa vai päättynyt, uusimisvalinnan sekä sen, havaittiinko peruutus tai laskutusongelma, tuotteen kanssa ja tieto siitä, onko kyseessä sandbox-ostos (tämä ei ole tietue jokaisesta veloituksesta, eikä sitä lähetetä sovelluksen ollessa suljettuna). Ostoja ja tilauksen tilaa koskevat tapahtumat lähetetään vain, kun myös yhteys tilaukseesi (jäljempänä) on käytössä;
+- milloin tasosi muuttui ja mikä taito sen laukaisi;
+- milloin suoritit vaiheen — mikä taito, mikä vaihe ja tuliko se kirjatusta sarjasta, jälkikäteen täytetystä harjoituksesta vai manuaalisesta vaatimuksesta;
+- kun valitset harjoitussuunnitelman (vain harjoituspäivien määrä viikossa ja harjoitteet) ja kun avaat harjoituskerran (vain se, jatketaanko sitä, mistä avasit sen ja suunniteltujen harjoitteiden määrä);
+- mitä näkymiä ja toimintoja avaat sekä milloin reaaliaikainen harjoitus alkaa, päättyy tai keskeytetään. Nämä harjoitustapahtumat sisältävät kuluneet sekunnit, kirjattujen sarjojen määrän, käytettyjen eri taitojen määrän ja tiedon siitä, oliko tämä ensimmäinen valmiiksi saatu reaaliaikainen harjoituksesi. Ne eivät sisällä yksittäisten harjoitteiden nimiä, toistoja, pitoja, lisäpainoja tai muistiinpanoja.
 
-Suostumuksellasi käyttötapahtumat tallentavat myös, milloin valitset harjoitussuunnitelman ja milloin avaat harjoituskerran. Suunnitelman valinta sisältää vain harjoituspäivien määrän viikossa ja harjoitteiden määrän; harjoituskerran avaaminen sisältää vain sen, jatketaanko sitä, avaamisen lähteen ja määrättyjen harjoitteiden määrän. Suunnitelmien koko sisältö, aikataulut, yksittäiset harjoitteet ja harjoitusmuistiinpanot pysyvät laitteellasi.
+Sovelluksen sisällä oleva PostHog-ohjelmisto liittää jokaiseen tapahtumaan myös tavanomaisia teknisiä tietoja — kuten laitemallisi, iOS-version, sovellusversion, kielen ja aikavyöhykkeen. Sovellus lisää Rankedissa valitsemasi kielen ja tiedon siitä, onko se asennettu App Storesta vai testiversiosta. Kuten mikä tahansa internetpalvelu, PostHog saa pyynnön IP-osoitteen; siitä se voi johtaa likimääräisen sijainnin (maan tai kaupungin).
 
-Kun olet vapaaehtoisesti suostunut käyttötietojen jakamiseen, PostHog luo laitteellesi pysyvän satunnaisen tunnisteen käyttötapahtumien ryhmittelyä varten. Jos suostut lisäksi yhdistämään käytön kokeilujaksoosi ja tilaukseesi, Ranked lähettää PostHogille vakaan, RevenueCatin satunnaisesta asennustunnisteesta kryptografisella tiivistefunktiolla johdetun arvon. Sen avulla sovelluksen käyttö voidaan yhdistää kokeilujakson tai tilauksen lopputulokseen. Tiedot ovat pseudonyymejä eivätkä anonyymejä: tapahtumat voivat edelleen koskea samaa henkilöä. PostHogille ei lähetetä nimiä, sähköpostiosoitteita, Apple-tilejä, ostokuitteja eikä harjoitusmuistiinpanoja. Voit myöhemmin peruuttaa erikseen käyttöanalytiikkaa ja tilaukseen yhdistämistä koskevat suostumukset kohdassa Asetukset ▸ Tiedot ja tietosuoja. Ensin mainitun peruuttaminen lopettaa uudet tapahtumat, jälkimmäisen uudet yhdistämiset. Aiemmin lähetettyjä tietoja ei poisteta automaattisesti.
+**Mitä niissä ei ole:** ei nimeä, ei palautelomakkeen yhteystietoja, ei Apple-tilin tunnistetta, ei ikää, sukupuolta, pituutta eikä kehonpainoa, ei Apple Health -tietoja, ei kuvia, ei ravintomerkintöjä eikä yksittäisiä harjoitusmerkintöjä.
 
-> Valinnainen: Jaa sovelluksen käyttö, arvioidut taidot, sijoitus ja harjoittelutoiminta PostHogille Ranked-sovelluksen parantamiseksi. Yhdistämme tämän käytön myös kokeilujaksoosi ja tilaukseesi satunnaisella ostoviitteellä. Ei nimiä tai harjoitusmuistiinpanoja. Voit muuttaa tätä milloin tahansa Asetuksissa.
+**Miten tapahtumat ryhmitellään:** Kun olet päättänyt jakaa käyttötietoja, PostHog luo laitteellesi pysyvän satunnaisen tunnisteen ja ryhmittelee tapahtumat sen alle. Jos suostut lisäksi yhdistämään käytön kokeilujaksoosi ja tilaukseesi, Ranked lähettää PostHogille vakaan, tiivistetyn viitteen, joka on johdettu RevenueCatin satunnaisesta asennustunnisteesta. Tämän avulla voimme yhdistää tuotteen käytön tilauksen lopputuloksiin lähettämättä nimeä, sähköpostiosoitetta, Apple-tiliä, ostokuittia tai harjoitusmuistiinpanoja. Viite on pseudonyymi, ei anonyymi: siihen liitetyt tapahtumat voivat edelleen koskea samaa henkilöä. Palautteen yhteystietoja ei välitetä PostHogille.
+
+**Valintasi:** Analytiikka on oletuksena pois päältä. Kun avaat sovelluksen ensimmäisen kerran, ja kerran niille nykyisille urheilijoille, jotka eivät ole vielä valinneet, Ranked kysyy asiaa kerran. Tämä yksi valinta kattaa sekä sovelluksen käytön jakamisen että sen yhdistämisen kokeilujaksoosi ja tilaukseesi, ja näkymässä kerrotaan tämä. Voit myöhemmin muuttaa käyttötietojen jakamista ja tilaukseen yhdistämistä erikseen kohdassa Asetukset ▸ Tiedot ja tietosuoja (Account and data). Käyttötietojen jakamisen poistaminen käytöstä lopettaa uudet tapahtumat ja sulkee analytiikkayhteyden; pelkän tilaukseen yhdistämisen poistaminen käytöstä lopettaa uudet yhdistetyt tapahtumat. Valinnat tallennetaan laitteellesi, ja ne säilyvät sovelluspäivitysten yli. Suostumuksen peruuttaminen ei automaattisesti poista jo lähetettyjä tapahtumia.
 
 ### 3.2 Ostot (Apple ja RevenueCat)
 
-**Apple** myy ja laskuttaa tilaukset App Storessa. Emme koskaan näe maksutietojasi, Apple-tiliäsi tai nimeäsi.
+**Apple** myy ja laskuttaa tilaukset App Storen kautta. Emme koskaan näe maksutietojasi, Apple-tiliäsi tai nimeäsi.
 
-Sovellus käyttää **RevenueCatia** tarkistaakseen tilauksesi voimassaolon. RevenueCat saa tilauksesi App Store -ostotiedon — ostetun tuotteen sekä tilauksen alku- ja päättymisajan — ja tavanomaisia teknisiä tietoja, kuten iOS- ja sovellusversion. Se tunnistaa sovelluksen asennuksen itse luomallaan satunnaisella tunnisteella, joka tallennetaan laitteellesi. Emme anna RevenueCatille nimeäsi, sähköpostiosoitettasi tai muuta henkilöllisyyttä; koska Rankedissa ei ole tilejä, sellaista ei ole annettavaksi.
+Näyttääkseen nykyisen tarjouksen ja tarkistaakseen, onko tilauksesi voimassa, sovellus käyttää **RevenueCatia**. Sovellus ottaa yhteyden RevenueCatiin käynnistyessään, myös ennen mitään ostoa. RevenueCat saa tilauksesi App Store -ostotiedon — ostetun tuotteen, sen alkamisajan ja päättymisajan — sekä tavanomaisia teknisiä tietoja, kuten iOS-versiosi ja sovellusversion. Se tunnistaa asennuksesi itse luomallaan satunnaisella tunnisteella, jonka se tallentaa laitteellesi. Emme anna RevenueCatille nimeäsi, sähköpostiosoitettasi tai mitään muuta identiteettiä, ja koska Rankedissa ei ole tilejä, sellaista ei ole annettavaksi.
 
 Kun napautat **Palauta ostot**, sovellus pyytää Applelta laitteelle kirjautuneella Apple-tilillä tehdyt ostot ja välittää tuloksen RevenueCatille samalla tavalla.
 
-### 3.3 Palaute- ja tukiviestit (Cloudflare ja CloudKit)
+### 3.3 Palaute ja tuki (Cloudflare ja CloudKit)
 
-Jos lähetät palautetta tai tukipyynnön, Ranked lähettää viestin, sen luokan ja lähteen Cloudflare Workerille. Se tallentaa tiedot Applen julkiseen CloudKit-tietokantaan yksityisellä palvelinavaimella. Viestin lähettäminen ei edellytä iCloudiin kirjautumista. Cloudflare Worker käyttää pyynnön verkko-osoitetta tekniseen väärinkäytön rajoitukseen; alkuperäistä osoitetta tai sen tiivistettä ei tallenneta CloudKitin palautetietueeseen. Voit erikseen suostua antamaan sähköpostiosoitteen tai puhelinnumeron, jotta voimme vastata sovelluksen ulkopuolella. Viestejä ja yhteystietoja ei lähetetä PostHogille tai RevenueCatille eikä yhdistetä sovellustiliin. Käsittelemme viestin vastataksemme pyyntöösi ja vapaaehtoiset yhteystiedot suostumuksesi perusteella. Viesteille tai yhteystiedoille ei ole tällä hetkellä kiinteää automaattista poistoaikaa. Voit pyytää tietojen tarkastelua tai poistamista osoitteesta **dylan.schmid538@gmail.com**.
+Jos päätät lähettää palautetta tai tukipyynnön, Ranked lähettää viestin, sen luokan ja lähteen Cloudflare Workerille. Worker tallentaa ne Applen julkiseen CloudKit-tietokantaan yksityisellä palvelinavaimella. iCloudiin ei tarvitse kirjautua viestin lähettämiseksi. Cloudflare Worker käyttää pyynnön verkko-osoitetta tekniseen väärinkäytön rajoitukseen; CloudKitin palautetietueeseen ei tallenneta alkuperäistä osoitetta eikä sen tiivistettä. Voit erikseen suostua liittämään mukaan sähköpostiosoitteen tai puhelinnumeron, jotta voimme vastata sovelluksen ulkopuolella. Viestejä ja yhteystietoja ei lähetetä PostHogille tai RevenueCatille, eikä niitä yhdistetä sovellustiliin. Käsittelemme viestin vastataksemme pyyntöösi ja valinnaiset yhteystiedot suostumuksellasi. Viesteille tai yhteystiedoille ei tällä hetkellä sovelleta kiinteää automaattista poistoaikaa. Voit pyytää pääsyä tietoihin tai niiden poistamista lähettämällä sähköpostia osoitteeseen **dylan.schmid538@gmail.com**.
 
 ### 3.4 Ohjevideot (YouTube)
 
-Harjoitussivuilla näkyy laitteeseen tallennettu esikatselukuva. Ranked lataa upotetun YouTube-soittimen vasta, kun napautat **Katso video**. Pyynnön yhteydessä Google/YouTube saa verkko-osoitteesi, selaimen ja soittimen pyyntötiedot, videon pysyvän tunnisteen sekä sovellusviitteen, josta Ranked tunnistetaan. Ranked ei lisää pyyntöön nimeäsi, kehon mittoja, harjoituslokia, harjoitussuunnitelmaa eikä PostHog- tai RevenueCat-tunnistetta. Voit käyttää harjoitusta lataamatta videota. Erillinen **Katso YouTubessa** -linkki vie sinut pois Rankedista. [Googlen tietosuojakäytännössä](https://policies.google.com/privacy) kerrotaan tietojen käsittelystä ja säilyttämisestä; Ranked ei voi poistaa YouTuben säilyttämiä tietoja.
+Harjoitussivuilla näkyy paikallinen esikatselukuva. Vasta kun napautat sitä videon toistamiseksi, Ranked lataa upotetun YouTube-soittimen. Tämä pyyntö antaa Googlelle/YouTubelle verkko-osoitteesi ja selaimen/soittimen pyyntötiedot, kiinteän videotunnuksen sekä sovellusviitteen, joka tunnistaa Rankedin. Ranked ei lisää nimeäsi, kehon mittojasi, harjoituslokiasi, harjoitussuunnitelmaasi, PostHog-tunnistettasi eikä RevenueCat-tunnistettasi. Voit käyttää harjoitusta lataamatta videota. Erillinen **Katso YouTubessa** -linkki vie sinut pois Rankedista. [Googlen tietosuojakäytäntö](https://policies.google.com/privacy) kuvaa sen käsittelyn ja säilytyksen; Ranked ei voi poistaa YouTuben säilyttämiä tietoja.
+
+### 3.5 Viivakoodihaku (Open Food Facts)
+
+Kun skannaat viivakoodin ruoan pakkauksesta tai kirjoitat sellaisen, Ranked etsii ensin laitteellesi tallennettujen ruokien joukosta. Vain jos tuotetta ei löydy sieltä, sovellus lähettää yhden pyynnön **Open Food Factsille** (world.openfoodfacts.org), avoimeen ruokatietokantaan. Pyyntö sisältää viivakoodin numeron, sovelluksen tarvitsemat tuotekentät (nimi, ravintoarvot, annoskoko ja yksikkö) sekä yleisen sovellustunnisteen ja sovellusversion. Kuten mikä tahansa internetpyyntö, se antaa Open Food Factsille myös verkko-osoitteesi. Se ei sisällä tunnistetta, ei kehotietoja eikä mitään lokeistasi. Skannaukseen käytettyä kamerakuvaa ei lähetetä. Kun kirjaat tällä tavalla löydetyn tuotteen, se tallennetaan laitteellesi, joten sen uusi skannaus ei vaadi pyyntöä. Open Food Factsin oma tietosuojakäytäntö koskee sen palvelimia.
 
 ---
-
 
 ## 4. Mitä Ranked ei tee
 
-- **Ei sovellustilejä.** Rankediin ei kirjauduta. Suostumuksellasi PostHog voi kuitenkin ryhmitellä pseudonyymejä käyttötapahtumia §3.1:n mukaisesti.
-- **Ei Apple Healthia.** Ranked ei lue Terveys-sovelluksen tietoja eikä kirjoita sinne.
-- **Ei seurantaa sovellusten tai verkkosivustojen välillä**, ei mainostunnistetta, sovelluksen sisäisiä mainoksia eikä tietojen myyntiä tai antamista tietovälittäjille.
-- **Ei push-palvelinta.** Muistutukset ajastetaan paikallisesti puhelimellasi; niihin liittyviä tietoja ei siirretä laitteelta. Sinulta kysytään lupaa ennen ensimmäisen muistutuksen ajastamista, ja voit poistaa ne käytöstä iOS-asetuksissa milloin tahansa.
+- **Ei sovellustilejä.** Et koskaan kirjaudu sisään. Jos suostut, PostHog säilyttää pseudonyymin käyttöprofiilin; Ranked ei ylläpidä tiliä, jossa on nimesi tai yhteystietosi.
+- **Ei kirjoittamista Apple Healthiin.** Ranked lukee vain §2.1:ssä luetellut tiedot, vain kun pyydät sitä, eikä säilytä mitään uni- ja sykearvoista.
+- **Ei kuva-analyysiä eikä kuvien lähetystä.** Kuvasi pysyvät laitteellasi (§2, §2.2).
+- **Ei seurantaa sovellusten tai verkkosivustojen välillä**, ei mainostunnistetta, ei sovelluksen sisäisiä mainoksia, ei tietojen myyntiä tai antamista tietovälittäjille.
+- **Ei push-palvelinta.** Ranked voi lähettää muistutuksia, jotka ajastetaan paikallisesti puhelimellasi; niihin liittyviä tietoja ei siirretä laitteelta. Sinulta kysytään lupaa ennen ensimmäisen ajastamista, ja voit poistaa ne käytöstä iOS-asetuksissa milloin tahansa.
 
 ---
 
-## 5. Oikeusperuste (GDPR ja Sveitsin uudistettu tietosuojalaki)
+## 5. Oikeusperuste (GDPR ja Sveitsin revDSG)
 
-| Käsittely | Oikeusperuste |
+| Mitä | Peruste |
 |---|---|
 | Ostot ja tilauksen vahvistaminen (§3.2) | Sopimuksen täytäntöönpano |
-| Käyttötilastot (§3.1) | Suostumuksesi; peruutettavissa milloin tahansa kohdassa Asetukset ▸ Tiedot ja tietosuoja |
+| Käyttötilastot (§3.1) | Suostumuksesi, jonka voit peruuttaa milloin tahansa asetuksissa, ks. §8 |
+| Viivakoodihaku (§3.5) | Sopimuksen täytäntöönpano: pyytämäsi haku |
+| Apple Health -tiedot (§2.1) | Suostumuksesi, jonka annat iOS-käyttöoikeudessa ja jonka voit peruuttaa siellä milloin tahansa. Tietoja käsitellään vain laitteellasi. |
+| Kamera (§2.2) | Pyyntösi: käynnistät kameran itse ja sallit sen iOS:ssä. Kuva käsitellään vain laitteellasi. |
 
-**Tässä sovelletaan kahta lakia, ei vain yhtä.** Rankedia ylläpidetään Sveitsistä, joten käsittelyä säätelee Sveitsin uudistettu liittovaltion tietosuojalaki (**revDSG**, voimassa syyskuusta 2023). **GDPR** soveltuu lisäksi, kun sovellusta käytetään Euroopan unionista tai Yhdistyneestä kuningaskunnasta. Jos säännöt eroavat, noudatamme tiukempaa. Sveitsissä asuvilla on samat §8:ssa luetellut keskeiset oikeudet revDSG:n 25 artiklasta eteenpäin.
+**Tässä sovelletaan kahta lakia, ei vain yhtä.** Rankedia ylläpidetään Sveitsistä, joten käsittelyä säätelee Sveitsin uudistettu liittovaltion tietosuojalaki (**revDSG**, voimassa syyskuusta 2023). **GDPR** soveltuu lisäksi, kun sovellusta käytetään Euroopan unionista tai Yhdistyneestä kuningaskunnasta. Jos säännöt eroavat, noudatamme tiukempaa. Sveitsissä asuvilla on samat §8:ssa luetellut keskeiset oikeudet revDSG:n Article 25 ff. mukaisesti.
 
 ---
 
@@ -104,39 +145,45 @@ Harjoitussivuilla näkyy laitteeseen tallennettu esikatselukuva. Ranked lataa up
 
 - **PostHog** käsittelee käyttötilastot Euroopan unionissa.
 - **RevenueCat, Inc.** sijaitsee Yhdysvalloissa ja käsittelee siellä §3.2:ssa kuvatut ostotiedot.
+- **Open Food Facts** vastaanottaa viivakoodihaut (§3.5) omilla palvelimillaan.
 
 ---
 
 ## 7. Säilytysaika
 
-Käyttötilastoja säilytetään niin kauan kuin PostHog-sopimuksemme säilytysaika edellyttää. Emme lupaa kiinteää kuukausimäärää, koska PostHog ei anna meidän asettaa sitä; mahdoton lupaus olisi tietosuojaselosteessa huonompi kuin luvun puuttuminen.
+Käyttötilastoja säilytetään niin kauan kuin PostHogin säilytysaika sopimuksellemme edellyttää. Emme lupaa kiinteää kuukausimäärää, koska PostHog ei anna meidän asettaa sitä — ja luku, jota kukaan ei voi pitää, on tietosuojaselosteessa huonompi kuin ei lukua lainkaan.
 
-RevenueCat säilyttää ostotiedot niin kauan kuin tilaus ja sen historia ovat olemassa, koska tilausten vahvistaminen edellyttää sitä.
+RevenueCat säilyttää ostotiedot niin kauan kuin tilaus ja sen historia ovat olemassa, mitä tilauksen vahvistaminen edellyttää.
 
-Laitteesi tiedot pysyvät siellä, kunnes poistat sovelluksen.
+Apple Healthista saatuja uni- ja sykearvoja ei säilytetä: ne katoavat, kun sovellus suljetaan.
+
+Kaikki muu laitteellasi pysyy siellä, kunnes poistat sen sovelluksessa tai poistat sovelluksen.
 
 ---
 
 ## 8. Oikeutesi
 
-Voit peruuttaa käyttöanalytiikkaa ja tilaukseen yhdistämistä koskevat suostumukset erikseen milloin tahansa kohdassa Asetukset ▸ Tiedot ja tietosuoja ilman perustelua. Ensin mainitun peruuttaminen lopettaa uusien tapahtumien lähetyksen heti, jälkimmäisen uudet yhdistämiset. Jo lähetettyjä tietoja ei poisteta automaattisesti eikä App Store -tilaustasi peruuteta.
+Voit milloin tahansa:
 
-Voit poistaa paikalliset harjoitustiedot kohdassa Asetukset ▸ Tiedot ja tietosuoja ▸ *Poista paikalliset harjoitustiedot* tai poistamalla sovelluksen. Tilaus hallinnoidaan ja perutaan erikseen Apple-tililläsi.
+- **Peruuttaa analytiikkasuostumuksen** kohdassa Asetukset ▸ Tiedot ja tietosuoja (Account and data). Tämä lopettaa uudet analytiikkatapahtumat heti ilman, että sinun tarvitsee antaa syytä. Voit sen sijaan poistaa käytöstä vain käytön ja tilauksen yhdistämisen; tällöin uudet yhdistetyt tapahtumat loppuvat, kun käyttötietojen jakaminen pysyy päällä. Kumpikaan toimenpide ei peruuta tilaustasi eikä poista automaattisesti jo lähetettyjä tapahtumia.
+- **Lopettaa Apple Health -käyttöoikeuden** kohdassa Asetukset ▸ Apple Health tai Terveys-sovelluksessa (§2.1) ja **lopettaa kameran käyttöoikeuden** iOS-asetuksissa.
+- **Poistaa paikalliset harjoitustiedot** kohdassa Asetukset ▸ Tiedot ja tietosuoja ▸ *Poista paikalliset harjoitustiedot* tai poistamalla sovelluksen. Tämä poistaa sovelluksen paikalliset tietueet, mukaan lukien kehon lukemasi, kehotarkastuksesi, ravintomerkintäsi ja kuvasi; se ei peruuta App Store -tilaustasi.
+- **Kysyä meiltä PostHogille jo lähetetyistä tiedoista.** Rankedissa ei ole sovelluksen käyttäjätiliä, mutta valinnainen vakaa ostoviite voi yhdistää tapahtumia samaan tilaukseen. Likimääräinen päivämäärä tai laitemalli yksinään ei välttämättä riitä profiilisi luotettavaan tunnistamiseen. Ota meihin yhteyttä, niin kerromme, mitä voimme tunnistaa, ja käsittelemme todennettavissa olevat tietojen tarkastelu-, oikaisu- tai poistopyynnöt. Älä lähetä Apple-tilisi tunnuksia sähköpostitse.
+- **Pyytää jäljennöksen** tiedoista, joita palvelu säilyttää tunnisteellasi, pyytää meitä **oikaisemaan** ne tai pyytää meitä **rajoittamaan** niiden käsittelyä, kunnes pyyntöä käsitellään.
+- **Tehdä valituksen valvontaviranomaiselle** maassasi — Sveitsissä liittovaltion tietosuoja- ja tiedonsaantivaltuutetulle (FDPIC).
 
-Jos asia koskee PostHogille jo lähetettyjä tietoja, kirjoita osoitteeseen **dylan.schmid538@gmail.com**. Rankedissa ei ole sovelluksen käyttäjätilejä, mutta §3.1:ssä kuvattu kryptografisesti tiivistetty viite voi yhdistää käyttötapahtumia tilauksen lopputuloksiin. Likimääräinen päivämäärä tai laitemalli ei välttämättä riitä löytämään profiilia luotettavasti. Kerromme, mitä tietoja voimme tunnistaa, ja käsittelemme todennettavat tarkastus-, oikaisu- ja poistopyynnöt. Älä lähetä Apple-tilisi tunnuksia.
-
-Voit pyytää käsittelyn rajoittamista ja tehdä valituksen maasi valvontaviranomaiselle; Sveitsissä se on liittovaltion tietosuoja- ja avoimuusvaltuutettu (FDPIC).
+Kirjoita osoitteeseen **dylan.schmid538@gmail.com** mitä tahansa näistä varten.
 
 ---
 
 ## 9. Lapset
 
-Ranked on tarkoitettu **vähintään 16-vuotiaille**. Sovellus kysyy ikää käyttöönotossa, koska tasolaskenta riippuu siitä, eikä sovellus ole tarkoitettu nuoremmille. Emme tietoisesti kerää tietoja alle 16-vuotiailta.
+Ranked on tarkoitettu **vähintään 16-vuotiaille**. Sovellus kysyy ikääsi käyttöönoton aikana, koska tasolaskenta riippuu siitä, eikä sovellus ole suunnattu nuoremmille. Emme tietoisesti kerää tietoja keneltäkään alle 16-vuotiaalta.
 
 ---
 
 ## 10. Muutokset
 
-Tässä osoitteessa julkaistu versio on ajantasainen, ja yläreunan päivämäärä kertoo viimeisimmän muutoksen. Aiemmat versiot näkyvät edelleen näiden sivujen julkaisurepositorion julkisessa historiassa, joten voit nähdä, mitä muuttui ja milloin.
+Tässä osoitteessa julkaistu versio on ajantasainen, ja yläreunan päivämäärä kertoo, milloin se on viimeksi muuttunut. Aiemmat versiot näkyvät edelleen niiden repositorion julkisessa historiassa, josta nämä sivut julkaistaan, joten näet, mitä muuttui ja milloin.
 
 ---

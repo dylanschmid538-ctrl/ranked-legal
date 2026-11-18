@@ -7,7 +7,7 @@ permalink: /privacy/hr/
 
 # Pravila o privatnosti · Calisthenics Skills – Ranked
 
-**Posljednje ažuriranje: 2026-11-05**
+**Posljednje ažuriranje: 2026-11-18**
 
 Ova pravila opisuju koje podatke Ranked prikuplja, kamo odlaze i što možete učiniti u vezi s njima.
 
@@ -17,33 +17,58 @@ Ranked vodi **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Švicarska**,
 
 ## 1. Ukratko
 
-**Vaša dob, spol, visina i tjelesna težina nikad ne napuštaju uređaj.** Formula za rang koristi ih na telefonu. Ne šalju se nama ni analitičkoj usluzi.
+**Vaša dob, spol, visina i tjelesna težina nikad ne napuštaju uređaj.** Formula za rang koristi ih na vašem telefonu. Ne šalju se nama i ne šalju se analitičkoj usluzi. Isto vrijedi za vaše tjelesne provjere, vaše fotografije, vaše unose o prehrani i sve što Ranked čita iz Apple Healtha (§2).
 
-Četiri vrste podataka mogu napustiti vaš uređaj:
+Pet vrsta podataka može napustiti vaš uređaj:
 
-1. **Statistika korištenja**, kako bismo razumjeli kako se aplikacija koristi. Možete je bilo kada isključiti u aplikaciji.
-2. **Podaci o kupnji**, radi provjere pretplate u App Storeu. Apple obrađuje plaćanje; mi nikad ne vidimo vaše podatke o plaćanju.
-3. **Poruke s povratnim informacijama i upiti podršci**, samo ako ih sami pošaljete. Uz zaseban pristanak možete dati e-adresu ili telefon za odgovor.
-4. **YouTube (§3.4)**
+1. **Statistika korištenja**, samo ako odlučite da je podijelite. Dijeljenje je isključeno ako ga ne odaberete, a svoj izbor možete povući u bilo kojem trenutku (§3.1).
+2. **Podaci o kupnji**, kako bi se mogla provjeriti pretplata u App Storeu. Plaćanje obrađuje Apple; mi nikad ne vidimo vaše podatke o plaćanju (§3.2).
+3. **Povratne informacije i upiti podršci**, samo kad sami odlučite poslati poruku. Uz privolu možete dati i adresu e-pošte ili telefonski broj za odgovor (§3.3).
+4. **Zahtjev za videozapis prema YouTubeu**, samo kad pokrenete videozapis s uputama (§3.4).
+5. **Barkod proizvoda**, samo kad ga skenirate ili unesete, a proizvod još nije spremljen na vašem uređaju (§3.5).
 
-Ranked vas ne prati kroz druge aplikacije ili web-mjesta, ne prikazuje oglase i ne čita ništa iz Apple Healtha.
+Ranked vas ne prati kroz druge aplikacije ili web-mjesta i ne prikazuje oglase. Podatke iz Apple Healtha čita tek nakon što to zatražite i ništa ne zapisuje u Zdravlje (Health) (§2.1). Kameru koristi samo kad skenirate barkod ili snimite fotografiju napretka (§2.2).
 
 ---
 
 ## 2. Što ostaje na vašem uređaju
 
-U bazi podataka aplikacije na telefonu pohranjuje se i nikad se ne prenosi:
+U bazi podataka aplikacije na vašem telefonu pohranjuje se i nikad se ne prenosi:
 
 - Svaki zabilježeni trening, serija, ponavljanje, izdržaj i dodatna težina
 - Plan i raspored treninga, podsjetnici i postavke
-- Tjelesne mjere koje ste unijeli (dob, spol, visina, težina)
-- Bilješke o treninzima
+- Vaši odgovori iz postavljanja, poput cilja, iskustva, opreme i dana treninga
+- Vaše tjelesne mjere (dob, spol, visina, tjelesna težina), bez obzira jeste li ih sami unijeli ili preuzeli iz Apple Healtha (§2.1)
+- Vaš cilj, uključujući početnu i ciljnu razinu tjelesne masti te razinu aktivnosti koje ste odabrali
+- Vaše tjelesne provjere: datum, težina i razina tjelesne masti, te odakle ta razina potječe (odabrali ste je vi, ili „Ne znam"). Razina tjelesne masti gruba je kategorija, na primjer „Definiran", nikad izmjereni postotak.
+- Vaša prehrana, ako uključite područje prehrane: obroci i namirnice koje bilježite, planovi obroka, namirnice koje spremite ili skenirate (skeniranje se traži kako je opisano u §3.5) i dodaci prehrani koje pratite. Ciljevi za kalorije i bjelančevine izračunavaju se na vašem telefonu iz vašeg profila i cilja.
+- Vaše bilješke o treninzima
 
-Aplikacija ne isključuje ovu bazu iz sigurnosne kopije uređaja. Ako koristite iCloud Backup ili sigurnosnu kopiju na računalu, podaci o treningu uključeni su u nju i vraćaju se pri obnovi, prema Appleovim uvjetima, a ne našima.
+Aplikacija ne isključuje ovu bazu iz sigurnosne kopije uređaja. Ako koristite iCloud Backup ili sigurnosnu kopiju na računalu, podaci o vašem treningu, tjelesnim provjerama i prehrani dio su te kopije i vraćaju se pri obnovi — prema Appleovim uvjetima, a ne našima.
+
+Vaše ime, profilna fotografija, fotografija prije početka i fotografije napretka čuvaju se odvojeno od te baze, samo na ovom uređaju: uz najjaču iOS-ovu zaštitu datoteka (čitljive samo dok je uređaj otključan), isključene iz iCloud sigurnosnih kopija i sigurnosnih kopija na računalu, i nikad se ne sinkroniziraju niti prenose. Svaka se fotografija pri spremanju ponovno kodira, pa se lokacija i drugi metapodaci izvornika ne zadržavaju. Budući da nisu u sigurnosnoj kopiji, te se fotografije ne vraćaju kad obnovite uređaj ili prijeđete na novi.
+
+Widgeti na početnom zaslonu i zaslonu zaključavanja prikazuju nekoliko vrijednosti iz aplikacije, na primjer vaš rang, tjedan treninga ili današnje kalorije i bjelančevine. Čitaju ih iz kratkog sažetka koji aplikacija čuva na vašem uređaju. Taj sažetak ne sadrži ništa iz Apple Healtha, nikakvu težinu, nikakvu razinu tjelesne masti i nikakvu fotografiju.
 
 Brisanjem aplikacije sve se to briše s uređaja. Ne možemo to vratiti jer nikad nismo imali te podatke.
 
-Ime, profilna fotografija i fotografija prije početka ostaju na ovom uređaju.
+### 2.1 Apple Health (samo čitanje)
+
+Ranked može čitati podatke iz Apple Healtha na dva mjesta. Prvo traži vaše dopuštenje od iOS-a i ništa ne zapisuje u Apple Health.
+
+- **Tijekom postavljanja.** Ako dodirnete **Uvezi iz aplikacije Zdravlje** na zaslonu za vaše brojke, Ranked traži dopuštenje za čitanje vašeg datuma rođenja, visine i težine. Čita ih jednom, izračunava vašu dob u punim godinama i popunjava vaše brojke. Još ih uvijek možete promijeniti. Brojke koje potvrdite spremaju se kao brojke koje sami upišete (§2). Sam datum rođenja se ne sprema.
+- **Pod Tijelo (Body).** Ako ondje povežete Apple Health ili uključite **Čitaj vrijednosti iz aplikacije Zdravlje (Read values from Apple Health)** u Postavke ▸ Apple Health, Ranked traži dopuštenje za čitanje vašeg sna (trajanje i vremena), vaše srčane frekvencije u mirovanju i vaše varijabilnosti srčane frekvencije (HRV). Čita vrijednosti otprilike posljednjih šest tjedana i prikazuje ih zajedno s procjenom oporavka koja se izračunava na vašem telefonu. Te se vrijednosti drže samo u memoriji aplikacije dok radi: Ranked ih ne sprema, a widgeti ih ne prikazuju. Dok je prekidač isključen, ništa se ne čita.
+
+Ranked ne šalje nikakve podatke iz Apple Healtha nama, analitičkoj usluzi ni bilo kome drugome i ne pohranjuje ih u iCloudu. Pristup možete povući u bilo kojem trenutku u aplikaciji Zdravlje (Health) (Profil ▸ Aplikacije ▸ Ranked; Profile ▸ Apps ▸ Ranked), a čitanje možete isključiti u Postavke ▸ Apple Health.
+
+### 2.2 Kamera
+
+Ranked koristi kameru samo kad je sami pokrenete, a iOS od vas traži dopuštenje prvi put:
+
+- **Za skeniranje barkoda** na pakiranju hrane. Slika kamere obrađuje se na vašem telefonu kako bi se pročitao broj. Slika se ne sprema i ne šalje; samo se broj može potražiti kako je opisano u §3.5. Umjesto toga broj možete i upisati.
+- **Za snimanje fotografije napretka** tijekom tjelesne provjere. Fotografija se pohranjuje samo na vašem uređaju, kako je opisano u §2. Umjesto toga možete odabrati i fotografiju iz svoje biblioteke.
+
+Ova verzija aplikacije Ranked ne analizira fotografije vašeg tijela ni vaših obroka. Pristup kameri možete povući u bilo kojem trenutku u iOS postavkama (iOS Settings).
 
 ---
 
@@ -51,92 +76,114 @@ Ime, profilna fotografija i fotografija prije početka ostaju na ovom uređaju.
 
 ### 3.1 Statistika korištenja (PostHog)
 
-Analitika je zadano isključena. Tek kada izričito pristanete tijekom početnog postavljanja ili poslije u Postavkama, Ranked šalje PostHogu u EU događaje o postavljanju, početnoj procjeni, promjenama ranga i stupnja (s vještinom i stupnjem), zaslonu za kupnju, kupnjama i otvorenim zaslonima. Događaji treninga uživo uključuju početak, završetak ili prekid, protekle sekunde, broj zabilježenih serija, broj različitih vještina te je li to bio prvi završeni trening. Ne uključuju pojedinačne vježbe, ponavljanja, utege ni bilješke. Dob, spol, visina i tjelesna težina ne šalju se. PostHog prima i uobičajene tehničke podatke o uređaju, iOS-u, aplikaciji i jeziku te IP adresu iz koje se može izvesti približna lokacija. Nasumični analitički identifikator nastaje nakon pristanka. Pristanak možete povući u Postavkama ▸ Podaci i privatnost; novi događaji prestaju, ali prethodno poslani podaci ne brišu se automatski.
+Koristimo **PostHog**, smješten u **Europskoj uniji**, kako bismo razumjeli kako se aplikacija koristi. Aplikacija mu šalje čvrsto određen popis događaja:
 
-Aplikacija također može izvještavati o fazi pretplate, trenutačnom pristupu, statusu obnove te je li otkriven otkaz ili problem s naplatom. Ta opažanja nisu dokaz terećenja i šalju se samo dok je analitika uključena.
+- do kojeg ste koraka postavljanja stigli, koje ste dovršili ili iz kojeg ste se vratili te koliko je koji trajao;
+- neke odgovore iz postavljanja, samo kao unaprijed zadane opcije ili brojeve: vrsta cilja, razina opreme, dani treninga tjedno, vježbe po treningu, vaša glavna prepreka, jeste li odgovorili na pitanja o usporedbi i snazi, koji ste prvi trening odabrali i jeste li uključili podsjetnike. Tjelesne mjere i slobodan tekst nikad nisu dio toga;
+- što je proizašlo iz početne procjene: koliko ste linija vještina i stupnjeva ostvarili, koju ste vještinu odabrali kao cilj, vaš početni rang i rang svake od vaših šest tjelesnih regija;
+- kad je zaslon za kupnju prikazan ili odbačen, koja njegova verzija, koje je planove, cijene, valutu i državu App Storea prikazivao te kad je kupnja pokrenuta, dovršena ili vraćena — s proizvodom i ponudom na koje se odnosila; kad aplikacija poslije uoči aktivno probno ili plaćeno razdoblje pretplate, je li pristup aktivan ili istekao, izbor obnove te je li otkriven otkaz ili problem s naplatom, s proizvodom i podatkom je li riječ o sandbox kupnji (to nije zapis svake naplate i ne šalje se dok je aplikacija zatvorena). Događaji o kupnjama i stanju pretplate šalju se samo dok je uključena i veza s vašom pretplatom (u nastavku);
+- kad se vaš rang promijenio i koja ga je vještina izazvala;
+- kad ste svladali stupanj — koja vještina, koji stupanj i potječe li iz zabilježene serije, naknadno unesenog treninga ili ručnog zahtjeva;
+- kad odaberete plan treninga (samo broj dana treninga tjedno i vježbi) i kad otvorite trening (samo nastavlja li se, odakle ste ga otvorili i broj planiranih vježbi);
+- koje zaslone i funkcije otvarate te kad trening uživo počne, završi ili se prekine. Ti događaji treninga uključuju protekle sekunde, broj zabilježenih serija, broj različitih korištenih vještina i je li to bio vaš prvi dovršeni trening uživo. Ne uključuju nazive pojedinačnih vježbi, ponavljanja, izdržaje, dodatne težine ni bilješke.
 
-Uz vašu privolu događaji upotrebe bilježe i kada odaberete plan treninga i kada otvorite trening. Odabir plana uključuje samo broj dana treninga tjedno i vježbi; otvaranje treninga uključuje samo nastavlja li se, izvor ulaska i broj propisanih vježbi. Potpuni sadržaj planova, rasporedi, pojedinačne vježbe i bilješke treninga ostaju na vašem uređaju.
+PostHog softver unutar aplikacije svakom događaju dodaje i uobičajene tehničke podatke — poput modela vašeg uređaja, verzije iOS-a, verzije aplikacije, jezika i vremenske zone. Aplikacija dodaje jezik koji ste odabrali u aplikaciji Ranked i je li instalirana iz App Storea ili iz testne verzije. Kao i svaka internetska usluga, PostHog prima IP adresu zahtjeva; iz nje može izvesti približnu lokaciju (državu ili grad).
 
-Nakon vašeg dobrovoljnog pristanka na dijeljenje podataka o upotrebi, PostHog na uređaju stvara trajni nasumični identifikator za grupiranje događaja upotrebe. Ako dodatno pristanete na povezivanje upotrebe s probnim razdobljem i pretplatom, Ranked šalje PostHogu stabilnu vrijednost dobivenu kriptografskim sažimanjem nasumičnog instalacijskog identifikatora usluge RevenueCat. To omogućuje povezivanje upotrebe aplikacije s ishodom probnog razdoblja ili pretplate. Podaci su pseudonimni, a ne anonimni: događaji se i dalje mogu odnositi na istu osobu. PostHogu se ne šalju imena, adrese e-pošte, Apple računi, potvrde o kupnji ni bilješke treninga. Pristanak na analizu upotrebe i na povezivanje s pretplatom možete kasnije povući zasebno u Postavkama ▸ Podaci i privatnost. Povlačenje prvoga zaustavlja nove događaje, a drugoga nova povezivanja. Ranije poslani podaci ne brišu se automatski.
+**Što u tome nije:** nikakvo ime, nikakvi podaci za kontakt iz obrasca za povratne informacije, nikakav identifikator Apple računa, nikakva dob, spol, visina ni tjelesna težina, nikakvi podaci iz Apple Healtha, nikakve fotografije, nikakvi unosi o prehrani i nikakvi pojedinačni unosi treninga.
 
-> Neobavezno: Podijeli upotrebu aplikacije, procijenjene vještine, rang, aktivnost treninga s uslugom PostHog radi poboljšanja aplikacije Ranked. Tu upotrebu povezujemo i s tvojim probnim razdobljem i pretplatom putem nasumične reference kupnje. Bez imena ili bilježaka treninga. Promijeni to bilo kada u Postavkama.
+**Kako se događaji grupiraju:** Nakon što odlučite dijeliti podatke o korištenju, PostHog na vašem uređaju generira trajni nasumični identifikator i pod njim grupira događaje. Ako dodatno pristanete na povezivanje korištenja s probnim razdobljem i pretplatom, Ranked šalje PostHogu stabilnu, hashiranu referencu izvedenu iz nasumičnog instalacijskog identifikatora usluge RevenueCat. To nam omogućuje povezati korištenje proizvoda s ishodima pretplate bez slanja imena, adrese e-pošte, Apple računa, potvrde o kupnji ili bilježaka treninga. Referenca je pseudonimna, a ne anonimna: događaji povezani s njom i dalje se mogu odnositi na istu osobu. Podaci za kontakt iz povratnih informacija ne prosljeđuju se PostHogu.
+
+**Vaš izbor:** Analitika je zadano isključena. Kad prvi put otvorite aplikaciju, te jednom za postojeće sportaše koji još nisu birali, Ranked vas pita jednom. Taj jedan izbor obuhvaća i dijeljenje aktivnosti u aplikaciji i njezino povezivanje s vašim probnim razdobljem i pretplatom, a zaslon to i navodi. Dijeljenje korištenja i vezu s pretplatom poslije možete mijenjati neovisno jedno o drugome u Postavke ▸ Račun i podaci (Settings ▸ Account and data). Isključivanje dijeljenja korištenja zaustavlja nove događaje i zatvara analitičku vezu; isključivanje samo veze s pretplatom zaustavlja nove povezane događaje. Izbori se pohranjuju na vašem uređaju i ostaju nakon ažuriranja aplikacije. Povlačenje ne briše automatski događaje koji su već poslani.
 
 ### 3.2 Kupnje (Apple i RevenueCat)
 
-Pretplate prodaje i naplaćuje **Apple** putem App Storea. Nikad ne vidimo vaše podatke o plaćanju, Apple račun ni ime.
+Pretplate prodaje i naplaćuje **Apple** putem App Storea. Nikad ne vidimo vaše podatke o plaćanju, vaš Apple račun ni vaše ime.
 
-Za provjeru aktivne pretplate aplikacija koristi **RevenueCat**. RevenueCat prima zapis kupnje iz App Storea — kupljeni proizvod, početak i istek pretplate — zajedno sa standardnim tehničkim podacima kao što su verzije iOS-a i aplikacije. Instalaciju prepoznaje po nasumičnoj oznaci koju sam stvara i pohranjuje na uređaju. Ne dajemo RevenueCatu vaše ime, e-poštu ni drugi identitet; Ranked nema račune, pa takvog identiteta nema.
+Za prikaz trenutačne ponude i provjeru je li vaša pretplata aktivna aplikacija koristi **RevenueCat**. Aplikacija kontaktira RevenueCat pri pokretanju, i prije svake kupnje. RevenueCat prima zapis kupnje iz App Storea za vašu pretplatu — kupljeni proizvod, kad je počela i kad istječe — zajedno sa standardnim tehničkim podacima poput vaše verzije iOS-a i verzije aplikacije. Vašu instalaciju prepoznaje po nasumičnom identifikatoru koji sam generira i pohranjuje na vašem uređaju. RevenueCatu ne dajemo vaše ime, vašu adresu e-pošte ni bilo koji drugi identitet, a budući da Ranked nema račune, nema ga ni što dati.
 
-Kad dodirnete **Vrati kupnje**, aplikacija traži od Applea kupnje povezane s Apple računom prijavljenim na uređaju i rezultat prosljeđuje RevenueCatu na isti način.
+Kad dodirnete **Vrati kupnje**, aplikacija od Applea traži kupnje obavljene s Apple računom prijavljenim na uređaju i rezultat na isti način prosljeđuje RevenueCatu.
 
-### 3.3 Poruke s povratnim informacijama i upiti podršci (Cloudflare i CloudKit)
+### 3.3 Povratne informacije i podrška (Cloudflare i CloudKit)
 
-Ako pošaljete povratne informacije ili upit podršci, Ranked šalje poruku, njezinu kategoriju i izvor usluzi Cloudflare Worker. Ona ih pohranjuje u javnu bazu podataka Apple CloudKit pomoću privatnog poslužiteljskog ključa. Za slanje poruke nije potrebna prijava na iCloud. Cloudflare Worker koristi mrežnu adresu zahtjeva za tehničko ograničavanje zloupotrebe; ni izvorna adresa ni njezin hash ne pohranjuju se u zapis povratnih informacija u CloudKitu. Zasebno možete pristati dati adresu e-pošte ili telefonski broj kako bismo vam odgovorili izvan aplikacije. Poruke i podaci za kontakt ne šalju se PostHogu ili RevenueCatu niti se povezuju s računom u aplikaciji. Poruku obrađujemo kako bismo odgovorili na vaš zahtjev, a neobavezne podatke za kontakt uz vaš pristanak. Trenutačno nije određen stalan rok za automatsko brisanje poruka ili podataka za kontakt. Pristup ili brisanje možete zatražiti na **dylan.schmid538@gmail.com**.
+Ako odlučite poslati povratnu informaciju ili upit podršci, Ranked šalje poruku, njezinu kategoriju i izvor Cloudflare Workeru. Worker ih pohranjuje u javnu bazu podataka Appleova CloudKita pomoću privatnog poslužiteljskog ključa. Za slanje poruke ne morate se prijaviti na iCloud. Cloudflare Worker koristi mrežnu adresu zahtjeva za tehničko ograničenje zloupotrebe; ni neobrađena adresa ni njezin hash ne pohranjuju se u zapis povratne informacije u CloudKitu. Zasebno možete pristati uključiti adresu e-pošte ili telefonski broj kako bismo vam mogli odgovoriti izvan aplikacije. Poruke i podaci za kontakt ne šalju se PostHogu ni RevenueCatu i nisu povezani s računom u aplikaciji. Poruku obrađujemo kako bismo odgovorili na vaš zahtjev, a neobavezne podatke za kontakt uz vašu privolu. Trenutačno se ne primjenjuje nikakav određeni rok automatskog brisanja poruka ili podataka za kontakt. Pristup ili brisanje možete zatražiti slanjem e-pošte na **dylan.schmid538@gmail.com**.
 
 ### 3.4 Videozapisi s uputama (YouTube)
 
-Stranice vježbi prikazuju sliku za pregled spremljenu na uređaju. Ranked učitava ugrađeni reproduktor YouTubea tek kada dodirnete **Pogledaj videozapis**. Tim zahtjevom Google/YouTube prima vašu mrežnu adresu, podatke o zahtjevu preglednika i reproduktora, stalni ID videozapisa te podatak o aplikaciji upućivanja koji identificira Ranked. Ranked ne dodaje vaše ime, tjelesne mjere, dnevnik treninga, plan treninga ni identifikatore PostHoga ili RevenueCata. Vježbu možete koristiti bez učitavanja videozapisa. Zasebna poveznica **Pogledaj na YouTubeu** vodi vas izvan aplikacije Ranked. [Googleova pravila o privatnosti](https://policies.google.com/privacy) opisuju obradu i čuvanje tih podataka; Ranked ne može izbrisati podatke koje čuva YouTube.
+Stranice vježbi prikazuju lokalnu sliku za pregled. Ranked učitava ugrađeni YouTube reproduktor tek kad je dodirnete radi reprodukcije videozapisa. Taj zahtjev Googleu/YouTubeu daje vašu mrežnu adresu i podatke o zahtjevu preglednika/reproduktora, stalni ID videozapisa te referera aplikacije koji identificira Ranked. Ranked ne dodaje vaše ime, tjelesne mjere, dnevnik treninga, plan treninga, PostHog identifikator ni RevenueCat identifikator. Vježbu možete koristiti bez učitavanja videozapisa. Zasebna poveznica **Pogledaj na YouTubeu** vodi izvan aplikacije Ranked. [Googleova pravila o privatnosti](https://policies.google.com/privacy) opisuju njegovu obradu i čuvanje; Ranked ne može izbrisati podatke koje čuva YouTube.
+
+### 3.5 Pretraživanje barkoda (Open Food Facts)
+
+Kad skenirate barkod na pakiranju hrane ili ga upišete, Ranked najprije traži među namirnicama spremljenima na vašem uređaju. Tek ako proizvoda ondje nema, aplikacija šalje jedan zahtjev usluzi **Open Food Facts** (world.openfoodfacts.org), otvorenoj bazi podataka o hrani. Zahtjev sadrži broj barkoda, polja proizvoda koja aplikacija treba (naziv, nutritivne vrijednosti, veličinu porcije i jedinicu) te općenitu oznaku aplikacije s verzijom aplikacije. Kao i svaki internetski zahtjev, Open Food Factsu daje i vašu mrežnu adresu. Ne sadrži nikakav identifikator, nikakve tjelesne podatke i ništa iz vaših zapisa. Slika kamere korištena za skeniranje ne šalje se. Kad zabilježite proizvod pronađen na taj način, sprema se na vaš uređaj pa ponovno skeniranje ne zahtijeva novi zahtjev. Na njegovim poslužiteljima primjenjuju se vlastita pravila o privatnosti usluge Open Food Facts.
 
 ---
 
-
 ## 4. Što Ranked ne radi
 
-- **Nema računa u aplikaciji.** Ne prijavljujete se u Ranked. Uz vaš pristanak PostHog ipak može grupirati pseudonimne događaje upotrebe kako je opisano u §3.1.
-- **Nema Apple Healtha.** Ranked ne čita iz aplikacije Health niti piše u nju.
-- **Nema praćenja između aplikacija ili web-mjesta**, oglašivačke oznake, oglasa u aplikaciji ni prodaje ili predaje podataka posrednicima u trgovini podacima.
-- **Nema poslužitelja za push obavijesti.** Podsjetnici se zakazuju lokalno na telefonu; ništa o njima ne napušta uređaj. Pitanje dopuštenja postavlja se prije prvog, a možete ih bilo kada isključiti u postavkama iOS-a.
+- **Nema računa u aplikaciji.** Nikad se ne prijavljujete. Ako pristanete, PostHog drži pseudonimni profil korištenja; Ranked ne vodi račun s vašim imenom ili podacima za kontakt.
+- **Nema zapisivanja u Apple Health.** Ranked samo čita podatke navedene u §2.1, samo nakon što to zatražite, i ne zadržava nijednu vrijednost sna i srca.
+- **Nema analize fotografija i nema prijenosa fotografija.** Vaše fotografije ostaju na vašem uređaju (§2, §2.2).
+- **Nema praćenja kroz aplikacije ili web-mjesta**, nema oglašivačkog identifikatora, nema oglasa u aplikaciji, nema prodaje podataka ni njihove predaje posrednicima u trgovini podacima.
+- **Nema push poslužitelja.** Podsjetnici koje Ranked može slati zakazuju se lokalno na vašem telefonu; ništa o njima ne napušta uređaj. Pita vas se prije nego što se zakaže prvi, a možete ih bilo kada isključiti u iOS postavkama (iOS Settings).
 
 ---
 
 ## 5. Pravna osnova (GDPR i švicarski revDSG)
 
-| Obrada | Osnova |
+| Što | Osnova |
 |---|---|
 | Kupnje i provjera pretplate (§3.2) | Izvršavanje ugovora |
-| Statistika korištenja (§3.1) | Vaš pristanak; možete ga povući bilo kada u Postavkama ▸ Podaci i privatnost |
+| Statistika korištenja (§3.1) | Vaš pristanak, koji možete povući u bilo kojem trenutku u Postavkama, vidi §8 |
+| Pretraživanje barkoda (§3.5) | Izvršavanje ugovora: pretraživanje koje sami tražite |
+| Podaci iz Apple Healtha (§2.1) | Vaš pristanak, koji dajete u iOS dopuštenju i možete ga ondje povući u bilo kojem trenutku. Podaci se obrađuju samo na vašem uređaju. |
+| Kamera (§2.2) | Vaš zahtjev: kameru pokrećete sami i dopuštate je u iOS-u. Slika se obrađuje samo na vašem uređaju. |
 
-**Ovdje se primjenjuju dva zakona, ne jedan.** Ranked se vodi iz Švicarske, pa ovu obradu uređuje revidirani švicarski Savezni zakon o zaštiti podataka (**revDSG**, na snazi od rujna 2023.). **GDPR** se dodatno primjenjuje gdje god se aplikacija koristi iz Europske unije ili Ujedinjene Kraljevine. Ako se zakoni razlikuju, slijedimo stroži. Stanovnici Švicarske imaju ista temeljna prava iz §8 prema članku 25. i sljedećima revDSG-a.
+**Ovdje se primjenjuju dva zakona, ne jedan.** Ranked se vodi iz Švicarske, pa ovu obradu uređuje revidirani švicarski Savezni zakon o zaštiti podataka (**revDSG**, na snazi od rujna 2023.). **GDPR** se dodatno primjenjuje gdje god se aplikacija koristi iz Europske unije ili Ujedinjene Kraljevine. Ako se zakoni razlikuju, slijedimo stroži. Stanovnici Švicarske imaju ista temeljna prava navedena u §8 prema članku 25. i sljedećima revDSG-a.
 
 ---
 
 ## 6. Gdje se podaci obrađuju
 
 - **PostHog** obrađuje statistiku korištenja u Europskoj uniji.
-- **RevenueCat, Inc.** ima sjedište u Sjedinjenim Američkim Državama i ondje obrađuje podatke o kupnji iz §3.2.
+- **RevenueCat, Inc.** ima sjedište u Sjedinjenim Američkim Državama i ondje obrađuje podatke o kupnji opisane u §3.2.
+- **Open Food Facts** prima upite za barkodove (§3.5) na vlastitim poslužiteljima.
 
 ---
 
 ## 7. Koliko dugo ih čuvamo
 
-Statistika korištenja čuva se onoliko dugo koliko vrijedi razdoblje čuvanja PostHoga za naš paket. Ne obećavamo fiksni broj mjeseci jer ga PostHog ne dopušta postaviti; broj koji nitko ne može poštovati gori je u pravilima o privatnosti nego nikakav broj.
+Statistika korištenja čuva se onoliko dugo koliko vrijedi razdoblje čuvanja PostHoga za naš paket. Ne obećavamo fiksni broj mjeseci jer nam PostHog ne dopušta da ga postavimo — a broj koji nitko ne može poštovati gori je u pravilima o privatnosti nego nikakav broj.
 
-RevenueCat čuva zapise kupnji dok postoje pretplata i njezina povijest, što je potrebno za provjeru pretplate.
+RevenueCat čuva zapise o kupnjama dok god postoje pretplata i njezina povijest, što je potrebno za provjeru pretplate.
 
-Sve na vašem uređaju ostaje ondje dok ne izbrišete aplikaciju.
+Vrijednosti sna i srca iz Apple Healtha ne čuvaju se: nestaju kad se aplikacija zatvori.
+
+Sve ostalo na vašem uređaju ostaje ondje dok to ne izbrišete u aplikaciji ili dok ne izbrišete aplikaciju.
 
 ---
 
 ## 8. Vaša prava
 
-Pristanak na analizu upotrebe i na povezivanje s pretplatom možete u bilo kojem trenutku povući zasebno u Postavkama ▸ Podaci i privatnost bez objašnjenja. Povlačenje prvoga odmah zaustavlja nove događaje, a drugoga nova povezivanja. Ranije poslani podaci ne brišu se automatski i pretplata na App Store ne otkazuje se.
+U bilo kojem trenutku možete:
 
-Lokalne podatke o treningu možete izbrisati u Postavkama ▸ Podaci i privatnost ▸ *Izbriši lokalne podatke treninga* ili brisanjem aplikacije. Pretplatom zasebno upravljate i otkazujete je na svom Apple računu.
+- **Povući pristanak za analitiku** u Postavke ▸ Račun i podaci (Settings ▸ Account and data). Time se novi analitički događaji odmah zaustavljaju, bez obveze navođenja razloga. Umjesto toga možete isključiti samo vezu između korištenja i pretplate; time se zaustavljaju novi povezani događaji, dok dijeljenje korištenja ostaje uključeno. Nijedna od tih radnji ne otkazuje vašu pretplatu niti automatski briše događaje koji su već poslani.
+- **Zaustaviti pristup Apple Healthu** u Postavke ▸ Apple Health ili u aplikaciji Zdravlje (Health) (§2.1), te **zaustaviti pristup kameri** u iOS postavkama (iOS Settings).
+- **Izbrisati lokalne podatke treninga** u Postavke ▸ Račun i podaci ▸ *Izbriši lokalne podatke treninga* ili izbrisati aplikaciju. Time se uklanjaju lokalni zapisi aplikacije, uključujući vaše tjelesne brojke, tjelesne provjere, unose o prehrani i vaše fotografije; time se ne otkazuje vaša pretplata u App Storeu.
+- **Pitati nas o podacima koji su već poslani PostHogu.** Ranked nema korisnički račun u aplikaciji, ali neobavezna stabilna referenca kupnje može povezati događaje s istom pretplatom. Približan datum ili model uređaja sami možda nam ne omogućuju pouzdano utvrditi vaš profil. Javite nam se i objasnit ćemo što možemo utvrditi te obraditi svaki provjerljiv zahtjev za pristup, ispravak ili brisanje. Ne šaljite e-poštom vjerodajnice svojeg Apple računa.
+- **Zatražiti kopiju** podataka koje usluga drži pod vašim identifikatorom, zatražiti od nas njihov **ispravak** ili zatražiti da **ograničimo** njihovu obradu dok se zahtjev razmatra.
+- **Podnijeti pritužbu nadzornom tijelu** u svojoj zemlji — u Švicarskoj je to savezni povjerenik za zaštitu podataka i informiranje (FDPIC).
 
-Za podatke već poslane PostHogu pišite na **dylan.schmid538@gmail.com**. Ranked nema korisničke račune u aplikaciji, ali kriptografski sažeta referenca opisana u §3.1 može povezati događaje upotrebe s ishodima pretplate. Približan datum ili model uređaja možda nisu dovoljni za pouzdano pronalaženje profila. Objasnit ćemo što možemo identificirati i obraditi provjerljive zahtjeve za pristup, ispravak ili brisanje. Ne šaljite podatke za prijavu na Apple račun.
-
-Možete zatražiti ograničenje obrade i podnijeti pritužbu nadzornom tijelu svoje zemlje; u Švicarskoj je to savezni povjerenik za zaštitu podataka i informiranje (FDPIC).
+Za sve to pišite na **dylan.schmid538@gmail.com**.
 
 ---
 
 ## 9. Djeca
 
-Ranked je namijenjen osobama od **16 godina naviše**. Aplikacija pri postavljanju traži dob jer o njoj ovisi formula za rang i nije namijenjena mlađima. Ne prikupljamo svjesno podatke osoba mlađih od 16 godina.
+Ranked je namijenjen osobama od **16 godina naviše**. Aplikacija pri postavljanju traži vašu dob jer o njoj ovisi formula za rang, a nije namijenjena mlađima. Ne prikupljamo svjesno podatke od osoba mlađih od 16 godina.
 
 ---
 
 ## 10. Promjene
 
-Verzija objavljena na ovoj adresi trenutačna je; datum na vrhu pokazuje kada je posljednji put promijenjena. Ranije verzije ostaju vidljive u javnoj povijesti repozitorija iz kojeg se ove stranice objavljuju, tako da možete vidjeti što se i kada promijenilo.
+Verzija objavljena na ovoj adresi trenutačna je, a datum na vrhu pokazuje kada je posljednji put promijenjena. Ranije verzije ostaju vidljive u javnoj povijesti repozitorija iz kojeg se ove stranice objavljuju, tako da možete vidjeti što se i kada promijenilo.
 
 ---

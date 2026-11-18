@@ -8,7 +8,7 @@ permalink: /privacy/lv/
 
 # Privātuma politika · Calisthenics Skills – Ranked
 
-**Pēdējoreiz atjaunināts: 2026-11-05**
+**Pēdējoreiz atjaunināts: 2026-11-18**
 
 Šī politika apraksta, ko Ranked vāc, kurp tas nonāk un ko Jūs varat ar to darīt.
 
@@ -20,19 +20,25 @@ Ranked pārvalda **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Šveice*
 ## 1. Īsumā
 
 **Jūsu vecums, dzimums, augums un ķermeņa svars nekad neatstāj Jūsu ierīci.** Ranga formula tos
-izmanto Jūsu tālrunī. Tie netiek sūtīti ne mums, ne analītikas pakalpojumam.
+izmanto Jūsu tālrunī. Tie netiek sūtīti ne mums, ne analītikas pakalpojumam. Tas pats attiecas uz
+Jūsu ķermeņa reģistrācijām, Jūsu fotoattēliem, Jūsu uztura ierakstiem un visu, ko Ranked nolasa no
+Apple Health (§2).
 
-Jūsu ierīci var atstāt četru veidu dati:
+Jūsu ierīci var atstāt pieci datu veidi:
 
-1. **Lietojuma statistika**, lai mēs redzētu, kā lietotne tiek lietota. To lietotnē varat
-   jebkurā brīdī izslēgt.
+1. **Lietojuma statistika**, tikai tad, ja izvēlaties to kopīgot. Kopīgošana ir izslēgta, ja to
+   neizvēlaties, un Jūs varat savu izvēli jebkurā brīdī atsaukt (§3.1).
 2. **Pirkuma dati**, lai varētu pārbaudīt App Store abonementu. Maksājumu apstrādā Apple; Jūsu
-   maksājumu datus mēs nekad neredzam.
-3. **Atsauksmju un atbalsta ziņojumi**, tikai tad, ja tos nosūtāt. Ar atsevišķu piekrišanu varat norādīt e-pastu vai tālruni atbildes saņemšanai.
-4. **YouTube (§3.4)**
+   maksājumu datus mēs nekad neredzam (§3.2).
+3. **Atsauksmju un atbalsta ziņojumi**, tikai tad, ja izvēlaties tādu nosūtīt. Ar piekrišanu varat
+   arī norādīt e-pasta adresi vai tālruņa numuru, lai saņemtu atbildi (§3.3).
+4. **Video pieprasījums uzņēmumam YouTube**, tikai tad, kad sākat pamācības video (§3.4).
+5. **Produkta svītrkods**, tikai tad, ja to skenējat vai ievadāt un produkts vēl nav saglabāts
+   Jūsu ierīcē (§3.5).
 
-Ranked neseko Jums citās lietotnēs vai tīmekļa vietnēs, nerāda reklāmas un neko nelasa no Apple
-lietotnes Veselība.
+Ranked neseko Jums citās lietotnēs vai tīmekļa vietnēs un nerāda reklāmas. Tas nolasa datus no
+Apple Health tikai pēc tam, kad Jūs to esat pieprasījuši, un nekā Health neraksta (§2.1). Tas
+izmanto kameru tikai tad, kad skenējat svītrkodu vai uzņemat progresa fotoattēlu (§2.2).
 
 ---
 
@@ -42,16 +48,73 @@ Glabājas lietotnes pašas datubāzē Jūsu tālrunī un nekad netiek pārsūtī
 
 - Katrs treniņš, piegājiens, atkārtojums, noturējums un papildu svars, ko reģistrējat
 - Jūsu treniņu plāns, grafiks, atgādinājumi un iestatījumi
-- Jūsu ķermeņa mēri tādi, kādus tos ievadījāt (vecums, dzimums, augums, ķermeņa svars)
+- Jūsu atbildes iestatīšanas laikā, piemēram, Jūsu mērķis, pieredze, aprīkojums un treniņu dienas
+- Jūsu ķermeņa mēri (vecums, dzimums, augums, ķermeņa svars), neatkarīgi no tā, vai tos ievadījāt
+  paši vai pārņēmāt no Apple Health (§2.1)
+- Jūsu mērķis, ieskaitot sākuma un mērķa ķermeņa tauku līmeni un aktivitātes līmeni, ko izvēlējāties
+- Jūsu ķermeņa reģistrācijas: datums, svars un ķermeņa tauku līmenis, kā arī tas, no kurienes šis
+  līmenis nācis (Jūsu izvēlēts vai „Nezinu” (“I don't know”)). Ķermeņa tauku līmenis ir rupja
+  josla, piemēram, „Tievs” (“Lean”), nekad nav izmērīta procentuālā vērtība.
+- Jūsu uzturs, ja ieslēdzat uztura sadaļu: ēdienreizes un ēdieni, ko reģistrējat, ēdienkartes,
+  ēdieni, ko saglabājat vai skenējat (skenēšana tiek meklēta, kā aprakstīts §3.5), un uztura
+  bagātinātāji, kurus izsekojat. Kaloriju un olbaltumvielu mērķi tiek aprēķināti Jūsu tālrunī no
+  Jūsu profila un mērķa.
 - Jūsu treniņu piezīmes
 
-Lietotne šo datubāzi neizslēdz no Jūsu ierīces rezerves kopijas. Ja izmantojat iCloud rezerves kopiju
-vai kopiju datorā, Jūsu treniņu dati ir tās daļa un atgriežas, veicot atjaunošanu — saskaņā ar Apple
-noteikumiem, nevis mūsu.
+Lietotne šo datubāzi neizslēdz no Jūsu ierīces rezerves kopijas. Ja izmantojat iCloud Backup
+(iCloud rezerves kopiju) vai kopiju datorā, Jūsu treniņu, ķermeņa reģistrāciju un uztura dati ir
+tās daļa un atgriežas, veicot atjaunošanu — saskaņā ar Apple noteikumiem, nevis mūsu.
+
+Jūsu vārds, profila fotoattēls, sākuma (pirms) fotoattēls un progresa fotoattēli tiek glabāti
+atsevišķi no šīs datubāzes, tikai šajā ierīcē: ar iOS stingrāko failu aizsardzību (nolasāmi tikai
+tad, kad ierīce ir atbloķēta), izslēgti no iCloud un datora rezerves kopijām un nekad netiek
+sinhronizēti vai augšupielādēti. Katrs fotoattēls tiek pārkodēts saglabāšanas brīdī, tāpēc
+oriģināla atrašanās vieta un citi metadati netiek saglabāti. Tā kā tie nav rezerves kopijā, šie
+fotoattēli neatgriežas, kad atjaunojat vai pārceļat uz jaunu ierīci.
+
+Logrīki Jūsu sākuma ekrānā un bloķēšanas ekrānā rāda dažas vērtības no lietotnes, piemēram, Jūsu
+rangu, Jūsu treniņu nedēļu vai šodienas kalorijas un olbaltumvielas. Tie tās nolasa no īsa
+kopsavilkuma, ko lietotne glabā Jūsu ierīcē. Šajā kopsavilkumā nav nekā no Apple Health, nav svara,
+nav ķermeņa tauku līmeņa un nav fotoattēla.
 
 Lietotnes dzēšana izdzēš to visu no ierīces. Mēs to atjaunot nevaram, jo mums tā nekad nav bijusi.
 
-Jūsu vārds, profila fotoattēls un sākuma fotoattēls paliek šajā ierīcē.
+### 2.1 Apple Health (tikai lasīšana)
+
+Ranked var nolasīt datus no Apple Health divās vietās. Vispirms tas pieprasa Jūsu atļauju no iOS,
+un tas neraksta neko Apple Health.
+
+- **Iestatīšanas laikā.** Ja pieskaraties **Importēt no Apple Health** (Import from Apple Health)
+  ekrānā Jūsu rādītājiem, Ranked pieprasa nolasīt Jūsu dzimšanas datumu, augumu un svaru. Tas
+  nolasa tos vienreiz, aprēķina Jūsu vecumu pilnos gados un aizpilda Jūsu rādītājus. Jūs joprojām
+  varat tos mainīt. Rādītāji, ko apstiprināt, tiek saglabāti tāpat kā rādītāji, ko ievadāt paši
+  (§2). Pats Jūsu dzimšanas datums netiek saglabāts.
+- **Sadaļā Ķermenis** (Body). Ja tur pievienojat Apple Health vai ieslēdzat **Nolasīt vērtības no
+  Apple Health** (Read values from Apple Health) sadaļā Iestatījumi (Settings) ▸ Apple Health,
+  Ranked pieprasa nolasīt Jūsu miegu (ilgums un laiki), Jūsu miera stāvokļa sirdsdarbības
+  ātrumu un Jūsu sirdsdarbības ātruma mainīgumu (HRV). Tas nolasa aptuveni pēdējo sešu nedēļu
+  vērtības un parāda tās kopā ar atjaunošanās aplēsi, kas tiek aprēķināta Jūsu tālrunī. Šīs
+  vērtības tiek glabātas tikai lietotnes atmiņā, kamēr tā darbojas: Ranked tās nesaglabā, un
+  logrīki tās nerāda. Kamēr slēdzis ir izslēgts, nekas netiek nolasīts.
+
+Ranked nesūta nekādus Apple Health datus ne mums, ne analītikas pakalpojumam, ne nevienam citam,
+un neglabā tos iCloud. Piekļuvi varat jebkurā brīdī atsaukt lietotnē Veselība (Health app)
+(Profils (Profile) ▸ Lietotnes (Apps) ▸ Ranked), un nolasīšanu varat izslēgt sadaļā Iestatījumi ▸
+Apple Health.
+
+### 2.2 Kamera
+
+Ranked izmanto kameru tikai tad, kad Jūs to paši palaižat, un iOS pirmajā reizē pieprasa Jūsu
+atļauju:
+
+- **Lai skenētu svītrkodu** uz pārtikas iepakojuma. Kameras attēls tiek apstrādāts Jūsu tālrunī,
+  lai nolasītu numuru. Attēls netiek saglabāts un netiek sūtīts; var meklēt tikai numuru, kā
+  aprakstīts §3.5. Numuru varat arī ievadīt pats.
+- **Lai uzņemtu progresa fotoattēlu** ķermeņa reģistrācijas laikā. Fotoattēls tiek glabāts tikai
+  Jūsu ierīcē, kā aprakstīts §2. Varat arī izvēlēties fotoattēlu no savas bibliotēkas.
+
+Šī Ranked versija neanalizē Jūsu ķermeņa vai ēdienreižu fotoattēlus. Piekļuvi kamerai varat
+jebkurā brīdī atsaukt iOS iestatījumos.
 
 ---
 
@@ -59,48 +122,133 @@ Jūsu vārds, profila fotoattēls un sākuma fotoattēls paliek šajā ierīcē.
 
 ### 3.1 Lietojuma statistika (PostHog)
 
-Analītika pēc noklusējuma ir izslēgta. Tikai tad, ja iestatīšanas laikā vai vēlāk Iestatījumos skaidri piekrītat, Ranked nosūta ES izvietotajam PostHog notikumus par iestatīšanu, sākotnējo novērtējumu, ranga un posma izmaiņām (ar prasmi un posmu), pirkuma ekrānu, pirkumiem un atvērtajiem ekrāniem. Tiešsaistes treniņa notikumi ietver sākumu, pabeigšanu vai pārtraukšanu, pagājušās sekundes, reģistrēto sēriju un dažādu prasmju skaitu, kā arī to, vai šis bija pirmais pabeigtais treniņš. Tie nesatur atsevišķus vingrinājumus, atkārtojumus, svarus vai piezīmes. Vecums, dzimums, augums un ķermeņa svars netiek nosūtīti. PostHog saņem arī parastos tehniskos datus par ierīci, iOS, lietotni un valodu un IP adresi, no kuras var secināt aptuvenu atrašanās vietu. Nejaušs analītikas identifikators tiek izveidots pēc piekrišanas. To varat atsaukt Iestatījumos ▸ Dati un privātums; jauni notikumi vairs netiek sūtīti, bet iepriekš nosūtītie dati automātiski netiek dzēsti.
+Mēs izmantojam **PostHog**, kas tiek izvietots **Eiropas Savienībā**, lai saprastu, kā lietotne
+tiek lietota. Lietotne tam sūta fiksētu notikumu sarakstu:
 
-Lietotne var arī ziņot abonementa posmu, pašreizējo piekļuvi, atjaunošanas statusu un to, vai konstatēta atcelšana vai norēķinu problēma. Šie novērojumi nav pierādījums naudas ieturēšanai un tiek nosūtīti tikai tad, kad analīze ir ieslēgta.
+- kuru iestatīšanas soli Jūs sasniedzāt, pabeidzāt vai no kura atgriezāties, un cik ilgi katrs
+  ilga;
+- dažas atbildes iestatīšanas laikā, tikai kā fiksētas opcijas vai skaitļi: mērķa veids, Jūsu
+  aprīkojuma līmenis, treniņu dienas nedēļā, vingrinājumi vienā treniņā, Jūsu galvenais šķērslis,
+  vai atbildējāt uz salīdzināšanas un spēka jautājumiem, kuru pirmo treniņu izvēlējāties un vai
+  ieslēdzāt atgādinājumus. Ķermeņa mēri un brīvs teksts nekad nav šī daļa;
+- ko sākotnējais novērtējums radīja: cik prasmju līniju un posmu pieprasījāt, kuru prasmi izvēlējāties
+  par savu mērķi, Jūsu sākuma rangu un katra no Jūsu sešiem ķermeņa reģioniem rangu;
+- kad pirkuma ekrāns tika parādīts vai aizvērts, kura tā versija, kādus plānus, cenas, valūtu un
+  App Store valsti tas rādīja, un kad pirkums tika sākts, pabeigts vai atjaunots — ar produktu un
+  piedāvājumu, uz ko tas attiecās; kad lietotne vēlāk novēro aktīvu izmēģinājuma vai maksas
+  abonementa periodu, vai piekļuve ir aktīva vai beigusies, atjaunošanas izvēli un to, vai
+  konstatēta atcelšana vai norēķinu problēma, ar produktu un to, vai tas ir smilškastes
+  (sandbox) pirkums (tas nav katra maksājuma ieraksts, un tas netiek sūtīts, kamēr lietotne ir
+  aizvērta). Notikumi par pirkumiem un abonementa stāvokli tiek sūtīti tikai tad, kad ir
+  ieslēgta arī saite ar Jūsu abonementu (zemāk);
+- kad Jūsu rangs mainījās un kura prasme to izraisīja;
+- kad pabeidzāt posmu — kura prasme, kurš posms un vai tas nāca no reģistrēta piegājiena, ar
+  atpakaļejošu datumu pievienota treniņa vai manuāla pieprasījuma;
+- kad izvēlaties treniņu plānu (tikai treniņu dienu skaits nedēļā un vingrinājumi) un kad atverat
+  treniņa sesiju (tikai tas, vai tā tiek atsākta, no kurienes to atvērāt un plānoto vingrinājumu
+  skaits);
+- kurus ekrānus un funkcijas atverat, un kad tiešsaistes treniņš sākas, beidzas vai tiek pamests.
+  Šie treniņa notikumi ietver pagājušās sekundes, reģistrēto sēriju skaitu, izmantoto dažādo
+  prasmju skaitu un to, vai šis bija Jūsu pirmais pabeigtais tiešsaistes treniņš. Tie neietver
+  atsevišķus vingrinājumu nosaukumus, atkārtojumus, noturējumus, papildu svarus vai piezīmes.
 
-Ar jūsu piekrišanu lietošanas notikumi arī reģistrē, kad izvēlaties treniņu plānu un kad atverat treniņa sesiju. Plāna izvēle ietver tikai treniņu dienu skaitu nedēļā un vingrinājumu skaitu; sesijas atvēršana ietver tikai to, vai tā tiek atsākta, ieejas avotu un paredzēto vingrinājumu skaitu. Pilns plānu saturs, grafiki, atsevišķi vingrinājumi un treniņu piezīmes paliek jūsu ierīcē.
+PostHog programmatūra lietotnē katram notikumam pievieno arī standarta tehnisko informāciju —
+piemēram, Jūsu ierīces modeli, iOS versiju, lietotnes versiju, valodu un laika joslu. Lietotne
+pievieno valodu, ko izvēlējāties Ranked, un to, vai tā tika instalēta no App Store vai testa
+versijas. Tāpat kā jebkurš interneta pakalpojums, PostHog saņem pieprasījuma IP adresi; no tās
+tas var iegūt aptuvenu atrašanās vietu (valsti vai pilsētu).
 
-Pēc Jūsu brīvprātīgas piekrišanas PostHog izveido pastāvīgu nejaušu identifikatoru lietojuma notikumiem. Ja piekrītat arī lietojuma sasaistīšanai ar abonementu, Ranked nosūta PostHog stabilu jaukšanas vērtību, kas iegūta no nejaušā RevenueCat instalācijas identifikatora, lai lietotnes lietojumu varētu sasaistīt ar izmēģinājuma perioda un abonementa rezultātu. Tie ir pseidonimizēti, nevis anonīmi dati. Ranked nesūta PostHog vārdus, e-pasta adreses, Apple ID, pirkuma kvītis vai treniņu piezīmes. Piekrišanu lietojuma analītikai un sasaistīšanai ar abonementu varat atsaukt atsevišķi Iestatījumos ▸ Dati un privātums. Atsaukšana aptur jaunas sasaistes, bet automātiski neizdzēš agrākos datus.
+**Kas tur nav:** nav vārda, nav kontaktinformācijas no atsauksmju veidlapas, nav Apple konta
+identifikatora, nav vecuma, dzimuma, auguma vai ķermeņa svara, nav Apple Health datu, nav
+fotoattēlu, nav uztura ierakstu un nav atsevišķu treniņu ierakstu.
 
-> Pēc izvēles: kopīgojiet lietotnes lietojumu, novērtētās prasmes, rangu un treniņu aktivitāti ar PostHog, lai uzlabotu Ranked. Šos datus arī sasaistām ar izmēģinājuma periodu un abonementu, izmantojot nejaušu pirkuma atsauci. Vārdi un treniņu piezīmes netiek sūtītas. Izvēli jebkurā laikā var mainīt iestatījumos.
+**Kā notikumi tiek grupēti:** Pēc tam, kad izvēlaties kopīgot lietojuma datus, PostHog Jūsu
+ierīcē izveido pastāvīgu nejaušu identifikatoru un grupē notikumus zem tā. Ja piekrītat arī
+sasaistīt lietojumu ar Jūsu izmēģinājuma periodu un abonementu, Ranked nosūta PostHog stabilu,
+jauktu atsauci, kas iegūta no RevenueCat nejaušā instalācijas identifikatora. Tas ļauj mums
+sasaistīt produkta lietojumu ar abonementa rezultātiem, nesūtot vārdu, e-pasta adresi, Apple kontu,
+pirkuma kvīti vai treniņu piezīmes. Atsauce ir pseidonīma, nevis anonīma: ar to saistīti
+notikumi joprojām var attiekties uz to pašu personu. Kontaktinformācija no atsauksmēm netiek nodota
+PostHog.
+
+**Jūsu izvēle:** Analītika pēc noklusējuma ir izslēgta. Kad pirmoreiz atverat lietotni, un vienu
+reizi esošajiem sportistiem, kuri vēl nav izvēlējušies, Ranked jautā vienreiz. Šī viena izvēle
+aptver gan lietotnes aktivitātes kopīgošanu, gan tās sasaisti ar Jūsu izmēģinājuma periodu un
+abonementu, un ekrāns to norāda. Vēlāk varat mainīt lietojuma kopīgošanu un saiti ar abonementu
+neatkarīgi sadaļā Iestatījumi (Settings) ▸ Konts un dati (Account and data). Lietojuma kopīgošanas
+izslēgšana aptur jaunus notikumus un aizver analītikas savienojumu; tikai saites ar abonementu
+izslēgšana aptur jaunus sasaistītos notikumus. Izvēles tiek glabātas Jūsu ierīcē un saglabājas
+lietotnes atjauninājumos. Atsaukšana automātiski neizdzēš jau nosūtītos notikumus.
 
 ### 3.2 Pirkumi (Apple un RevenueCat)
 
 Abonementus pārdod un norēķinus veic **Apple** caur App Store. Jūsu maksājumu datus, Jūsu Apple
 kontu un Jūsu vārdu mēs nekad neredzam.
 
-Lai pārbaudītu, vai Jūsu abonements ir aktīvs, lietotne izmanto **RevenueCat**. RevenueCat saņem Jūsu
-abonementa App Store pirkuma ierakstu — kāds produkts nopirkts, kad tas sākās un kad beidzas — kopā
-ar standarta tehnisko informāciju, piemēram, Jūsu iOS versiju un lietotnes versiju. Jūsu instalāciju
-tas atpazīst pēc nejauša identifikatora, ko pats izveido un saglabā Jūsu ierīcē. RevenueCat mēs nenododam Jūsu vārdu, e-pasta adresi vai citus tiešus identitātes datus. Ranked nav lietotnes kontu, tomēr nejaušais instalācijas identifikators ir saistīts ar abonementu.
+Lai parādītu pašreizējo piedāvājumu un pārbaudītu, vai Jūsu abonements ir aktīvs, lietotne izmanto
+**RevenueCat**. Lietotne sazinās ar RevenueCat, kad tā tiek palaista, arī pirms jebkura pirkuma.
+RevenueCat saņem Jūsu abonementa App Store pirkuma ierakstu — kāds produkts nopirkts, kad tas
+sākās un kad beidzas — kopā ar standarta tehnisko informāciju, piemēram, Jūsu iOS versiju un
+lietotnes versiju. Jūsu instalāciju tas atpazīst pēc nejauša identifikatora, ko pats izveido un
+saglabā Jūsu ierīcē. Mēs nenododam RevenueCat Jūsu vārdu, Jūsu e-pasta adresi vai jebkādu citu
+identitāti, un, tā kā Ranked nav kontu, nav ko nodot.
 
-Kad pieskaraties **Atjaunot pirkumus**, lietotne pajautā Apple par pirkumiem, kas veikti ar ierīcē
-pieteikto Apple kontu, un rezultātu tādā pašā veidā nodod RevenueCat.
+Kad pieskaraties **Atjaunot pirkumus** (Restore Purchases), lietotne pajautā Apple par pirkumiem,
+kas veikti ar ierīcē pieteikto Apple kontu, un rezultātu tādā pašā veidā nodod RevenueCat.
 
 ### 3.3 Atsauksmju un atbalsta ziņojumi (Cloudflare un CloudKit)
 
-Ja nosūtāt atsauksmi vai atbalsta pieprasījumu, Ranked nosūta ziņojumu, tā kategoriju un avotu Cloudflare Worker. Tas glabā datus Apple CloudKit publiskajā datubāzē, izmantojot privātu servera atslēgu. Lai nosūtītu ziņojumu, nav jāpierakstās iCloud. Cloudflare Worker izmanto pieprasījuma tīkla adresi tehniskai ļaunprātīgas izmantošanas ierobežošanai; ne sākotnējā adrese, ne tās jaucējvērtība netiek glabāta CloudKit atsauksmes ierakstā. Atsevišķi varat piekrist norādīt e-pasta adresi vai tālruņa numuru, lai saņemtu atbildi ārpus lietotnes. Ziņojumi un kontaktinformācija netiek sūtīti PostHog vai RevenueCat un netiek saistīti ar lietotnes kontu. Ziņojumu apstrādājam, lai atbildētu uz jūsu pieprasījumu, bet neobligāto kontaktinformāciju – ar jūsu piekrišanu. Pašlaik ziņojumiem un kontaktinformācijai nav noteikts fiksēts automātiskas dzēšanas termiņš. Piekļuvi datiem vai to dzēšanu varat pieprasīt, rakstot uz **dylan.schmid538@gmail.com**.
+Ja izvēlaties nosūtīt atsauksmi vai atbalsta pieprasījumu, Ranked nosūta ziņojumu, tā kategoriju
+un avotu Cloudflare Worker. Worker tos glabā Apple CloudKit publiskajā datubāzē, izmantojot
+privātu servera atslēgu. Lai nosūtītu ziņojumu, nav jāpierakstās iCloud. Cloudflare Worker izmanto
+pieprasījuma tīkla adresi tehniskam ļaunprātīgas izmantošanas ierobežojumam; ne neapstrādātā
+adrese, ne tās jaucējvērtība netiek glabāta CloudKit atsauksmes ierakstā. Atsevišķi varat
+piekrist norādīt e-pasta adresi vai tālruņa numuru, lai mēs varētu atbildēt ārpus lietotnes.
+Ziņojumi un kontaktinformācija netiek sūtīti PostHog vai RevenueCat un netiek saistīti ar lietotnes
+kontu. Ziņojumu apstrādājam, lai atbildētu uz Jūsu pieprasījumu, bet neobligāto kontaktinformāciju
+— ar Jūsu piekrišanu. Pašlaik ziņojumiem vai kontaktinformācijai netiek piemērots fiksēts
+automātiskas dzēšanas termiņš. Piekļuvi vai dzēšanu varat pieprasīt, rakstot uz
+**dylan.schmid538@gmail.com**.
 
-### 3.4 Pamācību video („YouTube“)
+### 3.4 Pamācību video (YouTube)
 
-Vingrinājumu lapās vispirms tiek rādīts ierīcē saglabāts priekšskatījuma attēls. Iegulto „YouTube“ atskaņotāju Ranked ielādē tikai tad, kad pieskaraties **Skatīties video**. Šis pieprasījums uzņēmumam Google/YouTube nodod jūsu tīkla adresi, pārlūka un atskaņotāja pieprasījuma datus, konkrētā video ID un atsauces informāciju, kas norāda uz Ranked lietotni. Ranked nepievieno jūsu vārdu, ķermeņa mērījumus, treniņu žurnālu, treniņu plānu, PostHog identifikatoru vai RevenueCat identifikatoru. Vingrinājumu var izmantot, neielādējot video. Atsevišķā saite **Skatīties pakalpojumā YouTube** aizved ārpus Ranked. [Google konfidencialitātes politikā](https://policies.google.com/privacy) ir aprakstīta tā datu apstrāde un glabāšana; Ranked nevar dzēst YouTube glabātos datus.
+Vingrinājumu lapās tiek rādīts vietējs priekšskatījuma attēls. Tikai tad, kad pieskaraties tam, lai
+atskaņotu video, Ranked ielādē iegulto YouTube atskaņotāju. Šis pieprasījums nodod Google/YouTube
+Jūsu tīkla adresi un pārlūka/atskaņotāja pieprasījuma datus, fiksēto video ID un lietotnes
+atsauces (referer) informāciju, kas identificē Ranked. Ranked nepievieno Jūsu vārdu, ķermeņa mērus,
+treniņu žurnālu, treniņu plānu, PostHog identifikatoru vai RevenueCat identifikatoru. Vingrinājumu
+varat izmantot, neielādējot video. Atsevišķā saite **Skatīties pakalpojumā YouTube** (Watch on
+YouTube) aizved ārpus Ranked. [Google privātuma politika](https://policies.google.com/privacy)
+apraksta tā apstrādi un glabāšanu; Ranked nevar dzēst datus, ko glabā YouTube.
+
+### 3.5 Svītrkoda meklēšana (Open Food Facts)
+
+Kad skenējat svītrkodu uz pārtikas iepakojuma vai ievadāt to, Ranked vispirms meklē starp ēdieniem,
+kas saglabāti Jūsu ierīcē. Tikai tad, ja produkta tur nav, lietotne nosūta vienu pieprasījumu
+**Open Food Facts** (world.openfoodfacts.org), atvērtai pārtikas datubāzei. Pieprasījums satur
+svītrkoda numuru, produkta laukus, kas lietotnei vajadzīgi (nosaukums, uzturvērtības, porcijas
+izmērs un vienība), un vispārīgu lietotnes iezīmi ar lietotnes versiju. Tāpat kā jebkurš interneta
+pieprasījums, tas Open Food Facts nodod arī Jūsu tīkla adresi. Tas nesatur nekādu identifikatoru,
+nekādus ķermeņa datus un neko no Jūsu žurnāliem. Kameras attēls, kas izmantots skenēšanai, netiek
+sūtīts. Kad reģistrējat šādi atrastu produktu, tas tiek saglabāts Jūsu ierīcē, tāpēc atkārtotai
+skenēšanai pieprasījums nav vajadzīgs. Uz Open Food Facts serveriem attiecas paša Open Food Facts
+privātuma politika.
 
 ---
 
 ## 4. Ko Ranked nedara
 
-- **Nekādu kontu.** Jūs nekad nepiesakāties. Nevienā serverī nav Jūsu profila.
-- **Nekāda Apple Veselība.** Ranked no lietotnes Veselība ne lasa, ne tajā raksta.
+- **Nekādu lietotnes kontu.** Jūs nekad nepiesakāties. Ja piekrītat, PostHog glabā pseidonīmu
+  lietojuma profilu; Ranked neglabā kontu ar Jūsu vārdu vai kontaktinformāciju.
+- **Nekāda rakstīšana Apple Health.** Ranked tikai nolasa §2.1 uzskaitītos datus, tikai pēc Jūsu
+  pieprasījuma, un neglabā nevienu no miega un sirds vērtībām.
+- **Nekāda fotoattēlu analīze un nekāda fotoattēlu augšupielāde.** Jūsu fotoattēli paliek Jūsu
+  ierīcē (§2, §2.2).
 - **Nekādas izsekošanas starp lietotnēm vai vietnēm**, nekāda reklāmas identifikatora, nekādas
   reklāmas lietotnē, nekādu datu, kas pārdoti vai nodoti datu tirgotājiem.
-- **Nekāda paziņojumu servera.** Atgādinājumi, ko Ranked var nosūtīt, tiek plānoti lokāli Jūsu
-  tālrunī; nekas par tiem ierīci neatstāj. Pirms pirmā Jums tiek jautāts, un izslēgt tos varat
-  jebkurā brīdī iOS iestatījumos.
+- **Nekāda push servera.** Atgādinājumi, ko Ranked var nosūtīt, tiek plānoti lokāli Jūsu tālrunī;
+  nekas par tiem ierīci neatstāj. Pirms pirmā Jums tiek jautāts, un izslēgt tos varat jebkurā
+  brīdī iOS iestatījumos.
 
 ---
 
@@ -109,7 +257,10 @@ Vingrinājumu lapās vispirms tiek rādīts ierīcē saglabāts priekšskatījum
 | Kas | Pamats |
 |---|---|
 | Pirkumi un abonementa pārbaude (§3.2) | Līguma izpilde |
-| Lietojuma statistika (§3.1) | Jūsu piekrišana; to jebkurā laikā var atsaukt Iestatījumos ▸ Dati un privātums |
+| Lietojuma statistika (§3.1) | Jūsu piekrišana, ko varat jebkurā brīdī atsaukt Iestatījumos, skatīt §8 |
+| Svītrkoda meklēšana (§3.5) | Līguma izpilde: meklēšana, ko Jūs pieprasāt |
+| Apple Health dati (§2.1) | Jūsu piekrišana, ko sniedzat iOS atļaujā un ko tur varat jebkurā brīdī atsaukt. Dati tiek apstrādāti tikai Jūsu ierīcē. |
+| Kamera (§2.2) | Jūsu pieprasījums: kameru palaižat paši un atļaujat iOS. Attēls tiek apstrādāts tikai Jūsu ierīcē. |
 
 **Šeit piemēro divas tiesību sistēmas, ne vienu.** Ranked tiek pārvaldīta no Šveices, tāpēc šo
 apstrādi regulē pārskatītais Šveices federālais datu aizsardzības likums (**revDSG**, spēkā kopš
@@ -125,6 +276,7 @@ pantiem.
 - **PostHog** apstrādā lietojuma statistiku Eiropas Savienībā.
 - **RevenueCat, Inc.** atrodas Amerikas Savienotajās Valstīs un tur apstrādā §3.2 aprakstītos
   pirkuma datus.
+- **Open Food Facts** saņem svītrkodu meklēšanas pieprasījumus (§3.5) savos serveros.
 
 ---
 
@@ -137,19 +289,39 @@ nevar ievērot, privātuma politikā ir sliktāks nekā nekāds.
 Pirkuma ierakstus RevenueCat glabā tik ilgi, cik pastāv abonements un tā vēsture; tieši to prasa
 abonementa pārbaude.
 
-Viss, kas ir Jūsu ierīcē, tur paliek, līdz izdzēšat lietotni.
+Miega un sirds vērtības no Apple Health netiek glabātas: tās pazūd, kad lietotne tiek aizvērta.
+
+Viss pārējais Jūsu ierīcē tur paliek, līdz to izdzēšat lietotnē vai izdzēšat lietotni.
 
 ---
 
 ## 8. Jūsu tiesības
 
-Piekrišanu analītikai varat jebkurā laikā bez pamatojuma atsaukt Iestatījumos ▸ Dati un privātums. Jauni notikumi uzreiz apstājas, bet iepriekš nosūtītie dati netiek automātiski dzēsti un App Store abonements netiek atcelts.
+Jūs varat jebkurā brīdī:
 
-Vietējos treniņu datus varat dzēst Iestatījumos ▸ Dati un privātums ▸ *Dzēst vietējos treniņu datus* vai dzēšot lietotni. Abonementu pārvaldāt un atceļat atsevišķi savā Apple kontā.
+- **Atsaukt piekrišanu analītikai** sadaļā Iestatījumi (Settings) ▸ Konts un dati (Account and
+  data). Tas nekavējoties aptur jaunus analītikas notikumus, nepieprasot pamatojumu. Tā vietā
+  varat izslēgt tikai lietojuma saiti ar abonementu; tas aptur jaunus sasaistītos notikumus, kamēr
+  lietojuma kopīgošana paliek ieslēgta. Neviena darbība neatceļ Jūsu abonementu un automātiski
+  neizdzēš jau nosūtītos notikumus.
+- **Apturēt piekļuvi Apple Health** sadaļā Iestatījumi ▸ Apple Health vai lietotnē Veselība
+  (Health) (§2.1) un **apturēt piekļuvi kamerai** iOS iestatījumos.
+- **Dzēst vietējos treniņu datus** sadaļā Iestatījumi ▸ Konts un dati ▸ *Dzēst vietējos treniņu
+  datus*, vai izdzēst lietotni. Tas noņem lietotnes vietējos ierakstus, ieskaitot Jūsu ķermeņa
+  rādītājus, ķermeņa reģistrācijas, uztura ierakstus un Jūsu fotoattēlus; tas neatceļ Jūsu App Store
+  abonementu.
+- **Pajautāt mums par datiem, kas jau nosūtīti PostHog.** Ranked nav lietotnes lietotāja konta,
+  taču neobligātā stabilā pirkuma atsauce var sasaistīt notikumus ar to pašu abonementu.
+  Aptuvens datums vai ierīces modelis vien var neļaut mums droši identificēt Jūsu profilu.
+  Sazinieties ar mums, un mēs paskaidrosim, ko varam identificēt, un apstrādāsim jebkuru
+  pārbaudāmu piekļuves, labošanas vai dzēšanas pieprasījumu. Nesūtiet savus Apple konta
+  pieslēgšanās datus pa e-pastu.
+- **Pieprasīt kopiju** datiem, ko pakalpojums glabā zem Jūsu identifikatora, lūgt mums tos
+  **labot** vai lūgt mums **ierobežot** to apstrādi, kamēr pieprasījums tiek izskatīts.
+- **Iesniegt sūdzību uzraudzības iestādei** savā valstī — Šveicē tā ir federālais datu
+  aizsardzības un informācijas komisārs (FDPIC).
 
-Par datiem, kas jau nosūtīti PostHog, rakstiet uz **dylan.schmid538@gmail.com**. Ranked nav lietotnes kontu, tomēr ar Jūsu piekrišanu analītikas identifikatoru var pseidonīmi sasaistīt ar izmēģinājuma perioda un abonementa rezultātu. Aptuvens datums vai ierīces modelis var nebūt pietiekams, lai droši atrastu profilu. Paskaidrosim, ko varam identificēt, un izskatīsim pārbaudāmus piekļuves, labošanas vai dzēšanas pieprasījumus. Nesūtiet Apple konta pieslēgšanās datus.
-
-Varat lūgt ierobežot apstrādi un iesniegt sūdzību savas valsts uzraudzības iestādei; Šveicē tas ir federālais datu aizsardzības un informācijas komisārs (FDPIC).
+Rakstiet uz **dylan.schmid538@gmail.com** par jebkuru no šiem jautājumiem.
 
 ---
 

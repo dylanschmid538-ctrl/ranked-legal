@@ -7,43 +7,108 @@ permalink: /privacy/nl/
 
 # Privacyverklaring · Calisthenics Skills – Ranked
 
-**Laatst bijgewerkt: 2026-11-05**
+**Laatst bijgewerkt: 2026-11-18**
 
 Deze verklaring beschrijft welke gegevens Ranked verzamelt, waar ze naartoe gaan en wat u eraan kunt doen.
 
-Ranked wordt beheerd door **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Zwitserland**, contact **dylan.schmid538@gmail.com**. Zij is verantwoordelijk voor de hier beschreven verwerking.
+Ranked wordt beheerd door **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Zwitserland**,
+contact **dylan.schmid538@gmail.com**. Zij is de verwerkingsverantwoordelijke voor de hier beschreven verwerking.
 
 ---
 
 ## 1. In het kort
 
-**Uw leeftijd, geslacht, lengte en lichaamsgewicht verlaten uw apparaat nooit.** De rangformule gebruikt ze op uw telefoon. Ze worden niet naar ons of naar de analysedienst gestuurd.
+**Uw leeftijd, geslacht, lengte en lichaamsgewicht verlaten uw apparaat nooit.** De rangformule gebruikt ze
+op uw telefoon. Ze worden niet naar ons gestuurd en ook niet naar de analysedienst. Hetzelfde geldt voor
+uw lichaamscheck-ins, uw foto's, uw voedingsregistraties en alles wat Ranked uit Apple Health leest (§2).
 
-Vier soorten gegevens kunnen uw apparaat verlaten:
+Vijf soorten gegevens kunnen uw apparaat verlaten:
 
-1. **Gebruiksstatistieken**, zodat we kunnen zien hoe de app wordt gebruikt. U kunt deze op elk moment in de app uitschakelen.
-2. **Aankoopgegevens**, zodat het App Store-abonnement kan worden geverifieerd. Apple verwerkt de betaling; wij zien uw betaalgegevens nooit.
-3. **Feedback- en supportberichten**, alleen als u er zelf een verstuurt. Met uw toestemming kunt u een e-mailadres of telefoonnummer opgeven voor een antwoord.
-4. **YouTube (§3.4)**
+1. **Gebruiksstatistieken**, alleen als u ervoor kiest ze te delen. Delen staat uit, tenzij u het zelf
+   inschakelt, en u kunt uw keuze op elk moment intrekken (§3.1).
+2. **Aankoopgegevens**, zodat het App Store-abonnement kan worden geverifieerd. Apple verwerkt de
+   betaling; wij zien uw betaalgegevens nooit (§3.2).
+3. **Feedback- en supportberichten**, alleen wanneer u zelf besluit er een te versturen. U kunt ook met
+   toestemming een e-mailadres of telefoonnummer opgeven voor een antwoord (§3.3).
+4. **Een videoverzoek aan YouTube**, alleen wanneer u een instructievideo start (§3.4).
+5. **Een productbarcode**, alleen wanneer u er een scant of invoert en het product nog niet op uw
+   apparaat is opgeslagen (§3.5).
 
-Ranked volgt u niet in andere apps of op websites, toont geen advertenties en leest niets uit Apple Health.
+Ranked volgt u niet in andere apps of op websites en toont geen advertenties. Het leest alleen gegevens uit
+Apple Health nadat u erom hebt gevraagd, en schrijft niets naar Health (§2.1). Het gebruikt de camera alleen
+wanneer u een barcode scant of een voortgangsfoto maakt (§2.2).
 
 ---
 
 ## 2. Wat op uw apparaat blijft
 
-De volgende gegevens staan in de eigen database van de app op uw telefoon en worden nooit verzonden:
+Opgeslagen in de eigen database van de app op uw telefoon en nooit verzonden:
 
 - Elke training, set, herhaling, houdduur en extra gewicht die u registreert
 - Uw trainingsplan, schema, herinneringen en voorkeuren
-- De lichaamsmaten die u hebt ingevoerd (leeftijd, geslacht, lengte, lichaamsgewicht)
+- Uw antwoorden uit de inrichting, zoals uw doel, ervaring, uitrusting en trainingsdagen
+- Uw lichaamsmaten (leeftijd, geslacht, lengte, lichaamsgewicht), of u ze nu zelf hebt ingevoerd of
+  uit Apple Health hebt overgenomen (§2.1)
+- Uw doel, inclusief het begin- en streefniveau van het lichaamsvet en het activiteitsniveau dat u hebt gekozen
+- Uw lichaamscheck-ins: datum, gewicht en lichaamsvetniveau, plus waar dat niveau vandaan komt (door u
+  gekozen, of "Weet ik niet"). Het lichaamsvetniveau is een grove band zoals "Strak", nooit een gemeten
+  percentage.
+- Uw voeding, als u het voedingsgedeelte inschakelt: maaltijden en voedingsmiddelen die u registreert,
+  maaltijdplannen, voedingsmiddelen die u opslaat of scant (een scan wordt opgezocht zoals in §3.5) en
+  supplementen die u bijhoudt. Calorie- en eiwitdoelen worden op uw telefoon berekend uit uw profiel en doel.
 - Uw trainingsnotities
 
-De app sluit deze database niet uit van de back-up van uw apparaat. Gebruikt u iCloud-reservekopie of een computerback-up, dan maken uw trainingsgegevens daar deel van uit en keren ze terug wanneer u de back-up herstelt — onder de voorwaarden van Apple, niet die van ons.
+De app sluit deze database niet uit van de back-up van uw apparaat. Gebruikt u iCloud Backup of een
+computerback-up, dan maken uw trainings-, lichaamscheck-in- en voedingsgegevens daar deel van uit en keren
+ze terug wanneer u de back-up herstelt — onder de voorwaarden van Apple, niet die van ons.
 
-Als u de app verwijdert, worden al deze gegevens van het apparaat gewist. Wij kunnen ze niet herstellen, omdat we ze nooit hebben gehad.
+Uw naam, profielfoto, startfoto (voor) en voortgangsfoto's worden gescheiden van die database bewaard,
+alleen op dit apparaat: met de sterkste bestandsbescherming van iOS (alleen leesbaar terwijl het apparaat
+is ontgrendeld), uitgesloten van iCloud- en computerback-ups, en nooit gesynchroniseerd of geüpload.
+Elke foto wordt bij het opslaan opnieuw gecodeerd, zodat locatiegegevens en andere metagegevens van het
+origineel niet worden bewaard. Omdat ze niet in een back-up zitten, keren deze foto's niet terug wanneer u
+de back-up herstelt of naar een nieuw apparaat overstapt.
 
-Je naam, profielfoto en voorfoto blijven op dit apparaat.
+Widgets op uw beginscherm en vergrendelscherm tonen enkele waarden uit de app, bijvoorbeeld uw rang, uw
+trainingsweek of de calorieën en eiwitten van vandaag. Ze lezen die uit een korte samenvatting die de app
+op uw apparaat bijhoudt. Deze samenvatting bevat niets uit Apple Health, geen gewicht, geen
+lichaamsvetniveau en geen foto.
+
+Als u de app verwijdert, worden al deze gegevens van het apparaat gewist. Wij kunnen ze niet herstellen,
+omdat we ze nooit hebben gehad.
+
+### 2.1 Apple Health (alleen lezen)
+
+Ranked kan op twee plaatsen gegevens uit Apple Health lezen. Het vraagt eerst iOS om uw toestemming en
+schrijft niets naar Apple Health.
+
+- **Tijdens de inrichting.** Als u op het scherm voor uw cijfers op **Importeren uit Apple Health** tikt,
+  vraagt Ranked om uw geboortedatum, lengte en gewicht te lezen. Het leest ze eenmaal, berekent uw leeftijd
+  in hele jaren en vult uw cijfers in. U kunt ze nog aanpassen. De cijfers die u bevestigt, worden
+  opgeslagen zoals cijfers die u zelf invoert (§2). Uw geboortedatum zelf wordt niet opgeslagen.
+- **Onder Lichaam (Body).** Als u daar Apple Health koppelt, of **Waarden uit Apple Health lezen (Read values
+  from Apple Health)** inschakelt bij Instellingen ▸ Apple Health, vraagt Ranked om uw slaap (duur en tijden), uw
+  rusthartslag en uw hartslagvariabiliteit (HRV) te lezen. Het leest de waarden van ongeveer de afgelopen
+  zes weken en toont ze, samen met een herstelschatting die op uw telefoon wordt berekend.
+  Deze waarden worden alleen in het geheugen van de app bewaard zolang deze draait: Ranked slaat ze niet
+  op en widgets tonen ze niet. Zolang de schakelaar uit staat, wordt niets gelezen.
+
+Ranked stuurt geen gegevens uit Apple Health naar ons, naar de analysedienst of naar anderen, en slaat ze
+niet op in iCloud. U kunt de toegang op elk moment intrekken in de Gezondheid-app
+(Profiel ▸ Apps ▸ Ranked; Profile ▸ Apps ▸ Ranked), en u kunt het lezen uitschakelen bij Instellingen ▸ Apple Health.
+
+### 2.2 Camera
+
+Ranked gebruikt de camera alleen wanneer u die zelf start, en iOS vraagt de eerste keer om uw toestemming:
+
+- **Om een barcode te scannen** op voedselverpakkingen. Het camerabeeld wordt op uw telefoon verwerkt om
+  het nummer te lezen. Het beeld wordt niet opgeslagen en niet verzonden; alleen het nummer kan worden
+  opgezocht zoals beschreven in §3.5. U kunt het nummer ook intypen.
+- **Om een voortgangsfoto te maken** tijdens een lichaamscheck-in. De foto wordt alleen op uw apparaat
+  opgeslagen, zoals beschreven in §2. U kunt in plaats daarvan ook een foto uit uw bibliotheek kiezen.
+
+Deze versie van Ranked analyseert geen foto's van uw lichaam of uw maaltijden. U kunt de cameratoegang op
+elk moment intrekken in de iOS-instellingen.
 
 ---
 
@@ -51,91 +116,212 @@ Je naam, profielfoto en voorfoto blijven op dit apparaat.
 
 ### 3.1 Gebruiksstatistieken (PostHog)
 
-Analyse staat standaard uit. Alleen als u tijdens de eerste inrichting of later in Instellingen uitdrukkelijk toestemming geeft, stuurt Ranked naar PostHog in de EU gebeurtenissen over inrichting, eerste beoordeling, rang- en fasewijzigingen (met vaardigheid en fase), betaalscherm, aankopen en geopende schermen. Gebeurtenissen van live trainingen bevatten begin, voltooiing of afbreken, verstreken seconden, aantal vastgelegde sets, aantal verschillende vaardigheden en of dit de eerste voltooide training was. Ze bevatten geen afzonderlijke oefeningen, herhalingen, gewichten of notities. Leeftijd, geslacht, lengte en lichaamsgewicht worden niet verzonden. PostHog ontvangt ook gebruikelijke technische gegevens over apparaat, iOS, app en taal en het IP-adres, waaruit een globale locatie kan worden afgeleid. Na uw toestemming wordt een willekeurige analyse-ID gemaakt. U kunt de toestemming in Instellingen ▸ Gegevens en privacy intrekken; nieuwe verzending stopt, eerder verzonden gegevens worden niet automatisch gewist.
+Wij gebruiken **PostHog**, gehost in de **Europese Unie**, om te begrijpen hoe de app wordt gebruikt. De
+app stuurt een vaste lijst gebeurtenissen:
 
-De app kan ook de abonnementsfase, huidige toegang, verlengingsstatus en de detectie van een opzegging of factureringsprobleem melden. Deze waarnemingen zijn geen bewijs van een afschrijving en worden alleen verzonden zolang analyse is ingeschakeld.
+- welke inrichtingsstap u hebt bereikt, voltooid of waarvan u terug bent gegaan, en hoe lang elke stap duurde;
+- enkele inrichtingsantwoorden, uitsluitend als vaste opties of aantallen: het soort doel, uw
+  uitrustingsniveau, trainingsdagen per week, oefeningen per sessie, uw grootste obstakel, of u de
+  vergelijkings- en krachtvragen hebt beantwoord, welke eerste sessie u hebt gekozen en of u
+  herinneringen hebt ingeschakeld. Lichaamsmaten en vrije tekst maken hier nooit deel van uit;
+- wat de eerste beoordeling heeft opgeleverd: hoeveel vaardigheidslijnen en fasen u hebt opgeëist, welke
+  vaardigheid u als doel hebt gekozen, uw beginrang en de rang van elk van uw zes lichaamsregio's;
+- wanneer het aankoopscherm werd getoond of gesloten, welke versie ervan, welke abonnementen, prijzen,
+  valuta en App Store-land het toonde, en wanneer een aankoop werd gestart, voltooid of hersteld — met
+  het product en het aanbod waar het om ging; wanneer de app later een actieve proefperiode of betaalde
+  abonnementsperiode waarneemt, of de toegang actief of verlopen is, de verlengingskeuze, en of een
+  opzegging of factureringsprobleem is gedetecteerd, met het product en of het een sandbox-aankoop is
+  (dit is geen registratie van elke afschrijving en het wordt niet verzonden terwijl de app gesloten is).
+  Gebeurtenissen over aankopen en de abonnementsstatus worden alleen verzonden zolang ook de koppeling
+  met uw abonnement (hieronder) is ingeschakeld;
+- wanneer uw rang veranderde en welke vaardigheid dat teweegbracht;
+- wanneer u een fase hebt afgerond — welke vaardigheid, welke fase, en of dat voortkwam uit een
+  geregistreerde set, een achteraf ingevoerde training of een handmatige claim;
+- wanneer u een trainingsplan selecteert (alleen het aantal trainingsdagen per week en oefeningen) en
+  wanneer u een trainingssessie opent (alleen of deze wordt hervat, waar vandaan u hem opende en het
+  aantal geplande oefeningen);
+- welke schermen en functies u opent, en wanneer een live training begint, eindigt of wordt afgebroken.
+  Deze trainingsgebeurtenissen bevatten de verstreken seconden, het aantal geregistreerde sets, het aantal
+  verschillende vaardigheden en of dit uw eerste voltooide live training was. Ze bevatten geen
+  afzonderlijke oefennamen, herhalingen, houdduren, extra gewichten of notities.
 
-Met uw toestemming registreren gebruiksgebeurtenissen ook wanneer u een trainingsplan selecteert en een trainingssessie opent. De selectie van een plan omvat alleen het aantal trainingsdagen per week en oefeningen; het openen van een sessie omvat alleen of deze wordt hervat, de bron van binnenkomst en het aantal voorgeschreven oefeningen. De volledige inhoud van plannen, schema’s, afzonderlijke oefeningen en trainingsnotities blijven op uw apparaat.
+De PostHog-software in de app voegt aan elke gebeurtenis ook gebruikelijke technische gegevens toe — zoals
+uw apparaatmodel, iOS-versie, appversie, taal en tijdzone. De app voegt de taal toe die u in Ranked hebt
+gekozen en of de app uit de App Store of uit een testversie is geïnstalleerd. Zoals elke internetdienst
+ontvangt PostHog het IP-adres van het verzoek; daaruit kan het een globale locatie (land of stad) afleiden.
 
-Na uw vrijwillige toestemming maakt PostHog een blijvende, willekeurige code aan voor gebruiksgebeurtenissen. Als u ook toestemming geeft om gebruik en abonnement te koppelen, stuurt Ranked een stabiele hashwaarde, afgeleid van de willekeurige installatiecode van RevenueCat, naar PostHog. Zo kunnen appgebruik en de uitkomst van de proefperiode en het abonnement worden gekoppeld. Deze gegevens zijn pseudoniem, niet anoniem. Ranked stuurt geen namen, e-mailadressen, Apple ID, aankoopbewijzen of trainingsnotities naar PostHog. U kunt uw toestemming voor gebruiksanalyse en voor de koppeling met het abonnement afzonderlijk intrekken via Instellingen ▸ Gegevens en privacy. Intrekking stopt nieuwe koppelingen, maar wist eerdere gegevens niet automatisch.
+**Wat er niet in zit:** geen naam, geen contactgegevens uit het feedbackformulier, geen Apple
+Account-ID, geen leeftijd, geslacht, lengte of lichaamsgewicht, geen Apple Health-gegevens, geen foto's,
+geen voedingsregistraties en geen afzonderlijke trainingsregistraties.
 
-> Optioneel: Deel appgebruik, beoordeelde vaardigheden, rang, trainingsactiviteit met PostHog om Ranked te verbeteren. We koppelen dit gebruik ook aan je proefperiode en abonnement via een willekeurige aankoopreferentie. Geen namen of trainingsnotities. Je kunt dit altijd wijzigen in Instellingen.
+**Hoe gebeurtenissen worden gegroepeerd:** Nadat u ervoor hebt gekozen gebruiksgegevens te delen, genereert
+PostHog op uw apparaat een blijvende willekeurige code en groepeert het gebeurtenissen daaronder. Als u ook
+toestemt met het koppelen van het gebruik aan uw proefperiode en abonnement, stuurt Ranked PostHog een
+stabiele, gehashte verwijzing die is afgeleid van de willekeurige installatiecode van RevenueCat. Zo kunnen
+wij productgebruik in verband brengen met abonnementsresultaten zonder een naam, e-mailadres, Apple Account,
+aankoopbewijs of trainingsnotities te verzenden. De verwijzing is pseudoniem, niet anoniem: gebeurtenissen
+die eraan zijn gekoppeld, kunnen nog steeds op dezelfde persoon betrekking hebben. Contactgegevens uit
+feedback worden niet aan PostHog doorgegeven.
+
+**Uw keuze:** Analyse staat standaard uit. Wanneer u de app voor het eerst opent, en eenmalig voor bestaande
+atleten die nog niet hebben gekozen, vraagt Ranked het u eenmaal. Die ene keuze geldt voor zowel het delen
+van appactiviteit als het koppelen ervan aan uw proefperiode en abonnement, en het scherm zegt dat ook. U
+kunt het delen van gebruik en de koppeling met het abonnement later onafhankelijk van elkaar wijzigen bij
+Instellingen ▸ Account en gegevens (Settings ▸ Account and data). Het uitschakelen van het delen van gebruik stopt nieuwe gebeurtenissen en sluit de
+analyseverbinding; het uitschakelen van alleen de koppeling met het abonnement stopt nieuwe gekoppelde
+gebeurtenissen. De keuzes worden op uw apparaat opgeslagen en blijven behouden bij app-updates.
+Intrekking wist reeds verzonden gebeurtenissen niet automatisch.
 
 ### 3.2 Aankopen (Apple en RevenueCat)
 
-Abonnementen worden door **Apple** verkocht en gefactureerd via de App Store. Wij zien nooit uw betaalgegevens, Apple Account of naam.
+Abonnementen worden door **Apple** verkocht en gefactureerd via de App Store. Wij zien nooit uw
+betaalgegevens, uw Apple Account of uw naam.
 
-Om te controleren of uw abonnement actief is, gebruikt de app **RevenueCat**. RevenueCat ontvangt het App Store-aankoopbewijs voor uw abonnement — het gekochte product, wanneer het begon en wanneer het afloopt — samen met standaard technische informatie zoals uw iOS-versie en appversie. Het herkent uw installatie via een willekeurige code die het zelf aanmaakt en op uw apparaat opslaat. Wij verstrekken RevenueCat niet uw naam, e-mailadres of andere direct identificerende gegevens. Ranked heeft geen appaccounts; de willekeurige installatiecode is gekoppeld aan het abonnement.
+Om het huidige aanbod te tonen en te controleren of uw abonnement actief is, gebruikt de app
+**RevenueCat**. De app neemt bij het starten contact op met RevenueCat, ook vóór een aankoop. RevenueCat
+ontvangt het App Store-aankoopbewijs voor uw abonnement — het gekochte product, wanneer het begon en
+wanneer het afloopt — samen met standaard technische informatie zoals uw iOS-versie en de appversie. Het
+herkent uw installatie via een willekeurige code die het zelf aanmaakt en op uw apparaat opslaat. Wij
+verstrekken RevenueCat niet uw naam, uw e-mailadres of enige andere identiteit, en omdat Ranked geen
+accounts heeft, is er ook geen identiteit om te verstrekken.
 
-Als u op **Aankopen herstellen** tikt, vraagt de app Apple om de aankopen die zijn gedaan met het Apple Account dat op het apparaat is aangemeld en geeft het resultaat op dezelfde manier door aan RevenueCat.
+Wanneer u op **Aankopen herstellen** tikt, vraagt de app Apple om de aankopen die zijn gedaan met het
+Apple Account dat op het apparaat is aangemeld en geeft het resultaat op dezelfde manier door aan RevenueCat.
 
-### 3.3 Feedback- en supportberichten (Cloudflare en CloudKit)
+### 3.3 Feedback en support (Cloudflare en CloudKit)
 
-Als u feedback of een hulpvraag verstuurt, stuurt Ranked het bericht, de categorie en de herkomst naar een Cloudflare Worker. Die bewaart de gegevens in de openbare database van Apple CloudKit met een privésleutel voor de server. U hoeft niet bij iCloud in te loggen om een bericht te versturen. De Cloudflare Worker gebruikt het netwerkadres van het verzoek voor een technische beperking tegen misbruik; het oorspronkelijke adres en een hash ervan worden niet opgeslagen in het CloudKit-feedbackrecord. U kunt afzonderlijk toestemming geven om een e-mailadres of telefoonnummer mee te sturen voor een antwoord buiten de app. Berichten en contactgegevens worden niet naar PostHog of RevenueCat verzonden en niet aan een appaccount gekoppeld. We verwerken het bericht om uw vraag te beantwoorden en de optionele contactgegevens met uw toestemming. Er geldt momenteel geen vaste termijn voor automatische verwijdering van berichten of contactgegevens. U kunt inzage of verwijdering aanvragen via **dylan.schmid538@gmail.com**.
+Als u ervoor kiest feedback of een supportverzoek te versturen, stuurt Ranked het bericht, de categorie en
+de herkomst naar een Cloudflare Worker. De Worker slaat ze op in de openbare database van Apple CloudKit met
+een privé-serversleutel. U hoeft niet bij iCloud aan te melden om een bericht te versturen. De Cloudflare
+Worker gebruikt het netwerkadres van het verzoek voor een technische begrenzing tegen misbruik; noch het
+onbewerkte adres, noch een hash ervan wordt opgeslagen in het CloudKit-feedbackrecord. U kunt afzonderlijk
+toestemming geven om een e-mailadres of telefoonnummer mee te sturen, zodat wij buiten de app kunnen
+antwoorden. Berichten en contactgegevens worden niet naar PostHog of RevenueCat verzonden en zijn niet
+gekoppeld aan een appaccount. Wij verwerken het bericht om uw verzoek te beantwoorden en de optionele
+contactgegevens met uw toestemming. Er wordt momenteel geen vaste termijn voor automatische verwijdering van
+berichten of contactgegevens toegepast. U kunt inzage of verwijdering verzoeken via
+**dylan.schmid538@gmail.com**.
 
 ### 3.4 Instructievideo's (YouTube)
 
-Op de oefenpagina's verschijnt eerst een voorbeeldafbeelding die op je apparaat is opgeslagen. Ranked laadt de ingesloten YouTube-speler pas wanneer je op **Video bekijken** tikt. Bij dat verzoek ontvangt Google/YouTube je netwerkadres, gegevens over het verzoek van de browser en de speler, de vaste video-ID en een verwijzing die Ranked als app aangeeft. Ranked voegt je naam, lichaamsmaten, trainingslogboek, trainingsplan, PostHog-ID of RevenueCat-ID niet toe. Je kunt de oefening gebruiken zonder de video te laden. De aparte link **Bekijken op YouTube** brengt je buiten Ranked. Het [privacybeleid van Google](https://policies.google.com/privacy) beschrijft hoe Google deze gegevens verwerkt en bewaart; Ranked kan gegevens die YouTube bewaart niet wissen.
+Oefenpagina's tonen een lokale voorbeeldafbeelding. Pas wanneer u erop tikt om de video af te spelen, laadt
+Ranked de ingesloten YouTube-speler. Dat verzoek geeft Google/YouTube uw netwerkadres en
+verzoekgegevens van browser en speler, de vaste video-ID en een app-referer die Ranked aanduidt. Ranked
+voegt uw naam, lichaamsmaten, trainingslogboek, trainingsplan, PostHog-ID of RevenueCat-ID niet toe. U
+kunt de oefening gebruiken zonder de video te laden. De afzonderlijke link **Bekijk op YouTube** brengt u
+buiten Ranked. [Het privacybeleid van Google](https://policies.google.com/privacy) beschrijft de verwerking
+en bewaring door Google; Ranked kan gegevens die YouTube bewaart niet wissen.
+
+### 3.5 Barcode opzoeken (Open Food Facts)
+
+Wanneer u een barcode op een voedselverpakking scant of intypt, zoekt Ranked eerst tussen de
+voedingsmiddelen die op uw apparaat zijn opgeslagen. Alleen als het product daar niet bij zit, stuurt de app
+één verzoek naar **Open Food Facts** (world.openfoodfacts.org), een open voedingsdatabase. Het verzoek bevat
+het barcodenummer, de productvelden die de app nodig heeft (naam, voedingswaarden, portiegrootte en eenheid)
+en een algemeen applabel met de appversie. Zoals elk internetverzoek geeft het Open Food Facts ook uw
+netwerkadres. Het bevat geen identificatiecode, geen lichaamsgegevens en niets uit uw logboeken. Het
+camerabeeld dat voor het scannen is gebruikt, wordt niet verzonden. Wanneer u een op deze manier gevonden
+product registreert, wordt het op uw apparaat opgeslagen, zodat opnieuw scannen geen verzoek nodig heeft.
+Het eigen privacybeleid van Open Food Facts is van toepassing op zijn servers.
 
 ---
 
 ## 4. Wat Ranked niet doet
 
-- **Geen accounts.** U meldt zich nooit aan. Er bestaat nergens op een server een profiel van u.
-- **Geen Apple Health.** Ranked leest niet uit en schrijft niet naar de Gezondheid-app.
-- **Geen tracking tussen apps of websites**, geen advertentie-ID, geen advertenties in de app en geen verkoop of verstrekking van gegevens aan datahandelaren.
-- **Geen pushserver.** Herinneringen worden lokaal op uw telefoon gepland; niets daarover verlaat het apparaat. U wordt om toestemming gevraagd voordat de eerste wordt ingepland en kunt ze altijd uitschakelen in de iOS-instellingen.
+- **Geen appaccounts.** U meldt zich nooit aan. Als u ervoor kiest, houdt PostHog een pseudoniem
+  gebruiksprofiel bij; Ranked houdt geen account met uw naam of contactgegevens bij.
+- **Niets schrijven naar Apple Health.** Ranked leest alleen de gegevens die in §2.1 staan, alleen nadat u
+  erom hebt gevraagd, en bewaart niets van de slaap- en hartwaarden.
+- **Geen foto-analyse en geen foto-upload.** Uw foto's blijven op uw apparaat (§2, §2.2).
+- **Geen tracking tussen apps of websites**, geen advertentie-ID, geen advertenties in de app, en geen
+  verkoop of verstrekking van gegevens aan datahandelaren.
+- **Geen pushserver.** De herinneringen die Ranked kan sturen, worden lokaal op uw telefoon gepland; niets
+  daarover verlaat het apparaat. U wordt om toestemming gevraagd voordat de eerste wordt ingepland, en u
+  kunt ze op elk moment uitschakelen in de iOS-instellingen.
 
 ---
 
-## 5. Rechtsgrond (AVG en herziene Zwitserse privacywet)
+## 5. Rechtsgrond (AVG en Zwitserse revDSG)
 
-| Verwerking | Rechtsgrond |
+| Wat | Rechtsgrond |
 |---|---|
 | Aankopen en verificatie van abonnementen (§3.2) | Uitvoering van een overeenkomst |
-| Gebruiksstatistieken (§3.1) | Uw toestemming; op elk moment in Instellingen ▸ Gegevens en privacy in te trekken |
+| Gebruiksstatistieken (§3.1) | Uw toestemming, die u op elk moment in Instellingen kunt intrekken, zie §8 |
+| Barcode opzoeken (§3.5) | Uitvoering van een overeenkomst: het opzoeken waarom u vraagt |
+| Apple Health-gegevens (§2.1) | Uw toestemming, die u geeft in de iOS-toestemmingsvraag en daar op elk moment kunt intrekken. De gegevens worden uitsluitend op uw apparaat verwerkt. |
+| Camera (§2.2) | Uw verzoek: u start de camera zelf en staat dit toe in iOS. Het beeld wordt uitsluitend op uw apparaat verwerkt. |
 
-**Hier gelden twee wetten, niet één.** Ranked wordt vanuit Zwitserland beheerd; daarom valt deze verwerking onder de herziene Zwitserse federale wet inzake gegevensbescherming (**revDSG**, van kracht sinds september 2023). De **AVG (GDPR)** geldt daarnaast wanneer de app vanuit de Europese Unie of het Verenigd Koninkrijk wordt gebruikt. Als ze verschillen, volgen we de strengere regel. Inwoners van Zwitserland hebben dezelfde kernrechten die in §8 staan, op grond van artikel 25 en volgende van de revDSG.
+**Hier gelden twee wetten, niet één.** Ranked wordt vanuit Zwitserland beheerd; daarom valt deze verwerking
+onder de herziene Zwitserse federale wet inzake gegevensbescherming (**revDSG**, van kracht sinds september
+2023). De **AVG (GDPR)** geldt daarnaast overal waar de app vanuit de Europese Unie of het Verenigd
+Koninkrijk wordt gebruikt. Als de twee verschillen, volgen we de strengere. Inwoners van Zwitserland hebben
+dezelfde kernrechten die in §8 staan, op grond van artikel 25 en volgende van de revDSG.
 
 ---
 
-## 6. Waar gegevens worden verwerkt
+## 6. Waar de gegevens worden verwerkt
 
-- **PostHog** verwerkt gebruiksstatistieken in de Europese Unie.
+- **PostHog** verwerkt de gebruiksstatistieken in de Europese Unie.
 - **RevenueCat, Inc.** is gevestigd in de Verenigde Staten en verwerkt daar de aankoopgegevens uit §3.2.
+- **Open Food Facts** ontvangt barcodeverzoeken (§3.5) op zijn eigen servers.
 
 ---
 
 ## 7. Hoe lang we gegevens bewaren
 
-Gebruiksstatistieken worden bewaard zolang de bewaartermijn van ons PostHog-abonnement geldt. We beloven geen vast aantal maanden, omdat PostHog ons niet toestaat dat in te stellen; een niet na te komen termijn is in een privacyverklaring erger dan geen termijn.
+Gebruiksstatistieken worden bewaard zolang de bewaartermijn van PostHog voor ons abonnement geldt. We
+beloven geen vast aantal maanden, omdat PostHog ons niet toestaat er een in te stellen — en een termijn
+die niemand kan nakomen is in een privacyverklaring erger dan geen termijn.
 
-Aankoopbewijzen worden door RevenueCat bewaard zolang het abonnement en de bijbehorende geschiedenis bestaan, zoals nodig is om een abonnement te verifiëren.
+Aankoopbewijzen worden door RevenueCat bewaard zolang het abonnement en de bijbehorende geschiedenis
+bestaan, zoals nodig is om een abonnement te verifiëren.
 
-Alles op uw apparaat blijft daar totdat u de app verwijdert.
+Slaap- en hartwaarden uit Apple Health worden niet bewaard: ze zijn weg zodra de app wordt gesloten.
+
+Al het andere op uw apparaat blijft daar totdat u het in de app verwijdert of de app verwijdert.
 
 ---
 
 ## 8. Uw rechten
 
-U kunt uw toestemming voor analyse op elk moment zonder reden intrekken in Instellingen ▸ Gegevens en privacy. Nieuwe gebeurtenissen stoppen direct; eerder verzonden gegevens worden niet automatisch gewist en uw App Store-abonnement wordt niet opgezegd.
+U kunt op elk moment:
 
-U kunt lokale trainingsgegevens wissen via Instellingen ▸ Gegevens en privacy ▸ *Lokale trainingsgegevens verwijderen* of door de app te verwijderen. Het abonnement beheert en beëindigt u apart via uw Apple Account.
+- **Uw toestemming voor analyse intrekken** bij Instellingen ▸ Account en gegevens (Settings ▸ Account and data). Dit stopt nieuwe
+  analysegebeurtenissen direct, zonder dat u een reden hoeft op te geven. U kunt in plaats daarvan alleen de
+  koppeling tussen gebruik en abonnement uitschakelen; dat stopt nieuwe gekoppelde gebeurtenissen terwijl het
+  delen van gebruik ingeschakeld blijft. Geen van beide handelingen zegt uw abonnement op of wist
+  automatisch reeds verzonden gebeurtenissen.
+- **De toegang tot Apple Health stopzetten** bij Instellingen ▸ Apple Health of in de Gezondheid-app (§2.1),
+  en **de cameratoegang stopzetten** in de iOS-instellingen.
+- **Lokale trainingsgegevens verwijderen** bij Instellingen ▸ Account en gegevens ▸ *Lokale trainingsgegevens verwijderen*,
+  of de app verwijderen. Dit verwijdert de lokale gegevens van de app, inclusief uw lichaamscijfers,
+  lichaamscheck-ins, voedingsregistraties en uw foto's; het zegt uw App Store-abonnement niet op.
+- **Ons vragen naar gegevens die al naar PostHog zijn gestuurd.** Ranked heeft geen gebruikersaccount in de
+  app, maar de optionele stabiele aankoopreferentie kan gebeurtenissen aan hetzelfde abonnement koppelen.
+  Een geschatte datum of apparaatmodel alleen stelt ons mogelijk niet in staat uw profiel betrouwbaar te
+  identificeren. Neem contact met ons op en wij leggen uit wat wij kunnen identificeren en behandelen elk
+  verifieerbaar verzoek om inzage, correctie of verwijdering. Stuur geen inloggegevens van uw Apple Account.
+- **Een kopie vragen** van de gegevens die een dienst onder uw identificatiecode bewaart, ons vragen deze te
+  **corrigeren**, of ons vragen de verwerking ervan te **beperken** terwijl een verzoek wordt onderzocht.
+- **Een klacht indienen bij een toezichthoudende autoriteit** in uw land — in Zwitserland is dat de
+  federale commissaris voor gegevensbescherming en transparantie (FDPIC).
 
-Schrijf voor gegevens die al naar PostHog zijn gestuurd naar **dylan.schmid538@gmail.com**. Ranked heeft geen appaccount, maar met uw toestemming kan de analyse-ID pseudoniem worden gekoppeld aan de uitkomst van de proefperiode en het abonnement. Een geschatte datum of apparaatmodel is mogelijk onvoldoende om uw profiel betrouwbaar te vinden. Wij leggen uit wat identificeerbaar is en behandelen verifieerbare verzoeken om inzage, correctie of verwijdering. Stuur geen inloggegevens van uw Apple Account.
-
-U kunt beperking van de verwerking vragen en een klacht indienen bij de toezichthouder in uw land; in Zwitserland is dat de federale commissaris voor gegevensbescherming en transparantie (FDPIC).
+Schrijf voor een van deze punten naar **dylan.schmid538@gmail.com**.
 
 ---
 
 ## 9. Kinderen
 
-Ranked is bedoeld voor personen van **16 jaar en ouder**. De app vraagt tijdens het instellen naar uw leeftijd omdat de rangformule daarvan afhangt; zij is niet bedoeld voor jongere personen. Wij verzamelen niet bewust gegevens van personen onder 16 jaar.
+Ranked is bedoeld voor personen van **16 jaar en ouder**. De app vraagt tijdens de inrichting naar uw
+leeftijd omdat de rangformule daarvan afhangt; zij is niet bedoeld voor jongere personen. Wij verzamelen
+niet bewust gegevens van personen onder 16 jaar.
 
 ---
 
 ## 10. Wijzigingen
 
-De op dit adres gepubliceerde versie is de actuele versie. De datum bovenaan geeft aan wanneer zij voor het laatst is gewijzigd. Eerdere versies blijven zichtbaar in de openbare geschiedenis van de repository vanwaar deze pagina's worden gepubliceerd, zodat u kunt zien wat wanneer veranderde.
+De op dit adres gepubliceerde versie is de actuele versie, en de datum bovenaan geeft aan wanneer zij voor
+het laatst is gewijzigd. Eerdere versies blijven zichtbaar in de openbare geschiedenis van de repository
+vanwaar deze pagina's worden gepubliceerd, zodat u kunt zien wat wanneer is veranderd.
 
 ---
