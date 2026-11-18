@@ -17,17 +17,18 @@ Ranked vodi **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Švicarska**,
 
 ## 1. Ukratko
 
-**Vaša dob, spol, visina i tjelesna težina nikad ne napuštaju uređaj.** Formula za rang koristi ih na vašem telefonu. Ne šalju se nama i ne šalju se analitičkoj usluzi. Isto vrijedi za vaše tjelesne provjere, vaše fotografije, vaše unose o prehrani i sve što Ranked čita iz Apple Healtha (§2).
+**Vaša dob, spol, visina i tjelesna težina nikad ne napuštaju uređaj.** Formula za rang koristi ih na vašem telefonu. Ne šalju se nama i ne šalju se analitičkoj usluzi. Isto vrijedi za vaše tjelesne provjere, vaše spremljene fotografije (profilna fotografija, fotografija prije početka i fotografije napretka), vaše unose o prehrani i sve što Ranked čita iz Apple Healtha (§2).
 
-Pet vrsta podataka može napustiti vaš uređaj:
+Šest vrsta podataka može napustiti vaš uređaj:
 
 1. **Statistika korištenja**, samo ako odlučite da je podijelite. Dijeljenje je isključeno ako ga ne odaberete, a svoj izbor možete povući u bilo kojem trenutku (§3.1).
 2. **Podaci o kupnji**, kako bi se mogla provjeriti pretplata u App Storeu. Plaćanje obrađuje Apple; mi nikad ne vidimo vaše podatke o plaćanju (§3.2).
 3. **Povratne informacije i upiti podršci**, samo kad sami odlučite poslati poruku. Uz privolu možete dati i adresu e-pošte ili telefonski broj za odgovor (§3.3).
 4. **Zahtjev za videozapis prema YouTubeu**, samo kad pokrenete videozapis s uputama (§3.4).
 5. **Barkod proizvoda**, samo kad ga skenirate ili unesete, a proizvod još nije spremljen na vašem uređaju (§3.5).
+6. **Fotografija obroka**, samo kad unosite obrok s fotografije i prije prve fotografije ste na to pristali (§3.6).
 
-Ranked vas ne prati kroz druge aplikacije ili web-mjesta i ne prikazuje oglase. Podatke iz Apple Healtha čita tek nakon što to zatražite i ništa ne zapisuje u Zdravlje (Health) (§2.1). Kameru koristi samo kad skenirate barkod ili snimite fotografiju napretka (§2.2).
+Ranked vas ne prati kroz druge aplikacije ili web-mjesta i ne prikazuje oglase. Podatke iz Apple Healtha čita tek nakon što to zatražite i ništa ne zapisuje u Zdravlje (Health) (§2.1). Kameru koristi samo kad skenirate barkod, snimite fotografiju napretka ili fotografirate obrok (§2.2).
 
 ---
 
@@ -67,8 +68,9 @@ Ranked koristi kameru samo kad je sami pokrenete, a iOS od vas traži dopuštenj
 
 - **Za skeniranje barkoda** na pakiranju hrane. Slika kamere obrađuje se na vašem telefonu kako bi se pročitao broj. Slika se ne sprema i ne šalje; samo se broj može potražiti kako je opisano u §3.5. Umjesto toga broj možete i upisati.
 - **Za snimanje fotografije napretka** tijekom tjelesne provjere. Fotografija se pohranjuje samo na vašem uređaju, kako je opisano u §2. Umjesto toga možete odabrati i fotografiju iz svoje biblioteke.
+- **Za fotografiranje obroka**, ako koristite **Unesi s fotografije** u području prehrane. Fotografija se šalje na analizu kako je opisano u §3.6 i ne sprema se. Umjesto toga možete odabrati i fotografiju iz svoje biblioteke.
 
-Ova verzija aplikacije Ranked ne analizira fotografije vašeg tijela ni vaših obroka. Pristup kameri možete povući u bilo kojem trenutku u iOS postavkama (iOS Settings).
+Ova verzija aplikacije Ranked ne analizira fotografije vašeg tijela. Pristup kameri možete povući u bilo kojem trenutku u iOS postavkama (iOS Settings).
 
 ---
 
@@ -115,13 +117,30 @@ Stranice vježbi prikazuju lokalnu sliku za pregled. Ranked učitava ugrađeni Y
 
 Kad skenirate barkod na pakiranju hrane ili ga upišete, Ranked najprije traži među namirnicama spremljenima na vašem uređaju. Tek ako proizvoda ondje nema, aplikacija šalje jedan zahtjev usluzi **Open Food Facts** (world.openfoodfacts.org), otvorenoj bazi podataka o hrani. Zahtjev sadrži broj barkoda, polja proizvoda koja aplikacija treba (naziv, nutritivne vrijednosti, veličinu porcije i jedinicu) te općenitu oznaku aplikacije s verzijom aplikacije. Kao i svaki internetski zahtjev, Open Food Factsu daje i vašu mrežnu adresu. Ne sadrži nikakav identifikator, nikakve tjelesne podatke i ništa iz vaših zapisa. Slika kamere korištena za skeniranje ne šalje se. Kad zabilježite proizvod pronađen na taj način, sprema se na vaš uređaj pa ponovno skeniranje ne zahtijeva novi zahtjev. Na njegovim poslužiteljima primjenjuju se vlastita pravila o privatnosti usluge Open Food Facts.
 
+### 3.6 Fotografija obroka (Supabase i Anthropic)
+
+Ako je područje prehrane uključeno, obrok možete unijeti s fotografije pomoću **Unesi s fotografije**. Prije prve fotografije Ranked vam kaže: „Tvoja fotografija šalje se Claudeu, Anthropicovoj usluzi umjetne inteligencije, radi prepoznavanja namirnice. Ranked je ne sprema." Fotografija se šalje tek nakon što dodirnete **Nastavi**. Ako dodirnete **Odustani**, ništa se ne šalje.
+
+Što se događa s fotografijom obroka:
+
+- Ranked smanjuje fotografiju na vašem telefonu (najviše 1.024 piksela po duljoj stranici) i pretvara je u novu sliku bez lokacije i drugih metapodataka. Ranked fotografiju ne pohranjuje na vašem telefonu.
+- Aplikacija šalje fotografiju serverskoj funkciji aplikacije Ranked kod usluge **Supabase**. U tu se svrhu aplikacija anonimno prijavljuje u Supabase, s nasumičnim korisničkim ID-jem koji stvara Supabase. To nije račun: ne sadrži ime, adresu e-pošte ni Apple račun. Prijava se čuva u privjesku ključeva (keychain) iPhonea i može ondje ostati nakon brisanja aplikacije.
+- Serverska funkcija prosljeđuje fotografiju usluzi **Anthropic** i njezinu modelu umjetne inteligencije Claude, uz fiksnu uputu da navede vidljive namirnice i procijeni njihovu težinu u gramima. Anthropic prima fotografiju, ali ne i vaš korisnički ID, vašu mrežnu adresu ni druge podatke iz aplikacije Ranked.
+- Anthropic odgovara nazivima namirnica, procijenjenim gramima i vrijednošću pouzdanosti. Ranked ih prikazuje, a vi ih ispravljate i potvrđujete. Na vašem se telefonu spremaju samo unosi koje potvrdite, s kalorijama iz popisa namirnica same aplikacije.
+- Serverska funkcija ne sprema fotografiju ni odgovor i ne zapisuje ih u svoj dnevnik. Njezin dnevnik sadrži samo status rezultata, trajanje i broj namirnica.
+- Za dnevno ograničenje po korisniku i ograničenje za sve korisnike zajedno Supabase sprema vaš nasumični korisnički ID, datum i broj fotografija poslanih tog dana. Ti brojači i anonimni korisnik trenutačno se ne brišu automatski.
+- Kao i svaki internetski zahtjev, zahtjev Supabaseu daje vašu mrežnu adresu. Vlastiti uvjeti usluga Supabase i Anthropic određuju njihove tehničke dnevnike i koliko dugo Anthropic čuva zahtjev. [Anthropicova pravila o privatnosti](https://www.anthropic.com/legal/privacy) · [Supabaseova pravila o privatnosti](https://supabase.com/privacy).
+
+Fotografije obroka ne šalju se PostHogu ni RevenueCatu. Hranu možete unijeti i bez fotografije u bilo kojem trenutku: potražite je ili skenirajte barkod.
+
 ---
 
 ## 4. Što Ranked ne radi
 
-- **Nema računa u aplikaciji.** Nikad se ne prijavljujete. Ako pristanete, PostHog drži pseudonimni profil korištenja; Ranked ne vodi račun s vašim imenom ili podacima za kontakt.
+- **Nema računa u aplikaciji.** Nikad ne otvarate račun niti se prijavljujete. Ako pristanete, PostHog drži pseudonimni profil korištenja; za fotografiju obroka Supabase drži anoniman nasumični korisnički ID (§3.6). Ranked ne vodi račun s vašim imenom ili podacima za kontakt.
 - **Nema zapisivanja u Apple Health.** Ranked samo čita podatke navedene u §2.1, samo nakon što to zatražite, i ne zadržava nijednu vrijednost sna i srca.
-- **Nema analize fotografija i nema prijenosa fotografija.** Vaše fotografije ostaju na vašem uređaju (§2, §2.2).
+- **Nema prijenosa vaših spremljenih fotografija.** Vaša profilna fotografija, fotografija prije početka i fotografije napretka ostaju na vašem uređaju (§2). Šalje se samo fotografija obroka koju sami odaberete analizirati, kako je opisano u §3.6, i ne sprema se.
+- **Nema analize tijela s fotografija.** Ova verzija ne analizira fotografije vašeg tijela.
 - **Nema praćenja kroz aplikacije ili web-mjesta**, nema oglašivačkog identifikatora, nema oglasa u aplikaciji, nema prodaje podataka ni njihove predaje posrednicima u trgovini podacima.
 - **Nema push poslužitelja.** Podsjetnici koje Ranked može slati zakazuju se lokalno na vašem telefonu; ništa o njima ne napušta uređaj. Pita vas se prije nego što se zakaže prvi, a možete ih bilo kada isključiti u iOS postavkama (iOS Settings).
 
@@ -135,7 +154,8 @@ Kad skenirate barkod na pakiranju hrane ili ga upišete, Ranked najprije traži 
 | Statistika korištenja (§3.1) | Vaš pristanak, koji možete povući u bilo kojem trenutku u Postavkama, vidi §8 |
 | Pretraživanje barkoda (§3.5) | Izvršavanje ugovora: pretraživanje koje sami tražite |
 | Podaci iz Apple Healtha (§2.1) | Vaš pristanak, koji dajete u iOS dopuštenju i možete ga ondje povući u bilo kojem trenutku. Podaci se obrađuju samo na vašem uređaju. |
-| Kamera (§2.2) | Vaš zahtjev: kameru pokrećete sami i dopuštate je u iOS-u. Slika se obrađuje samo na vašem uređaju. |
+| Kamera (§2.2) | Vaš zahtjev: kameru pokrećete sami i dopuštate je u iOS-u. Slika barkoda obrađuje se samo na vašem uređaju. |
+| Fotografija obroka (§3.6) | Vaš pristanak, koji dajete prije prve fotografije |
 
 **Ovdje se primjenjuju dva zakona, ne jedan.** Ranked se vodi iz Švicarske, pa ovu obradu uređuje revidirani švicarski Savezni zakon o zaštiti podataka (**revDSG**, na snazi od rujna 2023.). **GDPR** se dodatno primjenjuje gdje god se aplikacija koristi iz Europske unije ili Ujedinjene Kraljevine. Ako se zakoni razlikuju, slijedimo stroži. Stanovnici Švicarske imaju ista temeljna prava navedena u §8 prema članku 25. i sljedećima revDSG-a.
 
@@ -146,6 +166,8 @@ Kad skenirate barkod na pakiranju hrane ili ga upišete, Ranked najprije traži 
 - **PostHog** obrađuje statistiku korištenja u Europskoj uniji.
 - **RevenueCat, Inc.** ima sjedište u Sjedinjenim Američkim Državama i ondje obrađuje podatke o kupnji opisane u §3.2.
 - **Open Food Facts** prima upite za barkodove (§3.5) na vlastitim poslužiteljima.
+- **Supabase, Inc.** ima sjedište u Sjedinjenim Američkim Državama i pokreće serversku funkciju za fotografiju obroka (§3.6).
+- **Anthropic, PBC** ima sjedište u Sjedinjenim Američkim Državama i analizira fotografiju obroka (§3.6).
 
 ---
 
@@ -156,6 +178,8 @@ Statistika korištenja čuva se onoliko dugo koliko vrijedi razdoblje čuvanja P
 RevenueCat čuva zapise o kupnjama dok god postoje pretplata i njezina povijest, što je potrebno za provjeru pretplate.
 
 Vrijednosti sna i srca iz Apple Healtha ne čuvaju se: nestaju kad se aplikacija zatvori.
+
+Fotografije obroka ne čuvaju ni Ranked ni njegova serverska funkcija. Brojači za dnevno ograničenje fotografija i anonimni korisnički ID kod usluge Supabase trenutačno se čuvaju bez određenog roka brisanja. Koliko dugo Anthropic čuva zahtjev određuju Anthropicovi uvjeti.
 
 Sve ostalo na vašem uređaju ostaje ondje dok to ne izbrišete u aplikaciji ili dok ne izbrišete aplikaciju.
 

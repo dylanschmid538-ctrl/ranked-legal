@@ -21,10 +21,10 @@ Ranked pārvalda **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Šveice*
 
 **Jūsu vecums, dzimums, augums un ķermeņa svars nekad neatstāj Jūsu ierīci.** Ranga formula tos
 izmanto Jūsu tālrunī. Tie netiek sūtīti ne mums, ne analītikas pakalpojumam. Tas pats attiecas uz
-Jūsu ķermeņa reģistrācijām, Jūsu fotoattēliem, Jūsu uztura ierakstiem un visu, ko Ranked nolasa no
+Jūsu ķermeņa reģistrācijām, Jūsu saglabātajiem fotoattēliem (profila, sākuma un progresa fotoattēliem), Jūsu uztura ierakstiem un visu, ko Ranked nolasa no
 Apple Health (§2).
 
-Jūsu ierīci var atstāt pieci datu veidi:
+Jūsu ierīci var atstāt seši datu veidi:
 
 1. **Lietojuma statistika**, tikai tad, ja izvēlaties to kopīgot. Kopīgošana ir izslēgta, ja to
    neizvēlaties, un Jūs varat savu izvēli jebkurā brīdī atsaukt (§3.1).
@@ -35,10 +35,12 @@ Jūsu ierīci var atstāt pieci datu veidi:
 4. **Video pieprasījums uzņēmumam YouTube**, tikai tad, kad sākat pamācības video (§3.4).
 5. **Produkta svītrkods**, tikai tad, ja to skenējat vai ievadāt un produkts vēl nav saglabāts
    Jūsu ierīcē (§3.5).
+6. **Ēdienreizes fotoattēls**, tikai tad, ja reģistrējat ēdienreizi no fotoattēla un pirms pirmā
+   fotoattēla tam esat piekrituši (§3.6).
 
 Ranked neseko Jums citās lietotnēs vai tīmekļa vietnēs un nerāda reklāmas. Tas nolasa datus no
 Apple Health tikai pēc tam, kad Jūs to esat pieprasījuši, un nekā Health neraksta (§2.1). Tas
-izmanto kameru tikai tad, kad skenējat svītrkodu vai uzņemat progresa fotoattēlu (§2.2).
+izmanto kameru tikai tad, kad skenējat svītrkodu, uzņemat progresa fotoattēlu vai fotografējat ēdienreizi (§2.2).
 
 ---
 
@@ -112,9 +114,12 @@ atļauju:
   aprakstīts §3.5. Numuru varat arī ievadīt pats.
 - **Lai uzņemtu progresa fotoattēlu** ķermeņa reģistrācijas laikā. Fotoattēls tiek glabāts tikai
   Jūsu ierīcē, kā aprakstīts §2. Varat arī izvēlēties fotoattēlu no savas bibliotēkas.
+- **Lai fotografētu ēdienreizi**, ja uztura sadaļā izmantojat **Ierakstīt no foto** (Log from
+  photo). Fotoattēls tiek nosūtīts analīzei, kā aprakstīts §3.6, un netiek saglabāts. Varat arī
+  izvēlēties fotoattēlu no savas bibliotēkas.
 
-Šī Ranked versija neanalizē Jūsu ķermeņa vai ēdienreižu fotoattēlus. Piekļuvi kamerai varat
-jebkurā brīdī atsaukt iOS iestatījumos.
+Šī Ranked versija neanalizē Jūsu ķermeņa fotoattēlus. Piekļuvi kamerai varat jebkurā brīdī atsaukt
+iOS iestatījumos.
 
 ---
 
@@ -234,16 +239,57 @@ sūtīts. Kad reģistrējat šādi atrastu produktu, tas tiek saglabāts Jūsu i
 skenēšanai pieprasījums nav vajadzīgs. Uz Open Food Facts serveriem attiecas paša Open Food Facts
 privātuma politika.
 
+### 3.6 Ēdienreizes fotoattēls (Supabase un Anthropic)
+
+Ja uztura sadaļa ir ieslēgta, varat reģistrēt ēdienreizi no fotoattēla ar **Ierakstīt no foto**
+(Log from photo). Pirms pirmā fotoattēla Ranked Jums paziņo: „Jūsu fotoattēls tiek nosūtīts
+Anthropic mākslīgā intelekta pakalpojumam Claude, lai atpazītu ēdienu. Ranked to nesaglabā.”
+(“Your photo is sent to Anthropic’s AI service Claude to recognize the food. Ranked does not save
+it.”) Fotoattēls tiek nosūtīts tikai pēc tam, kad pieskaraties **Turpināt** (Continue). Ja
+pieskaraties **Atcelt** (Cancel), nekas netiek nosūtīts.
+
+Kas notiek ar ēdienreizes fotoattēlu:
+
+- Ranked samazina fotoattēlu Jūsu tālrunī (ne vairāk kā 1 024 pikseļi garākajā malā) un pārveido
+  to jaunā attēlā bez atrašanās vietas un citiem metadatiem. Ranked fotoattēlu Jūsu tālrunī
+  nesaglabā.
+- Lietotne nosūta fotoattēlu Ranked servera funkcijai pakalpojumā **Supabase**. Šim nolūkam lietotne
+  anonīmi pierakstās Supabase ar nejaušu lietotāja ID, ko izveido Supabase. Tas nav konts: tajā nav
+  ne vārda, ne e-pasta adreses, ne Apple konta. Pieteikšanās tiek glabāta iPhone atslēgu saišķī
+  (keychain) un var tur palikt arī pēc lietotnes dzēšanas.
+- Servera funkcija nodod fotoattēlu **Anthropic** un tā mākslīgā intelekta modelim Claude ar fiksētu
+  norādījumu uzskaitīt redzamos ēdienus un novērtēt to svaru gramos. Anthropic saņem fotoattēlu,
+  bet ne Jūsu lietotāja ID, ne Jūsu tīkla adresi, ne citus datus no Ranked.
+- Anthropic atbild ar ēdienu nosaukumiem, novērtētiem gramiem un ticamības vērtību. Ranked tos
+  parāda, un Jūs tos labojat un apstiprināt. Tikai apstiprinātie ieraksti tiek saglabāti Jūsu
+  tālrunī, ar kalorijām no lietotnes pašas ēdienu saraksta.
+- Servera funkcija nesaglabā ne fotoattēlu, ne atbildi un neraksta tos savā žurnālā. Tās žurnālā ir
+  tikai rezultāta statuss, ilgums un ēdienu skaits.
+- Dienas ierobežojumam katram lietotājam un vienam visiem lietotājiem Supabase glabā Jūsu nejaušo
+  lietotāja ID, datumu un tajā dienā nosūtīto fotoattēlu skaitu. Šie skaitītāji un anonīmais
+  lietotājs pašlaik netiek dzēsti automātiski.
+- Tāpat kā jebkurš interneta pieprasījums, tas nodod Supabase Jūsu tīkla adresi. Supabase un
+  Anthropic paša noteikumi regulē to tehniskos žurnālus un to, cik ilgi Anthropic glabā
+  pieprasījumu.
+  [Anthropic privātuma politika](https://www.anthropic.com/legal/privacy) ·
+  [Supabase privātuma politika](https://supabase.com/privacy).
+
+Ēdienreižu fotoattēli netiek sūtīti PostHog vai RevenueCat. Ēdienu varat reģistrēt bez fotoattēla
+jebkurā brīdī: meklējiet to vai skenējiet svītrkodu.
+
 ---
 
 ## 4. Ko Ranked nedara
 
-- **Nekādu lietotnes kontu.** Jūs nekad nepiesakāties. Ja piekrītat, PostHog glabā pseidonīmu
-  lietojuma profilu; Ranked neglabā kontu ar Jūsu vārdu vai kontaktinformāciju.
+- **Nekādu lietotnes kontu.** Jūs nekad neizveidojat kontu un nepiesakāties. Ja piekrītat, PostHog
+  glabā pseidonīmu lietojuma profilu; ēdienreizes fotoattēlam Supabase glabā anonīmu nejaušu
+  lietotāja ID (§3.6). Ranked neglabā kontu ar Jūsu vārdu vai kontaktinformāciju.
 - **Nekāda rakstīšana Apple Health.** Ranked tikai nolasa §2.1 uzskaitītos datus, tikai pēc Jūsu
   pieprasījuma, un neglabā nevienu no miega un sirds vērtībām.
-- **Nekāda fotoattēlu analīze un nekāda fotoattēlu augšupielāde.** Jūsu fotoattēli paliek Jūsu
-  ierīcē (§2, §2.2).
+- **Nekāda Jūsu saglabāto fotoattēlu augšupielāde.** Jūsu profila, sākuma un progresa fotoattēli
+  paliek Jūsu ierīcē (§2). Tiek sūtīts tikai ēdienreizes fotoattēls, ko izvēlaties analizēt, kā
+  aprakstīts §3.6, un tas netiek saglabāts.
+- **Nekāda ķermeņa analīze no fotoattēliem.** Šī versija neanalizē Jūsu ķermeņa fotoattēlus.
 - **Nekādas izsekošanas starp lietotnēm vai vietnēm**, nekāda reklāmas identifikatora, nekādas
   reklāmas lietotnē, nekādu datu, kas pārdoti vai nodoti datu tirgotājiem.
 - **Nekāda push servera.** Atgādinājumi, ko Ranked var nosūtīt, tiek plānoti lokāli Jūsu tālrunī;
@@ -260,7 +306,8 @@ privātuma politika.
 | Lietojuma statistika (§3.1) | Jūsu piekrišana, ko varat jebkurā brīdī atsaukt Iestatījumos, skatīt §8 |
 | Svītrkoda meklēšana (§3.5) | Līguma izpilde: meklēšana, ko Jūs pieprasāt |
 | Apple Health dati (§2.1) | Jūsu piekrišana, ko sniedzat iOS atļaujā un ko tur varat jebkurā brīdī atsaukt. Dati tiek apstrādāti tikai Jūsu ierīcē. |
-| Kamera (§2.2) | Jūsu pieprasījums: kameru palaižat paši un atļaujat iOS. Attēls tiek apstrādāts tikai Jūsu ierīcē. |
+| Kamera (§2.2) | Jūsu pieprasījums: kameru palaižat paši un atļaujat iOS. Svītrkoda attēls tiek apstrādāts tikai Jūsu ierīcē. |
+| Ēdienreizes fotoattēls (§3.6) | Jūsu piekrišana, ko sniedzat pirms pirmā fotoattēla |
 
 **Šeit piemēro divas tiesību sistēmas, ne vienu.** Ranked tiek pārvaldīta no Šveices, tāpēc šo
 apstrādi regulē pārskatītais Šveices federālais datu aizsardzības likums (**revDSG**, spēkā kopš
@@ -277,6 +324,9 @@ pantiem.
 - **RevenueCat, Inc.** atrodas Amerikas Savienotajās Valstīs un tur apstrādā §3.2 aprakstītos
   pirkuma datus.
 - **Open Food Facts** saņem svītrkodu meklēšanas pieprasījumus (§3.5) savos serveros.
+- **Supabase, Inc.** atrodas Amerikas Savienotajās Valstīs un darbina servera funkciju ēdienreizes
+  fotoattēlam (§3.6).
+- **Anthropic, PBC** atrodas Amerikas Savienotajās Valstīs un analizē ēdienreizes fotoattēlu (§3.6).
 
 ---
 
@@ -290,6 +340,10 @@ Pirkuma ierakstus RevenueCat glabā tik ilgi, cik pastāv abonements un tā vēs
 abonementa pārbaude.
 
 Miega un sirds vērtības no Apple Health netiek glabātas: tās pazūd, kad lietotne tiek aizvērta.
+
+Ēdienreižu fotoattēlus neglabā ne Ranked, ne tā servera funkcija. Skaitītāji dienas fotoattēlu
+ierobežojumam un anonīmais lietotāja ID pakalpojumā Supabase pašlaik tiek glabāti bez fiksēta
+dzēšanas termiņa. To, cik ilgi Anthropic glabā pieprasījumu, regulē Anthropic noteikumi.
 
 Viss pārējais Jūsu ierīcē tur paliek, līdz to izdzēšat lietotnē vai izdzēšat lietotni.
 

@@ -17,17 +17,18 @@ Ranked dikendalikan oleh **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, 
 
 ## 1. Ringkasan
 
-**Umur, jantina, tinggi dan berat badan anda tidak pernah meninggalkan peranti anda.** Formula kedudukan menggunakannya pada telefon anda. Maklumat ini tidak dihantar kepada kami, dan tidak dihantar kepada perkhidmatan analitik. Perkara yang sama terpakai kepada semakan badan anda, foto anda, catatan pemakanan anda dan segala yang dibaca oleh Ranked daripada Apple Health (§2).
+**Umur, jantina, tinggi dan berat badan anda tidak pernah meninggalkan peranti anda.** Formula kedudukan menggunakannya pada telefon anda. Maklumat ini tidak dihantar kepada kami, dan tidak dihantar kepada perkhidmatan analitik. Perkara yang sama terpakai kepada semakan badan anda, foto tersimpan anda (foto profil, permulaan dan kemajuan), catatan pemakanan anda dan segala yang dibaca oleh Ranked daripada Apple Health (§2).
 
-Lima jenis data boleh meninggalkan peranti anda:
+Enam jenis data boleh meninggalkan peranti anda:
 
 1. **Statistik penggunaan**, hanya jika anda memilih untuk berkongsinya. Perkongsian dimatikan kecuali anda memilihnya, dan anda boleh menarik balik pilihan anda pada bila-bila masa (§3.1).
 2. **Data pembelian**, supaya langganan App Store dapat disahkan. Apple mengendalikan pembayaran; kami tidak pernah melihat butiran pembayaran anda (§3.2).
 3. **Mesej maklum balas dan sokongan**, hanya apabila anda memilih untuk menghantarnya. Anda juga boleh memberikan alamat e-mel atau nombor telefon dengan persetujuan untuk balasan (§3.3).
 4. **Permintaan video kepada YouTube**, hanya apabila anda memulakan video tutorial (§3.4).
 5. **Kod bar produk**, hanya apabila anda mengimbas atau memasukkannya dan produk itu belum disimpan pada peranti anda (§3.5).
+6. **Foto hidangan**, hanya apabila anda merekodkan hidangan daripada foto dan telah bersetuju dengan perkara ini sebelum foto pertama (§3.6).
 
-Ranked tidak menjejaki anda merentas aplikasi atau laman web lain dan tidak memaparkan iklan. Ranked membaca data daripada Apple Health hanya selepas anda memintanya, dan tidak menulis apa-apa ke Health (§2.1). Ranked menggunakan kamera hanya apabila anda mengimbas kod bar atau mengambil foto kemajuan (§2.2).
+Ranked tidak menjejaki anda merentas aplikasi atau laman web lain dan tidak memaparkan iklan. Ranked membaca data daripada Apple Health hanya selepas anda memintanya, dan tidak menulis apa-apa ke Health (§2.1). Ranked menggunakan kamera hanya apabila anda mengimbas kod bar atau mengambil foto kemajuan atau memotret hidangan (§2.2).
 
 ---
 
@@ -67,8 +68,9 @@ Ranked menggunakan kamera hanya apabila anda sendiri memulakannya, dan iOS memin
 
 - **Untuk mengimbas kod bar** pada pembungkusan makanan. Gambar kamera diproses pada telefon anda untuk membaca nombor itu. Gambar itu tidak disimpan dan tidak dihantar; hanya nombor itu yang boleh dicari seperti yang diterangkan dalam §3.5. Anda juga boleh menaip nombor itu sebagai ganti.
 - **Untuk mengambil foto kemajuan** semasa semakan badan. Foto itu disimpan hanya pada peranti anda, seperti yang diterangkan dalam §2. Anda juga boleh memilih foto daripada pustaka anda sebagai ganti.
+- **Untuk memotret hidangan**, jika anda menggunakan **Catat daripada foto** dalam bahagian pemakanan. Foto itu dihantar untuk dianalisis seperti yang diterangkan dalam §3.6 dan tidak disimpan. Anda juga boleh memilih foto daripada pustaka anda sebagai ganti.
 
-Versi Ranked ini tidak menganalisis foto badan atau hidangan anda. Anda boleh menarik balik akses kamera pada bila-bila masa dalam Tetapan iOS.
+Versi Ranked ini tidak menganalisis foto badan anda. Anda boleh menarik balik akses kamera pada bila-bila masa dalam Tetapan iOS.
 
 ---
 
@@ -115,13 +117,30 @@ Halaman senaman memaparkan imej pratonton setempat. Hanya apabila anda mengetikn
 
 Apabila anda mengimbas kod bar pada pembungkusan makanan atau menaipnya, Ranked mula-mula mencari dalam kalangan makanan yang disimpan pada peranti anda. Hanya jika produk itu tiada di sana, aplikasi menghantar satu permintaan kepada **Open Food Facts** (world.openfoodfacts.org), pangkalan data makanan terbuka. Permintaan itu mengandungi nombor kod bar, medan produk yang diperlukan aplikasi (nama, nilai pemakanan, saiz hidangan dan unit) dan label aplikasi generik bersama versi aplikasi. Seperti mana-mana permintaan internet, ia juga memberikan alamat rangkaian anda kepada Open Food Facts. Ia tidak mengandungi pengecam, tiada data badan dan tiada apa-apa daripada log anda. Gambar kamera yang digunakan untuk pengimbasan tidak dihantar. Apabila anda merekodkan produk yang ditemui dengan cara ini, ia disimpan pada peranti anda, jadi mengimbasnya semula tidak memerlukan permintaan. Dasar privasi Open Food Facts sendiri terpakai pada pelayannya.
 
+### 3.6 Foto hidangan (Supabase dan Anthropic)
+
+Jika bahagian pemakanan dihidupkan, anda boleh merekodkan hidangan daripada foto dengan **Catat daripada foto**. Sebelum foto pertama, Ranked memberitahu anda: "Foto anda dihantar kepada Claude, perkhidmatan AI Anthropic, untuk mengecam makanan. Ranked tidak menyimpannya." Foto hanya dihantar selepas anda mengetik **Teruskan**. Jika anda mengetik **Batal**, tiada apa-apa dihantar.
+
+Apa yang berlaku dengan foto hidangan:
+
+- Ranked mengecilkan foto pada telefon anda (paling banyak 1,024 piksel pada sisi yang terpanjang) dan menukarnya menjadi imej baharu tanpa lokasi atau metadata lain. Ranked tidak menyimpan foto itu pada telefon anda.
+- Aplikasi menghantar foto kepada fungsi pelayan Ranked di **Supabase**. Untuk ini, aplikasi log masuk ke Supabase secara tanpa nama, dengan ID pengguna rawak yang dicipta oleh Supabase. Ini bukan akaun: ia tidak mengandungi nama, alamat e-mel atau Akaun Apple. Log masuk itu disimpan dalam rantai kunci (*keychain*) iPhone dan boleh kekal di sana selepas aplikasi dipadamkan.
+- Fungsi pelayan itu menyerahkan foto kepada **Anthropic** dan model AI-nya Claude, dengan arahan tetap untuk menyenaraikan makanan yang kelihatan dan menganggar beratnya dalam gram. Anthropic menerima foto itu, tetapi tidak menerima ID pengguna anda, alamat rangkaian anda atau sebarang data lain daripada Ranked.
+- Anthropic menjawab dengan nama makanan, anggaran gram dan nilai keyakinan. Ranked memaparkannya, dan anda membetulkan serta mengesahkannya. Hanya entri yang anda sahkan disimpan pada telefon anda, dengan kalori daripada senarai makanan aplikasi sendiri.
+- Fungsi pelayan itu tidak menyimpan foto atau jawapan itu dan tidak menulisnya ke lognya. Lognya hanya mengandungi status hasil, tempoh dan bilangan makanan.
+- Bagi had harian bagi setiap pengguna dan satu lagi merentas semua pengguna, Supabase menyimpan ID pengguna rawak anda, tarikh dan bilangan foto yang dihantar pada hari itu. Pembilang ini dan pengguna tanpa nama itu pada masa ini tidak dipadamkan secara automatik.
+- Seperti mana-mana permintaan internet, permintaan itu memberikan alamat rangkaian anda kepada Supabase. Terma Supabase dan Anthropic sendiri mengawal log teknikal mereka dan tempoh Anthropic menyimpan sesuatu permintaan. [Dasar privasi Anthropic](https://www.anthropic.com/legal/privacy) · [Dasar privasi Supabase](https://supabase.com/privacy).
+
+Foto hidangan tidak dihantar kepada PostHog atau RevenueCat. Anda boleh merekodkan makanan tanpa foto pada bila-bila masa: cari makanan itu atau imbas kod bar.
+
 ---
 
 ## 4. Perkara yang Ranked tidak lakukan
 
-- **Tiada akaun aplikasi.** Anda tidak pernah log masuk. Jika anda memilih untuk menyertai, PostHog menyimpan profil penggunaan berpseudonim; Ranked tidak menyimpan akaun yang mengandungi nama atau butiran hubungan anda.
+- **Tiada akaun aplikasi.** Anda tidak pernah membuat akaun atau log masuk. Jika anda memilih untuk menyertai, PostHog menyimpan profil penggunaan berpseudonim; bagi foto hidangan, Supabase menyimpan ID pengguna rawak tanpa nama (§3.6). Ranked tidak menyimpan akaun yang mengandungi nama atau butiran hubungan anda.
 - **Tiada penulisan ke Apple Health.** Ranked hanya membaca data yang disenaraikan dalam §2.1, hanya selepas anda memintanya, dan tidak menyimpan mana-mana nilai tidur dan jantung.
-- **Tiada analisis foto dan tiada muat naik foto.** Foto anda kekal pada peranti anda (§2, §2.2).
+- **Tiada muat naik foto tersimpan anda.** Foto profil, permulaan dan kemajuan anda kekal pada peranti anda (§2). Hanya foto hidangan yang anda pilih untuk dianalisis dihantar, seperti yang diterangkan dalam §3.6, dan ia tidak disimpan.
+- **Tiada analisis badan daripada foto.** Versi ini tidak menganalisis foto badan anda.
 - **Tiada penjejakan merentas aplikasi atau laman web**, tiada pengecam pengiklanan, tiada iklan dalam aplikasi, tiada data yang dijual atau diberikan kepada broker data.
 - **Tiada pelayan tolak.** Peringatan yang boleh dihantar oleh Ranked dijadualkan secara setempat pada telefon anda; tiada apa-apa mengenainya meninggalkan peranti. Anda ditanya sebelum yang pertama dijadualkan, dan anda boleh mematikannya dalam Tetapan iOS pada bila-bila masa.
 
@@ -135,7 +154,8 @@ Apabila anda mengimbas kod bar pada pembungkusan makanan atau menaipnya, Ranked 
 | Statistik penggunaan (§3.1) | Persetujuan anda, yang boleh anda tarik balik pada bila-bila masa dalam Tetapan, lihat §8 |
 | Carian kod bar (§3.5) | Pelaksanaan kontrak: carian yang anda minta |
 | Data Apple Health (§2.1) | Persetujuan anda, yang anda berikan dalam kebenaran iOS dan boleh ditarik balik di sana pada bila-bila masa. Data diproses hanya pada peranti anda. |
-| Kamera (§2.2) | Permintaan anda: anda sendiri memulakan kamera dan membenarkannya dalam iOS. Gambar diproses hanya pada peranti anda. |
+| Kamera (§2.2) | Permintaan anda: anda sendiri memulakan kamera dan membenarkannya dalam iOS. Gambar kod bar diproses hanya pada peranti anda. |
+| Foto hidangan (§3.6) | Persetujuan anda, yang anda berikan sebelum foto pertama |
 
 **Dua undang-undang terpakai di sini, bukan satu.** Ranked dikendalikan dari Switzerland, maka Akta Perlindungan Data Persekutuan Switzerland yang disemak (**revDSG**, berkuat kuasa sejak September 2023) mengawal pemprosesan ini. **GDPR** terpakai sebagai tambahan di mana-mana aplikasi digunakan dari Kesatuan Eropah atau United Kingdom. Jika kedua-duanya berbeza, kami mengikut yang lebih ketat. Penduduk Switzerland mempunyai hak teras yang sama seperti yang disenaraikan dalam §8 di bawah Artikel 25 dan seterusnya revDSG.
 
@@ -146,6 +166,8 @@ Apabila anda mengimbas kod bar pada pembungkusan makanan atau menaipnya, Ranked 
 - **PostHog** memproses statistik penggunaan di Kesatuan Eropah.
 - **RevenueCat, Inc.** berpangkalan di Amerika Syarikat dan memproses data pembelian yang diterangkan dalam §3.2 di sana.
 - **Open Food Facts** menerima carian kod bar (§3.5) pada pelayannya sendiri.
+- **Supabase, Inc.** berpangkalan di Amerika Syarikat dan menjalankan fungsi pelayan untuk foto hidangan (§3.6).
+- **Anthropic, PBC** berpangkalan di Amerika Syarikat dan menganalisis foto hidangan (§3.6).
 
 ---
 
@@ -156,6 +178,8 @@ Statistik penggunaan disimpan selama tempoh pengekalan PostHog bagi pelan kami t
 Rekod pembelian disimpan oleh RevenueCat selagi langganan dan sejarahnya wujud, iaitu apa yang diperlukan untuk mengesahkan langganan.
 
 Nilai tidur dan jantung daripada Apple Health tidak disimpan: ia hilang apabila aplikasi ditutup.
+
+Foto hidangan tidak disimpan oleh Ranked atau oleh fungsi pelayannya. Pembilang bagi had harian foto dan ID pengguna tanpa nama di Supabase pada masa ini disimpan tanpa tempoh pemadaman yang tetap. Tempoh Anthropic menyimpan sesuatu permintaan dikawal oleh terma Anthropic.
 
 Segala yang lain pada peranti anda kekal di situ sehingga anda memadamkannya dalam aplikasi atau memadamkan aplikasi.
 

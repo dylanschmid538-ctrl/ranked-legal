@@ -17,17 +17,18 @@ Ranked-sovellusta ylläpitää **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Lu
 
 ## 1. Lyhyesti
 
-**Ikäsi, sukupuolesi, pituutesi ja kehonpainosi eivät koskaan poistu laitteeltasi.** Tasolaskenta käyttää niitä puhelimessasi. Niitä ei lähetetä meille eikä analytiikkapalveluun. Sama pätee kehotarkastuksiisi, valokuviisi, ravintomerkintöihisi ja kaikkeen, mitä Ranked lukee Apple Healthista (§2).
+**Ikäsi, sukupuolesi, pituutesi ja kehonpainosi eivät koskaan poistu laitteeltasi.** Tasolaskenta käyttää niitä puhelimessasi. Niitä ei lähetetä meille eikä analytiikkapalveluun. Sama pätee kehotarkastuksiisi, tallennettuihin kuviisi (profiili-, lähtö- ja edistymiskuvat), ravintomerkintöihisi ja kaikkeen, mitä Ranked lukee Apple Healthista (§2).
 
-Laitteeltasi voi poistua viidenlaisia tietoja:
+Laitteeltasi voi poistua kuudenlaisia tietoja:
 
 1. **Käyttötilastot**, vain jos päätät jakaa ne. Jakaminen on pois päältä, ellet valitse sitä, ja voit peruuttaa valintasi milloin tahansa (§3.1).
 2. **Ostotiedot**, jotta App Store -tilaus voidaan vahvistaa. Apple käsittelee maksun; me emme koskaan näe maksutietojasi (§3.2).
 3. **Palaute- ja tukiviestit**, vain kun päätät lähettää sellaisen. Voit myös antaa sähköpostiosoitteen tai puhelinnumeron suostumuksella vastausta varten (§3.3).
 4. **Videopyyntö YouTubeen**, vain kun käynnistät ohjevideon (§3.4).
 5. **Tuotteen viivakoodi**, vain kun skannaat tai syötät sellaisen eikä tuotetta ole jo tallennettu laitteellesi (§3.5).
+6. **Ateriakuva**, vain kun kirjaat aterian kuvasta ja olet hyväksynyt tämän ennen ensimmäistä kuvaa (§3.6).
 
-Ranked ei seuraa sinua muissa sovelluksissa tai verkkosivustoilla eikä näytä mainoksia. Se lukee tietoja Apple Healthista vasta, kun pyydät sitä, eikä se kirjoita Healthiin mitään (§2.1). Se käyttää kameraa vain, kun skannaat viivakoodin tai otat edistymiskuvan (§2.2).
+Ranked ei seuraa sinua muissa sovelluksissa tai verkkosivustoilla eikä näytä mainoksia. Se lukee tietoja Apple Healthista vasta, kun pyydät sitä, eikä se kirjoita Healthiin mitään (§2.1). Se käyttää kameraa vain, kun skannaat viivakoodin, otat edistymiskuvan tai kuvaat aterian (§2.2).
 
 ---
 
@@ -67,8 +68,9 @@ Ranked käyttää kameraa vain, kun käynnistät sen itse, ja iOS kysyy lupaasi 
 
 - **Viivakoodin skannaamiseen** ruoan pakkauksesta. Kamerakuva käsitellään puhelimessasi numeron lukemiseksi. Kuvaa ei tallenneta eikä lähetetä; vain numeron voi hakea §3.5:ssä kuvatulla tavalla. Voit myös kirjoittaa numeron itse.
 - **Edistymiskuvan ottamiseen** kehotarkastuksen yhteydessä. Kuva tallennetaan vain laitteellesi §2:ssa kuvatulla tavalla. Voit myös valita kuvan kuvakirjastostasi.
+- **Aterian kuvaamiseen**, jos käytät ravintoalueella toimintoa **Kirjaa kuvasta**. Kuva lähetetään analysoitavaksi §3.6:ssa kuvatulla tavalla, eikä sitä tallenneta. Voit myös valita kuvan kuvakirjastostasi.
 
-Tämä Rankedin versio ei analysoi kehostasi tai aterioistasi otettuja kuvia. Voit peruuttaa kameran käyttöoikeuden milloin tahansa iOS-asetuksissa.
+Tämä Rankedin versio ei analysoi kehostasi otettuja kuvia. Voit peruuttaa kameran käyttöoikeuden milloin tahansa iOS-asetuksissa.
 
 ---
 
@@ -115,13 +117,30 @@ Harjoitussivuilla näkyy paikallinen esikatselukuva. Vasta kun napautat sitä vi
 
 Kun skannaat viivakoodin ruoan pakkauksesta tai kirjoitat sellaisen, Ranked etsii ensin laitteellesi tallennettujen ruokien joukosta. Vain jos tuotetta ei löydy sieltä, sovellus lähettää yhden pyynnön **Open Food Factsille** (world.openfoodfacts.org), avoimeen ruokatietokantaan. Pyyntö sisältää viivakoodin numeron, sovelluksen tarvitsemat tuotekentät (nimi, ravintoarvot, annoskoko ja yksikkö) sekä yleisen sovellustunnisteen ja sovellusversion. Kuten mikä tahansa internetpyyntö, se antaa Open Food Factsille myös verkko-osoitteesi. Se ei sisällä tunnistetta, ei kehotietoja eikä mitään lokeistasi. Skannaukseen käytettyä kamerakuvaa ei lähetetä. Kun kirjaat tällä tavalla löydetyn tuotteen, se tallennetaan laitteellesi, joten sen uusi skannaus ei vaadi pyyntöä. Open Food Factsin oma tietosuojakäytäntö koskee sen palvelimia.
 
+### 3.6 Ateriakuva (Supabase ja Anthropic)
+
+Jos ravintoalue on käytössä, voit kirjata aterian kuvasta toiminnolla **Kirjaa kuvasta**. Ennen ensimmäistä kuvaa Ranked kertoo sinulle: ”Kuvasi lähetetään Anthropicin tekoälypalvelulle Claudelle ruoan tunnistamista varten. Ranked ei tallenna sitä.” Kuva lähetetään vasta, kun napautat **Jatka**. Jos napautat **Peruuta**, mitään ei lähetetä.
+
+Mitä ateriakuvalle tapahtuu:
+
+- Ranked pienentää kuvan puhelimellasi (enintään 1 024 pikseliä pitkältä sivulta) ja muuntaa sen uudeksi kuvaksi ilman sijainti- tai muita metatietoja. Ranked ei tallenna kuvaa puhelimellesi.
+- Sovellus lähettää kuvan Rankedin palvelinfunktiolle **Supabasessa**. Tätä varten sovellus kirjautuu Supabaseen anonyymisti satunnaisella käyttäjätunnuksella, jonka Supabase luo. Tämä ei ole tili: siinä ei ole nimeä, sähköpostiosoitetta eikä Apple-tiliä. Kirjautuminen säilytetään iPhonen avainnipussa, ja se voi jäädä sinne sovelluksen poistamisen jälkeenkin.
+- Palvelinfunktio välittää kuvan **Anthropicille** ja sen tekoälymallille Claudelle kiinteän ohjeen kanssa: luettele näkyvät ruoat ja arvioi niiden paino grammoina. Anthropic saa kuvan, mutta ei käyttäjätunnustasi, verkko-osoitettasi eikä muuta Rankedin tietoa.
+- Anthropic vastaa ruokien nimillä, arvioiduilla grammamäärillä ja luottamusarvolla. Ranked näyttää ne, ja sinä korjaat ja vahvistat ne. Vain vahvistamasi merkinnät tallennetaan puhelimellesi, kaloreineen sovelluksen oman ruokaluettelon mukaan.
+- Palvelinfunktio ei tallenna kuvaa eikä vastausta eikä kirjoita niitä lokiinsa. Sen lokiin tallentuvat vain tuloksen tila, kesto ja ruokien lukumäärä.
+- Käyttäjäkohtaista päivärajaa ja kaikkien käyttäjien yhteistä rajaa varten Supabase tallentaa satunnaisen käyttäjätunnuksesi, päivämäärän ja sinä päivänä lähetettyjen kuvien määrän. Näitä laskureita ja anonyymiä käyttäjää ei tällä hetkellä poisteta automaattisesti.
+- Kuten mikä tahansa internetpyyntö, pyyntö antaa Supabaselle verkko-osoitteesi. Supabasen ja Anthropicin omat ehdot koskevat niiden teknisiä lokeja ja sitä, kuinka kauan Anthropic säilyttää pyyntöä. [Anthropicin tietosuojakäytäntö](https://www.anthropic.com/legal/privacy) · [Supabasen tietosuojakäytäntö](https://supabase.com/privacy).
+
+Ateriakuvia ei lähetetä PostHogille tai RevenueCatille. Voit kirjata ruokaa ilman kuvaa milloin tahansa: hae se tai skannaa viivakoodi.
+
 ---
 
 ## 4. Mitä Ranked ei tee
 
-- **Ei sovellustilejä.** Et koskaan kirjaudu sisään. Jos suostut, PostHog säilyttää pseudonyymin käyttöprofiilin; Ranked ei ylläpidä tiliä, jossa on nimesi tai yhteystietosi.
+- **Ei sovellustilejä.** Et koskaan luo tiliä etkä kirjaudu sisään. Jos suostut, PostHog säilyttää pseudonyymin käyttöprofiilin; ateriakuvaa varten Supabase säilyttää anonyymin satunnaisen käyttäjätunnuksen (§3.6). Ranked ei ylläpidä tiliä, jossa on nimesi tai yhteystietosi.
 - **Ei kirjoittamista Apple Healthiin.** Ranked lukee vain §2.1:ssä luetellut tiedot, vain kun pyydät sitä, eikä säilytä mitään uni- ja sykearvoista.
-- **Ei kuva-analyysiä eikä kuvien lähetystä.** Kuvasi pysyvät laitteellasi (§2, §2.2).
+- **Ei tallennettujen kuvien lähetystä.** Profiili-, lähtö- ja edistymiskuvasi pysyvät laitteellasi (§2). Vain ateriakuva, jonka valitset analysoitavaksi, lähetetään §3.6:ssa kuvatulla tavalla, eikä sitä tallenneta.
+- **Ei kehoanalyysiä kuvista.** Tämä versio ei analysoi kehostasi otettuja kuvia.
 - **Ei seurantaa sovellusten tai verkkosivustojen välillä**, ei mainostunnistetta, ei sovelluksen sisäisiä mainoksia, ei tietojen myyntiä tai antamista tietovälittäjille.
 - **Ei push-palvelinta.** Ranked voi lähettää muistutuksia, jotka ajastetaan paikallisesti puhelimellasi; niihin liittyviä tietoja ei siirretä laitteelta. Sinulta kysytään lupaa ennen ensimmäisen ajastamista, ja voit poistaa ne käytöstä iOS-asetuksissa milloin tahansa.
 
@@ -135,7 +154,8 @@ Kun skannaat viivakoodin ruoan pakkauksesta tai kirjoitat sellaisen, Ranked etsi
 | Käyttötilastot (§3.1) | Suostumuksesi, jonka voit peruuttaa milloin tahansa asetuksissa, ks. §8 |
 | Viivakoodihaku (§3.5) | Sopimuksen täytäntöönpano: pyytämäsi haku |
 | Apple Health -tiedot (§2.1) | Suostumuksesi, jonka annat iOS-käyttöoikeudessa ja jonka voit peruuttaa siellä milloin tahansa. Tietoja käsitellään vain laitteellasi. |
-| Kamera (§2.2) | Pyyntösi: käynnistät kameran itse ja sallit sen iOS:ssä. Kuva käsitellään vain laitteellasi. |
+| Kamera (§2.2) | Pyyntösi: käynnistät kameran itse ja sallit sen iOS:ssä. Viivakoodin kuva käsitellään vain laitteellasi. |
+| Ateriakuva (§3.6) | Suostumuksesi, jonka annat ennen ensimmäistä kuvaa |
 
 **Tässä sovelletaan kahta lakia, ei vain yhtä.** Rankedia ylläpidetään Sveitsistä, joten käsittelyä säätelee Sveitsin uudistettu liittovaltion tietosuojalaki (**revDSG**, voimassa syyskuusta 2023). **GDPR** soveltuu lisäksi, kun sovellusta käytetään Euroopan unionista tai Yhdistyneestä kuningaskunnasta. Jos säännöt eroavat, noudatamme tiukempaa. Sveitsissä asuvilla on samat §8:ssa luetellut keskeiset oikeudet revDSG:n Article 25 ff. mukaisesti.
 
@@ -146,6 +166,8 @@ Kun skannaat viivakoodin ruoan pakkauksesta tai kirjoitat sellaisen, Ranked etsi
 - **PostHog** käsittelee käyttötilastot Euroopan unionissa.
 - **RevenueCat, Inc.** sijaitsee Yhdysvalloissa ja käsittelee siellä §3.2:ssa kuvatut ostotiedot.
 - **Open Food Facts** vastaanottaa viivakoodihaut (§3.5) omilla palvelimillaan.
+- **Supabase, Inc.** sijaitsee Yhdysvalloissa ja ylläpitää ateriakuvan palvelinfunktiota (§3.6).
+- **Anthropic, PBC** sijaitsee Yhdysvalloissa ja analysoi ateriakuvan (§3.6).
 
 ---
 
@@ -156,6 +178,8 @@ Käyttötilastoja säilytetään niin kauan kuin PostHogin säilytysaika sopimuk
 RevenueCat säilyttää ostotiedot niin kauan kuin tilaus ja sen historia ovat olemassa, mitä tilauksen vahvistaminen edellyttää.
 
 Apple Healthista saatuja uni- ja sykearvoja ei säilytetä: ne katoavat, kun sovellus suljetaan.
+
+Ranked tai sen palvelinfunktio ei säilytä ateriakuvia. Päiväkohtaisen kuvarajan laskureita ja Supabasen anonyymiä käyttäjätunnusta säilytetään tällä hetkellä ilman kiinteää poistoaikaa. Sen, kuinka kauan Anthropic säilyttää pyyntöä, määrittävät Anthropicin ehdot.
 
 Kaikki muu laitteellasi pysyy siellä, kunnes poistat sen sovelluksessa tai poistat sovelluksen.
 

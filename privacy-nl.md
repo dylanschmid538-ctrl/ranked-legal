@@ -20,9 +20,9 @@ contact **dylan.schmid538@gmail.com**. Zij is de verwerkingsverantwoordelijke vo
 
 **Uw leeftijd, geslacht, lengte en lichaamsgewicht verlaten uw apparaat nooit.** De rangformule gebruikt ze
 op uw telefoon. Ze worden niet naar ons gestuurd en ook niet naar de analysedienst. Hetzelfde geldt voor
-uw lichaamscheck-ins, uw foto's, uw voedingsregistraties en alles wat Ranked uit Apple Health leest (§2).
+uw lichaamscheck-ins, uw opgeslagen foto's (profielfoto, startfoto en voortgangsfoto's), uw voedingsregistraties en alles wat Ranked uit Apple Health leest (§2).
 
-Vijf soorten gegevens kunnen uw apparaat verlaten:
+Zes soorten gegevens kunnen uw apparaat verlaten:
 
 1. **Gebruiksstatistieken**, alleen als u ervoor kiest ze te delen. Delen staat uit, tenzij u het zelf
    inschakelt, en u kunt uw keuze op elk moment intrekken (§3.1).
@@ -33,10 +33,12 @@ Vijf soorten gegevens kunnen uw apparaat verlaten:
 4. **Een videoverzoek aan YouTube**, alleen wanneer u een instructievideo start (§3.4).
 5. **Een productbarcode**, alleen wanneer u er een scant of invoert en het product nog niet op uw
    apparaat is opgeslagen (§3.5).
+6. **Een maaltijdfoto**, alleen wanneer u een maaltijd vastlegt met een foto en hiervoor vóór de
+   eerste foto toestemming hebt gegeven (§3.6).
 
 Ranked volgt u niet in andere apps of op websites en toont geen advertenties. Het leest alleen gegevens uit
 Apple Health nadat u erom hebt gevraagd, en schrijft niets naar Health (§2.1). Het gebruikt de camera alleen
-wanneer u een barcode scant of een voortgangsfoto maakt (§2.2).
+wanneer u een barcode scant, een voortgangsfoto maakt of een maaltijd fotografeert (§2.2).
 
 ---
 
@@ -106,8 +108,11 @@ Ranked gebruikt de camera alleen wanneer u die zelf start, en iOS vraagt de eers
   opgezocht zoals beschreven in §3.5. U kunt het nummer ook intypen.
 - **Om een voortgangsfoto te maken** tijdens een lichaamscheck-in. De foto wordt alleen op uw apparaat
   opgeslagen, zoals beschreven in §2. U kunt in plaats daarvan ook een foto uit uw bibliotheek kiezen.
+- **Om een maaltijd te fotograferen**, als u **Vastleggen met foto** gebruikt in het voedingsgedeelte. De foto
+  wordt voor analyse verzonden zoals beschreven in §3.6 en wordt niet opgeslagen. U kunt in plaats
+  daarvan ook een foto uit uw bibliotheek kiezen.
 
-Deze versie van Ranked analyseert geen foto's van uw lichaam of uw maaltijden. U kunt de cameratoegang op
+Deze versie van Ranked analyseert geen foto's van uw lichaam. U kunt de cameratoegang op
 elk moment intrekken in de iOS-instellingen.
 
 ---
@@ -224,15 +229,53 @@ camerabeeld dat voor het scannen is gebruikt, wordt niet verzonden. Wanneer u ee
 product registreert, wordt het op uw apparaat opgeslagen, zodat opnieuw scannen geen verzoek nodig heeft.
 Het eigen privacybeleid van Open Food Facts is van toepassing op zijn servers.
 
+### 3.6 Maaltijdfoto (Supabase en Anthropic)
+
+Als het voedingsgedeelte is ingeschakeld, kunt u met **Vastleggen met foto** een maaltijd vastleggen aan de
+hand van een foto. Vóór de eerste foto laat Ranked u weten: "Je foto wordt naar Claude, de AI-dienst van
+Anthropic, gestuurd om het eten te herkennen. Ranked bewaart hem niet." Een foto wordt pas verzonden nadat
+u op **Doorgaan** hebt getikt. Als u op **Annuleren** tikt, wordt er niets verzonden.
+
+Wat er met een maaltijdfoto gebeurt:
+
+- Ranked verkleint de foto op uw telefoon (hooguit 1.024 pixels aan de lange zijde) en maakt er een nieuwe
+  afbeelding van zonder locatiegegevens of andere metagegevens. Ranked bewaart de foto niet op uw telefoon.
+- De app stuurt de foto naar een serverfunctie van Ranked bij **Supabase**. Hiervoor meldt de app zich
+  anoniem aan bij Supabase, met een willekeurige gebruikers-ID die Supabase aanmaakt. Dit is geen account:
+  er staan geen naam, geen e-mailadres en geen Apple Account in. De aanmelding wordt bewaard in de
+  sleutelhanger van de iPhone en kan daar blijven staan nadat de app is verwijderd.
+- De serverfunctie geeft de foto door aan **Anthropic** en zijn AI-model Claude, met een vaste opdracht om
+  de zichtbare voedingsmiddelen op te sommen en hun gewicht in gram te schatten. Anthropic ontvangt de foto,
+  maar niet uw gebruikers-ID, uw netwerkadres of andere gegevens van Ranked.
+- Anthropic antwoordt met namen van voedingsmiddelen, geschatte grammen en een betrouwbaarheidswaarde.
+  Ranked toont ze, en u corrigeert en bevestigt ze. Alleen de registraties die u bevestigt, worden op uw
+  telefoon opgeslagen, met calorieën uit de eigen voedingsmiddelenlijst van de app.
+- De serverfunctie bewaart de foto en het antwoord niet en schrijft ze niet naar haar logboek. Het logboek
+  bevat alleen de resultaatstatus, de duur en het aantal voedingsmiddelen.
+- Voor een daglimiet per gebruiker en een limiet over alle gebruikers samen slaat Supabase uw willekeurige
+  gebruikers-ID, de datum en het aantal die dag verzonden foto's op. Deze tellers en de anonieme gebruiker
+  worden momenteel niet automatisch verwijderd.
+- Zoals bij elk internetverzoek geeft het verzoek Supabase uw netwerkadres. De eigen voorwaarden van
+  Supabase en Anthropic gelden voor hun technische logboeken en voor hoe lang Anthropic een verzoek bewaart.
+  [Het privacybeleid van Anthropic](https://www.anthropic.com/legal/privacy) ·
+  [Het privacybeleid van Supabase](https://supabase.com/privacy).
+
+Maaltijdfoto's worden niet naar PostHog of RevenueCat verzonden. U kunt op elk moment voeding vastleggen
+zonder foto: zoek het op of scan een barcode.
+
 ---
 
 ## 4. Wat Ranked niet doet
 
-- **Geen appaccounts.** U meldt zich nooit aan. Als u ervoor kiest, houdt PostHog een pseudoniem
-  gebruiksprofiel bij; Ranked houdt geen account met uw naam of contactgegevens bij.
+- **Geen appaccounts.** U maakt nooit een account aan en meldt zich nooit aan. Als u ervoor kiest, houdt
+  PostHog een pseudoniem gebruiksprofiel bij; voor de maaltijdfoto houdt Supabase een anonieme willekeurige
+  gebruikers-ID bij (§3.6). Ranked houdt geen account met uw naam of contactgegevens bij.
 - **Niets schrijven naar Apple Health.** Ranked leest alleen de gegevens die in §2.1 staan, alleen nadat u
   erom hebt gevraagd, en bewaart niets van de slaap- en hartwaarden.
-- **Geen foto-analyse en geen foto-upload.** Uw foto's blijven op uw apparaat (§2, §2.2).
+- **Geen upload van uw opgeslagen foto's.** Uw profielfoto, startfoto en voortgangsfoto's blijven op uw
+  apparaat (§2). Alleen een maaltijdfoto die u laat analyseren, wordt verzonden, zoals beschreven in §3.6,
+  en die wordt niet opgeslagen.
+- **Geen lichaamsanalyse op basis van foto's.** Deze versie analyseert geen foto's van uw lichaam.
 - **Geen tracking tussen apps of websites**, geen advertentie-ID, geen advertenties in de app, en geen
   verkoop of verstrekking van gegevens aan datahandelaren.
 - **Geen pushserver.** De herinneringen die Ranked kan sturen, worden lokaal op uw telefoon gepland; niets
@@ -249,7 +292,8 @@ Het eigen privacybeleid van Open Food Facts is van toepassing op zijn servers.
 | Gebruiksstatistieken (§3.1) | Uw toestemming, die u op elk moment in Instellingen kunt intrekken, zie §8 |
 | Barcode opzoeken (§3.5) | Uitvoering van een overeenkomst: het opzoeken waarom u vraagt |
 | Apple Health-gegevens (§2.1) | Uw toestemming, die u geeft in de iOS-toestemmingsvraag en daar op elk moment kunt intrekken. De gegevens worden uitsluitend op uw apparaat verwerkt. |
-| Camera (§2.2) | Uw verzoek: u start de camera zelf en staat dit toe in iOS. Het beeld wordt uitsluitend op uw apparaat verwerkt. |
+| Camera (§2.2) | Uw verzoek: u start de camera zelf en staat dit toe in iOS. Een barcodebeeld wordt uitsluitend op uw apparaat verwerkt. |
+| Maaltijdfoto (§3.6) | Uw toestemming, die u geeft vóór de eerste foto |
 
 **Hier gelden twee wetten, niet één.** Ranked wordt vanuit Zwitserland beheerd; daarom valt deze verwerking
 onder de herziene Zwitserse federale wet inzake gegevensbescherming (**revDSG**, van kracht sinds september
@@ -264,6 +308,9 @@ dezelfde kernrechten die in §8 staan, op grond van artikel 25 en volgende van d
 - **PostHog** verwerkt de gebruiksstatistieken in de Europese Unie.
 - **RevenueCat, Inc.** is gevestigd in de Verenigde Staten en verwerkt daar de aankoopgegevens uit §3.2.
 - **Open Food Facts** ontvangt barcodeverzoeken (§3.5) op zijn eigen servers.
+- **Supabase, Inc.** is gevestigd in de Verenigde Staten en draait de serverfunctie voor de maaltijdfoto
+  (§3.6).
+- **Anthropic, PBC** is gevestigd in de Verenigde Staten en analyseert de maaltijdfoto (§3.6).
 
 ---
 
@@ -277,6 +324,10 @@ Aankoopbewijzen worden door RevenueCat bewaard zolang het abonnement en de bijbe
 bestaan, zoals nodig is om een abonnement te verifiëren.
 
 Slaap- en hartwaarden uit Apple Health worden niet bewaard: ze zijn weg zodra de app wordt gesloten.
+
+Maaltijdfoto's worden niet bewaard door Ranked of door zijn serverfunctie. De tellers voor de daglimiet van
+foto's en de anonieme gebruikers-ID bij Supabase worden momenteel bewaard zonder vaste verwijdertermijn.
+Hoe lang Anthropic een verzoek bewaart, wordt bepaald door de voorwaarden van Anthropic.
 
 Al het andere op uw apparaat blijft daar totdat u het in de app verwijdert of de app verwijdert.
 

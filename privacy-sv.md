@@ -7,7 +7,7 @@ permalink: /privacy/sv/
 
 # Integritetspolicy · Calisthenics Skills – Ranked
 
-**Senast uppdaterad: 2026-11-05**
+**Senast uppdaterad: 2026-11-18**
 
 Den här policyn beskriver vilka uppgifter Ranked samlar in, vart de skickas och vad du kan göra åt det.
 
@@ -17,16 +17,18 @@ Ranked drivs av **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Schweiz**
 
 ## 1. Kortfattat
 
-**Din ålder, ditt kön, din längd och din kroppsvikt lämnar aldrig enheten.** Rankningsformeln använder dem på telefonen. De skickas varken till oss eller till analystjänsten.
+**Din ålder, ditt kön, din längd och din kroppsvikt lämnar aldrig din enhet.** Rankningsformeln använder dem på din telefon. De skickas inte till oss och inte heller till analystjänsten. Detsamma gäller dina kroppsincheckningar, dina sparade foton (profil-, start- och framstegsfoton), dina kostregistreringar och allt som Ranked läser från Apple Health (§2).
 
-Fyra typer uppgifter kan lämna enheten:
+Sex typer av uppgifter kan lämna din enhet:
 
-1. **Användningsstatistik**, så att vi kan se hur appen används. Du kan stänga av den i appen när som helst.
-2. **Köpuppgifter**, så att abonnemanget i App Store kan verifieras. Apple hanterar betalningen; vi ser aldrig dina betalningsuppgifter.
-3. **Feedback- och supportmeddelanden**, bara när du själv skickar dem. Med separat samtycke kan du ange e-post eller telefonnummer för svar.
-4. **YouTube (§3.4)**
+1. **Användningsstatistik**, bara om du väljer att dela den. Delning är avstängd om du inte väljer den, och du kan när som helst återkalla ditt val (§3.1).
+2. **Köpuppgifter**, så att abonnemanget i App Store kan verifieras. Apple hanterar betalningen; vi ser aldrig dina betalningsuppgifter (§3.2).
+3. **Feedback- och supportmeddelanden**, bara när du själv väljer att skicka ett. Du kan även ange en e-postadress eller ett telefonnummer med samtycke för ett svar (§3.3).
+4. **En videobegäran till YouTube**, bara när du startar en instruktionsvideo (§3.4).
+5. **Ett produktstreckkodsnummer**, bara när du skannar eller anger en streckkod och produkten inte redan är sparad på din enhet (§3.5).
+6. **Ett måltidsfoto**, bara när du loggar en måltid från ett foto och har godkänt detta före det första fotot (§3.6).
 
-Ranked spårar dig inte mellan andra appar eller webbplatser, visar ingen reklam och läser inget från Apple Health.
+Ranked spårar dig inte mellan andra appar eller webbplatser och visar ingen reklam. Ranked läser uppgifter från Apple Health först efter att du har bett om det och skriver ingenting till Hälsa (§2.1). Kameran används bara när du skannar en streckkod, tar ett framstegsfoto eller fotograferar en måltid (§2.2).
 
 ---
 
@@ -35,15 +37,40 @@ Ranked spårar dig inte mellan andra appar eller webbplatser, visar ingen reklam
 Följande lagras i appens egen databas på din telefon och överförs aldrig:
 
 - Varje träningspass, set, repetition, statiskt håll och extra vikt som du loggar
-- Din träningsplan, ditt schema, påminnelser och inställningar
-- De kroppsmått du angett (ålder, kön, längd och kroppsvikt)
+- Din träningsplan, ditt schema, dina påminnelser och dina inställningar
+- Dina svar från introduktionen, till exempel ditt mål, din erfarenhet, din utrustning och dina träningsdagar
+- Dina kroppsmått (ålder, kön, längd, kroppsvikt), oavsett om du skrivit in dem själv eller hämtat dem från Apple Health (§2.1)
+- Ditt mål, inklusive den startnivå och målnivå för kroppsfett samt den aktivitetsnivå som du valde
+- Dina kroppsincheckningar: datum, vikt och kroppsfettnivå, samt varifrån nivån kommer (vald av dig, eller "Vet inte"). Kroppsfettnivån är ett grovt intervall, till exempel "Definierad", aldrig en uppmätt procentsats.
+- Din kost, om du slår på kostområdet: måltider och livsmedel som du loggar, måltidsplaner, livsmedel som du sparar eller skannar (en skanning slås upp enligt §3.5) och kosttillskott som du följer. Kalori- och proteinmål beräknas på din telefon utifrån din profil och ditt mål.
 - Dina träningsanteckningar
 
-Appen undantar inte databasen från enhetens säkerhetskopia. Om du använder iCloud Backup eller en säkerhetskopia på datorn ingår träningsuppgifterna där och återkommer när du återställer den, enligt Apples villkor, inte våra.
+Appen undantar inte den här databasen från din enhets säkerhetskopia. Om du använder iCloud Backup eller en säkerhetskopia på en dator ingår dina uppgifter om träning, kroppsincheckningar och kost i säkerhetskopian och återkommer när du återställer den, enligt Apples villkor, inte våra.
+
+Ditt namn, ditt profilfoto, ditt startfoto (före-foto) och dina framstegsfoton förvaras skilt från den databasen, endast på den här enheten: med iOS starkaste filskydd (läsbara bara medan enheten är upplåst), undantagna från iCloud- och datorsäkerhetskopior och aldrig synkroniserade eller uppladdade. Varje foto kodas om när det sparas, så att originalets platsuppgifter och andra metadata inte behålls. Eftersom de inte ingår i en säkerhetskopia återkommer dessa foton inte när du återställer eller flyttar till en ny enhet.
+
+Widgetar på din hemskärm och låsskärm visar några värden från appen, till exempel din rang, din träningsvecka eller dagens kalorier och protein. De läser dem från en kort sammanfattning som appen förvarar på din enhet. Sammanfattningen innehåller ingenting från Apple Health, ingen vikt, ingen kroppsfettnivå och inget foto.
 
 Om du raderar appen raderas allt detta från enheten. Vi kan inte återskapa det eftersom vi aldrig har haft det.
 
-Namn, profilfoto och förefoto stannar på den här enheten.
+### 2.1 Apple Health (endast läsning)
+
+Ranked kan läsa uppgifter från Apple Health på två ställen. Ranked ber först iOS om ditt tillstånd och skriver ingenting till Apple Health.
+
+- **Under introduktionen.** Om du trycker på **Importera från appen Hälsa** på skärmen för dina siffror ber Ranked om att få läsa ditt födelsedatum, din längd och din vikt. Ranked läser dem en gång, räknar ut din ålder i hela år och fyller i dina siffror. Du kan fortfarande ändra dem. De siffror som du bekräftar sparas på samma sätt som siffror som du skriver in själv (§2). Själva födelsedatumet sparas inte.
+- **Under Kropp (Body).** Om du ansluter Apple Health där, eller slår på **Läs värden från Apple Health (Read values from Apple Health)** i Inställningar ▸ Apple Health, ber Ranked om att få läsa din sömn (längd och tider), din vilopuls och din hjärtfrekvensvariabilitet (HRV). Ranked läser värdena för ungefär de senaste sex veckorna och visar dem tillsammans med en återhämtningsuppskattning som beräknas på din telefon. Dessa värden hålls bara i appens minne medan den körs: Ranked sparar dem inte, och widgetar visar dem inte. Medan reglaget är av läses ingenting.
+
+Ranked skickar inga uppgifter från Apple Health till oss, till analystjänsten eller till någon annan, och lagrar dem inte i iCloud. Du kan när som helst återkalla åtkomsten i appen Hälsa (Profil ▸ Appar ▸ Ranked; Profile ▸ Apps ▸ Ranked), och du kan stänga av läsningen i Inställningar ▸ Apple Health.
+
+### 2.2 Kamera
+
+Ranked använder kameran bara när du själv startar den, och iOS frågar om ditt tillstånd första gången:
+
+- **För att skanna en streckkod** på livsmedelsförpackningar. Kamerabilden behandlas på din telefon för att läsa numret. Bilden sparas inte och skickas inte; bara numret kan slås upp enligt beskrivningen i §3.5. Du kan också skriva in numret i stället.
+- **För att ta ett framstegsfoto** under en kroppsincheckning. Fotot lagras bara på din enhet, enligt beskrivningen i §2. Du kan också välja ett foto från ditt bibliotek i stället.
+- **För att fotografera en måltid**, om du använder **Logga från foto** i kostområdet. Fotot skickas för analys enligt beskrivningen i §3.6 och sparas inte. Du kan också välja ett foto från ditt bibliotek i stället.
+
+Den här versionen av Ranked analyserar inte foton av din kropp. Du kan när som helst återkalla kameraåtkomsten i iOS-inställningarna (Inställningar).
 
 ---
 
@@ -51,49 +78,84 @@ Namn, profilfoto och förefoto stannar på den här enheten.
 
 ### 3.1 Användningsstatistik (PostHog)
 
-Analys är avstängd som standard. Först när du uttryckligen samtycker under introduktionen eller senare i Inställningar skickar Ranked händelser till PostHog i EU om introduktion, första bedömning, ändringar av rang och steg (med färdighet och steg), betalningsvy, köp och öppnade vyer. Händelser från träningspass i realtid omfattar start, slutförande eller avbrott, antal sekunder, registrerade set, olika färdigheter och om det var det första slutförda passet. De innehåller inte enskilda övningar, repetitioner, vikter eller anteckningar. Ålder, kön, längd och kroppsvikt skickas inte. PostHog får också vanliga tekniska uppgifter om enhet, iOS, app och språk samt IP-adressen, som kan ge en ungefärlig plats. Ett slumpmässigt analys-id skapas först efter ditt samtycke. Du kan återkalla det i Inställningar ▸ Data och integritet; nya händelser stoppas men redan skickade uppgifter raderas inte automatiskt.
+Vi använder **PostHog**, med värdtjänst i **Europeiska unionen**, för att förstå hur appen används. Appen skickar en fast lista med händelser:
 
-Appen kan även rapportera prenumerationsfasen, aktuell åtkomst, förnyelsestatus och om en uppsägning eller ett faktureringsproblem upptäcktes. Dessa observationer är inte bevis på en debitering och skickas endast medan analys är aktiverad.
+- vilket steg i introduktionen du nådde, slutförde eller gick tillbaka från, och hur lång tid varje steg tog;
+- vissa svar från introduktionen, bara som fasta alternativ eller antal: typen av mål, din utrustningsnivå, träningsdagar per vecka, övningar per pass, ditt främsta hinder, om du besvarade jämförelsefrågorna och styrkefrågorna, vilket första pass du valde och om du slog på påminnelser. Kroppsmått och fritext ingår aldrig i detta;
+- vad den första bedömningen resulterade i: hur många färdighetslinjer och steg du gjorde anspråk på, vilken färdighet du valde som mål, din startrang och rangen för var och en av dina sex kroppsregioner;
+- när köpskärmen visades eller stängdes, vilken version av den, vilka planer, priser, vilken valuta och vilket App Store-land den visade, och när ett köp påbörjades, slutfördes eller återställdes, med den produkt och det erbjudande som det gällde; när appen senare observerar en aktiv provperiod eller betald abonnemangsperiod, om åtkomsten är aktiv eller har gått ut, förnyelsevalet och om en uppsägning eller ett faktureringsproblem upptäckts, med produkten och uppgift om det är ett sandlådeköp (detta är inte en förteckning över varje debitering, och det skickas inte medan appen är stängd). Händelser om köp och abonnemangsstatus skickas bara medan kopplingen till ditt abonnemang (nedan) också är på;
+- när din rang ändrades, och vilken färdighet som utlöste det;
+- när du klarade ett steg: vilken färdighet, vilket steg, och om det kom från ett loggat set, ett i efterhand ifyllt träningspass eller ett manuellt anspråk;
+- när du väljer en träningsplan (bara antalet träningsdagar per vecka och övningar) och när du öppnar ett träningspass (bara om det återupptas, varifrån du öppnade det och antalet planerade övningar);
+- vilka skärmar och funktioner du öppnar, och när ett träningspass i realtid startar, slutar eller avbryts. Dessa träningshändelser omfattar förflutna sekunder, antalet loggade set, antalet olika färdigheter som använts och om detta var ditt första slutförda träningspass i realtid. De omfattar inte enskilda övningsnamn, repetitioner, statiska håll, extra vikter eller anteckningar.
 
-Med ditt samtycke registrerar användningshändelser även när du väljer en träningsplan och öppnar ett träningspass. Val av plan omfattar endast antalet träningsdagar per vecka och övningar; öppning av ett pass omfattar endast om det återupptas, ingångskällan och antalet föreskrivna övningar. Planernas fullständiga innehåll, scheman, enskilda övningar och träningsanteckningar stannar på din enhet.
+PostHog-programvaran i appen bifogar dessutom vanlig teknisk information till varje händelse, till exempel din enhetsmodell, iOS-version, appversion, språk och tidszon. Appen lägger till det språk du valde i Ranked och om appen installerades från App Store eller från en testversion. Som alla internettjänster tar PostHog emot IP-adressen för begäran; PostHog kan utifrån den härleda en ungefärlig plats (land eller stad).
 
-> Valfritt: Dela appanvändning, bedömda färdigheter, rang, träningsaktivitet med PostHog för att förbättra Ranked. Vi kopplar också denna användning till din provperiod och prenumeration med en slumpmässig köpreferens. Inga namn eller träningsanteckningar. Ändra detta när som helst i Inställningar.
+**Vad som inte ingår:** inget namn, inga kontaktuppgifter från feedbackformuläret, ingen identifierare för Apple-konto, ingen ålder, inget kön, ingen längd eller kroppsvikt, inga uppgifter från Apple Health, inga foton, inga kostregistreringar och inga enskilda träningsregistreringar.
 
-Efter ditt frivilliga samtycke till analys skapar PostHog en beständig slumpmässig identifierare som samlar användningshändelser. Om du också samtycker till att koppla användning till prenumeration skickar Ranked ett stabilt hashat värde, härlett från RevenueCats slumpmässiga installationsidentifierare, till PostHog. Därmed kan appanvändning kopplas till utfallet av provperioden eller prenumerationen. Uppgifterna är pseudonyma, inte anonyma: händelserna kan fortfarande gälla samma person. Namn, e-postadresser, Apple-ID, kvitton och träningsanteckningar skickas inte. Du kan återkalla samtycket till användningsanalys och samtycket till kopplingen till prenumerationen var för sig i Inställningar ▸ Data och integritet. Återkallelsen stoppar nya kopplingar men raderar inte tidigare uppgifter automatiskt.
+**Hur händelser grupperas:** När du har valt att dela användningsuppgifter genererar PostHog en beständig slumpmässig identifierare på din enhet och grupperar händelser under den. Om du också samtycker till att koppla användningen till din provperiod och ditt abonnemang skickar Ranked en stabil, hashad referens till PostHog, härledd från RevenueCats slumpmässiga installationsidentifierare. Det gör att vi kan sätta produktanvändning i samband med abonnemangsutfall utan att skicka något namn, någon e-postadress, något Apple-konto, något köpkvitto eller några träningsanteckningar. Referensen är pseudonym, inte anonym: händelser som är kopplade till den kan fortfarande gälla samma person. Kontaktuppgifter från feedback lämnas inte vidare till PostHog.
+
+**Ditt val:** Analys är avstängd som standard. När du först öppnar appen, och en gång för befintliga atleter som ännu inte har valt, frågar Ranked dig en gång. Det valet omfattar både delning av appaktivitet och kopplingen av den till din provperiod och ditt abonnemang, och skärmen säger det. Därefter kan du ändra delningen av användningsuppgifter och kopplingen till abonnemanget oberoende av varandra i Inställningar ▸ Konto och data (Account and data). Om du stänger av delningen av användningsuppgifter upphör nya händelser och analysanslutningen stängs; om du bara stänger av kopplingen till abonnemanget upphör nya kopplade händelser. Valen lagras på din enhet och finns kvar vid appuppdateringar. Återkallelse raderar inte automatiskt händelser som redan skickats.
 
 ### 3.2 Köp (Apple och RevenueCat)
 
 Abonnemang säljs och faktureras av **Apple** via App Store. Vi ser aldrig dina betalningsuppgifter, ditt Apple-konto eller ditt namn.
 
-För att kontrollera om abonnemanget är aktivt använder appen **RevenueCat**. RevenueCat får köpposten från App Store — vilken produkt du köpte, när abonnemanget började och när det löper ut — tillsammans med vanlig teknisk information som iOS-version och appversion. Din installation identifieras med en slumpmässig identifierare som RevenueCat själv skapar och lagrar på enheten. Vi ger inte RevenueCat ditt namn, din e-postadress eller någon annan identitet; eftersom Ranked inte har konton finns det ingen sådan identitet att lämna.
+För att visa det aktuella erbjudandet och kontrollera om ditt abonnemang är aktivt använder appen **RevenueCat**. Appen kontaktar RevenueCat när den startar, även före ett köp. RevenueCat får köpposten från App Store för ditt abonnemang — vilken produkt som köpts, när abonnemanget började och när det löper ut — tillsammans med vanlig teknisk information, till exempel din iOS-version och appversionen. RevenueCat identifierar din installation med en slumpmässig identifierare som RevenueCat själv genererar och lagrar på din enhet. Vi ger inte RevenueCat ditt namn, din e-postadress eller någon annan identitet, och eftersom Ranked inte har några konton finns det ingen sådan att ge.
 
-När du trycker på **Återställ köp** begär appen uppgifter från Apple om de köp som gjorts med det Apple-konto som är inloggat på enheten och skickar resultatet till RevenueCat på samma sätt.
+När du trycker på **Återställ köp** begär appen från Apple de köp som gjorts med det Apple-konto som är inloggat på enheten och skickar resultatet till RevenueCat på samma sätt.
 
-### 3.3 Feedback- och supportmeddelanden (Cloudflare och CloudKit)
+### 3.3 Feedback och support (Cloudflare och CloudKit)
 
-Om du skickar feedback eller en supportfråga skickar Ranked meddelandet, dess kategori och källa till en Cloudflare Worker. Den lagrar uppgifterna i Apples offentliga CloudKit-databas med en privat servernyckel. Du behöver inte logga in på iCloud för att skicka ett meddelande. Cloudflare Worker använder förfrågans nätverksadress för en teknisk begränsning mot missbruk; varken den ursprungliga adressen eller en hash av den lagras i CloudKit-posten för feedbacken. Du kan separat samtycka till att lämna en e-postadress eller ett telefonnummer för svar utanför appen. Meddelanden och kontaktuppgifter skickas inte till PostHog eller RevenueCat och kopplas inte till ett konto i appen. Vi behandlar meddelandet för att svara på din förfrågan och frivilliga kontaktuppgifter med ditt samtycke. Det finns för närvarande ingen fast tidsfrist för automatisk radering av meddelanden eller kontaktuppgifter. Du kan begära tillgång eller radering på **dylan.schmid538@gmail.com**.
+Om du väljer att skicka feedback eller en supportförfrågan skickar Ranked meddelandet, dess kategori och källa till en Cloudflare Worker. Workern lagrar dem i Apples offentliga CloudKit-databas med en privat servernyckel. Du behöver inte logga in på iCloud för att skicka ett meddelande. Cloudflare Worker använder förfrågans nätverksadress för en teknisk begränsning mot missbruk; varken den obehandlade adressen eller en hash av den lagras i CloudKit-posten för feedbacken. Du kan separat samtycka till att ange en e-postadress eller ett telefonnummer så att vi kan svara utanför appen. Meddelanden och kontaktuppgifter skickas inte till PostHog eller RevenueCat och är inte knutna till ett appkonto. Vi behandlar meddelandet för att besvara din förfrågan och frivilliga kontaktuppgifter med ditt samtycke. Ingen fast tidsfrist för automatisk radering av meddelanden eller kontaktuppgifter tillämpas för närvarande. Du kan begära tillgång eller radering genom att skicka e-post till **dylan.schmid538@gmail.com**.
 
 ### 3.4 Instruktionsvideor (YouTube)
 
-Övningssidorna visar först en förhandsbild som finns sparad på enheten. Först när du trycker på **Titta på video** laddar Ranked den inbäddade YouTube-spelaren. Vid den begäran får Google/YouTube din nätverksadress, uppgifter om begäran från webbläsaren och spelaren, videons fasta ID och en hänvisning som identifierar Ranked som app. Ranked lägger inte till ditt namn, dina kroppsmått, din träningslogg eller träningsplan eller identifierare från PostHog eller RevenueCat. Du kan använda övningen utan att ladda videon. Den separata länken **Titta på YouTube** tar dig ut från Ranked. [Googles integritetspolicy](https://policies.google.com/privacy) beskriver hur Google behandlar och lagrar uppgifterna; Ranked kan inte radera uppgifter som YouTube har lagrat.
+Övningssidor visar en lokal förhandsbild. Först när du trycker på den för att spela upp videon laddar Ranked den inbäddade YouTube-spelaren. Den begäran ger Google/YouTube din nätverksadress och uppgifter om begäran från webbläsaren och spelaren, det fasta video-ID:t och en app-referer som identifierar Ranked. Ranked lägger inte till ditt namn, dina kroppsmått, din träningslogg, din träningsplan, din PostHog-identifierare eller din RevenueCat-identifierare. Du kan använda övningen utan att ladda videon. Den separata länken **Titta på YouTube** leder bort från Ranked. [Googles integritetspolicy](https://policies.google.com/privacy) beskriver Googles behandling och lagring; Ranked kan inte radera uppgifter som YouTube har lagrat.
+
+### 3.5 Streckkodsuppslag (Open Food Facts)
+
+När du skannar en streckkod på livsmedelsförpackningar eller skriver in en söker Ranked först bland de livsmedel som är sparade på din enhet. Bara om produkten inte finns där skickar appen en begäran till **Open Food Facts** (world.openfoodfacts.org), en öppen livsmedelsdatabas. Begäran innehåller streckkodsnumret, de produktfält som appen behöver (namn, näringsvärden, portionsstorlek och enhet) och en generell appetikett med appversionen. Som alla internetbegäranden ger den också Open Food Facts din nätverksadress. Den innehåller ingen identifierare, inga kroppsuppgifter och ingenting från dina loggar. Kamerabilden som användes för skanningen skickas inte. När du loggar en produkt som hittats på det här sättet sparas den på din enhet, så att en ny skanning av den inte kräver någon begäran. Open Food Facts egen integritetspolicy gäller för dess servrar.
+
+### 3.6 Måltidsfoto (Supabase och Anthropic)
+
+Om kostområdet är på kan du logga en måltid från ett foto med **Logga från foto**. Före det första fotot säger Ranked till dig: ”Ditt foto skickas till Claude, Anthropics AI-tjänst, för att känna igen maten. Ranked sparar det inte.” Ett foto skickas först efter att du trycker på **Fortsätt**. Om du trycker på **Avbryt** skickas ingenting.
+
+Vad som händer med ett måltidsfoto:
+
+- Ranked gör fotot mindre på din telefon (högst 1 024 pixlar på den långa sidan) och förvandlar det till en ny bild utan platsuppgifter eller andra metadata. Ranked lagrar inte fotot på din telefon.
+- Appen skickar fotot till en serverfunktion som tillhör Ranked hos **Supabase**. För detta loggar appen in anonymt hos Supabase, med ett slumpmässigt användar-ID som Supabase skapar. Det är inget konto: det innehåller inget namn, ingen e-postadress och inget Apple-konto. Inloggningen förvaras i iPhones nyckelring och kan finnas kvar där efter att appen har raderats.
+- Serverfunktionen skickar fotot vidare till **Anthropic** och dess AI-modell Claude, med en fast instruktion att lista de synliga livsmedlen och uppskatta deras vikt i gram. Anthropic får fotot, men inte ditt användar-ID, din nätverksadress eller några andra uppgifter från Ranked.
+- Anthropic svarar med livsmedelsnamn, uppskattade gram och ett säkerhetsvärde. Ranked visar dem, och du rättar och bekräftar dem. Bara de poster som du bekräftar sparas på din telefon, med kalorier från appens egen livsmedelslista.
+- Serverfunktionen sparar varken fotot eller svaret och skriver dem inte till sin logg. Dess logg innehåller bara resultatstatus, varaktighet och antalet livsmedel.
+- För en daglig gräns per användare och en över alla användare lagrar Supabase ditt slumpmässiga användar-ID, datumet och antalet foton som skickats den dagen. Dessa räknare och den anonyma användaren raderas för närvarande inte automatiskt.
+- Som alla internetbegäranden ger begäran Supabase din nätverksadress. Supabases och Anthropics egna villkor styr deras tekniska loggar och hur länge Anthropic behåller en begäran. [Anthropics integritetspolicy](https://www.anthropic.com/legal/privacy) · [Supabases integritetspolicy](https://supabase.com/privacy).
+
+Måltidsfoton skickas inte till PostHog eller RevenueCat. Du kan när som helst logga mat utan foto: sök efter den eller skanna en streckkod.
 
 ---
 
 ## 4. Det som Ranked inte gör
 
-- **Inget konto i appen.** Du loggar inte in i Ranked. Efter ditt samtycke kan PostHog samla användningshändelser under en pseudonym identifierare (§3.1).
-- **Inget Apple Health.** Ranked varken läser från eller skriver till appen Hälsa.
+- **Inga appkonton.** Du skapar aldrig något konto och loggar aldrig in. Om du samtycker håller PostHog en pseudonym användningsprofil; för måltidsfotot håller Supabase ett anonymt slumpmässigt användar-ID (§3.6). Ranked håller inget konto med ditt namn eller dina kontaktuppgifter.
+- **Ingen skrivning till Apple Health.** Ranked läser bara de uppgifter som anges i §2.1, bara efter att du har bett om det, och behåller inga av sömn- och hjärtvärdena.
+- **Ingen uppladdning av dina sparade foton.** Dina profil-, start- och framstegsfoton stannar på din enhet (§2). Bara ett måltidsfoto som du väljer att analysera skickas, enligt beskrivningen i §3.6, och det sparas inte.
+- **Ingen kroppsanalys utifrån foton.** Den här versionen analyserar inte foton av din kropp.
 - **Ingen spårning mellan appar eller webbplatser**, ingen reklamidentifierare, ingen reklam i appen och inga uppgifter som säljs eller lämnas till datamäklare.
-- **Ingen pushserver.** Påminnelser schemaläggs lokalt på din telefon; inget om dem lämnar enheten. Du tillfrågas innan den första schemaläggs och kan när som helst stänga av dem i iOS-inställningarna.
+- **Ingen pushserver.** De påminnelser som Ranked kan skicka schemaläggs lokalt på din telefon; inget om dem lämnar enheten. Du tillfrågas innan den första schemaläggs, och du kan när som helst stänga av dem i iOS-inställningarna (Inställningar).
 
 ---
 
 ## 5. Rättslig grund (GDPR och schweiziska revDSG)
 
-| Behandling | Grund |
+| Vad | Grund |
 |---|---|
 | Köp och verifiering av abonnemang (§3.2) | Fullgörande av avtal |
-| Användningsstatistik (§3.1) | Ditt samtycke; kan återkallas när som helst i Inställningar ▸ Data och integritet |
+| Användningsstatistik (§3.1) | Ditt samtycke, som du när som helst kan återkalla i Inställningar, se §8 |
+| Streckkodsuppslag (§3.5) | Fullgörande av avtal: det uppslag som du begär |
+| Uppgifter från Apple Health (§2.1) | Ditt samtycke, som du ger i iOS-tillståndet och när som helst kan återkalla där. Uppgifterna behandlas bara på din enhet. |
+| Kamera (§2.2) | Din begäran: du startar kameran själv och tillåter den i iOS. En streckkodsbild behandlas bara på din enhet. |
+| Måltidsfoto (§3.6) | Ditt samtycke, som du ger före det första fotot |
 
 **Två lagar gäller här, inte bara en.** Ranked drivs från Schweiz, så den reviderade schweiziska federala dataskyddslagen (**revDSG**, i kraft sedan september 2023) reglerar behandlingen. **GDPR** gäller dessutom när appen används från Europeiska unionen eller Storbritannien. Om reglerna skiljer sig åt följer vi den striktare. Personer bosatta i Schweiz har samma grundläggande rättigheter som anges i §8 enligt artikel 25 och följande i revDSG.
 
@@ -103,28 +165,38 @@ Om du skickar feedback eller en supportfråga skickar Ranked meddelandet, dess k
 
 - **PostHog** behandlar användningsstatistiken i Europeiska unionen.
 - **RevenueCat, Inc.** har sitt säte i USA och behandlar de köpuppgifter som beskrivs i §3.2 där.
+- **Open Food Facts** tar emot streckkodsuppslag (§3.5) på sina egna servrar.
+- **Supabase, Inc.** har sitt säte i USA och driver serverfunktionen för måltidsfotot (§3.6).
+- **Anthropic, PBC** har sitt säte i USA och analyserar måltidsfotot (§3.6).
 
 ---
 
 ## 7. Hur länge vi sparar uppgifterna
 
-Användningsstatistiken sparas så länge som PostHogs lagringstid för vårt abonnemang gäller. Vi lovar inget fast antal månader, eftersom PostHog inte låter oss ange ett sådant; en tidsgräns som ingen kan hålla är värre i en integritetspolicy än ingen tidsgräns.
+Användningsstatistiken sparas så länge som PostHogs lagringstid för vårt abonnemang gäller. Vi lovar inget fast antal månader, eftersom PostHog inte låter oss ange ett sådant — och en tidsgräns som ingen kan hålla är värre i en integritetspolicy än ingen alls.
 
-RevenueCat sparar köpposter så länge abonnemanget och dess historik finns, vilket behövs för att verifiera abonnemanget.
+Köpposter sparas av RevenueCat så länge abonnemanget och dess historik finns, vilket är vad verifiering av ett abonnemang kräver.
 
-Allt på din enhet finns kvar där tills du raderar appen.
+Sömn- och hjärtvärden från Apple Health sparas inte: de är borta när appen stängs.
+
+Måltidsfoton sparas inte av Ranked eller av dess serverfunktion. Räknarna för den dagliga fotogränsen och det anonyma användar-ID:t hos Supabase sparas för närvarande utan fast raderingsfrist. Hur länge Anthropic behåller en begäran styrs av Anthropics villkor.
+
+Allt annat på din enhet finns kvar där tills du raderar det i appen eller raderar appen.
 
 ---
 
 ## 8. Dina rättigheter
 
-Du kan när som helst återkalla ditt samtycke till analys i Inställningar ▸ Data och integritet utan att ange skäl. Nya händelser stoppas direkt, men redan skickade uppgifter raderas inte automatiskt och ditt App Store-abonnemang avslutas inte.
+Du kan när som helst:
 
-Du kan radera lokala träningsuppgifter i Inställningar ▸ Data och integritet ▸ *Radera lokal träningsdata* eller genom att radera appen. Abonnemanget hanteras och avslutas separat i ditt Apple-konto.
+- **Återkalla samtycket till analys** i Inställningar ▸ Konto och data. Det stoppar nya analyshändelser omedelbart, utan att något skäl behöver anges. Du kan i stället stänga av bara kopplingen mellan användning och abonnemang; det stoppar nya kopplade händelser medan delningen av användningsuppgifter fortsätter vara på. Ingen av åtgärderna avslutar ditt abonnemang eller raderar automatiskt händelser som redan skickats.
+- **Stoppa åtkomsten till Apple Health** i Inställningar ▸ Apple Health eller i appen Hälsa (§2.1), och **stoppa kameraåtkomsten** i iOS-inställningarna (Inställningar).
+- **Radera lokal träningsdata** i Inställningar ▸ Konto och data ▸ *Radera lokal träningsdata*, eller radera appen. Det tar bort appens lokala poster, inklusive dina kroppssiffror, kroppsincheckningar, kostregistreringar och dina foton; det avslutar inte ditt App Store-abonnemang.
+- **Fråga oss om uppgifter som redan skickats till PostHog.** Ranked har inget användarkonto i appen, men den valfria stabila köpreferensen kan koppla händelser till samma abonnemang. Ett ungefärligt datum eller en enhetsmodell ensamt kanske inte låter oss identifiera din profil på ett tillförlitligt sätt. Kontakta oss så förklarar vi vad vi kan identifiera och behandlar varje verifierbar begäran om tillgång, rättelse eller radering. Skicka inte e-post med inloggningsuppgifterna till ditt Apple-konto.
+- **Begära en kopia** av de uppgifter som en tjänst har under din identifierare, be oss **rätta** dem eller be oss **begränsa** behandlingen av dem medan en begäran prövas.
+- **Klaga hos en tillsynsmyndighet** i ditt land — i Schweiz den federala dataskydds- och informationskommissionären (FDPIC).
 
-För uppgifter som redan skickats till PostHog, skriv till **dylan.schmid538@gmail.com**. Ranked kopplar inte det slumpmässiga analys-id:t till ett konto. Ungefärligt datum eller enhetsmodell kanske inte räcker för att hitta din profil säkert. Vi förklarar vad vi kan identifiera och hanterar verifierbara begäranden om tillgång, rättelse eller radering. Skicka inte inloggningsuppgifter till ditt Apple-konto.
-
-Du kan begära begränsning av behandlingen och klaga hos tillsynsmyndigheten i ditt land; i Schweiz är det den federala dataskydds- och informationskommissionären (FDPIC).
+Skriv till **dylan.schmid538@gmail.com** för något av detta.
 
 ---
 
@@ -136,6 +208,6 @@ Ranked är avsedd för personer som är **16 år eller äldre**. Appen frågar o
 
 ## 10. Ändringar
 
-Den version som publiceras på den här adressen är den aktuella. Datumet överst visar när den senast ändrades. Tidigare versioner finns kvar i den offentliga historiken för det arkiv som publicerar sidorna, så att du kan se vad som ändrades och när.
+Den version som publiceras på den här adressen är den aktuella, och datumet överst visar när den senast ändrades. Tidigare versioner finns kvar i den offentliga historiken för det arkiv som sidorna publiceras från, så att du kan se vad som ändrades och när.
 
 ---

@@ -20,10 +20,10 @@ contatto **dylan.schmid538@gmail.com**. Monica Dede Schmid è la titolare del tr
 
 **Età, sesso, altezza e peso corporeo non lasciano mai il tuo dispositivo.** La formula del rango li
 usa sul tuo telefono. Non vengono inviati a noi e non vengono inviati al servizio di analisi. Lo stesso
-vale per i tuoi check-in corporei, le tue foto, le tue voci di alimentazione e tutto ciò che Ranked legge
+vale per i tuoi check-in corporei, le tue foto salvate (foto profilo, foto iniziale e foto dei progressi), le tue voci di alimentazione e tutto ciò che Ranked legge
 da Apple Health (§2).
 
-Cinque tipi di dati possono lasciare il tuo dispositivo:
+Sei tipi di dati possono lasciare il tuo dispositivo:
 
 1. **Statistiche d'uso**, solo se scegli di condividerle. La condivisione è disattivata, a meno che tu
    non la scelga, e puoi revocare la tua scelta in qualsiasi momento (§3.1).
@@ -34,10 +34,12 @@ Cinque tipi di dati possono lasciare il tuo dispositivo:
 4. **Una richiesta di video a YouTube**, solo quando avvii un video tutorial (§3.4).
 5. **Il codice a barre di un prodotto**, solo quando ne scansioni o ne inserisci uno e il prodotto non è
    già salvato sul tuo dispositivo (§3.5).
+6. **Una foto di un pasto**, solo quando registri un pasto da una foto e hai dato il tuo consenso prima
+   della prima foto (§3.6).
 
 Ranked non ti traccia su altre app o siti web e non mostra pubblicità. Legge dati da Apple Health
 solo dopo che glielo chiedi e non scrive nulla in Salute (§2.1). Usa la fotocamera solo quando scansioni
-un codice a barre o scatti una foto dei progressi (§2.2).
+un codice a barre, scatti una foto dei progressi o fotografi un pasto (§2.2).
 
 ---
 
@@ -109,9 +111,12 @@ prima volta:
   al §3.5. Puoi anche digitare il numero.
 - **Per scattare una foto dei progressi** durante un check-in corporeo. La foto è conservata solo sul tuo dispositivo, come
   descritto al §2. Puoi anche scegliere una foto dalla tua libreria.
+- **Per fotografare un pasto**, se usi **Registra da foto** nell'area dell'alimentazione. La foto viene inviata
+  per l'analisi come descritto al §3.6 e non viene salvata. Puoi anche scegliere una foto dalla tua
+  libreria.
 
-Questa versione di Ranked non analizza foto del tuo corpo né dei tuoi pasti. Puoi revocare l'accesso
-alla fotocamera in qualsiasi momento in Impostazioni di iOS.
+Questa versione di Ranked non analizza foto del tuo corpo. Puoi revocare l'accesso alla fotocamera in
+qualsiasi momento in Impostazioni di iOS.
 
 ---
 
@@ -224,15 +229,53 @@ Non contiene alcun identificativo, alcun dato corporeo e nulla dei tuoi registri
 usata per la scansione non viene inviata. Quando registri un prodotto trovato in questo modo, viene salvato sul tuo dispositivo,
 quindi scansionarlo di nuovo non richiede alcuna richiesta. L'informativa sulla privacy di Open Food Facts si applica ai suoi server.
 
+### 3.6 Foto di un pasto (Supabase e Anthropic)
+
+Se l'area dell'alimentazione è attiva, puoi registrare un pasto da una foto con **Registra da foto**. Prima
+della prima foto, Ranked ti dice: «La tua foto viene inviata a Claude, il servizio di IA di Anthropic, per riconoscere l’alimento. Ranked non la salva.»
+Una foto viene inviata solo dopo che tocchi **Continua**. Se tocchi
+**Annulla**, non viene inviato nulla.
+
+Cosa succede con la foto di un pasto:
+
+- Ranked rimpicciolisce la foto sul tuo telefono (al massimo 1.024 pixel sul lato lungo) e la trasforma
+  in una nuova immagine senza posizione né altri metadati. Ranked non conserva la foto sul tuo
+  telefono.
+- L'app invia la foto a una funzione server di Ranked presso **Supabase**. A tale scopo l'app accede
+  a Supabase in modo anonimo, con un identificativo utente casuale creato da Supabase. Non è un account:
+  non contiene alcun nome, alcun indirizzo email e alcun Apple Account. L'accesso è conservato nel
+  portachiavi dell'iPhone e può restarvi anche dopo l'eliminazione dell'app.
+- La funzione server passa la foto ad **Anthropic** e al suo modello di IA Claude, con un'istruzione
+  fissa di elencare gli alimenti visibili e di stimarne il peso in grammi. Anthropic riceve la
+  foto, ma non il tuo identificativo utente, il tuo indirizzo di rete né altri dati di Ranked.
+- Anthropic risponde con nomi di alimenti, grammi stimati e un valore di affidabilità. Ranked li mostra e
+  tu li correggi e li confermi. Solo le voci che confermi vengono salvate sul tuo telefono, con le calorie
+  tratte dall'elenco degli alimenti dell'app.
+- La funzione server non salva la foto né la risposta e non le scrive nel proprio registro.
+  Il suo registro contiene solo lo stato dell'esito, la durata e il numero di alimenti.
+- Per un limite giornaliero per utente e uno su tutti gli utenti, Supabase conserva il tuo identificativo utente casuale,
+  la data e il numero di foto inviate quel giorno. Questi contatori e l'utente anonimo al momento non vengono
+  eliminati automaticamente.
+- Come qualsiasi richiesta internet, la richiesta fornisce a Supabase il tuo indirizzo di rete. Le condizioni di Supabase e di
+  Anthropic regolano i rispettivi registri tecnici e per quanto tempo Anthropic conserva una richiesta.
+  [L'informativa sulla privacy di Anthropic](https://www.anthropic.com/legal/privacy) ·
+  [L'informativa sulla privacy di Supabase](https://supabase.com/privacy).
+
+Le foto dei pasti non vengono inviate a PostHog né a RevenueCat. Puoi registrare un alimento senza foto in qualsiasi momento:
+cercalo oppure scansiona un codice a barre.
+
 ---
 
 ## 4. Cosa Ranked non fa
 
-- **Nessun account nell'app.** Non accedi mai. Se acconsenti, PostHog conserva un profilo d'uso
-  pseudonimo; Ranked non conserva un account con il tuo nome o i tuoi recapiti.
+- **Nessun account nell'app.** Non crei mai un account né accedi. Se acconsenti, PostHog conserva un profilo
+  d'uso pseudonimo; per la foto di un pasto, Supabase conserva un identificativo utente casuale anonimo
+  (§3.6). Ranked non conserva un account con il tuo nome o i tuoi recapiti.
 - **Nessuna scrittura in Apple Health.** Ranked legge solo i dati elencati al §2.1, solo dopo che lo chiedi
   e non conserva alcun valore del sonno e del cuore.
-- **Nessuna analisi delle foto e nessun caricamento di foto.** Le tue foto restano sul tuo dispositivo (§2, §2.2).
+- **Nessun caricamento delle tue foto salvate.** La tua foto profilo, la foto iniziale e le foto dei progressi restano sul tuo dispositivo
+  (§2). Viene inviata solo la foto di un pasto che scegli di analizzare, come descritto al §3.6, e non viene salvata.
+- **Nessuna analisi del corpo dalle foto.** Questa versione non analizza foto del tuo corpo.
 - **Nessun tracciamento su altre app o siti web**, nessun identificativo pubblicitario, nessuna pubblicità all'interno
   dell'app, nessun dato venduto o ceduto a intermediari di dati.
 - **Nessun server push.** I promemoria che Ranked può inviare sono programmati localmente sul tuo telefono; nulla
@@ -249,7 +292,8 @@ quindi scansionarlo di nuovo non richiede alcuna richiesta. L'informativa sulla 
 | Statistiche d'uso (§3.1) | Il tuo consenso, che puoi revocare in qualsiasi momento in Impostazioni, vedi §8 |
 | Ricerca del codice a barre (§3.5) | Esecuzione di un contratto: la ricerca che richiedi |
 | Dati di Apple Health (§2.1) | Il tuo consenso, che dai nell'autorizzazione di iOS e che puoi revocare lì in qualsiasi momento. I dati sono trattati solo sul tuo dispositivo. |
-| Fotocamera (§2.2) | La tua richiesta: avvii tu stesso la fotocamera e la autorizzi in iOS. L'immagine è trattata solo sul tuo dispositivo. |
+| Fotocamera (§2.2) | La tua richiesta: avvii tu stesso la fotocamera e la autorizzi in iOS. L'immagine di un codice a barre è trattata solo sul tuo dispositivo. |
+| Foto di un pasto (§3.6) | Il tuo consenso, che dai prima della prima foto |
 
 **Si applicano due leggi, non una sola.** Ranked è gestita dalla Svizzera, quindi la legge federale svizzera
 riveduta sulla protezione dei dati (**revDSG**, in vigore da settembre 2023) disciplina questo
@@ -265,6 +309,9 @@ gli stessi diritti fondamentali elencati al §8 ai sensi dell'articolo 25 e segu
 - **RevenueCat, Inc.** ha sede negli Stati Uniti e vi tratta i dati di acquisto descritti al
   §3.2.
 - **Open Food Facts** riceve le ricerche di codici a barre (§3.5) sui propri server.
+- **Supabase, Inc.** ha sede negli Stati Uniti e gestisce la funzione server per la foto di un
+  pasto (§3.6).
+- **Anthropic, PBC** ha sede negli Stati Uniti e analizza la foto di un pasto (§3.6).
 
 ---
 
@@ -278,6 +325,10 @@ I registri degli acquisti sono conservati da RevenueCat finché esistono l'abbon
 cosa necessaria per verificare un abbonamento.
 
 I valori del sonno e del cuore provenienti da Apple Health non vengono conservati: scompaiono alla chiusura dell'app.
+
+Le foto dei pasti non vengono conservate da Ranked né dalla sua funzione server. I contatori del limite
+giornaliero delle foto e l'identificativo utente anonimo presso Supabase al momento sono conservati senza un periodo
+fisso di cancellazione. Per quanto tempo Anthropic conserva una richiesta è regolato dalle condizioni di Anthropic.
 
 Tutto il resto sul tuo dispositivo vi rimane finché non lo elimini nell'app o non elimini l'app.
 

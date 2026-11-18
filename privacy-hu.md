@@ -18,17 +18,18 @@ elérhetősége: **dylan.schmid538@gmail.com**. Ő az itt leírt adatkezelés ad
 
 ## 1. Röviden
 
-**Életkora, neme, magassága és testsúlya soha nem hagyja el az eszközét.** A rangot számító képlet a telefonon használja fel ezeket. Sem nekünk, sem az elemzőszolgáltatásnak nem küldi el őket. Ugyanez vonatkozik a testi ellenőrzéseire (check-in), a fotóira, a táplálkozási bejegyzéseire és mindarra, amit a Ranked az Apple Healthből beolvas (§2).
+**Életkora, neme, magassága és testsúlya soha nem hagyja el az eszközét.** A rangot számító képlet a telefonon használja fel ezeket. Sem nekünk, sem az elemzőszolgáltatásnak nem küldi el őket. Ugyanez vonatkozik a testi ellenőrzéseire (check-in), a mentett fotóira (profil-, kezdő- és haladási fotó), a táplálkozási bejegyzéseire és mindarra, amit a Ranked az Apple Healthből beolvas (§2).
 
-Ötféle adat hagyhatja el az eszközét:
+Hatféle adat hagyhatja el az eszközét:
 
 1. **Használati statisztikák**, csak ha Ön úgy dönt, hogy megosztja őket. A megosztás alapértelmezés szerint ki van kapcsolva, amíg Ön be nem kapcsolja, és döntését bármikor visszavonhatja (§3.1).
 2. **Vásárlási adatok**, hogy az App Store-előfizetés ellenőrizhető legyen. A fizetést az Apple kezeli; fizetési adatait mi soha nem látjuk (§3.2).
 3. **Visszajelzések és támogatási üzenetek**, csak ha Ön úgy dönt, hogy elküld egyet. Válaszhoz hozzájárulással e-mail-címet vagy telefonszámot is megadhat (§3.3).
 4. **Videókérés a YouTube felé**, csak ha Ön elindít egy oktatóvideót (§3.4).
 5. **Termék vonalkódja**, csak ha Ön beolvas vagy beír egyet, és a termék még nincs elmentve az eszközén (§3.5).
+6. **Étkezésfotó**, csak ha Ön fotóról rögzít étkezést, és az első fotó előtt ehhez hozzájárult (§3.6).
 
-A Ranked nem követi Önt más alkalmazásokban vagy webhelyeken, és nem jelenít meg hirdetést. Csak azután olvas adatot az Apple Healthből, hogy Ön erre kéri, és semmit nem ír az Egészség alkalmazásba (§2.1). A kamerát csak vonalkód beolvasásához vagy haladási fotó készítéséhez használja (§2.2).
+A Ranked nem követi Önt más alkalmazásokban vagy webhelyeken, és nem jelenít meg hirdetést. Csak azután olvas adatot az Apple Healthből, hogy Ön erre kéri, és semmit nem ír az Egészség alkalmazásba (§2.1). A kamerát csak vonalkód beolvasásához haladási fotó készítéséhez vagy étkezés lefényképezéséhez használja (§2.2).
 
 ---
 
@@ -68,8 +69,9 @@ A Ranked csak akkor használja a kamerát, ha Ön maga indítja el, és az iOS a
 
 - **Élelmiszer-csomagolás vonalkódjának beolvasásához.** A kamerakép feldolgozása a telefonon történik a szám kiolvasásához. A képet nem mentjük és nem küldjük el; csak a számra lehet rákeresni a §3.5-ben leírtak szerint. A számot be is írhatja.
 - **Haladási fotó készítéséhez** a testi ellenőrzés (check-in) során. A fotó csak az eszközén tárolódik, a §2-ben leírtak szerint. A fotót a fotótárából is kiválaszthatja.
+- **Étkezés lefényképezéséhez**, ha a táplálkozási területen a **Rögzítés fotóról** lehetőséget használja. A fotó elemzésre kerül elküldésre a §3.6-ban leírtak szerint, és nem kerül mentésre. A fotót a fotótárából is kiválaszthatja.
 
-A Ranked ezen verziója nem elemzi a testéről vagy az étkezéseiről készült fotókat. A kamerahozzáférést bármikor visszavonhatja az iOS Beállításaiban.
+A Ranked ezen verziója nem elemzi a testéről készült fotókat. A kamerahozzáférést bármikor visszavonhatja az iOS Beállításaiban.
 
 ---
 
@@ -116,13 +118,30 @@ A gyakorlatok oldalain helyben tárolt előnézeti kép jelenik meg. A Ranked cs
 
 Amikor élelmiszer-csomagoláson lévő vonalkódot olvas be vagy ír be, a Ranked először az eszközén elmentett ételek között keres. Csak ha a termék nincs ott, küld az alkalmazás egy kérést az **Open Food Factsnek** (world.openfoodfacts.org), egy nyílt élelmiszer-adatbázisnak. A kérés tartalmazza a vonalkódszámot, az alkalmazás által igényelt termékmezőket (név, tápértékek, adagméret és mértékegység), valamint egy általános alkalmazáscímkét az alkalmazás verziójával. Mint minden internetes kérés, ez is megadja az Open Food Factsnek az Ön hálózati címét. Nem tartalmaz azonosítót, testadatot és semmit a naplóiból. A beolvasáshoz használt kamerakép nem kerül elküldésre. Ha az így megtalált terméket rögzíti, az az eszközén kerül mentésre, így az újbóli beolvasáshoz nincs szükség kérésre. Az Open Food Facts szervereire az Open Food Facts saját adatvédelmi tájékoztatója vonatkozik.
 
+### 3.6 Étkezésfotó (Supabase és Anthropic)
+
+Ha a táplálkozási terület be van kapcsolva, a **Rögzítés fotóról** lehetőséggel fotóról rögzíthet étkezést. Az első fotó előtt a Ranked ezt közli Önnel: „A fotódat elküldjük az Anthropic MI-szolgáltatásának, a Claude-nak, hogy felismerje az ételt. A Ranked nem menti el." A fotó csak azután kerül elküldésre, hogy Ön a **Tovább** gombra koppint. Ha a **Mégse** gombra koppint, semmi nem kerül elküldésre.
+
+Mi történik az étkezésfotóval:
+
+- A Ranked a telefonján lekicsinyíti a fotót (a hosszabbik oldalon legfeljebb 1 024 pixelre), és helyadatok vagy egyéb metaadatok nélküli új képet készít belőle. A Ranked nem tárolja a fotót a telefonján.
+- Az alkalmazás a fotót a Ranked egy **Supabase**-en futó szerverfüggvényének küldi el. Ehhez az alkalmazás névtelenül jelentkezik be a Supabase-be, egy véletlenszerű, a Supabase által létrehozott felhasználói azonosítóval. Ez nem fiók: nem tartalmaz nevet, e-mail-címet és Apple-fiókot. A bejelentkezés az iPhone kulcskarikáján (keychain) marad, és az alkalmazás törlése után is ott maradhat.
+- A szerverfüggvény továbbítja a fotót az **Anthropicnak** és MI-modelljének, a Claude-nak, rögzített utasítással, hogy sorolja fel a látható ételeket, és becsülje meg a súlyukat grammban. Az Anthropic megkapja a fotót, de az Ön felhasználói azonosítóját, hálózati címét és a Rankedtől származó egyéb adatot nem.
+- Az Anthropic ételneveket, becsült grammokat és megbízhatósági értéket ad vissza. A Ranked megjeleníti őket, Ön pedig kijavítja és megerősíti őket. Csak az Ön által megerősített bejegyzések kerülnek mentésre a telefonján, a kalóriákkal az alkalmazás saját étellistájából.
+- A szerverfüggvény nem menti el a fotót és a választ, és nem írja őket a naplójába. A naplója csak az eredmény állapotát, az időtartamot és az ételek számát tartalmazza.
+- A felhasználónkénti és az összes felhasználóra érvényes napi korlát érdekében a Supabase eltárolja az Ön véletlenszerű felhasználói azonosítóját, a dátumot és az aznap elküldött fotók számát. Ezek a számlálók és a névtelen felhasználó jelenleg nem törlődnek automatikusan.
+- Mint minden internetes kérés, ez is megadja a Supabase-nek az Ön hálózati címét. A technikai naplóikra, valamint arra, hogy az Anthropic mennyi ideig őriz meg egy kérést, a Supabase és az Anthropic saját feltételei vonatkoznak. [Az Anthropic adatvédelmi irányelvei](https://www.anthropic.com/legal/privacy) · [A Supabase adatvédelmi irányelvei](https://supabase.com/privacy).
+
+Az étkezésfotókat nem küldjük el a PostHognak vagy a RevenueCatnek. Ételt fotó nélkül is bármikor rögzíthet: keressen rá, vagy olvasson be egy vonalkódot.
+
 ---
 
 ## 4. Amit a Ranked nem tesz
 
-- **Nincsenek alkalmazásbeli fiókok.** Soha nem jelentkezik be. Ha hozzájárul, a PostHog álnevesített használati profilt tart nyilván; a Ranked nem vezet az Ön nevével vagy kapcsolattartási adataival fiókot.
+- **Nincsenek alkalmazásbeli fiókok.** Soha nem hoz létre fiókot, és nem jelentkezik be. Ha hozzájárul, a PostHog álnevesített használati profilt tart nyilván; az étkezésfotóhoz a Supabase egy névtelen, véletlenszerű felhasználói azonosítót tart nyilván (§3.6). A Ranked nem vezet az Ön nevével vagy kapcsolattartási adataival fiókot.
 - **Nincs írás az Apple Healthbe.** A Ranked csak a §2.1-ben felsorolt adatokat olvassa, csak azután, hogy Ön kéri, és az alvási és pulzusértékek egyikét sem őrzi meg.
-- **Nincs fotóelemzés és nincs fotófeltöltés.** A fotói az eszközén maradnak (§2, §2.2).
+- **Nincs a mentett fotói feltöltése.** A profil-, kezdő- és haladási fotói az eszközén maradnak (§2). Csak az Ön által elemzésre kiválasztott étkezésfotó kerül elküldésre a §3.6-ban leírtak szerint, és az nem kerül mentésre.
+- **Nincs testelemzés fotókból.** Ez a verzió nem elemzi a testéről készült fotókat.
 - **Nincs alkalmazások vagy webhelyek közötti követés**, nincs hirdetési azonosító, nincs alkalmazáson belüli reklám, és nincs adatértékesítés vagy adatközvetítőknek történő átadás.
 - **Nincs pushszerver.** A Ranked által küldhető emlékeztetőket a telefon helyben ütemezi; semmi nem hagyja el róluk az eszközt. Az első ütemezése előtt rákérdezünk, és az iOS Beállításaiban bármikor kikapcsolhatja őket.
 
@@ -136,7 +155,8 @@ Amikor élelmiszer-csomagoláson lévő vonalkódot olvas be vagy ír be, a Rank
 | Használati statisztikák (§3.1) | Az Ön hozzájárulása, amelyet bármikor visszavonhat a Beállításokban, lásd §8 |
 | Vonalkód-keresés (§3.5) | Szerződés teljesítése: az Ön által kért keresés |
 | Apple Health-adatok (§2.1) | Az Ön hozzájárulása, amelyet az iOS engedélykérésében ad meg, és ott bármikor visszavonhat. Az adatokat csak az Ön eszközén kezeljük. |
-| Kamera (§2.2) | Az Ön kérése: a kamerát Ön maga indítja el, és az iOS-ben engedélyezi. A képet csak az Ön eszközén dolgozzuk fel. |
+| Kamera (§2.2) | Az Ön kérése: a kamerát Ön maga indítja el, és az iOS-ben engedélyezi. A vonalkódképet csak az Ön eszközén dolgozzuk fel. |
+| Étkezésfotó (§3.6) | Az Ön hozzájárulása, amelyet az első fotó előtt ad meg |
 
 **Itt két jogszabály alkalmazandó, nem csak egy.** A Rankedet Svájcból üzemeltetik, ezért az adatkezelést a felülvizsgált svájci szövetségi adatvédelmi törvény (**revDSG**, 2023 szeptembere óta hatályos) szabályozza. A **GDPR** emellett akkor is alkalmazandó, ha az alkalmazást az Európai Unióból vagy az Egyesült Királyságból használják. Ahol a kettő eltér, a szigorúbbat követjük. A svájci lakosokat a revDSG 25. és következő cikke (Article 25 ff.) alapján ugyanazok a §8-ban felsorolt alapvető jogok illetik meg.
 
@@ -147,6 +167,8 @@ Amikor élelmiszer-csomagoláson lévő vonalkódot olvas be vagy ír be, a Rank
 - A **PostHog** az Európai Unióban kezeli a használati statisztikákat.
 - A **RevenueCat, Inc.** székhelye az Egyesült Államokban van, és ott kezeli a §3.2-ben leírt vásárlási adatokat.
 - Az **Open Food Facts** a vonalkód-kereséseket (§3.5) a saját szervereken fogadja.
+- A **Supabase, Inc.** székhelye az Egyesült Államokban van, és ott futtatja az étkezésfotó szerverfüggvényét (§3.6).
+- Az **Anthropic, PBC** székhelye az Egyesült Államokban van, és ott elemzi az étkezésfotót (§3.6).
 
 ---
 
@@ -157,6 +179,8 @@ A használati statisztikákat addig őrizzük meg, ameddig a PostHog megőrzési
 A vásárlási rekordokat a RevenueCat addig őrzi meg, amíg az előfizetés és annak előzményei léteznek, mert ez szükséges az előfizetés ellenőrzéséhez.
 
 Az Apple Healthből származó alvási és pulzusértékeket nem őrizzük meg: az alkalmazás bezárásakor eltűnnek.
+
+Az étkezésfotókat sem a Ranked, sem a szerverfüggvénye nem őrzi meg. A napi fotókorlát számlálóit és a Supabase-nél lévő névtelen felhasználói azonosítót jelenleg rögzített törlési határidő nélkül őrizzük. Azt, hogy az Anthropic mennyi ideig őriz meg egy kérést, az Anthropic feltételei szabályozzák.
 
 Minden más az eszközén marad, amíg Ön ki nem törli az alkalmazásban, vagy törli az alkalmazást.
 

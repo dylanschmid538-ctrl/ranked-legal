@@ -21,10 +21,10 @@ kontaktas **dylan.schmid538@gmail.com**. Ji yra čia aprašyto tvarkymo valdytoj
 
 **Jūsų amžius, lytis, ūgis ir kūno svoris niekada nepalieka Jūsų įrenginio.** Reitingo formulė juos
 naudoja Jūsų telefone. Jie nesiunčiami nei mums, nei analitikos paslaugai. Tas pats taikoma Jūsų
-kūno patikroms, nuotraukoms, mitybos įrašams ir viskam, ką „Ranked“ nuskaito iš „Apple Health“
+kūno patikroms, Jūsų išsaugotoms nuotraukoms (profilio, pradinėms ir pažangos nuotraukoms), mitybos įrašams ir viskam, ką „Ranked“ nuskaito iš „Apple Health“
 (§2).
 
-Jūsų įrenginį gali palikti penkių rūšių duomenys:
+Jūsų įrenginį gali palikti šešių rūšių duomenys:
 
 1. **Naudojimo statistika**, tik jei pasirenkate ja dalytis. Dalijimasis išjungtas, kol
    nepasirenkate kitaip, o savo pasirinkimą galite bet kada atšaukti (§3.1).
@@ -35,10 +35,12 @@ Jūsų įrenginį gali palikti penkių rūšių duomenys:
 4. **Vaizdo įrašo užklausa „YouTube“**, tik kai paleidžiate pamokos vaizdo įrašą (§3.4).
 5. **Gaminio brūkšninis kodas**, tik kai jį nuskaitote ar įvedate ir gaminio dar nėra išsaugoto
    Jūsų įrenginyje (§3.5).
+6. **Maisto nuotrauka**, tik kai registruojate valgį iš nuotraukos ir prieš pirmąją nuotrauką su
+   tuo sutikote (§3.6).
 
 „Ranked“ neseka Jūsų kitose programėlėse ar svetainėse ir nerodo reklamos. Duomenis iš „Apple
 Health“ ji nuskaito tik Jums paprašius ir nieko į „Health“ neįrašo (§2.1). Kamerą ji naudoja tik
-tada, kai skenuojate brūkšninį kodą arba fotografuojate pažangos nuotrauką (§2.2).
+tada, kai skenuojate brūkšninį kodą, fotografuojate pažangos nuotrauką arba fotografuojate valgį (§2.2).
 
 ---
 
@@ -113,9 +115,12 @@ leidimo:
   tik numerio, kaip aprašyta §3.5. Vietoj to numerį galite ir įvesti.
 - **Kad nufotografuotumėte pažangos nuotrauką** kūno patikros metu. Nuotrauka saugoma tik Jūsų
   įrenginyje, kaip aprašyta §2. Vietoj to galite pasirinkti ir nuotrauką iš savo bibliotekos.
+- **Kad nufotografuotumėte valgį**, jei mitybos srityje naudojate **Registruoti iš nuotraukos**
+  (Log from photo). Nuotrauka analizei siunčiama, kaip aprašyta §3.6, ir neišsaugoma. Vietoj to
+  galite pasirinkti ir nuotrauką iš savo bibliotekos.
 
-Ši „Ranked“ versija neanalizuoja Jūsų kūno ar valgių nuotraukų. Prieigą prie kameros galite bet
-kada atšaukti „iOS“ nustatymuose (Settings).
+Ši „Ranked“ versija neanalizuoja Jūsų kūno nuotraukų. Prieigą prie kameros galite bet kada
+atšaukti „iOS“ nustatymuose (Settings).
 
 ---
 
@@ -237,17 +242,60 @@ vaizdas nesiunčiamas. Kai užregistruojate taip rastą gaminį, jis išsaugomas
 nuskaitant jį dar kartą užklausos nereikia. „Open Food Facts“ serveriams taikoma jos pačios
 privatumo politika.
 
+### 3.6 Maisto nuotrauka („Supabase“ ir „Anthropic“)
+
+Jei mitybos sritis įjungta, valgį galite užregistruoti iš nuotraukos naudodami **Registruoti iš
+nuotraukos** (Log from photo). Prieš pirmąją nuotrauką „Ranked“ Jums parodo: „Jūsų nuotrauka
+siunčiama „Anthropic“ dirbtinio intelekto paslaugai „Claude“, kad ši atpažintų maistą. „Ranked“ jos
+neišsaugo.“ (angl. „Your photo is sent to Anthropic’s AI service Claude to recognize the food.
+Ranked does not save it.“) Nuotrauka siunčiama tik Jums bakstelėjus **Tęsti** (Continue). Jei
+bakstelite **Atšaukti** (Cancel), nieko nesiunčiama.
+
+Kas vyksta su maisto nuotrauka:
+
+- „Ranked“ Jūsų telefone sumažina nuotrauką (ilgesnioji kraštinė ne didesnė kaip 1 024 taškai) ir
+  paverčia ją nauju vaizdu be vietos ar kitų metaduomenų. „Ranked“ nuotraukos Jūsų telefone
+  nesaugo.
+- Programėlė nusiunčia nuotrauką „Ranked“ serverio funkcijai, veikiančiai **„Supabase“**. Tam
+  programėlė prisijungia prie „Supabase“ anonimiškai, naudodama atsitiktinį naudotojo identifikatorių,
+  kurį sukuria „Supabase“. Tai nėra paskyra: joje nėra vardo, el. pašto adreso ir „Apple“ paskyros.
+  Prisijungimas laikomas „iPhone“ raktų pakabuke („keychain“) ir gali ten likti ištrynus
+  programėlę.
+- Serverio funkcija perduoda nuotrauką **„Anthropic“** ir jos dirbtinio intelekto modeliui
+  „Claude“ su nustatyta instrukcija išvardyti matomus maisto produktus ir įvertinti jų svorį
+  gramais. „Anthropic“ gauna nuotrauką, bet negauna nei Jūsų naudotojo identifikatoriaus, nei Jūsų
+  tinklo adreso, nei jokių kitų „Ranked“ duomenų.
+- „Anthropic“ atsako maisto produktų pavadinimais, apskaičiuotais gramais ir patikimumo reikšme.
+  „Ranked“ juos parodo, o Jūs juos pataisote ir patvirtinate. Jūsų telefone išsaugomi tik
+  patvirtinti įrašai, o kalorijos imamos iš programėlės pačios maisto produktų sąrašo.
+- Serverio funkcija neišsaugo nuotraukos ar atsakymo ir neįrašo jų į savo žurnalą. Jos žurnale yra
+  tik rezultato būsena, trukmė ir maisto produktų skaičius.
+- Dienos ribai kiekvienam naudotojui ir bendrai ribai visiems naudotojams „Supabase“ saugo Jūsų
+  atsitiktinį naudotojo identifikatorių, datą ir tą dieną išsiųstų nuotraukų skaičių. Šie
+  skaitikliai ir anonimiškas naudotojas šiuo metu automatiškai netrinami.
+- Kaip ir bet kuri interneto užklausa, ji „Supabase“ perduoda Jūsų tinklo adresą. „Supabase“ ir
+  „Anthropic“ savo sąlygos reglamentuoja jų techninius žurnalus ir tai, kiek laiko „Anthropic“
+  saugo užklausą.
+  [„Anthropic“ privatumo politika](https://www.anthropic.com/legal/privacy) ·
+  [„Supabase“ privatumo politika](https://supabase.com/privacy).
+
+Maisto nuotraukos nesiunčiamos „PostHog“ ar „RevenueCat“. Maisto produktus galite registruoti ir be
+nuotraukos bet kada: suraskite juos paieškoje arba nuskaitykite brūkšninį kodą.
+
 ---
 
 ## 4. Ko „Ranked“ nedaro
 
-- **Jokių programėlės paskyrų.** Jūs niekada neprisijungiate. Jei sutinkate, „PostHog“ laiko
-  pseudoniminį naudojimo profilį; „Ranked“ nelaiko paskyros su Jūsų vardu ar kontaktiniais
-  duomenimis.
+- **Jokių programėlės paskyrų.** Jūs niekada nesukuriate paskyros ir neprisijungiate. Jei
+  sutinkate, „PostHog“ laiko pseudoniminį naudojimo profilį; dėl maisto nuotraukos „Supabase“ laiko
+  anoniminį atsitiktinį naudotojo identifikatorių (§3.6). „Ranked“ nelaiko paskyros su Jūsų vardu
+  ar kontaktiniais duomenimis.
 - **Jokio rašymo į „Apple Health“.** „Ranked“ skaito tik §2.1 išvardytus duomenis, tik Jums
   paprašius, ir nesaugo jokių miego ar širdies reikšmių.
-- **Jokios nuotraukų analizės ir jokio nuotraukų įkėlimo.** Jūsų nuotraukos lieka Jūsų įrenginyje
-  (§2, §2.2).
+- **Jokio išsaugotų nuotraukų įkėlimo.** Jūsų profilio, pradinė ir pažangos nuotraukos lieka Jūsų
+  įrenginyje (§2). Siunčiama tik maisto nuotrauka, kurią pasirenkate analizuoti, kaip aprašyta
+  §3.6, ir ji neišsaugoma.
+- **Jokios kūno analizės pagal nuotraukas.** Ši versija neanalizuoja Jūsų kūno nuotraukų.
 - **Jokio sekimo tarp programėlių ar svetainių**, jokio reklamos identifikatoriaus, jokios reklamos
   programėlėje, jokių duomenų, parduodamų ar perduodamų duomenų tarpininkams.
 - **Jokio pranešimų serverio.** Priminimai, kuriuos „Ranked“ gali siųsti, planuojami vietoje, Jūsų
@@ -264,7 +312,8 @@ privatumo politika.
 | Naudojimo statistika (§3.1) | Jūsų sutikimas, kurį galite bet kada atšaukti Nustatymuose, žr. §8 |
 | Brūkšninio kodo paieška (§3.5) | Sutarties vykdymas: paieška, kurios prašote |
 | „Apple Health“ duomenys (§2.1) | Jūsų sutikimas, kurį duodate „iOS“ leidime ir kurį ten galite bet kada atšaukti. Duomenys tvarkomi tik Jūsų įrenginyje. |
-| Kamera (§2.2) | Jūsų prašymas: kamerą paleidžiate patys ir leidžiate ją „iOS“. Vaizdas apdorojamas tik Jūsų įrenginyje. |
+| Kamera (§2.2) | Jūsų prašymas: kamerą paleidžiate patys ir leidžiate ją „iOS“. Brūkšninio kodo vaizdas apdorojamas tik Jūsų įrenginyje. |
+| Maisto nuotrauka (§3.6) | Jūsų sutikimas, kurį duodate prieš pirmąją nuotrauką |
 
 **Čia taikomos dvi teisės sistemos, ne viena.** „Ranked“ valdoma iš Šveicarijos, todėl šį tvarkymą
 reglamentuoja peržiūrėtas Šveicarijos federalinis duomenų apsaugos įstatymas (**revDSG**, galiojantis
@@ -280,6 +329,9 @@ asmenys turi tas pačias pagrindines teises, išvardytas §8, pagal revDSG 25 ir
 - **„RevenueCat, Inc.“** įsikūrusi Jungtinėse Valstijose ir ten tvarko §3.2 aprašytus pirkimo
   duomenis.
 - **„Open Food Facts“** brūkšninių kodų paieškos užklausas (§3.5) gauna savo serveriuose.
+- **„Supabase, Inc.“** įsikūrusi Jungtinėse Valstijose ir vykdo maisto nuotraukos serverio funkciją
+  (§3.6).
+- **„Anthropic, PBC“** įsikūrusi Jungtinėse Valstijose ir analizuoja maisto nuotrauką (§3.6).
 
 ---
 
@@ -293,6 +345,10 @@ Pirkimo įrašus „RevenueCat“ saugo tiek, kiek egzistuoja prenumerata ir jos
 reikalauja prenumeratos patikrinimas.
 
 Miego ir širdies reikšmės iš „Apple Health“ nesaugomos: jų nebelieka, kai programėlė uždaroma.
+
+Maisto nuotraukų nesaugo nei „Ranked“, nei jos serverio funkcija. Dienos nuotraukų ribos skaitikliai
+ir anoniminis naudotojo identifikatorius „Supabase“ šiuo metu saugomi be nustatyto ištrynimo
+termino. Kiek laiko „Anthropic“ saugo užklausą, reglamentuoja „Anthropic“ sąlygos.
 
 Viskas, kas yra Jūsų įrenginyje, ten lieka tol, kol ištrinsite tai programėlėje arba ištrinsite
 pačią programėlę.

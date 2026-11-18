@@ -8,7 +8,7 @@ permalink: /privacy/pl/
 
 # Polityka prywatności · Calisthenics Skills – Ranked
 
-**Ostatnia aktualizacja: 2026-11-05**
+**Ostatnia aktualizacja: 2026-11-18**
 
 Niniejsza polityka opisuje, co Ranked zbiera, dokąd to trafia i co można z tym zrobić.
 
@@ -20,19 +20,27 @@ Ranked prowadzi **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Szwajcari
 ## 1. W skrócie
 
 **Wiek, płeć, wzrost i masa ciała nigdy nie opuszczają urządzenia.** Wzór rangi korzysta z nich w
-telefonie. Nie są wysyłane ani do nas, ani do usługi analitycznej.
+telefonie. Nie są wysyłane ani do nas, ani do usługi analitycznej. To samo dotyczy Twoich
+kontroli sylwetki, zapisanych zdjęć (zdjęcia profilowego, zdjęcia początkowego i zdjęć postępów), wpisów o żywieniu i wszystkiego, co Ranked odczytuje z Apple Health (§2).
 
-Cztery rodzaje danych mogą opuścić urządzenie:
+Sześć rodzajów danych może opuścić urządzenie:
 
-1. **Statystyki użycia**, żebyśmy widzieli, jak aplikacja jest używana. Można je w
-   aplikacji w każdej chwili wyłączyć.
+1. **Statystyki użycia**, tylko jeśli zdecydujesz się je udostępniać. Udostępnianie jest wyłączone,
+   dopóki go nie wybierzesz, a swój wybór możesz w każdej chwili wycofać (§3.1).
 2. **Dane zakupu**, żeby można było zweryfikować subskrypcję App Store. Płatność obsługuje Apple;
-   my nigdy nie widzimy danych płatniczych.
-3. **Wiadomości z opinią lub prośbą o pomoc**, tylko jeśli je wyślesz. Za osobną zgodą możesz podać e-mail lub numer telefonu do odpowiedzi.
-4. **YouTube (§3.4)**
+   my nigdy nie widzimy danych płatniczych (§3.2).
+3. **Wiadomości z opinią i prośby o pomoc**, tylko wtedy, gdy zdecydujesz się je wysłać. Za zgodą
+   możesz też podać adres e-mail lub numer telefonu, aby otrzymać odpowiedź (§3.3).
+4. **Żądanie filmu do YouTube**, tylko wtedy, gdy uruchomisz film instruktażowy (§3.4).
+5. **Kod kreskowy produktu**, tylko wtedy, gdy go zeskanujesz lub wpiszesz, a produkt nie jest
+   jeszcze zapisany na Twoim urządzeniu (§3.5).
+6. **Zdjęcie posiłku**, tylko wtedy, gdy zapisujesz posiłek ze zdjęcia i przed pierwszym zdjęciem
+   wyraziłeś(-aś) na to zgodę (§3.6).
 
-Ranked nie śledzi użytkownika w innych aplikacjach ani na stronach internetowych, nie wyświetla
-reklam i nie odczytuje niczego z aplikacji Zdrowie firmy Apple.
+Ranked nie śledzi użytkownika w innych aplikacjach ani na stronach internetowych i nie wyświetla
+reklam. Odczytuje dane z Apple Health dopiero wtedy, gdy o to poprosisz, i niczego do Zdrowia nie
+zapisuje (§2.1). Korzysta z aparatu tylko wtedy, gdy skanujesz kod kreskowy, robisz zdjęcie
+postępów lub fotografujesz posiłek (§2.2).
 
 ---
 
@@ -42,17 +50,76 @@ Zapisane we własnej bazie danych aplikacji w telefonie i nigdy nieprzesyłane:
 
 - Każdy trening, seria, powtórzenie, zwis oraz obciążenie dodatkowe, które zapiszesz
 - Plan treningowy, harmonogram, przypomnienia i preferencje
-- Wymiary ciała w postaci, w jakiej zostały wprowadzone (wiek, płeć, wzrost, masa ciała)
-- Notatki treningowe
+- Twoje odpowiedzi z konfiguracji, takie jak cel, doświadczenie, sprzęt i dni treningowe
+- Wymiary ciała (wiek, płeć, wzrost, masa ciała), niezależnie od tego, czy wpisałeś(-aś) je sam(a),
+  czy pobrano je z Apple Health (§2.1)
+- Twój cel, w tym wybrany początkowy i docelowy poziom tkanki tłuszczowej oraz poziom aktywności
+- Twoje kontrole sylwetki: data, masa ciała i poziom tkanki tłuszczowej, a także źródło tego
+  poziomu (wybrany przez Ciebie albo „Nie wiem”). Poziom tkanki tłuszczowej to zgrubny przedział,
+  taki jak „Wyrzeźbiona”, nigdy zmierzony procent.
+- Twoje żywienie, jeśli włączysz obszar żywienia: zapisywane posiłki i produkty, plany posiłków,
+  produkty, które zapisujesz lub skanujesz (skan jest wyszukiwany tak, jak w §3.5), oraz
+  suplementy, które śledzisz. Cele kalorii i białka są obliczane w telefonie na podstawie Twojego
+  profilu i celu.
+- Twoje notatki treningowe
 
-Aplikacja nie wyklucza tej bazy danych z kopii zapasowej urządzenia. Jeżeli korzystasz z kopii
-iCloud lub kopii na komputerze, dane treningowe są jej częścią i wracają przy przywracaniu — na
-warunkach Apple, nie naszych.
+Aplikacja nie wyklucza tej bazy danych z kopii zapasowej urządzenia. Jeżeli korzystasz z iCloud
+Backup lub kopii na komputerze, dane treningowe, kontroli sylwetki i żywieniowe są częścią tej
+kopii i wracają przy jej przywracaniu — na warunkach Apple, nie naszych.
+
+Imię, zdjęcie profilowe, zdjęcie początkowe (przed) i zdjęcia postępów są przechowywane oddzielnie
+od tej bazy danych, wyłącznie na tym urządzeniu: z najsilniejszą ochroną plików w iOS (do odczytu
+tylko wtedy, gdy urządzenie jest odblokowane), wykluczone z kopii iCloud i kopii na komputerze, nigdy
+niesynchronizowane ani nieprzesyłane. Każde zdjęcie jest przy zapisie kodowane od nowa, dlatego
+lokalizacja i inne metadane oryginału nie są zachowywane. Ponieważ nie ma ich w kopii zapasowej,
+zdjęcia te nie wracają po przywróceniu ani po przeniesieniu na nowe urządzenie.
+
+Widżety na ekranie początkowym i ekranie blokady pokazują kilka wartości z aplikacji, na przykład
+Twoją rangę, tydzień treningowy albo dzisiejsze kalorie i białko. Odczytują je z krótkiego
+podsumowania, które aplikacja przechowuje na Twoim urządzeniu. Podsumowanie to nie zawiera niczego
+z Apple Health, żadnej masy ciała, żadnego poziomu tkanki tłuszczowej ani żadnego zdjęcia.
 
 Usunięcie aplikacji usuwa to wszystko z urządzenia. Nie możemy tego odzyskać, ponieważ nigdy tego
 nie mieliśmy.
 
-Imię, zdjęcie profilowe i zdjęcie przed pozostają na tym urządzeniu.
+### 2.1 Apple Health (tylko odczyt)
+
+Ranked może odczytywać dane z Apple Health w dwóch miejscach. Najpierw prosi iOS o Twoją zgodę i
+niczego nie zapisuje w Apple Health.
+
+- **Podczas konfiguracji.** Jeśli na ekranie z Twoimi liczbami dotkniesz **Importuj z Apple
+  Health**, Ranked prosi o odczyt daty urodzenia, wzrostu i masy ciała. Odczytuje je jednorazowo,
+  oblicza Twój wiek w pełnych latach i uzupełnia Twoje liczby. Nadal możesz je zmienić. Liczby,
+  które potwierdzisz, są zapisywane tak jak liczby wpisane przez Ciebie samego (§2). Sama data
+  urodzenia nie jest zapisywana.
+- **W sekcji Ciało (Body).** Jeśli połączysz tam Apple Health albo włączysz **Read values from
+  Apple Health** (Odczytuj wartości z Apple Health) w Ustawienia ▸ Apple Health, Ranked prosi o
+  odczyt Twojego snu (czas trwania i godziny), tętna spoczynkowego oraz zmienności rytmu serca
+  (HRV). Odczytuje wartości z mniej więcej ostatnich sześciu tygodni i pokazuje je razem z oceną
+  regeneracji, która jest obliczana w telefonie. Wartości te są przechowywane tylko w pamięci
+  aplikacji, gdy ta działa: Ranked ich nie zapisuje, a widżety ich nie pokazują. Gdy przełącznik
+  jest wyłączony, nic nie jest odczytywane.
+
+Ranked nie wysyła żadnych danych z Apple Health do nas, do usługi analitycznej ani do nikogo innego
+i nie zapisuje ich w iCloud. Dostęp możesz w każdej chwili wycofać w aplikacji Zdrowie (Profil ▸
+Aplikacje ▸ Ranked), a odczyt możesz wyłączyć w Ustawienia ▸ Apple Health.
+
+### 2.2 Aparat
+
+Ranked korzysta z aparatu tylko wtedy, gdy sam go uruchomisz, a iOS prosi o Twoją zgodę przy
+pierwszym razie:
+
+- **Aby zeskanować kod kreskowy** na opakowaniu żywności. Obraz z aparatu jest przetwarzany w
+  telefonie w celu odczytania numeru. Obraz nie jest zapisywany ani wysyłany; wyszukać można
+  wyłącznie numer, tak jak opisano w §3.5. Zamiast tego możesz też wpisać numer.
+- **Aby zrobić zdjęcie postępów** podczas kontroli sylwetki. Zdjęcie jest przechowywane tylko na
+  Twoim urządzeniu, tak jak opisano w §2. Zamiast tego możesz też wybrać zdjęcie z biblioteki.
+- **Aby sfotografować posiłek**, jeśli w obszarze żywienia korzystasz z **Zapisz ze zdjęcia**.
+  Zdjęcie jest wysyłane do analizy, tak jak opisano w §3.6, i nie jest zapisywane. Zamiast tego
+  możesz też wybrać zdjęcie z biblioteki.
+
+Ta wersja Ranked nie analizuje zdjęć Twojego ciała. Dostęp do aparatu możesz w każdej chwili wycofać
+w Ustawieniach iOS.
 
 ---
 
@@ -60,49 +127,174 @@ Imię, zdjęcie profilowe i zdjęcie przed pozostają na tym urządzeniu.
 
 ### 3.1 Statystyki użycia (PostHog)
 
-Analityka jest domyślnie wyłączona. Dopiero gdy wyraźnie wyrazisz zgodę podczas konfiguracji lub później w Ustawieniach, Ranked wysyła do PostHog w UE zdarzenia dotyczące konfiguracji, oceny początkowej, zmian rangi i etapu (wraz z umiejętnością i etapem), ekranu zakupu, zakupów i otwieranych ekranów. Zdarzenia treningu na żywo obejmują rozpoczęcie, ukończenie lub przerwanie, liczbę sekund, zapisanych serii, różnych umiejętności oraz informację, czy był to pierwszy ukończony trening. Nie zawierają poszczególnych ćwiczeń, powtórzeń, obciążeń ani notatek. Wiek, płeć, wzrost i masa ciała nie są przesyłane. PostHog otrzymuje też typowe dane techniczne o urządzeniu, iOS, aplikacji i języku oraz adres IP, z którego można wywnioskować przybliżoną lokalizację. Losowy identyfikator analityczny powstaje po wyrażeniu zgody. Zgodę można wycofać w Ustawieniach ▸ Dane i prywatność; nowe zdarzenia przestają być wysyłane, ale wcześniejsze dane nie są automatycznie usuwane.
+Używamy **PostHog**, hostowanego w **Unii Europejskiej**, aby zrozumieć, jak aplikacja jest
+używana. Aplikacja wysyła do niego ustaloną listę zdarzeń:
 
-Aplikacja może także zgłaszać fazę subskrypcji, bieżący dostęp, stan odnowienia oraz wykrycie anulowania lub problemu z rozliczeniem. Obserwacje te nie stanowią dowodu obciążenia i są wysyłane tylko wtedy, gdy analityka jest włączona.
+- do którego kroku konfiguracji doszedłeś(-aś), który ukończyłeś(-aś) lub z którego się
+  cofnąłeś(-ęłaś) oraz ile każdy z nich trwał;
+- niektóre odpowiedzi z konfiguracji, wyłącznie jako ustalone opcje lub liczby: rodzaj celu,
+  poziom wyposażenia, dni treningowe w tygodniu, liczba ćwiczeń na sesję, główna przeszkoda, to,
+  czy odpowiedziałeś(-aś) na pytania porównawcze i o siłę, którą pierwszą sesję wybrałeś(-aś) oraz
+  czy włączyłeś(-aś) przypomnienia. Wymiary ciała i dowolny tekst nigdy nie są jego częścią;
+- wynik oceny początkowej: ile linii umiejętności i etapów zaliczyłeś(-aś), którą umiejętność
+  wybrałeś(-aś) jako cel, Twoja ranga początkowa oraz ranga każdego z sześciu regionów ciała;
+- kiedy pokazano lub zamknięto ekran zakupu, w jakiej wersji, jakie plany, ceny, walutę i kraj
+  App Store pokazywał oraz kiedy zakup został rozpoczęty, ukończony lub przywrócony — z produktem i
+  ofertą, których dotyczył; gdy aplikacja później zaobserwuje aktywny okres próbny lub płatny okres
+  subskrypcji, to, czy dostęp jest aktywny, czy wygasły, wybór dotyczący odnowienia oraz to, czy
+  wykryto anulowanie lub problem z rozliczeniem, z produktem i informacją, czy jest to zakup w
+  piaskownicy (nie jest to zapis każdego obciążenia i nie jest wysyłane, gdy aplikacja jest
+  zamknięta). Zdarzenia dotyczące zakupów i stanu subskrypcji są wysyłane tylko wtedy, gdy włączone
+  jest także powiązanie z Twoją subskrypcją (poniżej);
+- kiedy zmieniła się Twoja ranga i która umiejętność ją wywołała;
+- kiedy zaliczyłeś(-aś) etap — jaka umiejętność, jaki etap oraz to, czy wynikało to z zapisanej
+  serii, uzupełnionego wstecznie treningu czy ręcznego zgłoszenia;
+- kiedy wybierasz plan treningowy (tylko liczba dni treningowych w tygodniu i ćwiczeń) oraz kiedy
+  otwierasz sesję treningową (tylko to, czy jest wznawiana, skąd ją otworzyłeś(-aś) i liczba
+  zaplanowanych ćwiczeń);
+- które ekrany i funkcje otwierasz oraz kiedy trening na żywo się zaczyna, kończy lub zostaje
+  przerwany. Te zdarzenia treningu zawierają upłynione sekundy, liczbę zapisanych serii, liczbę
+  różnych użytych umiejętności oraz to, czy był to Twój pierwszy ukończony trening na żywo. Nie
+  zawierają nazw poszczególnych ćwiczeń, powtórzeń, zwisów, obciążeń dodatkowych ani notatek.
 
-Za Państwa zgodą zdarzenia korzystania rejestrują także wybór planu treningowego i otwarcie sesji treningowej. Wybór planu obejmuje wyłącznie liczbę dni treningowych w tygodniu i ćwiczeń; otwarcie sesji obejmuje wyłącznie informację, czy jest wznawiana, źródło wejścia i liczbę zalecanych ćwiczeń. Pełna zawartość planów, harmonogramy, poszczególne ćwiczenia i notatki treningowe pozostają na Państwa urządzeniu.
+Oprogramowanie PostHog wewnątrz aplikacji dołącza też do każdego zdarzenia standardowe informacje
+techniczne — takie jak model urządzenia, wersja iOS, wersja aplikacji, język i strefa czasowa.
+Aplikacja dodaje język wybrany w Ranked oraz informację, czy została zainstalowana z App Store, czy
+jest wersją testową. Jak każda usługa internetowa, PostHog otrzymuje adres IP żądania; może na jego
+podstawie wywnioskować przybliżoną lokalizację (kraj lub miasto).
 
-Po dobrowolnym wyrażeniu zgody PostHog tworzy trwały, losowy identyfikator zdarzeń użycia. Jeśli wyrazisz również zgodę na powiązanie korzystania z aplikacji z subskrypcją, Ranked wysyła do PostHog stałą wartość skrótu utworzoną z losowego identyfikatora instalacji RevenueCat. Pozwala to powiązać korzystanie z aplikacji z wynikiem okresu próbnego i subskrypcji. Są to dane pseudonimowe, a nie anonimowe. Ranked nie wysyła do PostHog imion i nazwisk, adresów e-mail, identyfikatorów Apple ID, potwierdzeń zakupu ani notatek treningowych. Zgodę na analitykę użycia oraz na powiązanie z subskrypcją można wycofać osobno w Ustawieniach ▸ Dane i prywatność. Wycofanie zgody zatrzymuje nowe powiązania, ale nie usuwa automatycznie wcześniejszych danych.
+**Czego tam nie ma:** żadnego imienia i nazwiska, żadnych danych kontaktowych z formularza opinii,
+żadnego identyfikatora konta Apple, żadnego wieku, płci, wzrostu ani masy ciała, żadnych danych z
+Apple Health, żadnych zdjęć, żadnych wpisów o żywieniu i żadnych pojedynczych wpisów treningowych.
 
-> Opcjonalnie: Udostępniaj korzystanie z aplikacji, ocenione umiejętności, rangę, aktywność treningową usłudze PostHog, aby ulepszać Ranked. Łączymy też to korzystanie z Twoim okresem próbnym i subskrypcją za pomocą losowego identyfikatora zakupu. Bez imion i notatek treningowych. Możesz to zmienić w dowolnym momencie w Ustawieniach.
+**Jak zdarzenia są grupowane:** Po tym, jak zdecydujesz się udostępniać dane o użyciu, PostHog
+generuje na Twoim urządzeniu trwały, losowy identyfikator i grupuje pod nim zdarzenia. Jeśli
+zgodzisz się także na powiązanie użycia z Twoim okresem próbnym i subskrypcją, Ranked wysyła do
+PostHog stałe, zahaszowane odniesienie utworzone z losowego identyfikatora instalacji RevenueCat.
+Pozwala nam to powiązać korzystanie z produktu z wynikami subskrypcji bez wysyłania imienia i
+nazwiska, adresu e-mail, konta Apple, potwierdzenia zakupu ani notatek treningowych. Odniesienie to
+jest pseudonimowe, a nie anonimowe: powiązane z nim zdarzenia nadal mogą dotyczyć tej samej osoby.
+Dane kontaktowe z opinii nie są przekazywane do PostHog.
+
+**Twój wybór:** Analityka jest domyślnie wyłączona. Gdy po raz pierwszy otworzysz aplikację, a także
+jednorazowo w przypadku istniejących sportowców, którzy jeszcze nie zdecydowali, Ranked pyta o to
+jeden raz. Ten jeden wybór obejmuje zarówno udostępnianie aktywności w aplikacji, jak i powiązanie
+jej z Twoim okresem próbnym i subskrypcją, i ekran to mówi. Później możesz niezależnie zmienić
+udostępnianie użycia i powiązanie z subskrypcją w Ustawienia ▸ Konto i dane (Account and data).
+Wyłączenie udostępniania użycia zatrzymuje nowe zdarzenia i zamyka połączenie analityczne;
+wyłączenie samego powiązania z subskrypcją zatrzymuje nowe zdarzenia powiązane. Wybory są
+zapisywane na Twoim urządzeniu i przetrwają aktualizacje aplikacji. Wycofanie zgody nie usuwa
+automatycznie zdarzeń już wysłanych.
 
 ### 3.2 Zakupy (Apple i RevenueCat)
 
 Subskrypcje sprzedaje i rozlicza **Apple** za pośrednictwem App Store. Nigdy nie widzimy danych
 płatniczych, konta Apple ani imienia i nazwiska.
 
-Aby sprawdzić, czy subskrypcja jest aktywna, aplikacja korzysta z **RevenueCat**. RevenueCat
-otrzymuje zapis zakupu z App Store dotyczący subskrypcji — jaki produkt kupiono, kiedy się zaczął i
-kiedy wygasa — wraz ze standardowymi informacjami technicznymi, takimi jak wersja systemu iOS i
-wersja aplikacji. Instalację rozpoznaje po losowym identyfikatorze, który sam generuje i zapisuje na
-urządzeniu. Nie przekazujemy RevenueCat imienia i nazwiska, adresu e-mail ani innych danych bezpośrednio identyfikujących. Ranked nie ma kont w aplikacji, ale losowy identyfikator instalacji jest powiązany z subskrypcją.
+Aby pokazać bieżącą ofertę i sprawdzić, czy subskrypcja jest aktywna, aplikacja korzysta z
+**RevenueCat**. Aplikacja łączy się z RevenueCat przy uruchomieniu, także przed jakimkolwiek
+zakupem. RevenueCat otrzymuje zapis zakupu z App Store dotyczący subskrypcji — jaki produkt kupiono,
+kiedy się zaczął i kiedy wygasa — wraz ze standardowymi informacjami technicznymi, takimi jak wersja
+systemu iOS i wersja aplikacji. Instalację rozpoznaje po losowym identyfikatorze, który sam generuje
+i zapisuje na Twoim urządzeniu. Nie przekazujemy RevenueCat Twojego imienia i nazwiska, adresu
+e-mail ani żadnej innej tożsamości, a ponieważ Ranked nie ma kont, nie ma czego przekazać.
 
-Po naciśnięciu **Przywróć zakupy** aplikacja pyta Apple o zakupy dokonane z konta Apple zalogowanego
+Po dotknięciu **Przywróć zakupy** aplikacja pyta Apple o zakupy dokonane z konta Apple zalogowanego
 na urządzeniu i przekazuje wynik do RevenueCat w ten sam sposób.
 
-### 3.3 Wiadomości z opinią lub prośbą o pomoc (Cloudflare i CloudKit)
+### 3.3 Wiadomości z opinią i prośby o pomoc (Cloudflare i CloudKit)
 
-Jeśli wyślesz opinię lub prośbę o pomoc, Ranked prześle wiadomość, jej kategorię i źródło do Cloudflare Worker. Usługa zapisze je w publicznej bazie danych Apple CloudKit przy użyciu prywatnego klucza serwera. Wysłanie wiadomości nie wymaga zalogowania do iCloud. Cloudflare Worker używa adresu sieciowego zgłoszenia do technicznego ograniczania nadużyć; ani pierwotny adres, ani jego skrót nie są zapisywane w rekordzie opinii w CloudKit. Możesz osobno wyrazić zgodę na podanie adresu e-mail lub numeru telefonu, aby otrzymać odpowiedź poza aplikacją. Wiadomości i dane kontaktowe nie są wysyłane do PostHog ani RevenueCat i nie są łączone z kontem w aplikacji. Przetwarzamy wiadomość, aby odpowiedzieć na Twoją prośbę, a opcjonalne dane kontaktowe na podstawie Twojej zgody. Obecnie nie obowiązuje stały termin automatycznego usuwania wiadomości ani danych kontaktowych. O dostęp do danych lub ich usunięcie możesz poprosić pod adresem **dylan.schmid538@gmail.com**.
+Jeśli zdecydujesz się wysłać opinię lub prośbę o pomoc, Ranked wysyła wiadomość, jej kategorię i
+źródło do Cloudflare Worker. Worker zapisuje je w publicznej bazie danych Apple CloudKit przy użyciu
+prywatnego klucza serwera. Aby wysłać wiadomość, nie musisz logować się do iCloud. Cloudflare Worker
+używa adresu sieciowego żądania do technicznego ograniczenia nadużyć; ani pierwotny adres, ani jego
+skrót nie są zapisywane w rekordzie opinii w CloudKit. Możesz osobno wyrazić zgodę na dołączenie
+adresu e-mail lub numeru telefonu, abyśmy mogli odpowiedzieć poza aplikacją. Wiadomości i dane
+kontaktowe nie są wysyłane do PostHog ani RevenueCat i nie są powiązane z kontem w aplikacji.
+Przetwarzamy wiadomość, aby odpowiedzieć na Twoją prośbę, a opcjonalne dane kontaktowe — na
+podstawie Twojej zgody. Obecnie nie jest egzekwowany żaden stały termin automatycznego usuwania
+wiadomości ani danych kontaktowych. O dostęp lub usunięcie możesz poprosić, pisząc na adres
+**dylan.schmid538@gmail.com**.
 
 ### 3.4 Filmy instruktażowe (YouTube)
 
-Na stronach ćwiczeń najpierw wyświetlany jest obraz podglądu zapisany na urządzeniu. Ranked wczytuje osadzony odtwarzacz YouTube dopiero po dotknięciu **Obejrzyj film**. Wtedy Google/YouTube otrzymuje Twój adres sieciowy, dane żądania przeglądarki i odtwarzacza, identyfikator konkretnego filmu oraz informację o aplikacji odsyłającej, wskazującą Ranked. Ranked nie dodaje Twojego imienia i nazwiska, wymiarów ciała, dziennika treningów, planu treningowego ani identyfikatorów PostHog lub RevenueCat. Z ćwiczenia możesz korzystać bez wczytywania filmu. Osobny link **Obejrzyj w YouTube** przenosi poza Ranked. [Polityka prywatności Google](https://policies.google.com/privacy) opisuje zasady przetwarzania i przechowywania danych przez Google; Ranked nie może usunąć danych przechowywanych przez YouTube.
+Strony ćwiczeń pokazują lokalny obraz podglądu. Dopiero gdy dotkniesz go, aby odtworzyć film,
+Ranked wczytuje osadzony odtwarzacz YouTube. To żądanie przekazuje Google/YouTube Twój adres
+sieciowy oraz dane żądania przeglądarki i odtwarzacza, stały identyfikator filmu oraz informację o
+aplikacji odsyłającej, wskazującą Ranked. Ranked nie dodaje Twojego imienia i nazwiska, wymiarów
+ciała, dziennika treningów, planu treningowego, identyfikatora PostHog ani identyfikatora
+RevenueCat. Z ćwiczenia możesz korzystać bez wczytywania filmu. Osobny link **Obejrzyj w YouTube**
+przenosi poza Ranked. [Polityka prywatności Google](https://policies.google.com/privacy) opisuje
+zasady przetwarzania i przechowywania danych przez Google; Ranked nie może usunąć danych
+przechowywanych przez YouTube.
+
+### 3.5 Wyszukiwanie kodu kreskowego (Open Food Facts)
+
+Gdy skanujesz kod kreskowy na opakowaniu żywności lub go wpisujesz, Ranked najpierw szuka wśród
+produktów zapisanych na Twoim urządzeniu. Tylko jeśli produktu tam nie ma, aplikacja wysyła jedno
+żądanie do **Open Food Facts** (world.openfoodfacts.org), otwartej bazy danych o żywności. Żądanie
+zawiera numer kodu kreskowego, pola produktu potrzebne aplikacji (nazwa, wartości odżywcze,
+wielkość porcji i jednostka) oraz ogólną etykietę aplikacji z wersją aplikacji. Jak każde żądanie
+internetowe, przekazuje ono też Open Food Facts Twój adres sieciowy. Nie zawiera żadnego
+identyfikatora, żadnych danych o ciele ani niczego z Twoich zapisów. Obraz z aparatu użyty do
+skanowania nie jest wysyłany. Gdy zapisujesz produkt znaleziony w ten sposób, jest on zapisywany na
+Twoim urządzeniu, więc ponowne zeskanowanie nie wymaga żądania. Do serwerów Open Food Facts
+stosuje się jego własna polityka prywatności.
+
+### 3.6 Zdjęcie posiłku (Supabase i Anthropic)
+
+Jeśli obszar żywienia jest włączony, możesz zapisać posiłek ze zdjęcia za pomocą **Zapisz ze
+zdjęcia**. Przed pierwszym zdjęciem Ranked informuje Cię: „Twoje zdjęcie jest wysyłane do Claude,
+usługi AI firmy Anthropic, aby rozpoznać jedzenie. Ranked go nie zapisuje.” Zdjęcie jest wysyłane
+dopiero po dotknięciu **Dalej**. Jeśli dotkniesz **Anuluj**, nic nie jest wysyłane.
+
+Co dzieje się ze zdjęciem posiłku:
+
+- Ranked zmniejsza zdjęcie w telefonie (najwyżej 1 024 piksele na dłuższym boku) i zamienia je w
+  nowy obraz bez lokalizacji i innych metadanych. Ranked nie przechowuje zdjęcia w Twoim telefonie.
+- Aplikacja wysyła zdjęcie do funkcji serwerowej Ranked w **Supabase**. W tym celu aplikacja loguje
+  się do Supabase anonimowo, z losowym identyfikatorem użytkownika, który tworzy Supabase. To nie
+  jest konto: nie zawiera imienia i nazwiska, adresu e-mail ani konta Apple. Logowanie jest
+  zachowywane w pęku kluczy iPhone’a i może tam pozostać po usunięciu aplikacji.
+- Funkcja serwerowa przekazuje zdjęcie do **Anthropic** i jego modelu AI Claude, ze stałym
+  poleceniem wymienienia widocznych produktów spożywczych i oszacowania ich wagi w gramach.
+  Anthropic otrzymuje zdjęcie, ale nie Twój identyfikator użytkownika, Twój adres sieciowy ani
+  żadne inne dane z Ranked.
+- Anthropic odpowiada nazwami produktów, szacowanymi gramami i wartością pewności. Ranked pokazuje
+  je, a Ty poprawiasz je i potwierdzasz. Tylko wpisy, które potwierdzisz, są zapisywane w Twoim
+  telefonie, z kaloriami z własnej listy produktów aplikacji.
+- Funkcja serwerowa nie zapisuje zdjęcia ani odpowiedzi i nie zapisuje ich w swoim dzienniku. Jej
+  dziennik zawiera tylko status wyniku, czas trwania i liczbę produktów.
+- Na potrzeby dziennego limitu na użytkownika i jednego łącznego dla wszystkich użytkowników
+  Supabase przechowuje Twój losowy identyfikator użytkownika, datę i liczbę zdjęć wysłanych w danym
+  dniu. Te liczniki i anonimowy użytkownik nie są obecnie usuwane automatycznie.
+- Jak każde żądanie internetowe, żądanie przekazuje Supabase Twój adres sieciowy. Własne warunki
+  Supabase i Anthropic regulują ich dzienniki techniczne oraz to, jak długo Anthropic przechowuje
+  żądanie. [Polityka prywatności Anthropic](https://www.anthropic.com/legal/privacy) ·
+  [Polityka prywatności Supabase](https://supabase.com/privacy).
+
+Zdjęcia posiłków nie są wysyłane do PostHog ani RevenueCat. Możesz w każdej chwili zapisać jedzenie
+bez zdjęcia: wyszukaj je lub zeskanuj kod kreskowy.
 
 ---
 
 ## 4. Czego Ranked nie robi
 
-- **Żadnych kont.** Nigdy się nie logujesz. Nie istnieje żaden Twój profil na jakimkolwiek serwerze.
-- **Żadnego Apple Zdrowie.** Ranked ani nie czyta z aplikacji Zdrowie, ani do niej nie zapisuje.
+- **Żadnych kont w aplikacji.** Nigdy nie zakładasz konta ani się nie logujesz. Jeśli wyrazisz
+  zgodę, PostHog przechowuje pseudonimowy profil użycia; w przypadku zdjęcia posiłku Supabase
+  przechowuje anonimowy, losowy identyfikator użytkownika (§3.6). Ranked nie prowadzi konta z
+  Twoim imieniem i nazwiskiem ani danymi kontaktowymi.
+- **Żadnego zapisu do Apple Health.** Ranked tylko odczytuje dane wymienione w §2.1, wyłącznie
+  wtedy, gdy o to poprosisz, i nie przechowuje żadnych wartości dotyczących snu ani tętna.
+- **Żadnego przesyłania Twoich zapisanych zdjęć.** Twoje zdjęcie profilowe, początkowe i zdjęcia
+  postępów pozostają na Twoim urządzeniu (§2). Wysyłane jest tylko zdjęcie posiłku, które sam
+  zdecydujesz się przeanalizować, tak jak opisano w §3.6, i nie jest ono zapisywane.
+- **Żadnej analizy ciała na podstawie zdjęć.** Ta wersja nie analizuje zdjęć Twojego ciała.
 - **Żadnego śledzenia między aplikacjami ani stronami**, żadnego identyfikatora reklamowego, żadnych
   reklam w aplikacji, żadnych danych sprzedawanych ani przekazywanych brokerom danych.
 - **Żadnego serwera powiadomień.** Przypomnienia, które Ranked może wysyłać, są planowane lokalnie w
-  telefonie; nic na ich temat nie opuszcza urządzenia. Przed pierwszym z nich jesteś pytany o zgodę
-  i możesz je w każdej chwili wyłączyć w ustawieniach systemu iOS.
+  telefonie; nic na ich temat nie opuszcza urządzenia. Przed zaplanowaniem pierwszego z nich jesteś
+  pytany o zgodę i możesz je w każdej chwili wyłączyć w Ustawieniach iOS.
 
 ---
 
@@ -111,7 +303,11 @@ Na stronach ćwiczeń najpierw wyświetlany jest obraz podglądu zapisany na urz
 | Co | Podstawa |
 |---|---|
 | Zakupy i weryfikacja subskrypcji (§3.2) | Wykonanie umowy |
-| Statystyki użycia (§3.1) | Twoja zgoda; można ją w każdej chwili wycofać w Ustawieniach ▸ Dane i prywatność |
+| Statystyki użycia (§3.1) | Twoja zgoda, którą możesz w każdej chwili wycofać w Ustawieniach, zob. §8 |
+| Wyszukiwanie kodu kreskowego (§3.5) | Wykonanie umowy: wyszukiwanie, o które prosisz |
+| Dane z Apple Health (§2.1) | Twoja zgoda, której udzielasz w zezwoleniu iOS i którą możesz tam w każdej chwili wycofać. Dane są przetwarzane wyłącznie na Twoim urządzeniu. |
+| Aparat (§2.2) | Twoja prośba: sam uruchamiasz aparat i zezwalasz na niego w iOS. Obraz kodu kreskowego jest przetwarzany wyłącznie na Twoim urządzeniu. |
+| Zdjęcie posiłku (§3.6) | Twoja zgoda, której udzielasz przed pierwszym zdjęciem |
 
 **Obowiązują tu dwa porządki prawne, nie jeden.** Ranked jest prowadzony ze Szwajcarii, więc to
 zrewidowana szwajcarska federalna ustawa o ochronie danych (**revDSG**, obowiązująca od września
@@ -127,6 +323,10 @@ mocy art. 25 i nast. revDSG.
 - **PostHog** przetwarza statystyki użycia w Unii Europejskiej.
 - **RevenueCat, Inc.** ma siedzibę w Stanach Zjednoczonych i tam przetwarza dane zakupu opisane w
   §3.2.
+- **Open Food Facts** otrzymuje zapytania o kody kreskowe (§3.5) na swoich własnych serwerach.
+- **Supabase, Inc.** ma siedzibę w Stanach Zjednoczonych i prowadzi funkcję serwerową dla zdjęcia
+  posiłku (§3.6).
+- **Anthropic, PBC** ma siedzibę w Stanach Zjednoczonych i analizuje zdjęcie posiłku (§3.6).
 
 ---
 
@@ -139,19 +339,44 @@ a liczba, której nikt nie jest w stanie dotrzymać, jest w polityce prywatnośc
 Zapisy zakupów RevenueCat przechowuje tak długo, jak istnieje subskrypcja i jej historia; właśnie
 tego wymaga weryfikacja subskrypcji.
 
-Wszystko, co jest na urządzeniu, pozostaje tam do momentu usunięcia aplikacji.
+Wartości snu i tętna z Apple Health nie są przechowywane: znikają, gdy aplikacja zostaje zamknięta.
+
+Zdjęć posiłków nie przechowuje ani Ranked, ani jego funkcja serwerowa. Liczniki dziennego limitu
+zdjęć oraz anonimowy identyfikator użytkownika w Supabase są obecnie przechowywane bez stałego
+terminu usunięcia. To, jak długo Anthropic przechowuje żądanie, reguluje regulamin Anthropic.
+
+Wszystko inne na Twoim urządzeniu pozostaje tam do momentu, gdy usuniesz to w aplikacji lub usuniesz
+aplikację.
 
 ---
 
 ## 8. Twoje prawa
 
-Możesz w każdej chwili wycofać zgodę na analitykę w Ustawieniach ▸ Dane i prywatność bez podawania przyczyny. Nowe zdarzenia zostają natychmiast zatrzymane, ale już przesłane dane nie są automatycznie usuwane, a subskrypcja App Store nie zostaje anulowana.
+Możesz w każdej chwili:
 
-Lokalne dane treningowe możesz usunąć w Ustawieniach ▸ Dane i prywatność ▸ *Usuń lokalne dane treningowe* albo usuwając aplikację. Subskrypcją zarządzasz i anulujesz ją oddzielnie na swoim koncie Apple.
+- **Wycofać zgodę na analitykę** w Ustawienia ▸ Konto i dane (Account and data). Natychmiast
+  zatrzymuje to nowe zdarzenia analityczne, bez konieczności podawania przyczyny. Możesz zamiast
+  tego wyłączyć tylko powiązanie użycia z subskrypcją; zatrzymuje to nowe zdarzenia powiązane,
+  podczas gdy udostępnianie użycia pozostaje włączone. Żadne z tych działań nie anuluje Twojej
+  subskrypcji ani automatycznie nie usuwa zdarzeń już wysłanych.
+- **Zatrzymać dostęp do Apple Health** w Ustawienia ▸ Apple Health lub w aplikacji Zdrowie (§2.1)
+  oraz **zatrzymać dostęp do aparatu** w Ustawieniach iOS.
+- **Usunąć lokalne dane treningowe** w Ustawienia ▸ Konto i dane (Account and data) ▸ *Usuń lokalne
+  dane treningowe* albo usunąć aplikację. Usuwa to lokalne zapisy aplikacji, w tym Twoje wymiary
+  ciała, kontrole sylwetki, wpisy o żywieniu i Twoje zdjęcia; nie anuluje to Twojej subskrypcji
+  App Store.
+- **Zapytać nas o dane już wysłane do PostHog.** Ranked nie ma konta użytkownika w aplikacji, ale
+  opcjonalne stałe odniesienie do zakupu może powiązać zdarzenia z tą samą subskrypcją.
+  Przybliżona data lub sam model urządzenia mogą nie pozwolić nam wiarygodnie zidentyfikować
+  Twojego profilu. Skontaktuj się z nami, a wyjaśnimy, co możemy zidentyfikować, i rozpatrzymy
+  każde możliwe do zweryfikowania żądanie dostępu, sprostowania lub usunięcia. Nie przesyłaj
+  e-mailem danych logowania do swojego konta Apple.
+- **Zażądać kopii** danych, które usługa przechowuje pod Twoim identyfikatorem, poprosić nas o ich
+  **sprostowanie** albo o **ograniczenie** ich przetwarzania na czas rozpatrywania żądania.
+- **Złożyć skargę do organu nadzorczego** w swoim kraju — w Szwajcarii jest nim federalny komisarz
+  ds. ochrony danych i informacji (FDPIC).
 
-W sprawie danych przesłanych już do PostHog napisz na **dylan.schmid538@gmail.com**. Ranked nie ma kont w aplikacji, ale za Twoją zgodą identyfikator analityczny może zostać pseudonimowo powiązany z wynikiem okresu próbnego i subskrypcji. Przybliżona data lub model urządzenia mogą nie wystarczyć, by wiarygodnie odnaleźć profil. Wyjaśnimy, co możemy zidentyfikować, i rozpatrzymy możliwe do zweryfikowania żądania dostępu, sprostowania lub usunięcia. Nie przesyłaj danych logowania do konta Apple.
-
-Możesz zażądać ograniczenia przetwarzania i złożyć skargę do organu nadzorczego w swoim kraju; w Szwajcarii jest nim federalny komisarz ds. ochrony danych i informacji (FDPIC).
+W każdej z tych spraw napisz na **dylan.schmid538@gmail.com**.
 
 ---
 

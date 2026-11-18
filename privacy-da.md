@@ -17,17 +17,18 @@ Ranked drives af **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Schweiz*
 
 ## 1. Kort fortalt
 
-**Din alder, dit køn, din højde og din kropsvægt forlader aldrig din enhed.** Rangformlen bruger dem på telefonen. De sendes hverken til os eller til analysetjenesten. Det samme gælder dine kropstjek, dine fotos, dine ernæringsregistreringer og alt, hvad Ranked læser fra Apple Health (§2).
+**Din alder, dit køn, din højde og din kropsvægt forlader aldrig din enhed.** Rangformlen bruger dem på telefonen. De sendes hverken til os eller til analysetjenesten. Det samme gælder dine kropstjek, dine gemte fotos (profil-, start- og fremgangsfotos), dine ernæringsregistreringer og alt, hvad Ranked læser fra Apple Health (§2).
 
-Fem slags oplysninger kan forlade din enhed:
+Seks slags oplysninger kan forlade din enhed:
 
 1. **Brugsstatistik**, kun hvis du vælger at dele den. Deling er slået fra, medmindre du vælger det, og du kan til enhver tid trække dit valg tilbage (§3.1).
 2. **Købsoplysninger**, så App Store-abonnementet kan kontrolleres. Apple håndterer betalingen; vi ser aldrig dine betalingsoplysninger (§3.2).
 3. **Feedback- og supportbeskeder**, kun når du selv vælger at sende en. Du kan også oplyse en e-mailadresse eller et telefonnummer med samtykke til et svar (§3.3).
 4. **En videoanmodning til YouTube**, kun når du starter en instruktionsvideo (§3.4).
 5. **En produktstregkode**, kun når du scanner eller indtaster en, og produktet ikke allerede er gemt på din enhed (§3.5).
+6. **Et måltidsfoto**, kun når du registrerer et måltid ud fra et foto og har sagt ja hertil før det første foto (§3.6).
 
-Ranked sporer dig ikke på tværs af andre apps eller websteder og viser ingen reklamer. Appen læser kun data fra Apple Health, efter du har bedt den om det, og skriver intet til Sundhed (§2.1). Den bruger kun kameraet, når du scanner en stregkode eller tager et fremgangsfoto (§2.2).
+Ranked sporer dig ikke på tværs af andre apps eller websteder og viser ingen reklamer. Appen læser kun data fra Apple Health, efter du har bedt den om det, og skriver intet til Sundhed (§2.1). Den bruger kun kameraet, når du scanner en stregkode, tager et fremgangsfoto eller fotograferer et måltid (§2.2).
 
 ---
 
@@ -67,8 +68,9 @@ Ranked bruger kun kameraet, når du selv starter det, og iOS beder om din tillad
 
 - **For at scanne en stregkode** på fødevareemballage. Kamerabilledet behandles på din telefon for at aflæse nummeret. Billedet gemmes ikke og sendes ikke; kun nummeret kan slås op som beskrevet i §3.5. Du kan også indtaste nummeret i stedet.
 - **For at tage et fremgangsfoto** under et kropstjek. Fotoet gemmes kun på din enhed, som beskrevet i §2. Du kan også vælge et foto fra dit bibliotek i stedet.
+- **For at fotografere et måltid**, hvis du bruger **Registrér fra foto** i ernæringsområdet. Fotoet sendes til analyse som beskrevet i §3.6 og gemmes ikke. Du kan også vælge et foto fra dit bibliotek i stedet.
 
-Denne version af Ranked analyserer ikke fotos af din krop eller dine måltider. Du kan til enhver tid trække kameraadgangen tilbage i iOS-indstillinger.
+Denne version af Ranked analyserer ikke fotos af din krop. Du kan til enhver tid trække kameraadgangen tilbage i iOS-indstillinger.
 
 ---
 
@@ -115,13 +117,30 @@ Hvis du vælger at sende feedback eller en supportanmodning, sender Ranked beske
 
 Når du scanner en stregkode på fødevareemballage eller indtaster en, søger Ranked først blandt de fødevarer, der er gemt på din enhed. Kun hvis produktet ikke findes dér, sender appen én anmodning til **Open Food Facts** (world.openfoodfacts.org), en åben fødevaredatabase. Anmodningen indeholder stregkodenummeret, de produktfelter, appen har brug for (navn, næringsværdier, portionsstørrelse og enhed), og en generisk appbetegnelse med appversionen. Som enhver internetanmodning giver den også Open Food Facts din netværksadresse. Den indeholder ingen identifikator, ingen kropsdata og intet fra dine registreringer. Kamerabilledet, der bruges til scanningen, sendes ikke. Når du registrerer et produkt, der er fundet på denne måde, gemmes det på din enhed, så en ny scanning af det ikke kræver en anmodning. Open Food Facts' egen privatlivspolitik gælder for dets servere.
 
+### 3.6 Måltidsfoto (Supabase og Anthropic)
+
+Hvis ernæringsområdet er slået til, kan du registrere et måltid ud fra et foto med **Registrér fra foto**. Før det første foto fortæller Ranked dig: "Dit foto sendes til Claude, Anthropics AI-tjeneste, for at genkende maden. Ranked gemmer det ikke." Et foto sendes først, når du trykker på **Fortsæt**. Hvis du trykker på **Annuller**, sendes intet.
+
+Hvad der sker med et måltidsfoto:
+
+- Ranked gør fotoet mindre på din telefon (højst 1.024 pixel på den lange led) og omdanner det til et nyt billede uden placering eller andre metadata. Ranked gemmer ikke fotoet på din telefon.
+- Appen sender fotoet til en serverfunktion, som Ranked har hos **Supabase**. Til dette logger appen anonymt ind hos Supabase med et tilfældigt bruger-id, som Supabase opretter. Det er ikke en konto: det indeholder intet navn, ingen e-mailadresse og ingen Apple-konto. Indlogningen opbevares i iPhones nøglering og kan blive der, også efter at appen er slettet.
+- Serverfunktionen videregiver fotoet til **Anthropic** og dets AI-model Claude med en fast instruktion om at opregne de synlige fødevarer og anslå deres vægt i gram. Anthropic modtager fotoet, men ikke dit bruger-id, din netværksadresse eller andre data fra Ranked.
+- Anthropic svarer med fødevarenavne, anslåede gram og en sikkerhedsværdi. Ranked viser dem, og du retter og bekræfter dem. Kun de poster, du bekræfter, gemmes på din telefon, med kalorier fra appens egen fødevareliste.
+- Serverfunktionen gemmer hverken fotoet eller svaret og skriver dem ikke i sin log. Dens log indeholder kun resultatstatus, varighed og antallet af fødevarer.
+- Til en daglig grænse pr. bruger og en samlet grænse for alle brugere gemmer Supabase dit tilfældige bruger-id, datoen og antallet af fotos, der er sendt den dag. Disse tællere og den anonyme bruger slettes i øjeblikket ikke automatisk.
+- Som enhver internetanmodning giver anmodningen Supabase din netværksadresse. Supabases og Anthropics egne vilkår gælder for deres tekniske logs og for, hvor længe Anthropic opbevarer en anmodning. [Anthropics privatlivspolitik](https://www.anthropic.com/legal/privacy) · [Supabases privatlivspolitik](https://supabase.com/privacy).
+
+Måltidsfotos sendes ikke til PostHog eller RevenueCat. Du kan til enhver tid registrere mad uden foto: søg efter den eller scan en stregkode.
+
 ---
 
 ## 4. Hvad Ranked ikke gør
 
-- **Ingen appkonti.** Du logger aldrig ind. Hvis du tilvælger det, opbevarer PostHog en pseudonym brugsprofil; Ranked har ingen konto med dit navn eller dine kontaktoplysninger.
+- **Ingen appkonti.** Du opretter aldrig en konto og logger aldrig ind. Hvis du tilvælger det, opbevarer PostHog en pseudonym brugsprofil; til måltidsfotoet opbevarer Supabase et anonymt, tilfældigt bruger-id (§3.6). Ranked har ingen konto med dit navn eller dine kontaktoplysninger.
 - **Ingen skrivning til Apple Health.** Ranked læser kun de data, der er anført i §2.1, kun efter du har bedt om det, og gemmer ingen af søvn- og hjerteværdierne.
-- **Ingen fotoanalyse og ingen fotoupload.** Dine fotos bliver på din enhed (§2, §2.2).
+- **Ingen upload af dine gemte fotos.** Dine profil-, start- og fremgangsfotos bliver på din enhed (§2). Kun et måltidsfoto, du vælger at få analyseret, sendes, som beskrevet i §3.6, og det gemmes ikke.
+- **Ingen kropsanalyse ud fra fotos.** Denne version analyserer ikke fotos af din krop.
 - **Ingen sporing på tværs af apps eller websteder**, ingen reklameidentifikator, ingen reklamer i appen og ingen data, der sælges eller gives til datamæglere.
 - **Ingen pushserver.** De påmindelser, Ranked kan sende, planlægges lokalt på din telefon; intet om dem forlader enheden. Du bliver spurgt, før den første planlægges, og du kan når som helst slå dem fra i iOS-indstillinger.
 
@@ -135,7 +154,8 @@ Når du scanner en stregkode på fødevareemballage eller indtaster en, søger R
 | Brugsstatistik (§3.1) | Dit samtykke, som du til enhver tid kan trække tilbage i Indstillinger, se §8 |
 | Stregkodeopslag (§3.5) | Opfyldelse af en kontrakt: det opslag, du selv beder om |
 | Apple Health-data (§2.1) | Dit samtykke, som du giver i iOS-tilladelsen og til enhver tid kan trække tilbage dér. Dataene behandles kun på din enhed. |
-| Kamera (§2.2) | Din anmodning: du starter selv kameraet og tillader det i iOS. Billedet behandles kun på din enhed. |
+| Kamera (§2.2) | Din anmodning: du starter selv kameraet og tillader det i iOS. Et stregkodebillede behandles kun på din enhed. |
+| Måltidsfoto (§3.6) | Dit samtykke, som du giver før det første foto |
 
 **To love gælder her, ikke kun én.** Ranked drives fra Schweiz, så den reviderede schweiziske føderale databeskyttelseslov (**revDSG**, i kraft siden september 2023) regulerer behandlingen. **GDPR** gælder derudover, hvor appen bruges fra Den Europæiske Union eller Storbritannien. Hvis reglerne er forskellige, følger vi den strengere. Personer bosat i Schweiz har de samme grundlæggende rettigheder som anført i §8 efter artikel 25 ff. i revDSG.
 
@@ -146,6 +166,8 @@ Når du scanner en stregkode på fødevareemballage eller indtaster en, søger R
 - **PostHog** behandler brugsstatistikken i Den Europæiske Union.
 - **RevenueCat, Inc.** har hjemsted i USA og behandler købsoplysningerne beskrevet i §3.2 dér.
 - **Open Food Facts** modtager stregkodeopslag (§3.5) på sine egne servere.
+- **Supabase, Inc.** har hjemsted i USA og driver serverfunktionen til måltidsfotoet (§3.6).
+- **Anthropic, PBC** har hjemsted i USA og analyserer måltidsfotoet (§3.6).
 
 ---
 
@@ -156,6 +178,8 @@ Brugsstatistik gemmes så længe, som PostHogs opbevaringsperiode for vores abon
 Købsposter opbevares af RevenueCat, så længe abonnementet og dets historik findes, hvilket er nødvendigt for at kontrollere et abonnement.
 
 Søvn- og hjerteværdier fra Apple Health gemmes ikke: de er væk, når appen lukkes.
+
+Måltidsfotos opbevares hverken af Ranked eller af dets serverfunktion. Tællerne til den daglige fotogrænse og det anonyme bruger-id hos Supabase opbevares i øjeblikket uden en fast sletningsfrist. Hvor længe Anthropic opbevarer en anmodning, afgøres af Anthropics vilkår.
 
 Alt andet på din enhed bliver der, indtil du sletter det i appen eller sletter appen.
 
