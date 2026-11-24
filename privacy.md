@@ -356,9 +356,9 @@ What happens with a body photo:
   creates, separate from the one for meal photos (§3.6). This is not an account: it holds no name,
   no email address and no Apple Account. The sign-in is kept in the iPhone's keychain and can
   remain there after the app is deleted.
-- The request takes the same way as in §3.6: it arrives first in the network of **Cloudflare**, and
-  the app fixes the server function to Supabase's region in **Frankfurt, Germany (EU)**, where the
-  database with the counters and the anonymous user ID described below also is.
+- The request takes the same route as in §3.6: it arrives first in the network of **Cloudflare**,
+  and the app fixes the server function to Supabase's region in **Frankfurt, Germany (EU)**, where
+  the database with the counters and the anonymous user ID described below is also located.
 - From Frankfurt, the server function passes the photo and your sex to **Anthropic** and its AI
   model Claude, with a fixed instruction to judge only the visible body composition and estimate
   the body fat percentage. If you gave no sex, the server function tells Claude "male", because
