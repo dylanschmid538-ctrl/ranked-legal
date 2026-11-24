@@ -7,28 +7,29 @@ permalink: /privacy/ms/
 
 # Dasar Privasi · Calisthenics Skills – Ranked
 
-**Kemas kini terakhir: 2026-11-19**
+**Kemas kini terakhir: 2026-11-24**
 
 Dasar ini menerangkan data yang dikumpul oleh Ranked, ke mana data itu pergi, dan tindakan yang boleh anda ambil.
 
-Ranked dikendalikan oleh **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Switzerland**, hubungi **dylan.schmid538@gmail.com**. Beliau ialah pengawal data bagi pemprosesan yang diterangkan di sini.
+Ranked dikendalikan oleh **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Switzerland**, hubungi **dylan.schmid538@gmail.com**. Monica Dede Schmid ialah pengawal data bagi pemprosesan yang diterangkan di sini.
 
 ---
 
 ## 1. Ringkasan
 
-**Umur, jantina, tinggi dan berat badan anda tidak pernah meninggalkan peranti anda.** Formula kedudukan menggunakannya pada telefon anda. Maklumat ini tidak dihantar kepada kami, dan tidak dihantar kepada perkhidmatan analitik. Perkara yang sama terpakai kepada semakan badan anda, foto tersimpan anda (foto profil, permulaan dan kemajuan), catatan pemakanan anda dan segala yang dibaca oleh Ranked daripada Apple Health (§2).
+**Umur, tinggi dan berat badan anda tidak pernah meninggalkan peranti anda.** Formula kedudukan menggunakannya pada telefon anda. Maklumat ini tidak dihantar kepada kami, dan tidak dihantar kepada perkhidmatan analitik. Jantina anda juga kekal pada peranti anda, kecuali jika anda menghantar foto badan untuk anggaran semasa persediaan: ketika itu ia dihantar bersama foto tersebut (§3.7). Semakan badan anda, foto tersimpan anda (foto profil, permulaan dan kemajuan), catatan pemakanan anda dan segala yang dibaca oleh Ranked daripada Apple Health (§2) juga kekal pada peranti anda.
 
-Enam jenis data boleh meninggalkan peranti anda:
+Tujuh jenis data boleh meninggalkan peranti anda:
 
 1. **Statistik penggunaan**, hanya jika anda memilih untuk berkongsinya. Perkongsian dimatikan kecuali anda memilihnya, dan anda boleh menarik balik pilihan anda pada bila-bila masa (§3.1).
-2. **Data pembelian**, supaya langganan App Store dapat disahkan. Apple mengendalikan pembayaran; kami tidak pernah melihat butiran pembayaran anda (§3.2).
+2. **Data pembelian**, supaya langganan App Store dapat disahkan, dan pilihan yang anda buat dalam bantuan langganan jika anda membukanya. Apple mengendalikan pembayaran; kami tidak pernah melihat butiran pembayaran anda (§3.2).
 3. **Mesej maklum balas dan sokongan**, hanya apabila anda memilih untuk menghantarnya. Anda juga boleh memberikan alamat e-mel atau nombor telefon dengan persetujuan untuk balasan (§3.3).
 4. **Permintaan video kepada YouTube**, hanya apabila anda memulakan video tutorial (§3.4).
-5. **Kod bar produk**, hanya apabila anda mengimbas atau memasukkannya dan produk itu belum disimpan pada peranti anda (§3.5).
-6. **Foto hidangan**, hanya apabila anda merekodkan hidangan daripada foto dan telah bersetuju dengan perkara ini sebelum foto pertama (§3.6).
+5. **Kod bar produk atau carian produk**, hanya apabila anda mengimbas atau memasukkan kod bar yang produknya belum disimpan pada peranti anda, atau apabila anda mencari produk (§3.5).
+6. **Foto hidangan atau penerangan hidangan**, hanya apabila anda merekodkan hidangan daripada foto atau menerangkannya dengan kata-kata, dan hanya selepas anda bersetuju dengan perkara ini sebelum foto pertama (§3.6).
+7. **Foto badan**, bersama jantina anda jika anda memberikannya, hanya apabila anda memilih untuk menganggar lemak badan anda semasa persediaan dan mengambil atau memilih foto itu pada halaman yang menerangkan perkara ini (§3.7).
 
-Ranked tidak menjejaki anda merentas aplikasi atau laman web lain dan tidak memaparkan iklan. Ranked membaca data daripada Apple Health hanya selepas anda memintanya, dan tidak menulis apa-apa ke Health (§2.1). Ranked menggunakan kamera hanya apabila anda mengimbas kod bar atau mengambil foto kemajuan atau memotret hidangan (§2.2).
+Ranked tidak menjejaki anda merentas aplikasi atau laman web lain dan tidak memaparkan iklan. Ranked membaca data daripada Apple Health hanya selepas anda memintanya, dan tidak menulis apa-apa ke Health (§2.1). Ranked menggunakan kamera hanya apabila anda mengimbas kod bar, mengambil foto kemajuan, memotret hidangan atau mengambil foto badan semasa persediaan (§2.2).
 
 ---
 
@@ -39,8 +40,8 @@ Disimpan dalam pangkalan data aplikasi pada telefon anda dan tidak pernah dihant
 - Setiap latihan, set, ulangan, tahanan dan berat tambahan yang anda rekodkan
 - Pelan latihan, jadual, peringatan dan pilihan anda
 - Jawapan anda daripada persediaan, seperti matlamat, pengalaman, peralatan dan hari latihan anda
-- Ukuran badan anda (umur, jantina, tinggi, berat badan), sama ada anda menaipnya sendiri atau mengambilnya daripada Apple Health (§2.1)
-- Matlamat anda, termasuk tahap lemak badan permulaan dan sasaran serta tahap aktiviti yang anda pilih
+- Ukuran badan anda (umur, jantina, tinggi, berat badan), sama ada anda menaipnya sendiri atau mengambilnya daripada Apple Health (§2.1). Hanya jantina anda boleh dihantar, bersama foto badan (§3.7).
+- Matlamat anda, termasuk tahap lemak badan permulaan dan sasaran serta tahap aktiviti yang anda pilih. Jika anda mengambil tahap permulaan daripada anggaran foto badan, hanya tahap yang anda sahkan disimpan, bukan foto atau peratusan anggaran itu (§3.7).
 - Semakan badan anda: tarikh, berat dan tahap lemak badan, serta sumber tahap itu (dipilih oleh anda, atau "Tidak tahu" (*I don't know*)). Tahap lemak badan ialah jalur kasar seperti "Terbentuk" (*Lean*), bukan peratusan yang diukur.
 - Pemakanan anda, jika anda menghidupkan bahagian pemakanan: hidangan dan makanan yang anda rekodkan, pelan hidangan, makanan yang anda simpan atau imbas (imbasan dicari seperti dalam §3.5), dan suplemen yang anda jejaki. Sasaran kalori dan protein dikira pada telefon anda daripada profil dan matlamat anda.
 - Nota latihan anda
@@ -55,10 +56,10 @@ Memadamkan aplikasi akan memadamkan semua ini daripada peranti. Kami tidak boleh
 
 ### 2.1 Apple Health (baca sahaja)
 
-Ranked boleh membaca data daripada Apple Health di dua tempat. Ranked meminta kebenaran anda daripada iOS terlebih dahulu, dan tidak menulis apa-apa ke Apple Health.
+Ranked boleh membaca dua jenis data daripada Apple Health. Ranked meminta kebenaran anda daripada iOS terlebih dahulu, dan tidak menulis apa-apa ke Apple Health.
 
-- **Semasa persediaan.** Jika anda mengetik **Import daripada Apple Health** pada skrin untuk nombor anda, Ranked meminta untuk membaca tarikh lahir, tinggi dan berat anda. Ranked membacanya sekali sahaja, mengira umur anda dalam tahun penuh, dan mengisi nombor anda. Anda masih boleh mengubahnya. Nombor yang anda sahkan disimpan seperti nombor yang anda taip sendiri (§2). Tarikh lahir anda sendiri tidak disimpan.
-- **Di bawah Badan (*Body*).** Jika anda menyambungkan Apple Health di sana, atau menghidupkan **Baca nilai daripada Apple Health** (*Read values from Apple Health*) dalam Tetapan ▸ Apple Health, Ranked meminta untuk membaca tidur anda (tempoh dan masa), kadar denyutan jantung rehat anda dan variasi kadar denyutan jantung (HRV) anda. Ranked membaca nilai kira-kira enam minggu yang lalu dan memaparkannya, bersama anggaran pemulihan yang dikira pada telefon anda. Nilai ini disimpan hanya dalam memori aplikasi semasa ia berjalan: Ranked tidak menyimpannya, dan widget tidak memaparkannya. Selagi suis dimatikan, tiada apa-apa dibaca.
+- **Nombor anda, semasa persediaan.** Jika anda mengetik **Import daripada Apple Health** pada skrin untuk nombor anda, Ranked meminta untuk membaca tarikh lahir, tinggi dan berat anda. Ranked membacanya sekali sahaja, mengira umur anda dalam tahun penuh, dan mengisi nombor anda. Anda masih boleh mengubahnya. Nombor yang anda sahkan disimpan seperti nombor yang anda taip sendiri (§2). Tarikh lahir anda sendiri tidak disimpan.
+- **Nilai tidur dan jantung, semasa persediaan atau di bawah Badan (*Body*).** Jika anda mengetik **Connect Apple Health** (sambung Apple Health) pada halaman persediaan untuknya, menyambungkan Apple Health di bawah Badan, atau menghidupkan **Baca nilai daripada Apple Health** (*Read values from Apple Health*) dalam Tetapan ▸ Apple Health, Ranked meminta untuk membaca tidur anda (tempoh dan masa), kadar denyutan jantung rehat anda dan variasi kadar denyutan jantung (HRV) anda. Ranked membaca nilai kira-kira enam minggu yang lalu dan memaparkannya, bersama anggaran pemulihan yang dikira pada telefon anda. Nilai ini disimpan hanya dalam memori aplikasi semasa ia berjalan: Ranked tidak menyimpannya, dan widget tidak memaparkannya. Selagi suis dimatikan, tiada apa-apa dibaca.
 
 Ranked tidak menghantar sebarang data Apple Health kepada kami, kepada perkhidmatan analitik atau kepada sesiapa pun, dan tidak menyimpannya dalam iCloud. Anda boleh menarik balik akses pada bila-bila masa dalam aplikasi Health (Profile ▸ Apps ▸ Ranked), dan anda boleh mematikan bacaan dalam Tetapan ▸ Apple Health.
 
@@ -68,9 +69,10 @@ Ranked menggunakan kamera hanya apabila anda sendiri memulakannya, dan iOS memin
 
 - **Untuk mengimbas kod bar** pada pembungkusan makanan. Gambar kamera diproses pada telefon anda untuk membaca nombor itu. Gambar itu tidak disimpan dan tidak dihantar; hanya nombor itu yang boleh dicari seperti yang diterangkan dalam §3.5. Anda juga boleh menaip nombor itu sebagai ganti.
 - **Untuk mengambil foto kemajuan** semasa semakan badan. Foto itu disimpan hanya pada peranti anda, seperti yang diterangkan dalam §2. Anda juga boleh memilih foto daripada pustaka anda sebagai ganti.
-- **Untuk memotret hidangan**, jika anda menggunakan **Catat daripada foto** dalam bahagian pemakanan. Foto itu dihantar untuk dianalisis seperti yang diterangkan dalam §3.6 dan tidak disimpan. Anda juga boleh memilih foto daripada pustaka anda sebagai ganti.
+- **Untuk memotret hidangan**, jika anda merekodkan hidangan daripada foto dalam bahagian pemakanan. Foto itu dihantar untuk dianalisis seperti yang diterangkan dalam §3.6 dan tidak disimpan. Anda juga boleh memilih foto daripada pustaka anda sebagai ganti.
+- **Untuk mengambil foto badan** semasa persediaan, jika anda memilih untuk menganggar lemak badan anda. Foto itu dihantar untuk anggaran seperti yang diterangkan dalam §3.7 dan tidak disimpan, termasuk pada telefon anda. Anda juga boleh memilih foto daripada pustaka anda sebagai ganti.
 
-Versi Ranked ini tidak menganalisis foto badan anda. Anda boleh menarik balik akses kamera pada bila-bila masa dalam Tetapan iOS.
+Selain foto badan dalam §3.7, Ranked tidak menganalisis foto badan anda. Anda boleh menarik balik akses kamera pada bila-bila masa dalam Tetapan iOS.
 
 ---
 
@@ -81,9 +83,9 @@ Versi Ranked ini tidak menganalisis foto badan anda. Anda boleh menarik balik ak
 Kami menggunakan **PostHog**, yang dihoskan di **Kesatuan Eropah**, untuk memahami cara aplikasi digunakan. Aplikasi menghantar senarai peristiwa yang tetap kepadanya:
 
 - langkah persediaan yang anda capai, selesaikan atau kembali daripadanya, dan berapa lama setiap satu mengambil masa;
-- beberapa jawapan persediaan, hanya sebagai pilihan tetap atau bilangan: jenis matlamat, tahap peralatan anda, hari latihan seminggu, senaman setiap sesi, halangan utama anda, sama ada anda menjawab soalan perbandingan dan kekuatan, sesi pertama yang anda pilih, dan sama ada anda menghidupkan peringatan. Ukuran badan dan teks bebas tidak pernah menjadi sebahagian daripadanya;
+- beberapa jawapan persediaan, hanya sebagai pilihan tetap atau bilangan: jenis matlamat, tahap peralatan anda, hari latihan seminggu, senaman setiap sesi, halangan utama anda, sama ada anda menjawab soalan perbandingan dan kekuatan, apa yang anda pilih pada halaman foto badan (foto, kemudian, tidak, atau berhenti semasa foto sedang dianalisis), cara anda menetapkan tahap lemak badan permulaan anda (daripada foto badan, dengan tangan, atau "Tidak tahu"), sama ada anda mengetik **Connect Apple Health** pada halaman persediaannya, sesi pertama yang anda pilih, sama ada anda menghidupkan peringatan, dan sama ada anda membuat janji pada akhir persediaan. Ukuran badan, jantina anda, foto badan, anggaran, tahap lemak badan itu sendiri dan teks bebas tidak pernah menjadi sebahagian daripadanya;
 - hasil penilaian awal: berapa banyak barisan kemahiran dan peringkat yang anda tuntut, kemahiran yang anda pilih sebagai matlamat, kedudukan permulaan anda dan kedudukan bagi setiap satu daripada enam kawasan badan anda;
-- apabila skrin pembelian dipaparkan atau ditutup, versi yang mana, pelan, harga, mata wang dan negara App Store yang dipaparkannya, dan apabila pembelian dimulakan, diselesaikan atau dipulihkan — bersama produk dan tawaran yang berkenaan; apabila aplikasi kemudian memerhatikan tempoh percubaan aktif atau langganan berbayar, sama ada akses aktif atau tamat tempoh, pilihan pembaharuan, dan sama ada pembatalan atau isu pengebilan dikesan, bersama produk dan sama ada ia pembelian sandbox (ini bukan rekod bagi setiap caj, dan ia tidak dihantar semasa aplikasi ditutup). Peristiwa tentang pembelian dan keadaan langganan hanya dihantar apabila pautan dengan langganan anda (di bawah) juga dihidupkan;
+- apabila skrin pembelian dipaparkan atau ditutup, versi yang mana, pelan, harga, mata wang dan negara App Store yang dipaparkannya, dan apabila pembelian dimulakan, diselesaikan atau dipulihkan — bersama produk dan tawaran yang berkenaan; apabila aplikasi kemudian memerhatikan tempoh percubaan aktif atau langganan berbayar, sama ada akses aktif atau tamat tempoh, pilihan pembaharuan, dan sama ada pembatalan atau isu pengebilan dikesan, bersama produk dan sama ada ia pembelian sandbox (ini bukan rekod bagi setiap caj, dan ia tidak dihantar semasa aplikasi ditutup). Peristiwa tentang pembelian, keadaan langganan dan bantuan langganan (§3.2) hanya dihantar apabila pautan dengan langganan anda (di bawah) juga dihidupkan;
 - apabila kedudukan anda berubah, dan kemahiran mana yang mencetuskannya;
 - apabila anda melepasi satu peringkat — kemahiran mana, peringkat mana, dan sama ada ia datang daripada set yang direkodkan, latihan yang diisi semula atau tuntutan manual;
 - apabila anda memilih pelan latihan (hanya bilangan hari latihan seminggu dan senaman) dan apabila anda membuka sesi latihan (hanya sama ada ia disambung semula, dari mana anda membukanya dan bilangan senaman yang dirancang);
@@ -91,7 +93,7 @@ Kami menggunakan **PostHog**, yang dihoskan di **Kesatuan Eropah**, untuk memaha
 
 Perisian PostHog di dalam aplikasi juga melampirkan maklumat teknikal standard pada setiap peristiwa — seperti model peranti, versi iOS, versi aplikasi, bahasa dan zon waktu anda. Aplikasi menambah bahasa yang anda pilih dalam Ranked dan sama ada ia dipasang daripada App Store atau versi ujian. Seperti mana-mana perkhidmatan internet, PostHog menerima alamat IP permintaan itu; ia boleh menerbitkan lokasi anggaran (negara atau bandar) daripadanya.
 
-**Apa yang tidak ada di dalamnya:** tiada nama, tiada butiran hubungan daripada borang maklum balas, tiada pengecam Akaun Apple, tiada umur, jantina, tinggi atau berat badan, tiada data Apple Health, tiada foto, tiada catatan pemakanan dan tiada catatan latihan individu.
+**Apa yang tidak ada di dalamnya:** tiada nama, tiada butiran hubungan daripada borang maklum balas, tiada pengecam Akaun Apple, tiada umur, jantina, tinggi atau berat badan, tiada data Apple Health, tiada foto, tiada anggaran lemak badan, tiada penerangan hidangan, tiada catatan pemakanan dan tiada catatan latihan individu.
 
 **Cara peristiwa dikumpulkan:** Selepas anda memilih untuk berkongsi data penggunaan, PostHog menjana pengecam rawak yang kekal pada peranti anda dan mengumpulkan peristiwa di bawahnya. Jika anda juga bersetuju untuk mengaitkan penggunaan dengan percubaan dan langganan anda, Ranked menghantar kepada PostHog satu rujukan stabil yang dicincang, yang diterbitkan daripada pengecam pemasangan rawak RevenueCat. Ini membolehkan kami mengaitkan penggunaan produk dengan hasil langganan tanpa menghantar nama, alamat e-mel, Akaun Apple, resit pembelian atau nota latihan. Rujukan itu berpseudonim, bukan tanpa nama: peristiwa yang dikaitkan dengannya masih boleh berkaitan dengan orang yang sama. Butiran hubungan daripada maklum balas tidak diserahkan kepada PostHog.
 
@@ -105,6 +107,8 @@ Untuk memaparkan tawaran semasa dan menyemak sama ada langganan anda aktif, apli
 
 Apabila anda mengetik **Pulihkan pembelian**, aplikasi meminta daripada Apple pembelian yang dibuat dengan Akaun Apple yang dilog masuk pada peranti dan menyerahkan hasilnya kepada RevenueCat dengan cara yang sama.
 
+Bantuan langganan disediakan melalui RevenueCat Customer Center. Apabila anda membukanya, RevenueCat memproses tindakan sokongan yang anda pilih dan sebarang pilihan tinjauan yang dibuat secara sukarela bersama rujukan pembelian anda untuk mengendalikan permintaan anda. Ini berasingan daripada borang maklum balas dalam §3.3; mesej dan maklumat hubungan daripada borang itu tidak dihantar kepada RevenueCat. Dengan persetujuan sukarela anda untuk analitik penggunaan dan pengaitan langganan, Ranked menghantar kategori tetap tindakan sokongan kepada PostHog, tanpa teks bebas atau maklumat hubungan. Jawapan tinjauan tidak dihantar kepada PostHog dalam versi ini. Membuka pengurusan langganan tidak mengesahkan pembatalan, dan melengkapkan permintaan bayaran balik tidak mengesahkan kelulusan bayaran balik.
+
 ### 3.3 Maklum balas dan sokongan (Cloudflare dan CloudKit)
 
 Jika anda memilih untuk menghantar maklum balas atau permintaan sokongan, Ranked menghantar mesej, kategori dan sumbernya kepada Cloudflare Worker. Worker itu menyimpannya dalam pangkalan data awam CloudKit Apple menggunakan kunci pelayan peribadi. Anda tidak perlu log masuk ke iCloud untuk menghantar mesej. Cloudflare Worker menggunakan alamat rangkaian permintaan itu untuk had teknikal terhadap penyalahgunaan; alamat mentah mahupun cincangannya tidak disimpan dalam rekod maklum balas CloudKit. Anda boleh bersetuju secara berasingan untuk menyertakan alamat e-mel atau nombor telefon supaya kami boleh membalas di luar aplikasi. Mesej dan butiran hubungan tidak dihantar kepada PostHog atau RevenueCat dan tidak dikaitkan dengan akaun aplikasi. Kami memproses mesej untuk menjawab permintaan anda dan butiran hubungan pilihan dengan persetujuan anda. Pada masa ini tiada tempoh pemadaman automatik yang tetap dikuatkuasakan untuk mesej atau butiran hubungan. Anda boleh meminta akses atau pemadaman dengan menghantar e-mel ke **dylan.schmid538@gmail.com**.
@@ -113,36 +117,63 @@ Jika anda memilih untuk menghantar maklum balas atau permintaan sokongan, Ranked
 
 Halaman senaman memaparkan imej pratonton setempat. Hanya apabila anda mengetiknya untuk memainkan video barulah Ranked memuatkan pemain YouTube terbenam. Permintaan itu memberikan Google/YouTube alamat rangkaian anda dan data permintaan pelayar/pemain, ID video yang tetap, dan perujuk aplikasi yang mengenal pasti Ranked. Ranked tidak menambahkan nama, ukuran badan, log latihan, pelan latihan, pengecam PostHog atau pengecam RevenueCat anda. Anda boleh menggunakan senaman tanpa memuatkan video. Pautan berasingan **Tonton di YouTube** membawa anda keluar daripada Ranked. [Dasar privasi Google](https://policies.google.com/privacy) menerangkan pemprosesan dan penyimpanannya; Ranked tidak dapat memadamkan data yang dipegang oleh YouTube.
 
-### 3.5 Carian kod bar (Open Food Facts)
+### 3.5 Carian kod bar dan carian produk (Open Food Facts)
 
-Apabila anda mengimbas kod bar pada pembungkusan makanan atau menaipnya, Ranked mula-mula mencari dalam kalangan makanan yang disimpan pada peranti anda. Hanya jika produk itu tiada di sana, aplikasi menghantar satu permintaan kepada **Open Food Facts** (world.openfoodfacts.org), pangkalan data makanan terbuka. Permintaan itu mengandungi nombor kod bar, medan produk yang diperlukan aplikasi (nama, nilai pemakanan, saiz hidangan dan unit) dan label aplikasi generik bersama versi aplikasi. Seperti mana-mana permintaan internet, ia juga memberikan alamat rangkaian anda kepada Open Food Facts. Ia tidak mengandungi pengecam, tiada data badan dan tiada apa-apa daripada log anda. Gambar kamera yang digunakan untuk pengimbasan tidak dihantar. Apabila anda merekodkan produk yang ditemui dengan cara ini, ia disimpan pada peranti anda, jadi mengimbasnya semula tidak memerlukan permintaan. Dasar privasi Open Food Facts sendiri terpakai pada pelayannya.
+Apabila anda mengimbas kod bar pada pembungkusan makanan atau menaipnya, Ranked mula-mula mencari dalam kalangan makanan yang disimpan pada peranti anda. Hanya jika produk itu tiada di sana, aplikasi menghantar satu permintaan kepada **Open Food Facts** (world.openfoodfacts.org), pangkalan data makanan terbuka. Permintaan itu mengandungi nombor kod bar, medan produk yang diperlukan aplikasi (nama, nilai pemakanan, saiz hidangan dan unit) dan label aplikasi dengan nama aplikasi, versinya dan alamat halaman App Store-nya. Seperti mana-mana permintaan internet, ia juga memberikan alamat rangkaian anda kepada Open Food Facts. Ia tidak mengandungi pengecam, tiada data badan dan tiada apa-apa daripada log anda. Gambar kamera yang digunakan untuk pengimbasan tidak dihantar. Apabila anda merekodkan produk yang ditemui dengan cara ini, ia disimpan pada peranti anda, jadi mengimbasnya semula tidak memerlukan permintaan.
 
-### 3.6 Foto hidangan (Supabase dan Anthropic)
+Dalam bahagian pemakanan anda juga boleh mencari produk berbungkus dalam Open Food Facts dengan **Cari produk**. Carian dihantar hanya apabila anda mengesahkannya (dengan butang atau Return), tidak pernah semasa anda menaip, dan paling banyak sepuluh kali seminit. Permintaan itu mengandungi perkataan yang anda taip, bahasa aplikasi, medan produk yang diperlukan aplikasi dan label aplikasi yang sama, dan ia memberikan alamat rangkaian anda kepada Open Food Facts; ia tidak mengandungi pengecam, tiada data badan dan tiada apa-apa daripada log anda. Produk yang ditemui disimpan dalam cache pada peranti anda selama paling lama 30 hari (paling banyak 500 produk), yang bukan sebahagian daripada sandaran anda, jadi carian yang sama dalam tempoh itu tidak memerlukan permintaan baharu. *Padam data latihan setempat* (§8) membuang cache ini.
 
-Jika bahagian pemakanan dihidupkan, anda boleh merekodkan hidangan daripada foto dengan **Catat daripada foto**. Sebelum foto pertama, Ranked memberitahu anda: "Foto anda dihantar kepada Claude, perkhidmatan AI Anthropic, untuk mengecam makanan. Ranked tidak menyimpannya. Anda boleh menarik balik persetujuan dalam Tetapan." Foto hanya dihantar selepas anda mengetik **Hantar foto**. Jika anda mengetik **Batal**, tiada apa-apa dihantar. Cara menarik balik persetujuan ini diterangkan dalam §8.
+Dasar privasi Open Food Facts sendiri terpakai pada pelayannya.
 
-Apa yang berlaku dengan foto hidangan:
+### 3.6 Foto hidangan dan penerangan hidangan (Supabase dan Anthropic)
 
-- Ranked mengecilkan foto pada telefon anda (paling banyak 1,024 piksel pada sisi yang terpanjang) dan menukarnya menjadi imej baharu tanpa lokasi atau metadata lain. Ranked tidak menyimpan foto itu pada telefon anda.
-- Aplikasi menghantar foto kepada fungsi pelayan Ranked di **Supabase**. Untuk ini, aplikasi log masuk ke Supabase secara tanpa nama, dengan ID pengguna rawak yang dicipta oleh Supabase. Ini bukan akaun: ia tidak mengandungi nama, alamat e-mel atau Akaun Apple. Log masuk itu disimpan dalam rantai kunci (*keychain*) iPhone dan boleh kekal di sana selepas aplikasi dipadamkan.
+Jika bahagian pemakanan dihidupkan, anda boleh merekodkan hidangan daripada foto (**Photo** (foto)) atau menerangkannya dengan kata-kata (**Text** (teks)). Sebelum foto pertama, Ranked memberitahu anda: "Foto atau penerangan anda dihantar kepada Claude, perkhidmatan AI Anthropic, untuk mengecam makanan. Ranked tidak menyimpan kedua-duanya. Anda boleh menarik balik persetujuan dalam Tetapan." Foto hanya dihantar selepas anda mengetik **Hantar foto**. Jika anda mengetik **Batal**, tiada apa-apa dihantar. Cara menarik balik persetujuan ini diterangkan dalam §8.
+
+Tanpa persetujuan ini, penerangan tidak pernah meninggalkan telefon anda: Ranked membacanya dengan senarai makanannya sendiri pada peranti. Dengan persetujuan ini, penerangan dihantar apabila anda mengetik **Analisis**. Dalam senarai makanan yang dikenali, anda juga boleh membetulkan ayat yang menerangkan apa yang dikenali dan menghantarnya semula sebagai penerangan (**Analisis semula**).
+
+Apa yang berlaku dengan foto hidangan atau penerangan hidangan:
+
+- Ranked mengecilkan foto pada telefon anda (paling banyak 1,024 piksel pada sisi yang terpanjang) dan menukarnya menjadi imej baharu tanpa lokasi atau metadata lain. Ranked tidak menyimpan foto itu pada telefon anda. Daripada penerangan, Ranked membuang aksara kawalan dan menghantar paling banyak 500 aksara yang pertama.
+- Aplikasi menghantar foto atau penerangan itu, bersama bahasa aplikasi (contohnya "de-CH"), kepada fungsi pelayan Ranked di **Supabase** (`food-scan`). Untuk ini, aplikasi log masuk ke Supabase secara tanpa nama, dengan ID pengguna rawak yang dicipta oleh Supabase. Ini bukan akaun: ia tidak mengandungi nama, alamat e-mel atau Akaun Apple. Log masuk itu disimpan dalam rantai kunci (*keychain*) iPhone dan boleh kekal di sana selepas aplikasi dipadamkan.
 - Setiap permintaan kepada Supabase mula-mula tiba dalam rangkaian **Cloudflare** dan dari sana diteruskan kepada Supabase. Aplikasi menetapkan fungsi pelayan itu pada wilayah Supabase di **Frankfurt, Jerman (EU)**; menurut Supabase, fungsi yang ditetapkan pada sesuatu wilayah tidak dipindahkan ke wilayah lain, walaupun semasa gangguan. Pangkalan data Supabase, yang menyimpan pembilang dan ID pengguna tanpa nama yang diterangkan di bawah, juga terletak di Frankfurt.
-- Dari Frankfurt, fungsi pelayan itu menyerahkan foto kepada **Anthropic** dan model AI-nya Claude, dengan arahan tetap untuk menyenaraikan makanan yang kelihatan dan menganggar beratnya dalam gram. Anthropic menerima foto itu, tetapi tidak menerima ID pengguna anda, alamat rangkaian anda atau sebarang data lain daripada Ranked.
-- Anthropic menjawab dengan nama makanan, anggaran gram dan nilai keyakinan. Ranked memaparkannya, dan anda membetulkan serta mengesahkannya. Hanya entri yang anda sahkan disimpan pada telefon anda, dengan kalori daripada senarai makanan aplikasi sendiri.
-- Fungsi pelayan itu tidak menyimpan foto atau jawapan itu dan tidak menulisnya ke lognya. Bagi setiap panggilan, lognya hanya mengandungi status hasil, tempoh, bilangan makanan yang dikenali dan jumlah pemprosesan AI yang digunakan (token untuk input dan output). Ia tidak mengandungi foto, jawapan daripada AI atau ID pengguna.
-- Bagi had harian bagi setiap pengguna dan satu lagi merentas semua pengguna, Supabase menyimpan ID pengguna rawak anda, tarikh dan bilangan foto yang dihantar pada hari itu. Tempoh pembilang ini disimpan diterangkan dalam §7.
+- Dari Frankfurt, fungsi pelayan itu menyerahkan foto atau penerangan itu dan bahasanya kepada **Anthropic** dan model AI-nya Claude, dengan arahan tetap untuk menyenaraikan makanan dan minuman serta menganggar beratnya dalam gram dan nilai pemakanannya. Anthropic menerima foto atau penerangan itu dan bahasanya, tetapi tidak menerima ID pengguna anda, alamat rangkaian anda atau sebarang data lain daripada Ranked.
+- Anthropic menjawab dengan nama makanan dalam bahasa anda dan dalam bahasa Inggeris, anggaran gram, nilai keyakinan, anggaran nilai pemakanan bagi setiap 100 g, sama ada sesuatu makanan ialah hidangan, sebahagian daripada hidangan atau produk berbungkus, dan satu ayat yang menerangkan apa yang dikenali. Pada telefon anda, Ranked memadankan setiap makanan dengan senarai makanannya sendiri dan memaparkan hasilnya, dan anda membetulkan serta mengesahkannya. Hanya entri yang anda sahkan disimpan pada telefon anda — dengan nilai daripada senarai makanan aplikasi atau, jika tiada makanan yang sepadan, nilai anggaran, yang ditandakan oleh aplikasi sebagai anggaran.
+- Fungsi pelayan itu tidak menyimpan foto, penerangan, bahasa atau jawapan itu dan tidak menulisnya ke lognya. Bagi setiap panggilan, lognya hanya mengandungi status hasil, tempoh, sama ada foto atau penerangan yang dihantar, bilangan makanan yang dikenali atau, jika tiada, jenis sebabnya, dan jumlah pemprosesan AI yang digunakan (token untuk input dan output). Ia tidak mengandungi foto, penerangan, jawapan daripada AI atau ID pengguna.
+- Bagi had harian bagi setiap pengguna dan satu lagi merentas semua pengguna, Supabase menyimpan ID pengguna rawak anda, tarikh dan bilangan foto dan penerangan yang dihantar pada hari itu. Tempoh pembilang ini disimpan diterangkan dalam §7.
 - Pada setiap log masuk tanpa nama, Supabase menyimpan alamat IP dan *user agent* bagi permintaan itu (nama dan versi aplikasi serta pengecam sistem iOS). Ini disimpan paling lama selagi ID pengguna tanpa nama itu disimpan (§7).
 - Seperti mana-mana permintaan internet, permintaan itu memberikan alamat rangkaian anda kepada Supabase. Supabase juga menyimpan log teknikal platformnya, sebahagiannya mengandungi alamat IP, contohnya bagi permintaan masuk dan log masuk. Bagi pelan kami sekarang, Supabase menyatakan tempoh penyimpanan log selama 1 hari untuk API dan pangkalan datanya; Supabase tidak menyatakan sama ada tempoh yang sama terpakai pada lognya yang lain, seperti log bagi log masuk dan fungsi pelayan. Tempoh Anthropic menyimpan sesuatu permintaan dikawal oleh terma Anthropic. [Dasar privasi Anthropic](https://www.anthropic.com/legal/privacy) · [Dasar privasi Supabase](https://supabase.com/privacy).
 
-Foto hidangan tidak dihantar kepada PostHog atau RevenueCat. Anda boleh merekodkan makanan tanpa foto pada bila-bila masa: cari makanan itu atau imbas kod bar.
+Foto hidangan dan penerangan hidangan tidak dihantar kepada PostHog atau RevenueCat. Anda boleh merekodkan makanan tanpa foto atau penerangan yang dihantar kepada Anthropic pada bila-bila masa: cari makanan itu, imbas kod bar, atau terangkannya tanpa persetujuan di atas.
+
+### 3.7 Anggaran lemak badan daripada foto (Supabase dan Anthropic)
+
+Semasa persediaan, sebelum anda memilih tahap lemak badan permulaan anda, Ranked boleh menawarkan untuk menganggar lemak badan anda daripada satu foto bahagian atas badan anda. Halaman itu hanya ditawarkan jika umur yang anda berikan semasa persediaan ialah 18 tahun atau lebih. Ia bersifat pilihan: anda boleh mengetik **Kemudian** atau **Tidak**, atau memilih tahap itu sendiri.
+
+Sebelum apa-apa dihantar, halaman itu memberitahu anda ke mana foto itu pergi: "Foto dan jantina anda dihantar kepada perkhidmatan AI Claude daripada Anthropic di Amerika Syarikat." — atau, jika anda tidak memberikan jantina anda, "Foto anda dihantar kepada perkhidmatan AI Claude daripada Anthropic di Amerika Syarikat." — dan bahawa Ranked tidak menyimpan foto itu, termasuk pada iPhone anda. Kamera dibuka hanya apabila anda mengetik **Ambil foto**, dan pustaka foto anda hanya apabila anda mengetik **Tambah foto**; iOS meminta akses kamera pada ketika itu. Foto yang anda ambil atau pilih pada halaman ini dihantar; ini ialah persetujuan anda untuk foto itu. Tanpanya, tiada apa-apa dihantar.
+
+Apa yang berlaku dengan foto badan:
+
+- Ranked mengecilkan foto pada telefon anda (paling banyak 1,024 piksel pada sisi yang terpanjang) dan menukarnya menjadi imej baharu tanpa lokasi atau metadata lain. Ranked menyimpannya hanya dalam memori aplikasi sehingga jawapan tiba, supaya foto yang sama boleh dihantar semula selepas ralat, dan tidak pernah menyimpannya pada telefon anda.
+- Aplikasi menghantar foto itu, bersama jantina anda seperti yang anda berikan semasa persediaan ("lelaki" atau "perempuan") atau tanpa jantina jika anda tidak memberikannya, kepada fungsi pelayan Ranked di **Supabase** (`body-photo`). Untuk ini, aplikasi log masuk ke Supabase secara tanpa nama, dengan ID pengguna rawaknya sendiri yang dicipta oleh Supabase, berasingan daripada yang untuk foto hidangan (§3.6). Ini bukan akaun: ia tidak mengandungi nama, alamat e-mel atau Akaun Apple. Log masuk itu disimpan dalam rantai kunci (*keychain*) iPhone dan boleh kekal di sana selepas aplikasi dipadamkan.
+- Permintaan itu mengambil laluan yang sama seperti dalam §3.6: ia mula-mula tiba dalam rangkaian **Cloudflare**, dan aplikasi menetapkan fungsi pelayan itu pada wilayah Supabase di **Frankfurt, Jerman (EU)**, tempat pangkalan data yang menyimpan pembilang dan ID pengguna tanpa nama yang diterangkan di bawah juga berada.
+- Dari Frankfurt, fungsi pelayan itu menyerahkan foto dan jantina anda kepada **Anthropic** dan model AI-nya Claude, dengan arahan tetap untuk menilai komposisi badan yang kelihatan sahaja dan menganggar peratusan lemak badan. Jika anda tidak memberikan jantina anda, fungsi pelayan itu memberitahu Claude "male", kerana anggaran itu hanya diuji dengan cara itu; nilai ini bukan daripada anda. Anthropic menerima foto dan maklumat ini, tetapi tidak menerima ID pengguna anda, alamat rangkaian anda, umur, tinggi atau berat badan anda, atau sebarang data lain daripada Ranked. Foto itu tidak digunakan untuk mengenal pasti anda.
+- Anthropic menjawab dengan anggaran peratusan lemak badan dan satu julat, atau dengan maklumat bahawa foto itu tidak menunjukkan cukup. Ranked memaparkan satu julat kepada anda dan, jika anda memberikan jantina anda, mencadangkan satu tahap lemak badan. Anda mengesahkannya atau memilih yang lain. Hanya tahap yang anda sahkan disimpan pada telefon anda (§2); foto, peratusan dan julat itu tidak disimpan.
+- Hasilnya ialah anggaran kasar oleh AI daripada satu foto. Ia bukan ukuran, bukan penilaian perubatan dan bukan diagnosis.
+- Jika anda mengetik **Pilih peringkat sendiri** semasa foto sedang dianalisis, Ranked berhenti menunggu jawapan. Foto yang sudah meninggalkan telefon anda mungkin masih dianalisis, tetapi Ranked membuang jawapannya.
+- Fungsi pelayan itu tidak menyimpan foto, jantina anda atau jawapan itu dan tidak menulisnya ke lognya. Bagi setiap panggilan, lognya hanya mengandungi status hasil, tempoh dan jumlah pemprosesan AI yang digunakan (token untuk input dan output). Ia tidak mengandungi foto, jantina, anggaran atau ID pengguna.
+- Bagi had harian bagi setiap pengguna dan satu lagi merentas semua pengguna, Supabase menyimpan ID pengguna rawak anda, tarikh dan bilangan foto badan yang dihantar pada hari itu. Tempoh pembilang ini disimpan diterangkan dalam §7.
+- Bagi log masuk tanpa nama, log teknikal Supabase dan tempoh Anthropic menyimpan sesuatu permintaan, perkara yang sama terpakai seperti yang diterangkan dalam §3.6; ID pengguna tanpa nama bagi foto badan dipadamkan seperti yang diterangkan dalam §7.
+
+Foto badan, jantina anda yang dihantar bersamanya dan anggaran itu tidak dihantar kepada PostHog atau RevenueCat. Jika anda berkongsi statistik penggunaan, PostHog hanya mengetahui apa yang anda pilih pada halaman itu dan cara anda menetapkan tahap lemak badan anda (§3.1).
 
 ---
 
 ## 4. Perkara yang Ranked tidak lakukan
 
-- **Tiada akaun aplikasi.** Anda tidak pernah membuat akaun atau log masuk. Jika anda memilih untuk menyertai, PostHog menyimpan profil penggunaan berpseudonim; bagi foto hidangan, Supabase menyimpan ID pengguna rawak tanpa nama (§3.6). Ranked tidak menyimpan akaun yang mengandungi nama atau butiran hubungan anda.
+- **Tiada akaun aplikasi.** Anda tidak pernah membuat akaun atau log masuk. Jika anda memilih untuk menyertai, PostHog menyimpan profil penggunaan berpseudonim; bagi foto hidangan dan penerangan hidangan, dan secara berasingan bagi foto badan, Supabase menyimpan ID pengguna rawak tanpa nama (§3.6, §3.7). Ranked tidak menyimpan akaun yang mengandungi nama atau butiran hubungan anda.
 - **Tiada penulisan ke Apple Health.** Ranked hanya membaca data yang disenaraikan dalam §2.1, hanya selepas anda memintanya, dan tidak menyimpan mana-mana nilai tidur dan jantung.
-- **Tiada muat naik foto tersimpan anda.** Foto profil, permulaan dan kemajuan anda kekal pada peranti anda (§2). Hanya foto hidangan yang anda pilih untuk dianalisis dihantar, seperti yang diterangkan dalam §3.6, dan ia tidak disimpan.
-- **Tiada analisis badan daripada foto.** Versi ini tidak menganalisis foto badan anda.
+- **Tiada muat naik foto tersimpan anda.** Foto profil, permulaan dan kemajuan anda kekal pada peranti anda (§2). Hanya foto hidangan yang anda pilih untuk dianalisis (§3.6) atau foto badan yang anda hantar semasa persediaan (§3.7) dihantar, dan kedua-duanya tidak disimpan.
+- **Tiada analisis foto tersimpan anda.** Foto profil, permulaan dan kemajuan anda tidak pernah dianalisis. Hanya foto badan yang anda hantar sendiri semasa persediaan digunakan untuk anggaran (§3.7).
 - **Tiada penjejakan merentas aplikasi atau laman web**, tiada pengecam pengiklanan, tiada iklan dalam aplikasi, tiada data yang dijual atau diberikan kepada broker data.
 - **Tiada pelayan tolak.** Peringatan yang boleh dihantar oleh Ranked dijadualkan secara setempat pada telefon anda; tiada apa-apa mengenainya meninggalkan peranti. Anda ditanya sebelum yang pertama dijadualkan, dan anda boleh mematikannya dalam Tetapan iOS pada bila-bila masa.
 
@@ -152,12 +183,13 @@ Foto hidangan tidak dihantar kepada PostHog atau RevenueCat. Anda boleh merekodk
 
 | Perkara | Asas |
 |---|---|
-| Pembelian dan pengesahan langganan (§3.2) | Pelaksanaan kontrak |
+| Pembelian, pengesahan langganan dan bantuan langganan (§3.2) | Pelaksanaan kontrak |
 | Statistik penggunaan (§3.1) | Persetujuan anda, yang boleh anda tarik balik pada bila-bila masa dalam Tetapan, lihat §8 |
-| Carian kod bar (§3.5) | Pelaksanaan kontrak: carian yang anda minta |
+| Carian kod bar dan carian produk (§3.5) | Pelaksanaan kontrak: carian yang anda minta |
 | Data Apple Health (§2.1) | Persetujuan anda, yang anda berikan dalam kebenaran iOS dan boleh ditarik balik di sana pada bila-bila masa. Data diproses hanya pada peranti anda. |
 | Kamera (§2.2) | Permintaan anda: anda sendiri memulakan kamera dan membenarkannya dalam iOS. Gambar kod bar diproses hanya pada peranti anda. |
-| Foto hidangan (§3.6) | Persetujuan anda, yang anda berikan sebelum foto pertama dan boleh anda tarik balik pada bila-bila masa dalam Tetapan, lihat §8 |
+| Foto hidangan dan penerangan hidangan (§3.6) | Persetujuan anda, yang anda berikan sebelum foto pertama dan boleh anda tarik balik pada bila-bila masa dalam Tetapan, lihat §8 |
+| Anggaran lemak badan daripada foto (§3.7) | Persetujuan nyata anda, yang anda berikan pada halaman sebelum foto itu dengan mengambil atau memilih foto tersebut. Oleh sebab foto dan anggaran itu berkaitan dengan badan anda, kami menganggapnya sebagai data mengenai kesihatan: Art. 9(2)(a) GDPR; di bawah revDSG sebagai data peribadi sensitif (Art. 6(7)(a) revDSG). |
 
 **Dua undang-undang terpakai di sini, bukan satu.** Ranked dikendalikan dari Switzerland, maka Akta Perlindungan Data Persekutuan Switzerland yang disemak (**revDSG**, berkuat kuasa sejak September 2023) mengawal pemprosesan ini. **GDPR** terpakai sebagai tambahan di mana-mana aplikasi digunakan dari Kesatuan Eropah atau United Kingdom. Jika kedua-duanya berbeza, kami mengikut yang lebih ketat. Penduduk Switzerland mempunyai hak teras yang sama seperti yang disenaraikan dalam §8 di bawah Artikel 25 dan seterusnya revDSG.
 
@@ -166,11 +198,11 @@ Foto hidangan tidak dihantar kepada PostHog atau RevenueCat. Anda boleh merekodk
 ## 6. Tempat data diproses
 
 - **PostHog** memproses statistik penggunaan di Kesatuan Eropah.
-- **RevenueCat, Inc.** berpangkalan di Amerika Syarikat dan memproses data pembelian yang diterangkan dalam §3.2 di sana.
-- **Open Food Facts** menerima carian kod bar (§3.5) pada pelayannya sendiri.
-- **Supabase, Inc.** berpangkalan di Amerika Syarikat. Ia menjalankan fungsi pelayan untuk foto hidangan (§3.6) di wilayahnya di Frankfurt, Jerman (EU); pangkalan data yang menyimpan pembilang dan ID pengguna tanpa nama juga terletak di Frankfurt.
-- **Cloudflare** ialah tempat setiap permintaan kepada Supabase tiba dahulu; ia meneruskan permintaan itu kepada Supabase (§3.6).
-- **Anthropic, PBC** berpangkalan di Amerika Syarikat dan menganalisis foto hidangan, yang diterimanya daripada wilayah Supabase di Frankfurt (§3.6).
+- **RevenueCat, Inc.** berpangkalan di Amerika Syarikat dan memproses data pembelian dan bantuan langganan yang diterangkan dalam §3.2 di sana.
+- **Open Food Facts** menerima carian kod bar dan carian produk (§3.5) pada pelayannya sendiri.
+- **Supabase, Inc.** berpangkalan di Amerika Syarikat. Ia menjalankan fungsi pelayan untuk foto hidangan dan penerangan hidangan (§3.6) dan untuk foto badan (§3.7) di wilayahnya di Frankfurt, Jerman (EU); pangkalan data yang menyimpan pembilang dan ID pengguna tanpa nama juga terletak di Frankfurt.
+- **Cloudflare** ialah tempat setiap permintaan kepada Supabase tiba dahulu; ia meneruskan permintaan itu kepada Supabase (§3.6, §3.7).
+- **Anthropic, PBC** berpangkalan di Amerika Syarikat dan menganalisis foto hidangan dan penerangan hidangan (§3.6) serta foto badan bersama jantina yang dihantar bersamanya (§3.7), yang diterimanya daripada wilayah Supabase di Frankfurt.
 
 ---
 
@@ -182,12 +214,15 @@ Rekod pembelian disimpan oleh RevenueCat selagi langganan dan sejarahnya wujud, 
 
 Nilai tidur dan jantung daripada Apple Health tidak disimpan: ia hilang apabila aplikasi ditutup.
 
-Foto hidangan tidak disimpan oleh Ranked atau oleh fungsi pelayannya. Di Supabase, satu larian automatik sekali sehari memadamkan:
+Foto hidangan, penerangan hidangan, foto badan, jantina yang dihantar bersama foto badan dan jawapan AI tidak disimpan oleh Ranked atau oleh fungsi pelayannya. Di Supabase, satu larian automatik sekali sehari memadamkan:
 
-- pembilang bagi had harian foto sebaik sahaja ia berusia lebih daripada 30 hari;
-- ID pengguna tanpa nama, bersama log masuknya (alamat IP dan *user agent*), selewat-lewatnya 91 hari selepas foto hidangan terakhir yang dihantar dengannya; ID pengguna tanpa nama yang tidak pernah menghantar foto dipadamkan 90 hingga 91 hari selepas ia dicipta.
+- pembilang bagi had harian foto hidangan dan penerangan hidangan, dan pembilang bagi foto badan, sebaik sahaja ia berusia lebih daripada 30 hari;
+- ID pengguna tanpa nama bagi foto hidangan dan penerangan hidangan, bersama log masuknya (alamat IP dan *user agent*), selewat-lewatnya 91 hari selepas foto hidangan atau penerangan hidangan terakhir yang dihantar dengannya; ID pengguna tanpa nama yang tidak pernah menghantar satu pun dipadamkan 90 hingga 91 hari selepas ia dicipta;
+- ID pengguna tanpa nama bagi foto badan, bersama log masuk dan pembilangnya, 90 hingga 91 hari selepas ia dicipta.
 
-Tempoh ini menganggap bahawa larian harian itu berjaya; jika satu larian gagal, larian seterusnya memadamkan apa yang sudah sampai masanya. Jika anda memilih *Padam data latihan setempat*, Ranked cuba memadamkan ID pengguna tanpa nama itu lebih awal (§8). Log teknikal Supabase disimpan seperti yang diterangkan dalam §3.6. Tempoh Anthropic menyimpan sesuatu permintaan dikawal oleh terma Anthropic.
+Tempoh ini menganggap bahawa larian harian itu berjaya; jika satu larian gagal, larian seterusnya memadamkan apa yang sudah sampai masanya. Jika anda memilih *Padam data latihan setempat*, Ranked cuba memadamkan ID pengguna tanpa nama bagi foto hidangan dan penerangan hidangan itu lebih awal (§8). Log teknikal Supabase disimpan seperti yang diterangkan dalam §3.6. Tempoh Anthropic menyimpan sesuatu permintaan dikawal oleh terma Anthropic.
+
+Produk yang ditemui melalui carian produk disimpan pada peranti anda selama paling lama 30 hari (§3.5).
 
 Segala yang lain pada peranti anda kekal di situ sehingga anda memadamkannya dalam aplikasi atau memadamkan aplikasi.
 
@@ -198,9 +233,10 @@ Segala yang lain pada peranti anda kekal di situ sehingga anda memadamkannya dal
 Anda boleh, pada bila-bila masa:
 
 - **Menarik balik persetujuan analitik** dalam Tetapan ▸ Akaun dan data. Ini menghentikan peristiwa analitik baharu serta-merta tanpa memerlukan sebab. Sebagai ganti, anda boleh mematikan hanya pautan penggunaan-ke-langganan; itu menghentikan peristiwa berpaut yang baharu sementara perkongsian penggunaan kekal dihidupkan. Kedua-dua tindakan tidak membatalkan langganan anda atau memadamkan secara automatik peristiwa yang telah dihantar.
-- **Menarik balik persetujuan anda untuk foto hidangan** dalam Tetapan ▸ Akaun dan data ▸ Privasi dengan suis **Hantar foto makanan kepada Claude**. Apabila anda mematikannya, tiada foto hidangan dihantar lagi, dan Ranked bertanya semula sebelum foto seterusnya. Foto yang sedang dimuat naik pada saat itu masih dihantar. ID pengguna tanpa nama anda di Supabase kekal dan dipadamkan selepas tempoh dalam §7.
+- **Menarik balik persetujuan anda untuk foto hidangan dan penerangan hidangan** dalam Tetapan ▸ Akaun dan data ▸ Privasi dengan suis **Hantar foto dan penerangan kepada Claude**. Apabila anda mematikannya, tiada foto hidangan atau penerangan hidangan dihantar lagi: penerangan kemudian dibaca pada telefon anda, dan Ranked bertanya semula sebelum foto seterusnya. Foto atau penerangan yang sedang dimuat naik pada saat itu masih dihantar. ID pengguna tanpa nama anda di Supabase kekal dan dipadamkan selepas tempoh dalam §7.
+- **Memutuskan bagi setiap foto badan.** Bagi foto badan tiada persetujuan tersimpan untuk ditarik balik: halaman itu bertanya sebelum setiap foto, dan anda boleh memilih **Kemudian** atau **Tidak** sebagai ganti. Foto badan yang telah dihantar tidak boleh ditarik balik, tetapi tiada apa-apa daripadanya disimpan (§3.7).
 - **Menghentikan akses Apple Health** dalam Tetapan ▸ Apple Health atau dalam aplikasi Health (§2.1), dan **menghentikan akses kamera** dalam Tetapan iOS.
-- **Memadam data latihan setempat** dalam Tetapan ▸ Akaun dan data ▸ *Padam data latihan setempat*, atau memadamkan aplikasi. Ini membuang rekod setempat aplikasi, termasuk nombor badan, semakan badan, catatan pemakanan dan foto anda; ia tidak membatalkan langganan App Store anda. *Padam data latihan setempat* juga membuang persetujuan anda untuk foto hidangan dan log masuk Supabase tanpa nama daripada peranti, dan Ranked cuba memadamkan ID pengguna tanpa nama di Supabase serta-merta. Jika itu tidak berjaya, contohnya tanpa sambungan rangkaian, tempoh dalam §7 terpakai. Jika anda hanya memadamkan aplikasi, ID pengguna tanpa nama di Supabase dipadamkan selepas tempoh dalam §7.
+- **Memadam data latihan setempat** dalam Tetapan ▸ Akaun dan data ▸ *Padam data latihan setempat*, atau memadamkan aplikasi. Ini membuang rekod setempat aplikasi, termasuk nombor badan, semakan badan, catatan pemakanan, cache carian produk dan foto anda; ia tidak membatalkan langganan App Store anda. *Padam data latihan setempat* juga membuang persetujuan anda untuk foto hidangan dan penerangan hidangan serta kedua-dua log masuk Supabase tanpa nama (untuk hidangan dan untuk foto badan) daripada peranti, dan Ranked cuba memadamkan ID pengguna tanpa nama untuk hidangan di Supabase serta-merta. Jika itu tidak berjaya, contohnya tanpa sambungan rangkaian, tempoh dalam §7 terpakai. ID pengguna tanpa nama untuk foto badan tidak dipadamkan serta-merta; ia dipadamkan selepas tempoh dalam §7. Jika anda hanya memadamkan aplikasi, kedua-dua ID pengguna tanpa nama di Supabase dipadamkan selepas tempoh dalam §7.
 - **Bertanya kepada kami tentang data yang sudah dihantar kepada PostHog.** Ranked tidak mempunyai akaun pengguna dalam aplikasi, tetapi rujukan pembelian stabil yang bersifat pilihan boleh menghubungkan peristiwa dengan langganan yang sama. Tarikh anggaran atau model peranti sahaja mungkin tidak membolehkan kami mengenal pasti profil anda dengan pasti. Hubungi kami dan kami akan menerangkan apa yang dapat kami kenal pasti serta memproses sebarang permintaan akses, pembetulan atau pemadaman yang boleh disahkan. Jangan e-melkan bukti kelayakan Akaun Apple anda.
 - **Meminta salinan** data yang dipegang oleh sesuatu perkhidmatan di bawah pengecam anda, meminta kami **membetulkannya**, atau meminta kami **menyekat** pemprosesannya semasa permintaan sedang diteliti.
 - **Membuat aduan kepada pihak berkuasa penyeliaan** di negara anda — di Switzerland kepada Pesuruhjaya Perlindungan Data dan Maklumat Persekutuan (FDPIC).
@@ -211,7 +247,7 @@ Tulis kepada **dylan.schmid538@gmail.com** untuk mana-mana daripada ini.
 
 ## 9. Kanak-kanak
 
-Ranked adalah untuk mereka yang berumur **16 tahun ke atas**. Aplikasi meminta umur anda semasa persediaan kerana formula kedudukan bergantung padanya, dan tidak ditujukan kepada sesiapa yang lebih muda. Kami tidak dengan sengaja mengumpul data daripada sesiapa di bawah umur 16 tahun.
+Ranked adalah untuk mereka yang berumur **16 tahun ke atas**. Aplikasi meminta umur anda semasa persediaan kerana formula kedudukan bergantung padanya, dan tidak ditujukan kepada sesiapa yang lebih muda. Kami tidak dengan sengaja mengumpul data daripada sesiapa di bawah umur 16 tahun. Anggaran lemak badan daripada foto (§3.7) hanya ditawarkan jika umur yang anda berikan ialah 18 tahun atau lebih.
 
 ---
 

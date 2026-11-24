@@ -8,37 +8,47 @@ permalink: /privacy/sk/
 
 # Zásady ochrany osobných údajov · Calisthenics Skills – Ranked
 
-**Posledná aktualizácia: 2026-11-19**
+**Posledná aktualizácia: 2026-11-24**
 
 Tieto zásady opisujú, čo Ranked zbiera, kam to ide a čo s tým môžete urobiť.
 
 Ranked prevádzkuje **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Švajčiarsko**, kontakt
-**dylan.schmid538@gmail.com**. Je prevádzkovateľom tu opísaného spracúvania.
+**dylan.schmid538@gmail.com**. Monica Dede Schmid je prevádzkovateľom tu opísaného spracúvania.
 
 ---
 
 ## 1. Skrátene
 
-**Váš vek, pohlavie, výška a telesná hmotnosť nikdy neopustia vaše zariadenie.** Vzorec hodnosti ich
-používa vo vašom telefóne. Neodosielajú sa nám ani analytickej službe. To isté platí pre vaše
-telesné kontroly, vaše uložené fotky (profilová fotka, úvodná fotka a fotky pokroku), vaše záznamy o výžive a všetko, čo Ranked číta z Apple Health (§2).
+**Váš vek, výška a telesná hmotnosť nikdy neopustia vaše zariadenie.** Vzorec hodnosti ich používa
+vo vašom telefóne. Neodosielajú sa nám ani analytickej službe. Aj vaše pohlavie zostáva vo vašom
+zariadení, pokiaľ počas nastavenia neodošlete fotku tela na odhad: vtedy sa odošle spolu s touto
+fotkou (§3.7). Vaše telesné kontroly, vaše uložené fotky (profilová fotka, úvodná fotka a fotky
+pokroku), vaše záznamy o výžive a všetko, čo Ranked číta z Apple Health (§2), tiež zostávajú vo
+vašom zariadení.
 
-Vaše zariadenie môže opustiť šesť druhov údajov:
+Vaše zariadenie môže opustiť sedem druhov údajov:
 
 1. **Štatistiky používania**, iba ak sa rozhodnete ich zdieľať. Zdieľanie je vypnuté, kým sa
    nerozhodnete inak, a svoje rozhodnutie môžete kedykoľvek odvolať (§3.1).
-2. **Údaje o nákupe**, aby sa dalo overiť predplatné z App Store. Platbu spracúva Apple;
-   vaše platobné údaje nikdy nevidíme (§3.2).
+2. **Údaje o nákupe**, aby sa dalo overiť predplatné z App Store, a voľby, ktoré urobíte v pomoci
+   k predplatnému, ak ju otvoríte. Platbu spracúva Apple; vaše platobné údaje nikdy nevidíme
+   (§3.2).
 3. **Správy so spätnou väzbou a žiadosti o podporu**, len ak sa rozhodnete ich odoslať. S vaším
    súhlasom môžete uviesť aj e-mailovú adresu alebo telefónne číslo na odpoveď (§3.3).
 4. **Žiadosť o video na YouTube**, len keď spustíte inštruktážne video (§3.4).
-5. **Čiarový kód produktu**, len keď ho naskenujete alebo zadáte a produkt ešte nie je uložený
-   vo vašom zariadení (§3.5).
-6. **Fotka jedla**, len keď zapisujete jedlo z fotky a pred prvou fotkou ste s tým súhlasili (§3.6).
+5. **Čiarový kód produktu alebo vyhľadávanie produktov**, len keď naskenujete alebo zadáte čiarový
+   kód, ktorého produkt ešte nie je uložený vo vašom zariadení, alebo keď vyhľadávate produkty
+   (§3.5).
+6. **Fotka jedla alebo popis jedla**, len keď zapisujete jedlo z fotky alebo ho opíšete slovami
+   a len ak ste s tým súhlasili pred prvou fotkou (§3.6).
+7. **Fotka tela** spolu s vaším pohlavím, ak ste ho uviedli, len keď sa počas nastavenia rozhodnete
+   nechať si odhadnúť telesný tuk a na stránke, ktorá to vysvetľuje, odfotíte alebo vyberiete
+   fotku (§3.7).
 
 Ranked vás nesleduje naprieč inými aplikáciami ani webovými stránkami a nezobrazuje reklamu. Údaje
 z Apple Health číta, až keď o to požiadate, a do aplikácie Zdravie nič nezapisuje (§2.1). Kameru
-používa, len keď skenujete čiarový kód, fotografujete pokrok alebo fotografujete jedlo (§2.2).
+používa, len keď skenujete čiarový kód, fotografujete pokrok, fotografujete jedlo alebo počas
+nastavenia fotografujete telo (§2.2).
 
 ---
 
@@ -50,9 +60,10 @@ Uložené vo vlastnej databáze aplikácie vo vašom telefóne a nikdy neprená�
 - Váš tréningový plán, rozvrh, pripomienky a nastavenia
 - Vaše odpovede z nastavenia, napríklad cieľ, skúsenosti, vybavenie a tréningové dni
 - Vaše telesné miery (vek, pohlavie, výška, telesná hmotnosť), či ste ich zadali sami, alebo
-  prevzali z Apple Health (§2.1)
+  prevzali z Apple Health (§2.1). Odoslať sa môže len vaše pohlavie, s fotkou tela (§3.7).
 - Váš cieľ vrátane východiskovej a cieľovej úrovne telesného tuku a úrovne aktivity, ktoré ste
-  zvolili
+  zvolili. Ak ste východiskovú úroveň prevzali z odhadu podľa fotky tela, uloží sa len úroveň,
+  ktorú ste potvrdili, nie fotka ani odhadnuté percento (§3.7).
 - Vaše telesné kontroly: dátum, hmotnosť a úroveň telesného tuku, ako aj to, odkiaľ táto úroveň
   pochádza (zvolili ste ju vy, alebo „Neviem“). Úroveň telesného tuku je hrubé pásmo, napríklad
   „Vyrysovaná“, nikdy nie nameraná percentuálna hodnota.
@@ -82,14 +93,17 @@ nemali.
 
 ### 2.1 Apple Health (len na čítanie)
 
-Ranked môže čítať údaje z Apple Health na dvoch miestach. Najprv požiada systém iOS o vaše
+Ranked môže čítať dva druhy údajov z Apple Health. Najprv požiada systém iOS o vaše
 povolenie a do Apple Health nič nezapisuje.
 
-- **Počas nastavenia.** Ak na obrazovke pre vaše čísla klepnete na **Importovať z aplikácie
-  Zdravie**, Ranked požiada o prečítanie vášho dátumu narodenia, výšky a hmotnosti. Prečíta ich
-  raz, vypočíta váš vek v celých rokoch a vyplní vaše čísla. Stále ich môžete zmeniť. Čísla, ktoré
-  potvrdíte, sa uložia ako čísla, ktoré zadáte sami (§2). Samotný dátum narodenia sa neukladá.
-- **V sekcii Telo.** Ak tam pripojíte Apple Health alebo v Nastaveniach ▸ Apple Health zapnete
+- **Vaše čísla, počas nastavenia.** Ak na obrazovke pre vaše čísla klepnete na **Importovať z
+  aplikácie Zdravie**, Ranked požiada o prečítanie vášho dátumu narodenia, výšky a hmotnosti.
+  Prečíta ich raz, vypočíta váš vek v celých rokoch a vyplní vaše čísla. Stále ich môžete zmeniť.
+  Čísla, ktoré potvrdíte, sa uložia ako čísla, ktoré zadáte sami (§2). Samotný dátum narodenia sa
+  neukladá.
+- **Hodnoty spánku a srdca, počas nastavenia alebo v sekcii Telo.** Ak na príslušnej stránke
+  nastavenia klepnete na **Connect Apple Health** (Pripojiť Apple Health), pripojíte Apple Health v
+  sekcii Telo alebo v Nastaveniach ▸ Apple Health zapnete
   **Čítať hodnoty z Apple Health** (Read values from Apple Health), Ranked požiada o prečítanie
   vášho spánku (trvanie a časy), pokojovej srdcovej frekvencie a variability srdcovej frekvencie
   (HRV). Prečíta hodnoty zhruba za posledných šesť týždňov a zobrazí ich spolu s odhadom regenerácie,
@@ -110,11 +124,14 @@ povolenie:
   je opísané v §3.5. Číslo môžete namiesto toho aj napísať.
 - **Na zhotovenie fotky pokroku** počas telesnej kontroly. Fotka sa ukladá len vo vašom zariadení,
   ako je opísané v §2. Namiesto toho môžete vybrať aj fotku z knižnice.
-- **Na nafotenie jedla**, ak v oblasti výživy použijete **Zapísať z fotky**. Fotka sa odošle na
+- **Na nafotenie jedla**, ak v oblasti výživy zapisujete jedlo z fotky. Fotka sa odošle na
   analýzu, ako je opísané v §3.6, a neukladá sa. Namiesto toho môžete vybrať aj fotku z knižnice.
+- **Na zhotovenie fotky tela** počas nastavenia, ak sa rozhodnete nechať si odhadnúť telesný tuk.
+  Fotka sa odošle na odhad, ako je opísané v §3.7, a neukladá sa, ani vo vašom telefóne. Namiesto
+  toho môžete vybrať aj fotku z knižnice.
 
-Táto verzia Ranked neanalyzuje fotky vášho tela. Prístup ku kamere môžete kedykoľvek odvolať
-v Nastaveniach systému iOS.
+Okrem fotky tela v §3.7 Ranked neanalyzuje fotky vášho tela. Prístup ku kamere môžete kedykoľvek
+odvolať v Nastaveniach systému iOS.
 
 ---
 
@@ -129,8 +146,12 @@ používa. Aplikácia mu odosiela pevný zoznam udalostí:
   dlho každý trval;
 - niektoré odpovede z nastavenia, len ako pevné možnosti alebo počty: druh cieľa, úroveň vášho
   vybavenia, tréningové dni v týždni, cviky na tréning, vaša hlavná prekážka, či ste odpovedali na
-  otázky o porovnaní a sile, ktorý prvý tréning ste zvolili a či ste zapli pripomienky. Telesné
-  miery a voľný text nikdy nie sú súčasťou týchto údajov;
+  otázky o porovnaní a sile, čo ste zvolili na stránke s fotkou tela (fotka, neskôr, nie alebo
+  zastavenie počas analýzy fotky), ako ste nastavili svoju východiskovú úroveň telesného tuku
+  (podľa fotky tela, ručne alebo „Neviem“), či ste na príslušnej stránke nastavenia klepli na
+  **Connect Apple Health** (Pripojiť Apple Health), ktorý prvý tréning ste zvolili, či ste zapli
+  pripomienky a či ste na konci nastavenia dali sľub. Telesné miery, vaše pohlavie, fotka tela,
+  odhad, samotná úroveň telesného tuku a voľný text nikdy nie sú súčasťou týchto údajov;
 - čo prinieslo úvodné hodnotenie: koľko línií zručností a stupňov ste si nárokovali, ktorú
   zručnosť ste zvolili ako svoj cieľ, vašu východiskovú hodnosť a hodnosť každej zo šiestich
   telesných oblastí;
@@ -140,8 +161,8 @@ používa. Aplikácia mu odosiela pevný zoznam udalostí:
   alebo platené obdobie predplatného, či je prístup aktívny alebo vypršaný, voľbu obnovenia a či
   bolo zistené zrušenie alebo problém s fakturáciou, s produktom a údajom, či ide o nákup v
   testovacom prostredí (sandbox) (nejde o záznam každej platby a neodosiela sa, kým je aplikácia
-  zatvorená). Udalosti o nákupoch a stave predplatného sa odosielajú, len ak je zapnuté aj
-  prepojenie s vaším predplatným (nižšie);
+  zatvorená). Udalosti o nákupoch, stave predplatného a pomoci k predplatnému (§3.2) sa odosielajú,
+  len ak je zapnuté aj prepojenie s vaším predplatným (nižšie);
 - kedy sa zmenila vaša hodnosť a ktorá zručnosť ju spustila;
 - kedy ste dokončili stupeň — ktorá zručnosť, ktorý stupeň a či pochádzal zo zaznamenanej série,
   z dodatočne doplneného tréningu alebo z ručného nároku;
@@ -161,7 +182,8 @@ polohu (krajinu alebo mesto).
 
 **Čo tam nie je:** žiadne meno, žiadne kontaktné údaje z formulára spätnej väzby, žiadny
 identifikátor účtu Apple, žiadny vek, pohlavie, výška ani telesná hmotnosť, žiadne údaje z Apple
-Health, žiadne fotky, žiadne záznamy o výžive a žiadne jednotlivé záznamy tréningov.
+Health, žiadne fotky, žiadny odhad telesného tuku, žiadne popisy jedál, žiadne záznamy o výžive a
+žiadne jednotlivé záznamy tréningov.
 
 **Ako sa udalosti zoskupujú:** Po vašom rozhodnutí zdieľať údaje o používaní vytvorí PostHog vo
 vašom zariadení trvalý náhodný identifikátor a pod ním zoskupuje udalosti. Ak súhlasíte aj
@@ -197,6 +219,16 @@ Ranked nemá účty, ani niet čo dať.
 Keď klepnete na **Obnoviť nákupy**, aplikácia sa Apple opýta na nákupy uskutočnené účtom Apple
 prihláseným v zariadení a výsledok odovzdá RevenueCatu rovnakým spôsobom.
 
+Podpora týkajúca sa predplatného sa poskytuje prostredníctvom RevenueCat Customer Center. Keď ho
+otvoríte, RevenueCat spracúva vami zvolené úkony podpory a prípadné nepovinné voľby v dotazníku
+spolu s vašou referenciou nákupu, aby vybavil vašu žiadosť. Táto služba je oddelená od formulára
+spätnej väzby v §3.3; správy ani kontaktné údaje z tohto formulára sa službe RevenueCat
+neodosielajú. S vaším dobrovoľným súhlasom s analýzou používania a s prepojením s predplatným
+Ranked odosiela službe PostHog pevne stanovené kategórie úkonov podpory bez voľného textu či
+kontaktných údajov. Odpovede z dotazníkov sa v tejto verzii službe PostHog neodosielajú. Otvorenie
+správy predplatného nepotvrdzuje jeho zrušenie a dokončenie žiadosti o vrátenie peňazí
+nepotvrdzuje schválenie vrátenia peňazí.
+
 ### 3.3 Spätná väzba a podpora (Cloudflare a CloudKit)
 
 Ak sa rozhodnete odoslať spätnú väzbu alebo žiadosť o podporu, Ranked odošle správu, jej kategóriu
@@ -221,32 +253,50 @@ načítania videa. Samostatný odkaz **Prehrať na YouTube** vás presmeruje mim
 [Pravidlá ochrany súkromia spoločnosti Google](https://policies.google.com/privacy) opisujú jej
 spracúvanie a uchovávanie; Ranked nemôže vymazať údaje uložené službou YouTube.
 
-### 3.5 Vyhľadanie čiarového kódu (Open Food Facts)
+### 3.5 Vyhľadanie čiarového kódu a vyhľadávanie produktov (Open Food Facts)
 
 Keď naskenujete čiarový kód na obale potraviny alebo ho zadáte, Ranked najprv hľadá medzi
 potravinami uloženými vo vašom zariadení. Iba ak tam produkt nie je, aplikácia odošle jednu
 požiadavku službe **Open Food Facts** (world.openfoodfacts.org), otvorenej databáze potravín.
 Požiadavka obsahuje číslo čiarového kódu, polia produktu, ktoré aplikácia potrebuje (názov,
-výživové hodnoty, veľkosť porcie a jednotku) a všeobecné označenie aplikácie s verziou aplikácie.
-Ako každá internetová požiadavka dáva Open Food Facts aj vašu sieťovú adresu. Neobsahuje žiadny
-identifikátor, žiadne telesné údaje a nič z vašich záznamov. Obraz z kamery použitý na skenovanie sa
-neodosiela. Keď zaznamenáte takto nájdený produkt, uloží sa vo vašom zariadení, takže jeho ďalšie
-naskenovanie nevyžaduje žiadnu požiadavku. Na servery Open Food Facts sa vzťahujú jeho vlastné
-zásady ochrany súkromia.
+výživové hodnoty, veľkosť porcie a jednotku) a označenie aplikácie s názvom aplikácie, jej verziou
+a adresou jej stránky v App Store. Ako každá internetová požiadavka dáva Open Food Facts aj vašu
+sieťovú adresu. Neobsahuje žiadny identifikátor, žiadne telesné údaje a nič z vašich záznamov. Obraz
+z kamery použitý na skenovanie sa neodosiela. Keď zaznamenáte takto nájdený produkt, uloží sa vo
+vašom zariadení, takže jeho ďalšie naskenovanie nevyžaduje žiadnu požiadavku.
 
-### 3.6 Fotka jedla (Supabase a Anthropic)
+V oblasti výživy môžete v Open Food Facts vyhľadávať aj balené produkty cez **Hľadať
+produkty**. Vyhľadávanie sa odošle, len keď ho potvrdíte (tlačidlom alebo klávesom Return),
+nikdy nie počas písania, a najviac desaťkrát za minútu. Požiadavka obsahuje slová, ktoré ste
+napísali, jazyk aplikácie, polia produktu, ktoré aplikácia potrebuje, a rovnaké označenie
+aplikácie, a dáva Open Food Facts vašu sieťovú adresu; neobsahuje žiadny identifikátor, žiadne
+telesné údaje a nič z vašich záznamov. Nájdené produkty sa uchovávajú vo vyrovnávacej pamäti vo
+vašom zariadení najviac 30 dní (najviac 500 produktov); tá nie je súčasťou vašich záloh, takže
+rovnaké vyhľadávanie v tomto čase nevyžaduje novú požiadavku. *Odstrániť miestne tréningové údaje*
+(§8) túto vyrovnávaciu pamäť odstráni.
 
-Ak je oblasť výživy zapnutá, môžete zapísať jedlo z fotky pomocou **Zapísať z fotky**. Pred prvou
-fotkou vám Ranked oznámi: „Tvoja fotka sa odošle do Claude, AI služby spoločnosti Anthropic, ktorá
-rozpozná jedlo. Ranked ju neukladá. Súhlas môžeš odvolať v Nastaveniach.“ Fotka sa odošle, až keď
-klepnete na **Odoslať fotku**. Ak klepnete na **Zrušiť**, nič sa neodošle. Ako tento súhlas odvolať,
-je opísané v §8.
+Na servery Open Food Facts sa vzťahujú jeho vlastné zásady ochrany súkromia.
 
-Čo sa s fotkou jedla deje:
+### 3.6 Fotka jedla a popis jedla (Supabase a Anthropic)
+
+Ak je oblasť výživy zapnutá, môžete zapísať jedlo z fotky (**Photo**, fotka) alebo ho opísať
+slovami (**Text**, popis). Pred prvou fotkou vám Ranked oznámi: „Tvoja fotka alebo popis sa odošle
+do Claude, AI služby spoločnosti Anthropic, ktorá rozpozná jedlo. Ranked neukladá ani jedno. Súhlas
+môžeš odvolať v Nastaveniach.“ Fotka sa odošle, až keď klepnete na **Odoslať fotku**. Ak klepnete
+na **Zrušiť**, nič sa neodošle. Ako tento súhlas odvolať, je opísané v §8.
+
+Bez tohto súhlasu popis nikdy neopustí váš telefón: Ranked ho prečíta pomocou vlastného zoznamu
+potravín v zariadení. S týmto súhlasom sa popis odošle, keď klepnete na **Analyzovať**. V zozname
+rozpoznaných potravín môžete tiež opraviť vetu, ktorá opisuje, čo sa rozpoznalo, a odoslať ju znova
+ako popis (**Analyzovať znova**).
+
+Čo sa deje s fotkou jedla alebo popisom jedla:
 
 - Ranked zmenší fotku vo vašom telefóne (najviac 1 024 pixelov na dlhšej strane) a vytvorí z nej
-  nový obrázok bez polohy a iných metadát. Ranked fotku v telefóne neukladá.
-- Aplikácia odošle fotku serverovej funkcii Ranked u poskytovateľa **Supabase**. Na to sa aplikácia
+  nový obrázok bez polohy a iných metadát. Ranked fotku v telefóne neukladá. Z popisu Ranked
+  odstráni riadiace znaky a odošle najviac prvých 500 znakov.
+- Aplikácia odošle fotku alebo popis spolu s jazykom aplikácie (napríklad „de-CH“) serverovej
+  funkcii Ranked u poskytovateľa **Supabase** (`food-scan`). Na to sa aplikácia
   anonymne prihlási do Supabase s náhodným ID používateľa, ktoré vytvorí Supabase. Nejde o účet:
   neobsahuje žiadne meno, žiadnu e-mailovú adresu ani účet Apple. Prihlásenie sa uchováva v kľúčenke
   (keychain) iPhonu a môže tam zostať aj po odstránení aplikácie.
@@ -255,19 +305,25 @@ je opísané v §8.
   (EÚ)**; podľa Supabase sa funkcia pevne viazaná na región nepresúva do iného regiónu, ani počas
   výpadku. Databáza Supabase, ktorá obsahuje nižšie opísané počítadlá a anonymné ID používateľa, je
   tiež vo Frankfurte.
-- Z Frankfurtu serverová funkcia odovzdá fotku spoločnosti **Anthropic** a jej AI modelu Claude s
-  pevným pokynom vymenovať viditeľné potraviny a odhadnúť ich hmotnosť v gramoch. Anthropic dostane
-  fotku, ale nie vaše ID používateľa, vašu sieťovú adresu ani žiadne iné údaje z Ranked.
-- Anthropic odpovie názvami potravín, odhadovanými gramami a hodnotou istoty. Ranked ich zobrazí a
-  vy ich opravíte a potvrdíte. Vo vašom telefóne sa uložia len záznamy, ktoré potvrdíte, s kalóriami
-  z vlastného zoznamu potravín aplikácie.
-- Serverová funkcia fotku ani odpoveď neukladá a nezapisuje ich do svojho protokolu. Jej protokol
-  Pri každom volaní obsahuje jej protokol len stav výsledku, trvanie, počet rozpoznaných potravín a
+- Z Frankfurtu serverová funkcia odovzdá fotku alebo popis a jazyk spoločnosti **Anthropic** a jej
+  AI modelu Claude s pevným pokynom vymenovať jedlá a nápoje a odhadnúť ich hmotnosť v gramoch a ich
+  výživové hodnoty. Anthropic dostane fotku alebo popis a jazyk, ale nie vaše ID používateľa, vašu
+  sieťovú adresu ani žiadne iné údaje z Ranked.
+- Anthropic odpovie názvami potravín vo vašom jazyku a v angličtine, odhadovanými gramami,
+  hodnotou istoty, odhadovanými výživovými hodnotami na 100 g, údajom, či ide o jedlo, časť jedla
+  alebo balený produkt, a jednou vetou opisujúcou, čo sa rozpoznalo. Ranked vo vašom telefóne
+  priradí každú potravinu k vlastným zoznamom potravín a zobrazí výsledok a vy ho opravíte a
+  potvrdíte. Vo vašom telefóne sa uložia len záznamy, ktoré potvrdíte — s hodnotami zo zoznamov
+  potravín aplikácie alebo, ak žiadna potravina nesedí, s odhadovanými hodnotami, ktoré aplikácia
+  označí ako odhadované.
+- Serverová funkcia fotku, popis, jazyk ani odpoveď neukladá a nezapisuje ich do svojho protokolu.
+  Pri každom volaní obsahuje jej protokol len stav výsledku, trvanie, údaj, či sa odoslala fotka
+  alebo popis, počet rozpoznaných potravín alebo, ak sa nerozpoznala žiadna, druh dôvodu, a
   množstvo použitého spracovania AI (tokeny na vstupe a na výstupe). Neobsahuje žiadnu fotku,
-  žiadnu odpoveď AI ani žiadne ID používateľa.
+  žiadny popis, žiadnu odpoveď AI ani žiadne ID používateľa.
 - Na dennú kvótu pre každého používateľa a jednu pre všetkých používateľov uchováva Supabase vaše
-  náhodné ID používateľa, dátum a počet fotiek odoslaných v daný deň. Ako dlho sa tieto počítadlá
-  uchovávajú, je opísané v §7.
+  náhodné ID používateľa, dátum a počet fotiek a popisov odoslaných v daný deň. Ako dlho sa tieto
+  počítadlá uchovávajú, je opísané v §7.
 - Pri každom anonymnom prihlásení uchováva Supabase IP adresu a user agent požiadavky (názov a
   verziu aplikácie a identifikátor systému iOS). Uchovávajú sa najviac tak dlho ako anonymné ID
   používateľa (§7).
@@ -280,22 +336,84 @@ je opísané v §8.
   [Zásady ochrany súkromia spoločnosti Anthropic](https://www.anthropic.com/legal/privacy) ·
   [Zásady ochrany súkromia spoločnosti Supabase](https://supabase.com/privacy).
 
-Fotky jedla sa neodosielajú PostHogu ani RevenueCatu. Potraviny môžete zaznamenať aj bez fotky
-kedykoľvek: vyhľadajte ich alebo naskenujte čiarový kód.
+Fotky jedla a popisy jedla sa neodosielajú PostHogu ani RevenueCatu. Potraviny môžete zaznamenať aj
+bez fotky alebo popisu odoslaných Anthropicu kedykoľvek: vyhľadajte ich, naskenujte čiarový kód
+alebo ich opíšte bez vyššie uvedeného súhlasu.
+
+### 3.7 Odhad telesného tuku z fotky (Supabase a Anthropic)
+
+Počas nastavenia, skôr než zvolíte svoju východiskovú úroveň telesného tuku, vám Ranked môže
+ponúknuť odhad vášho telesného tuku z jednej fotky hornej časti tela. Stránka sa ponúka, len ak je
+vek, ktorý ste uviedli pri nastavení, 18 rokov alebo viac. Je nepovinná: môžete klepnúť na
+**Neskôr** alebo **Nie**, alebo si úroveň zvoliť sami.
+
+Skôr než sa čokoľvek odošle, stránka vám oznámi, kam fotka ide: „Tvoja fotka a tvoje pohlavie idú
+do AI služby Claude od Anthropic v USA.“ — alebo, ak ste pohlavie neuviedli, „Tvoja fotka ide do AI
+služby Claude od Anthropic v USA.“ — a že Ranked fotku neukladá, ani vo vašom iPhone. Kamera sa
+otvorí, len keď klepnete na **Odfotiť**, a vaša knižnica fotiek, len keď klepnete na **Pridať
+fotku**; systém iOS sa vtedy opýta na prístup ku kamere. Fotka, ktorú na tejto stránke odfotíte
+alebo vyberiete, sa odošle; to je váš súhlas pre túto fotku. Bez neho sa nič neodošle.
+
+Čo sa deje s fotkou tela:
+
+- Ranked zmenší fotku vo vašom telefóne (najviac 1 024 pixelov na dlhšej strane) a vytvorí z nej
+  nový obrázok bez polohy a iných metadát. Ranked ju uchováva len v pamäti aplikácie, kým
+  nepríde odpoveď, aby sa tá istá fotka mohla po chybe odoslať znova, a nikdy ju neukladá vo vašom
+  telefóne.
+- Aplikácia odošle fotku spolu s vaším pohlavím, ako ste ho uviedli pri nastavení („male“ alebo
+  „female“), alebo bez pohlavia, ak ste žiadne neuviedli, serverovej funkcii Ranked u poskytovateľa
+  **Supabase** (`body-photo`). Na to sa aplikácia anonymne prihlási do Supabase s vlastným náhodným
+  ID používateľa, ktoré vytvorí Supabase, oddeleným od ID pre fotky jedla (§3.6). Nejde o účet:
+  neobsahuje žiadne meno, žiadnu e-mailovú adresu ani účet Apple. Prihlásenie sa uchováva v kľúčenke
+  (keychain) iPhonu a môže tam zostať aj po odstránení aplikácie.
+- Požiadavka ide rovnako ako v §3.6: najprv prichádza do siete **Cloudflare** a aplikácia pevne
+  viaže serverovú funkciu na región Supabase vo **Frankfurte, Nemecko (EÚ)**, kde je aj databáza
+  s počítadlami a anonymným ID používateľa opísanými nižšie.
+- Z Frankfurtu serverová funkcia odovzdá fotku a vaše pohlavie spoločnosti **Anthropic** a jej AI
+  modelu Claude s pevným pokynom posúdiť len viditeľné zloženie tela a odhadnúť percento telesného
+  tuku. Ak ste žiadne pohlavie neuviedli, serverová funkcia povie Claude „male“, pretože odhad bol
+  testovaný len takto; táto hodnota nepochádza od vás. Anthropic dostane fotku a tento údaj, ale nie
+  vaše ID používateľa, vašu sieťovú adresu, váš vek, výšku ani hmotnosť, ani žiadne iné údaje
+  z Ranked. Fotka sa nepoužíva na vašu identifikáciu.
+- Anthropic odpovie odhadovaným percentom telesného tuku a rozsahom, alebo informáciou, že fotka
+  neukazuje dosť. Ranked vám zobrazí rozsah a, ak ste uviedli pohlavie, navrhne úroveň telesného
+  tuku. Vy ju potvrdíte alebo zvolíte inú. Vo vašom telefóne sa uloží len úroveň, ktorú potvrdíte
+  (§2); fotka, percento a rozsah sa neukladajú.
+- Výsledkom je hrubý odhad od AI z jedinej fotky. Nie je to meranie, lekárske posúdenie ani
+  diagnóza.
+- Ak počas analýzy fotky klepnete na **Vyberiem stupeň ručne**, Ranked prestane čakať na odpoveď.
+  Fotka, ktorá už opustila váš telefón, sa ešte môže analyzovať, ale Ranked odpoveď zahodí.
+- Serverová funkcia fotku, vaše pohlavie ani odpoveď neukladá a nezapisuje ich do svojho protokolu.
+  Pri každom volaní obsahuje jej protokol len stav výsledku, trvanie a množstvo použitého
+  spracovania AI (tokeny na vstupe a na výstupe). Neobsahuje žiadnu fotku, žiadne pohlavie, žiadny
+  odhad ani žiadne ID používateľa.
+- Na dennú kvótu pre každého používateľa a jednu pre všetkých používateľov uchováva Supabase vaše
+  náhodné ID používateľa, dátum a počet fotiek tela odoslaných v daný deň. Ako dlho sa tieto
+  počítadlá uchovávajú, je opísané v §7.
+- Pre anonymné prihlásenie, technické protokoly Supabase a dobu, po ktorú Anthropic uchováva
+  požiadavku, platí to isté, čo je opísané v §3.6; anonymné ID používateľa pre fotku tela sa maže
+  tak, ako je opísané v §7.
+
+Fotky tela, vaše pohlavie odoslané s nimi a odhady sa neodosielajú PostHogu ani RevenueCatu. Ak
+zdieľate štatistiky používania, PostHog sa dozvie len to, čo ste zvolili na stránke, a ako ste
+nastavili svoju úroveň telesného tuku (§3.1).
 
 ---
 
 ## 4. Čo Ranked nerobí
 
 - **Žiadne účty v aplikácii.** Nikdy nevytvárate účet ani sa neprihlasujete. Ak sa rozhodnete pre
-  zdieľanie, PostHog uchováva pseudonymný profil používania; pri fotke jedla uchováva Supabase
-  anonymné náhodné ID používateľa (§3.6). Ranked nevedie účet s vaším menom ani kontaktnými údajmi.
+  zdieľanie, PostHog uchováva pseudonymný profil používania; pri fotkách a popisoch jedla a osobitne
+  pri fotke tela uchováva Supabase anonymné náhodné ID používateľa (§3.6, §3.7). Ranked nevedie
+  účet s vaším menom ani kontaktnými údajmi.
 - **Žiadne zapisovanie do Apple Health.** Ranked číta len údaje uvedené v §2.1, len keď o to
   požiadate, a nič zo spánkových a srdcových hodnôt neuchováva.
 - **Žiadne nahrávanie vašich uložených fotiek.** Vaša profilová fotka, úvodná fotka a fotky pokroku
-  zostávajú vo vašom zariadení (§2). Odosiela sa len fotka jedla, ktorú sa rozhodnete analyzovať,
-  ako je opísané v §3.6, a neukladá sa.
-- **Žiadna analýza tela z fotiek.** Táto verzia neanalyzuje fotky vášho tela.
+  zostávajú vo vašom zariadení (§2). Odosiela sa len fotka jedla, ktorú sa rozhodnete analyzovať
+  (§3.6), alebo fotka tela, ktorú odošlete počas nastavenia (§3.7), a ani jedna sa neukladá.
+- **Žiadna analýza vašich uložených fotiek.** Vaša profilová fotka, úvodná fotka a fotky pokroku sa
+  nikdy neanalyzujú. Na odhad sa používa len fotka tela, ktorú sami odošlete počas nastavenia
+  (§3.7).
 - **Žiadne sledovanie naprieč aplikáciami či webmi**, žiadny reklamný identifikátor, žiadna reklama
   v aplikácii, žiadne údaje predávané alebo odovzdávané dátovým obchodníkom.
 - **Žiadny push server.** Pripomienky, ktoré Ranked vie poslať, sa plánujú lokálne vo vašom
@@ -308,12 +426,13 @@ kedykoľvek: vyhľadajte ich alebo naskenujte čiarový kód.
 
 | Čo | Základ |
 |---|---|
-| Nákupy a overenie predplatného (§3.2) | Plnenie zmluvy |
+| Nákupy, overenie predplatného a pomoc k predplatnému (§3.2) | Plnenie zmluvy |
 | Štatistiky používania (§3.1) | Váš súhlas, ktorý môžete kedykoľvek odvolať v Nastaveniach, pozri §8 |
-| Vyhľadanie čiarového kódu (§3.5) | Plnenie zmluvy: vyhľadanie, o ktoré požiadate |
+| Vyhľadanie čiarového kódu a vyhľadávanie produktov (§3.5) | Plnenie zmluvy: vyhľadanie alebo vyhľadávanie, o ktoré požiadate |
 | Údaje z Apple Health (§2.1) | Váš súhlas, ktorý udeľujete v povolení systému iOS a môžete ho tam kedykoľvek odvolať. Údaje sa spracúvajú len vo vašom zariadení. |
 | Kamera (§2.2) | Vaša požiadavka: kameru spúšťate sami a povoľujete ju v systéme iOS. Obraz čiarového kódu sa spracúva len vo vašom zariadení. |
-| Fotka jedla (§3.6) | Váš súhlas, ktorý udeľujete pred prvou fotkou a môžete ho kedykoľvek odvolať v Nastaveniach, pozri §8 |
+| Fotka jedla a popis jedla (§3.6) | Váš súhlas, ktorý udeľujete pred prvou fotkou a môžete ho kedykoľvek odvolať v Nastaveniach, pozri §8 |
+| Odhad telesného tuku z fotky (§3.7) | Váš výslovný súhlas, ktorý udeľujete na stránke pred fotkou tým, že túto fotku odfotíte alebo vyberiete. Keďže fotka a odhad sa týkajú vášho tela, považujeme ich za údaje týkajúce sa zdravia: čl. 9 ods. 2 písm. a) GDPR; podľa revDSG ako citlivé osobné údaje (čl. 6 ods. 7 písm. a) revDSG). |
 
 **Platia tu dva právne poriadky, nie jeden.** Ranked sa prevádzkuje zo Švajčiarska, takže toto
 spracúvanie upravuje revidovaný švajčiarsky federálny zákon o ochrane údajov (**revDSG**, účinný od
@@ -326,15 +445,18 @@ majú tie isté základné práva uvedené v §8 podľa čl. 25 a nasl. revDSG.
 ## 6. Kde sa údaje spracúvajú
 
 - **PostHog** spracúva štatistiky používania v Európskej únii.
-- **RevenueCat, Inc.** sídli v Spojených štátoch a tam spracúva údaje o nákupe opísané v §3.2.
-- **Open Food Facts** prijíma vyhľadávania čiarových kódov (§3.5) na vlastných serveroch.
-- **Supabase, Inc.** sídli v Spojených štátoch. Serverovú funkciu pre fotku jedla (§3.6) prevádzkuje
-  vo svojom regióne vo Frankfurte, Nemecko (EÚ); databáza s počítadlami a anonymným ID používateľa
-  je tiež vo Frankfurte.
+- **RevenueCat, Inc.** sídli v Spojených štátoch a tam spracúva údaje o nákupe a pomoc
+  k predplatnému opísané v §3.2.
+- **Open Food Facts** prijíma vyhľadávania čiarových kódov a vyhľadávania produktov (§3.5) na
+  vlastných serveroch.
+- **Supabase, Inc.** sídli v Spojených štátoch. Serverové funkcie pre fotky jedla a popisy jedla
+  (§3.6) a pre fotku tela (§3.7) prevádzkuje vo svojom regióne vo Frankfurte, Nemecko (EÚ);
+  databáza s počítadlami a anonymnými ID používateľa je tiež vo Frankfurte.
 - **Cloudflare** je miesto, kam každá požiadavka na Supabase prichádza ako prvé; odovzdáva ju ďalej
-  Supabase (§3.6).
-- **Anthropic, PBC** sídli v Spojených štátoch a analyzuje fotku jedla, ktorú dostáva z regiónu
-  Supabase vo Frankfurte (§3.6).
+  Supabase (§3.6, §3.7).
+- **Anthropic, PBC** sídli v Spojených štátoch a analyzuje fotky jedla a popisy jedla (§3.6) a
+  fotky tela s pohlavím odoslaným spolu s nimi (§3.7), ktoré dostáva z regiónu Supabase vo
+  Frankfurte.
 
 ---
 
@@ -349,17 +471,24 @@ si overovanie predplatného vyžaduje.
 
 Hodnoty spánku a srdca z Apple Health sa neuchovávajú: zmiznú, keď sa aplikácia zatvorí.
 
-Fotky jedla neuchováva Ranked ani jeho serverová funkcia. V Supabase automatický denný beh maže:
+Fotky jedla, popisy jedla, fotky tela, pohlavie odoslané s fotkou tela a odpovede AI neuchováva
+Ranked ani jeho serverové funkcie. V Supabase automatický denný beh maže:
 
-- počítadlá dennej kvóty fotiek, keď sú staršie ako 30 dní;
-- anonymné ID používateľa spolu s jeho prihláseniami (IP adresa a user agent) najneskôr 91 dní po
-  poslednej fotke jedla odoslanej s ním; anonymné ID používateľa, s ktorým sa nikdy neodoslala
-  žiadna fotka, sa maže 90 až 91 dní po jeho vytvorení.
+- počítadlá denných limitov fotiek jedla a popisov jedla, ako aj počítadlá fotiek tela, keď sú
+  staršie ako 30 dní;
+- anonymné ID používateľa pre fotky jedla a popisy jedla spolu s jeho prihláseniami (IP adresa a
+  user agent) najneskôr 91 dní po poslednej fotke jedla alebo poslednom popise jedla odoslanom
+  s ním; anonymné ID používateľa, s ktorým sa nikdy nič také neodoslalo, sa maže 90 až 91 dní po
+  jeho vytvorení;
+- anonymné ID používateľa pre fotku tela spolu s jeho prihláseniami a počítadlami 90 až 91 dní po
+  jeho vytvorení.
 
 Tieto lehoty predpokladajú, že denný beh prebehne úspešne; ak jeden zlyhá, nasledujúci beh vymaže, čo
 je na rade. Ak zvolíte *Odstrániť miestne tréningové údaje*, Ranked sa pokúsi anonymné ID používateľa
-vymazať skôr (§8). Technické protokoly Supabase sa uchovávajú tak, ako je opísané v §3.6. Ako dlho
-Anthropic uchováva požiadavku, upravujú podmienky Anthropic.
+pre fotky jedla a popisy jedla vymazať skôr (§8). Technické protokoly Supabase sa uchovávajú tak,
+ako je opísané v §3.6. Ako dlho Anthropic uchováva požiadavku, upravujú podmienky Anthropic.
+
+Produkty nájdené vyhľadávaním produktov sa uchovávajú vo vašom zariadení najviac 30 dní (§3.5).
 
 Všetko ostatné vo vašom zariadení tam zostáva, kým to neodstránite v aplikácii alebo neodstránite
 aplikáciu.
@@ -375,20 +504,27 @@ Kedykoľvek môžete:
   predplatným; tým sa zastavia nové prepojené udalosti, zatiaľ čo zdieľanie používania zostane
   zapnuté. Ani jedna z týchto akcií nezruší vaše predplatné ani automaticky nevymaže už odoslané
   udalosti.
-- **Odvolať súhlas s fotkami jedla** v Nastaveniach ▸ Účet a údaje ▸ Súkromie prepínačom **Odosielať
-  fotky jedla do Claude**. Keď ho vypnete, žiadna fotka jedla sa už neodošle a Ranked sa pred
-  ďalšou fotkou znova opýta. Fotka, ktorá sa v tej chvíli nahráva, sa ešte odošle. Vaše anonymné ID
-  používateľa v Supabase zostáva a maže sa po lehotách uvedených v §7.
+- **Odvolať súhlas s fotkami jedla a popismi jedla** v Nastaveniach ▸ Účet a údaje ▸ Súkromie
+  prepínačom **Odosielať fotky jedla a popisy do Claude**. Keď ho vypnete, žiadna fotka jedla ani
+  popis jedla sa už neodošle: popisy sa potom čítajú vo vašom telefóne a Ranked sa pred ďalšou
+  fotkou znova opýta. Fotka alebo popis, ktoré sa v tej chvíli nahrávajú, sa ešte odošlú. Vaše
+  anonymné ID používateľa v Supabase zostáva a maže sa po lehotách uvedených v §7.
+- **Rozhodnúť o každej fotke tela.** Pre fotku tela neexistuje uložený súhlas, ktorý by sa dal
+  odvolať: stránka sa pýta pred každou fotkou a namiesto toho môžete zvoliť **Neskôr** alebo
+  **Nie**. Fotku tela, ktorá už bola odoslaná, nemožno vziať späť, ale nič z nej sa neuchováva
+  (§3.7).
 - **Zastaviť prístup k Apple Health** v Nastaveniach ▸ Apple Health alebo v aplikácii Zdravie
   (§2.1) a **zastaviť prístup ku kamere** v Nastaveniach systému iOS.
 - **Odstrániť miestne tréningové údaje** v Nastaveniach ▸ Účet a údaje ▸ *Odstrániť miestne
   tréningové údaje* alebo odstrániť aplikáciu. Tým sa odstránia miestne záznamy aplikácie vrátane
-  vašich telesných čísel, telesných kontrol, záznamov o výžive a vašich fotiek; nezruší sa tým vaše
-  predplatné z App Store. *Odstrániť miestne tréningové údaje* odstráni aj váš súhlas s fotkami
-  jedla a anonymné prihlásenie do Supabase zo zariadenia a Ranked sa pokúsi anonymné ID používateľa
-  v Supabase vymazať hneď. Ak sa to nepodarí, napríklad bez sieťového pripojenia, platia lehoty
-  uvedené v §7. Ak odstránite iba aplikáciu, anonymné ID používateľa v Supabase sa vymaže po
-  lehotách uvedených v §7.
+  vašich telesných čísel, telesných kontrol, záznamov o výžive, vyrovnávacej pamäte vyhľadávania
+  produktov a vašich fotiek; nezruší sa tým vaše predplatné z App Store. *Odstrániť miestne
+  tréningové údaje* odstráni aj váš súhlas s fotkami jedla a popismi jedla a obe anonymné
+  prihlásenia do Supabase (pre jedlá a pre fotku tela) zo zariadenia a Ranked sa pokúsi anonymné ID
+  používateľa pre jedlá v Supabase vymazať hneď. Ak sa to nepodarí, napríklad bez sieťového
+  pripojenia, platia lehoty uvedené v §7. Anonymné ID používateľa pre fotku tela sa nevymaže hneď;
+  vymaže sa po lehote uvedenej v §7. Ak odstránite iba aplikáciu, obe anonymné ID používateľa v
+  Supabase sa vymažú po lehotách uvedených v §7.
 - **Obrátiť sa na nás ohľadom údajov už odoslaných PostHogu.** Ranked nemá používateľský účet v
   aplikácii, ale nepovinná stabilná referencia nákupu môže prepojiť udalosti s tým istým
   predplatným. Približný dátum alebo model zariadenia samy osebe nemusia stačiť na spoľahlivé
@@ -407,7 +543,8 @@ Pre čokoľvek z toho napíšte na **dylan.schmid538@gmail.com**.
 
 Ranked je určený pre osoby vo veku **16 rokov a viac**. Aplikácia sa pri nastavovaní pýta na váš
 vek, pretože od neho závisí vzorec hodnosti, a nie je určená nikomu mladšiemu. Vedome nezbierame
-údaje osôb mladších ako 16 rokov.
+údaje osôb mladších ako 16 rokov. Odhad telesného tuku z fotky (§3.7) sa ponúka, len ak je vek,
+ktorý ste uviedli, 18 rokov alebo viac.
 
 ---
 

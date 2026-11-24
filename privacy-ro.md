@@ -7,39 +7,44 @@ permalink: /privacy/ro/
 
 # Politica de confidențialitate · Calisthenics Skills – Ranked
 
-**Ultima actualizare: 2026-11-19**
+**Ultima actualizare: 2026-11-24**
 
 Această politică descrie ce date colectează Ranked, unde ajung și ce puteți face în privința lor.
 
 Ranked este operată de **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Elveția**,
-contact **dylan.schmid538@gmail.com**. Ea este operatorul prelucrărilor descrise aici.
+contact **dylan.schmid538@gmail.com**. Monica Dede Schmid este operatorul prelucrărilor
+descrise aici.
 
 ---
 
 ## 1. Pe scurt
 
-**Vârsta, sexul, înălțimea și greutatea dvs. nu părăsesc niciodată dispozitivul.** Formula de calcul al rangului le folosește
-pe telefon. Nu sunt trimise nouă și nu sunt trimise serviciului de analiză. Același lucru este valabil
-pentru evaluările dvs. corporale periodice, fotografiile dvs. salvate (de profil, de început și de progres), înregistrările de nutriție și tot ce citește Ranked
-din Apple Health (§2).
+**Vârsta, înălțimea și greutatea dvs. nu părăsesc niciodată dispozitivul.** Formula de calcul al rangului le folosește
+pe telefon. Nu sunt trimise nouă și nu sunt trimise serviciului de analiză. Nici sexul dvs. nu părăsește dispozitivul,
+cu excepția cazului în care trimiteți în timpul configurării o fotografie corporală pentru o estimare: atunci este trimis
+împreună cu fotografia respectivă (§3.7). Evaluările dvs. corporale periodice, fotografiile dvs. salvate (de profil, de început și de
+progres), înregistrările de nutriție și tot ce citește Ranked din Apple Health (§2) rămân, de asemenea, pe dispozitivul dvs.
 
-Șase tipuri de date pot părăsi dispozitivul:
+Șapte tipuri de date pot părăsi dispozitivul:
 
 1. **Statistici de utilizare**, numai dacă alegeți să le partajați. Partajarea este dezactivată, cu excepția cazului în care o alegeți,
    iar alegerea o puteți retrage oricând (§3.1).
-2. **Date despre cumpărături**, pentru ca abonamentul App Store să poată fi verificat. Apple procesează plata;
-   noi nu vedem niciodată detaliile dvs. de plată (§3.2).
+2. **Date despre cumpărături**, pentru ca abonamentul App Store să poată fi verificat, și alegerile pe care le faceți în
+   asistența pentru abonamente, dacă o deschideți. Apple procesează plata; noi nu vedem niciodată detaliile dvs. de plată (§3.2).
 3. **Mesaje de feedback și asistență**, numai atunci când alegeți să trimiteți unul. Puteți furniza, de asemenea, o
    adresă de e-mail sau un număr de telefon, cu consimțământ, pentru un răspuns (§3.3).
 4. **O solicitare de videoclip către YouTube**, numai atunci când porniți un videoclip de instruire (§3.4).
-5. **Un cod de bare al unui produs**, numai atunci când îl scanați sau îl introduceți, iar produsul nu este deja salvat
-   pe dispozitivul dvs. (§3.5).
-6. **O fotografie a unei mese**, numai atunci când înregistrați o masă dintr-o fotografie și v-ați dat acordul în acest sens înainte de
-   prima fotografie (§3.6).
+5. **Un cod de bare al unui produs sau o căutare de produse**, numai atunci când scanați sau introduceți un cod de bare al cărui produs nu este deja
+   salvat pe dispozitivul dvs., sau când căutați produse (§3.5).
+6. **O fotografie a unei mese sau o descriere a unei mese**, numai atunci când înregistrați o masă dintr-o fotografie sau o descrieți în cuvinte și
+   numai după ce v-ați dat acordul în acest sens înainte de prima fotografie (§3.6).
+7. **O fotografie corporală**, împreună cu sexul dvs., dacă l-ați indicat, numai atunci când alegeți să vi se estimeze
+   grăsimea corporală în timpul configurării și faceți sau alegeți fotografia pe pagina care explică acest lucru (§3.7).
 
 Ranked nu vă urmărește între alte aplicații sau site-uri și nu afișează reclame. Citește date
 din Apple Health numai după ce îi cereți acest lucru și nu scrie nimic în Health (§2.1). Folosește
-camera numai când scanați un cod de bare, faceți o fotografie de progres sau fotografiați o masă (§2.2).
+camera numai când scanați un cod de bare, faceți o fotografie de progres, fotografiați o masă sau faceți o fotografie corporală
+în timpul configurării (§2.2).
 
 ---
 
@@ -51,8 +56,10 @@ Stocate în baza de date proprie a aplicației, pe telefon, și niciodată trans
 - Planul de antrenament, programul, mementourile și preferințele dvs.
 - Răspunsurile dvs. din configurare, cum ar fi obiectivul, experiența, echipamentul și zilele de antrenament
 - Măsurile dvs. corporale (vârsta, sexul, înălțimea, greutatea), indiferent dacă le-ați introdus sau le-ați preluat
-  din Apple Health (§2.1)
-- Obiectivul dvs., inclusiv nivelul de grăsime corporală de pornire și cel țintă, precum și nivelul de activitate pe care l-ați ales
+  din Apple Health (§2.1). Numai sexul dvs. poate fi trimis, împreună cu o fotografie corporală (§3.7).
+- Obiectivul dvs., inclusiv nivelul de grăsime corporală de pornire și cel țintă, precum și nivelul de activitate pe care l-ați ales. Dacă
+  ați preluat nivelul de pornire dintr-o estimare pe baza unei fotografii corporale, este salvat numai nivelul pe care l-ați confirmat,
+  nu fotografia și nici procentul estimat (§3.7).
 - Evaluările dvs. corporale periodice: data, greutatea și nivelul de grăsime corporală, plus sursa acestui nivel (ales
   de dvs. sau „Nu știu”). Nivelul de grăsime corporală este un interval aproximativ, cum ar fi „Definit”, niciodată un
   procent măsurat.
@@ -82,14 +89,15 @@ niciodată.
 
 ### 2.1 Apple Health (numai citire)
 
-Ranked poate citi date din Apple Health în două locuri. Mai întâi cere permisiunea dvs. prin iOS și
+Ranked poate citi două tipuri de date din Apple Health. Mai întâi cere permisiunea dvs. prin iOS și
 nu scrie nimic în Apple Health.
 
-- **În timpul configurării.** Dacă atingeți **Importă din Apple Health** pe ecranul pentru numerele dvs.,
+- **Numerele dvs., în timpul configurării.** Dacă atingeți **Importă din Apple Health** pe ecranul pentru numerele dvs.,
   Ranked cere să citească data nașterii, înălțimea și greutatea dvs. Le citește o singură dată, calculează
   vârsta dvs. în ani împliniți și completează numerele dvs. Le puteți modifica în continuare. Numerele pe care
   le confirmați sunt salvate ca numerele pe care le introduceți singur (§2). Data nașterii în sine nu este salvată.
-- **La pagina Corp.** Dacă conectați acolo Apple Health sau activați **Citește valorile din Apple Health** în
+- **Valorile de somn și de puls, în timpul configurării sau la pagina Corp.** Dacă atingeți **Connect Apple Health** (Conectează Apple Health)
+  pe pagina de configurare corespunzătoare, conectați Apple Health la pagina Corp sau activați **Citește valorile din Apple Health** în
   Setări ▸ Apple Health, Ranked cere să citească somnul dvs. (durată și ore), pulsul de repaus și
   variabilitatea ritmului cardiac (HRV). Citește valorile din aproximativ ultimele șase săptămâni și le afișează,
   împreună cu o estimare a recuperării care este calculată pe telefon.
@@ -110,12 +118,15 @@ prima dată:
   la §3.5. Puteți, de asemenea, să tastați numărul.
 - **Pentru a face o fotografie de progres** în timpul unei evaluări corporale periodice. Fotografia este stocată numai pe dispozitivul dvs., așa cum este
   descris la §2. Puteți, de asemenea, să alegeți în schimb o fotografie din bibliotecă.
-- **Pentru a fotografia o masă**, dacă folosiți **Înregistrează din fotografie** în zona de nutriție. Fotografia este trimisă
-  spre analiză, așa cum este descris la §3.6, și nu este salvată. Puteți, de asemenea, să alegeți în schimb o fotografie din
+- **Pentru a fotografia o masă**, dacă înregistrați o masă dintr-o fotografie în zona de nutriție. Fotografia este
+  trimisă spre analiză, așa cum este descris la §3.6, și nu este salvată. Puteți, de asemenea, să alegeți în schimb o fotografie din
   bibliotecă.
+- **Pentru a face o fotografie corporală** în timpul configurării, dacă alegeți să vi se estimeze grăsimea corporală. Fotografia
+  este trimisă pentru estimare, așa cum este descris la §3.7, și nu este salvată, nici pe telefonul dvs. Puteți, de asemenea,
+  să alegeți în schimb o fotografie din bibliotecă.
 
-Această versiune a Ranked nu analizează fotografii ale corpului dvs. Puteți retrage accesul la cameră în orice
-moment în Setări iOS.
+În afară de fotografia corporală de la §3.7, Ranked nu analizează fotografii ale corpului dvs. Puteți retrage
+accesul la cameră în orice moment în Setări iOS.
 
 ---
 
@@ -129,8 +140,11 @@ Folosim **PostHog**, găzduit în **Uniunea Europeană**, pentru a înțelege cu
 - la ce pas al configurării ați ajuns, pe care l-ați finalizat sau de la care v-ați întors și cât a durat fiecare;
 - unele răspunsuri din configurare, numai ca opțiuni fixe sau numere: tipul de obiectiv, nivelul echipamentului dvs.,
   zilele de antrenament pe săptămână, exercițiile pe sesiune, obstacolul dvs. principal, dacă ați răspuns la
-  întrebările de comparație și de forță, ce primă sesiune ați ales și dacă ați activat
-  mementourile. Măsurile corporale și textul liber nu fac niciodată parte din aceasta;
+  întrebările de comparație și de forță, ce ați ales pe pagina fotografiei corporale (fotografie, mai târziu, nu sau oprit în timp ce
+  fotografia era analizată), cum ați stabilit nivelul de grăsime corporală de pornire (din fotografia corporală, manual sau
+  „Nu știu”), dacă ați atins **Connect Apple Health** (Conectează Apple Health) pe pagina sa de configurare, ce primă sesiune ați ales,
+  dacă ați activat mementourile și dacă ați făcut promisiunea de la sfârșitul configurării. Măsurile corporale, sexul dvs.,
+  fotografia corporală, estimarea, nivelul de grăsime corporală în sine și textul liber nu fac niciodată parte din aceasta;
 - ce a rezultat din evaluarea inițială: câte linii de abilități și etape ați revendicat, ce abilitate
   ați ales ca obiectiv, rangul dvs. de pornire și rangul fiecăreia dintre cele șase regiuni ale corpului dvs.;
 - când a fost afișat ecranul de cumpărare sau a fost închis, ce versiune a lui, ce planuri, prețuri,
@@ -139,7 +153,7 @@ Folosim **PostHog**, găzduit în **Uniunea Europeană**, pentru a înțelege cu
   sau o perioadă de abonament plătit, dacă accesul este activ sau expirat, opțiunea de reînnoire și
   dacă a fost detectată o anulare sau o problemă de facturare, cu produsul și dacă este o cumpărare
   în sandbox (aceasta nu este o evidență a fiecărei debitări și nu este trimisă cât timp aplicația este
-  închisă). Evenimentele despre cumpărături și starea abonamentului sunt trimise numai cât timp este activată și legătura cu
+  închisă). Evenimentele despre cumpărături, starea abonamentului și asistența pentru abonamente (§3.2) sunt trimise numai cât timp este activată și legătura cu
   abonamentul dvs. (mai jos);
 - când s-a schimbat rangul dvs. și ce abilitate l-a declanșat;
 - când ați trecut o etapă — ce abilitate, ce etapă și dacă provine dintr-o serie înregistrată, un antrenament
@@ -159,8 +173,8 @@ Ca orice serviciu de internet, PostHog primește adresa IP a solicitării; din a
 locație aproximativă (țară sau oraș).
 
 **Ce nu se găsește acolo:** niciun nume, nicio dată de contact din formularul de feedback, niciun identificator al Contului Apple,
-nicio vârstă, niciun sex, nicio înălțime sau greutate, nicio dată din Apple Health, nicio fotografie, nicio înregistrare de
-nutriție și nicio înregistrare individuală de antrenament.
+nicio vârstă, niciun sex, nicio înălțime sau greutate, nicio dată din Apple Health, nicio fotografie, nicio estimare a grăsimii
+corporale, nicio descriere de masă, nicio înregistrare de nutriție și nicio înregistrare individuală de antrenament.
 
 **Cum sunt grupate evenimentele:** După ce alegeți să partajați datele de utilizare, PostHog generează pe dispozitivul dvs. un
 identificator aleatoriu persistent și grupează evenimentele sub acesta. Dacă sunteți de acord și cu asocierea utilizării
@@ -194,6 +208,15 @@ identitate și, deoarece Ranked nu are conturi, nu există nicio identitate de t
 Când atingeți **Restaurează cumpărăturile**, aplicația cere de la Apple cumpărăturile făcute cu Contul
 Apple conectat pe dispozitiv și transmite rezultatul către RevenueCat în același mod.
 
+Asistența pentru abonamente este oferită prin RevenueCat Customer Center. Când îl deschideți, RevenueCat
+prelucrează acțiunile de asistență pe care le alegeți și orice selecție opțională din sondaj, împreună cu referința dvs.
+de achiziție, pentru a vă soluționa cererea. Acest serviciu este separat de formularul de feedback din §3.3; mesajele
+și datele de contact din acel formular nu sunt trimise către RevenueCat. Cu consimțământul dvs. voluntar pentru analiza
+utilizării și pentru asocierea cu abonamentul, Ranked trimite către PostHog categorii fixe de acțiuni de asistență, fără
+text liber sau date de contact. Răspunsurile la sondaje nu sunt trimise către PostHog în această versiune. Deschiderea
+gestionării abonamentului nu confirmă anularea, iar finalizarea unei cereri de rambursare nu confirmă aprobarea unei
+rambursări.
+
 ### 3.3 Feedback și asistență (Cloudflare și CloudKit)
 
 Dacă alegeți să trimiteți feedback sau o cerere de asistență, Ranked trimite mesajul, categoria și
@@ -217,29 +240,44 @@ identificatorul RevenueCat. Puteți folosi exercițiul fără a încărca videoc
 **Vezi pe YouTube** vă scoate din Ranked. [Politica de confidențialitate Google](https://policies.google.com/privacy)
 descrie prelucrarea și păstrarea datelor de către Google; Ranked nu poate șterge datele deținute de YouTube.
 
-### 3.5 Căutarea codului de bare (Open Food Facts)
+### 3.5 Căutarea codului de bare și căutarea de produse (Open Food Facts)
 
 Când scanați un cod de bare de pe ambalajul unui aliment sau îl tastați, Ranked caută mai întâi printre alimentele salvate
 pe dispozitivul dvs. Numai dacă produsul nu se află acolo, aplicația trimite o singură solicitare către **Open Food
 Facts** (world.openfoodfacts.org), o bază de date deschisă despre alimente. Solicitarea conține numărul codului de bare,
 câmpurile de produs de care are nevoie aplicația (denumire, valori nutriționale, dimensiunea și unitatea porției) și o etichetă
-generică a aplicației, cu versiunea aplicației. Ca orice solicitare de internet, furnizează și către Open Food Facts adresa dvs. de rețea.
+a aplicației, cu numele aplicației, versiunea ei și adresa paginii sale din App Store. Ca orice solicitare de internet, furnizează și către Open Food Facts adresa dvs. de rețea.
 Nu conține niciun identificator, nicio dată corporală și nimic din jurnalele dvs. Imaginea camerei
 folosită pentru scanare nu este trimisă. Când înregistrați un produs găsit astfel, acesta este salvat pe dispozitivul dvs.,
-astfel încât o nouă scanare nu necesită nicio solicitare. Politica de confidențialitate proprie a Open Food Facts se aplică serverelor sale.
+astfel încât o nouă scanare nu necesită nicio solicitare.
 
-### 3.6 Fotografia unei mese (Supabase și Anthropic)
+În zona de nutriție puteți, de asemenea, să căutați în Open Food Facts produse ambalate cu **Caută produse**. Căutarea este trimisă
+numai când o confirmați (cu butonul sau cu Return), niciodată în timp ce tastați, și de cel mult zece ori pe minut. Solicitarea
+conține cuvintele pe care le-ați tastat, limba aplicației, câmpurile de produs de care are nevoie aplicația și aceeași etichetă a
+aplicației și furnizează către Open Food Facts adresa dvs. de rețea; nu conține niciun identificator, nicio dată corporală și nimic
+din jurnalele dvs. Produsele găsite sunt păstrate într-un cache pe dispozitivul dvs. cel mult 30 de zile (cel mult 500 de produse),
+care nu face parte din copiile dvs. de rezervă, astfel încât aceeași căutare în acest interval nu necesită o nouă solicitare.
+*Șterge datele locale de antrenament* (§8) elimină acest cache.
 
-Dacă zona de nutriție este activată, puteți înregistra o masă dintr-o fotografie cu **Înregistrează din fotografie**. Înainte de
-prima fotografie, Ranked vă spune: „Fotografia ta este trimisă către Claude, serviciul AI al Anthropic, pentru a recunoaște alimentul. Ranked nu o salvează. Poți retrage consimțământul în Setări.” O fotografie este trimisă numai după ce atingeți **Trimite fotografia**. Dacă atingeți
+Politica de confidențialitate proprie a Open Food Facts se aplică serverelor sale.
+
+### 3.6 Fotografia unei mese și descrierea unei mese (Supabase și Anthropic)
+
+Dacă zona de nutriție este activată, puteți înregistra o masă dintr-o fotografie (**Photo**, adică fotografie) sau o puteți descrie în cuvinte
+(**Text**). Înainte de prima fotografie, Ranked vă spune: „Fotografia sau descrierea ta este trimisă către Claude, serviciul AI al Anthropic, pentru a recunoaște alimentul. Ranked nu salvează nici una, nici alta. Poți retrage consimțământul în Setări.” O fotografie este trimisă numai după ce atingeți **Trimite fotografia**. Dacă atingeți
 **Anulează**, nu se trimite nimic. Cum puteți retrage acest consimțământ este descris la §8.
 
-Ce se întâmplă cu fotografia unei mese:
+Fără acest consimțământ, o descriere nu părăsește niciodată telefonul dvs.: Ranked o citește cu propria sa listă de alimente de pe
+dispozitiv. Cu acest consimțământ, o descriere este trimisă când atingeți **Analizează**. În lista alimentelor recunoscute puteți,
+de asemenea, să corectați propoziția care descrie ce a fost recunoscut și să o trimiteți din nou ca descriere (**Analizează din nou**).
 
-- Ranked micșorează fotografia pe telefonul dvs. (cel mult 1.024 de pixeli pe latura lungă) și o transformă
+Ce se întâmplă cu fotografia unei mese sau cu descrierea unei mese:
+
+- Ranked micșorează o fotografie pe telefonul dvs. (cel mult 1.024 de pixeli pe latura lungă) și o transformă
   într-o imagine nouă, fără locație sau alte metadate. Ranked nu stochează fotografia pe
-  telefonul dvs.
-- Aplicația trimite fotografia către o funcție de server a Ranked la **Supabase**. Pentru aceasta, aplicația se
+  telefonul dvs. Dintr-o descriere, Ranked elimină caracterele de control și trimite cel mult primele 500 de caractere.
+- Aplicația trimite fotografia sau descrierea, împreună cu limba aplicației (de exemplu „de-CH”), către o funcție de server a Ranked la
+  **Supabase** (`food-scan`). Pentru aceasta, aplicația se
   conectează anonim la Supabase, cu un ID de utilizator aleatoriu creat de Supabase. Acesta nu este un cont:
   nu conține niciun nume, nicio adresă de e-mail și niciun Cont Apple. Autentificarea este păstrată în keychain-ul iPhone-ului
   și poate rămâne acolo după ștergerea aplicației.
@@ -248,18 +286,23 @@ Ce se întâmplă cu fotografia unei mese:
   Germania (UE)**; potrivit Supabase, o funcție fixată într-o regiune nu este mutată în altă
   regiune, nici măcar în timpul unei întreruperi. Baza de date a Supabase, care conține contoarele și
   ID-ul de utilizator anonim descris mai jos, se află, de asemenea, în Frankfurt.
-- Din Frankfurt, funcția de server transmite fotografia către **Anthropic** și modelul său AI Claude,
-  cu o instrucțiune fixă de a enumera alimentele vizibile și de a estima greutatea lor în grame.
-  Anthropic primește fotografia, dar nu ID-ul dvs. de utilizator, adresa dvs. de rețea sau alte date de la Ranked.
-- Anthropic răspunde cu denumiri de alimente, grame estimate și o valoare de încredere. Ranked le afișează, iar
-  dvs. le corectați și le confirmați. Numai intrările pe care le confirmați sunt salvate pe telefonul dvs., cu caloriile
-  din lista proprie de alimente a aplicației.
-- Funcția de server nu salvează fotografia sau răspunsul și nu le scrie în jurnalul său.
-  Pentru fiecare apel, jurnalul său conține numai starea rezultatului, durata, numărul de alimente
-  recunoscute și volumul de procesare AI utilizat (tokeni de intrare și de ieșire). Nu conține nicio
-  fotografie, niciun răspuns al AI și niciun ID de utilizator.
+- Din Frankfurt, funcția de server transmite fotografia sau descrierea și limba către **Anthropic** și modelul său AI Claude,
+  cu o instrucțiune fixă de a enumera alimentele și băuturile și de a estima greutatea lor în grame și valorile lor nutriționale.
+  Anthropic primește fotografia sau descrierea și limba, dar nu ID-ul dvs. de utilizator, adresa dvs. de rețea sau alte date de la
+  Ranked.
+- Anthropic răspunde cu denumirile alimentelor în limba dvs. și în engleză, grame estimate, o valoare de încredere,
+  valori nutriționale estimate la 100 g, indicația dacă un aliment este un preparat, o parte dintr-un preparat sau un produs
+  ambalat și o propoziție care descrie ce a fost recunoscut. Pe telefonul dvs., Ranked asociază fiecare aliment cu propriile liste
+  de alimente și afișează rezultatul, iar dvs. îl corectați și îl confirmați. Numai intrările pe care le confirmați sunt
+  salvate pe telefonul dvs. — cu valorile din listele de alimente ale aplicației sau, acolo unde niciun aliment nu corespunde,
+  cu valorile estimate, pe care aplicația le marchează ca estimate.
+- Funcția de server nu salvează fotografia, descrierea, limba sau răspunsul și nu le scrie în jurnalul său.
+  Pentru fiecare apel, jurnalul său conține numai starea rezultatului, durata, dacă a fost trimisă o fotografie sau o descriere,
+  numărul de alimente recunoscute sau, dacă nu a fost recunoscut niciunul, tipul de motiv, și volumul de procesare AI utilizat
+  (tokeni de intrare și de ieșire). Nu conține nicio fotografie, nicio descriere, niciun răspuns al AI și niciun ID de utilizator.
 - Pentru o limită zilnică per utilizator și una pentru toți utilizatorii, Supabase stochează ID-ul dvs. de utilizator aleatoriu, data
-  și numărul de fotografii trimise în ziua respectivă. Cât timp sunt păstrate aceste contoare este descris la §7.
+  și numărul de fotografii și de descrieri trimise în ziua respectivă. Cât timp sunt păstrate aceste contoare este descris
+  la §7.
 - La fiecare conectare anonimă, Supabase stochează adresa IP și user agent-ul solicitării
   (numele și versiunea aplicației și un identificator al sistemului iOS). Acestea sunt păstrate cel mult cât
   ID-ul de utilizator anonim (§7).
@@ -272,21 +315,71 @@ Ce se întâmplă cu fotografia unei mese:
   [Politica de confidențialitate a Anthropic](https://www.anthropic.com/legal/privacy) ·
   [Politica de confidențialitate a Supabase](https://supabase.com/privacy).
 
-Fotografiile meselor nu sunt trimise către PostHog sau RevenueCat. Puteți înregistra alimente fără o fotografie în orice moment:
-căutați-le sau scanați un cod de bare.
+Fotografiile meselor și descrierile meselor nu sunt trimise către PostHog sau RevenueCat. Puteți înregistra alimente fără o fotografie
+sau o descriere trimisă către Anthropic în orice moment: căutați-le, scanați un cod de bare sau descrieți-le fără consimțământul de mai sus.
+
+### 3.7 Estimarea grăsimii corporale dintr-o fotografie (Supabase și Anthropic)
+
+În timpul configurării, înainte de a alege nivelul de grăsime corporală de pornire, Ranked vă poate oferi să vă estimeze grăsimea
+corporală dintr-o singură fotografie a părții superioare a corpului. Pagina este oferită numai dacă vârsta pe care ați indicat-o
+în configurare este de 18 ani sau mai mult. Este opțională: puteți atinge **Mai târziu** sau **Nu** ori puteți alege singur nivelul.
+
+Înainte de a fi trimis ceva, pagina vă spune unde ajunge fotografia: „Fotografia ta și sexul tău ajung la serviciul de IA Claude de la Anthropic, în SUA.” — sau, dacă nu v-ați indicat sexul, „Fotografia ta ajunge la serviciul de IA Claude de la Anthropic, în SUA.” — și că Ranked nu salvează fotografia, nici pe iPhone-ul dvs.
+Camera se deschide numai când atingeți **Fă o fotografie**, iar biblioteca dvs. foto numai când atingeți **Adaugă o fotografie**; iOS cere
+accesul la cameră în acel moment. O fotografie pe care o faceți sau o alegeți pe această pagină este trimisă; acesta este
+consimțământul dvs. pentru fotografia respectivă. Fără el, nu se trimite nimic.
+
+Ce se întâmplă cu o fotografie corporală:
+
+- Ranked micșorează fotografia pe telefonul dvs. (cel mult 1.024 de pixeli pe latura lungă) și o transformă
+  într-o imagine nouă, fără locație sau alte metadate. Ranked o păstrează numai în memoria aplicației până sosește
+  răspunsul, astfel încât aceeași fotografie să poată fi trimisă din nou după o eroare, și nu o stochează niciodată pe telefonul dvs.
+- Aplicația trimite fotografia, împreună cu sexul dvs. așa cum l-ați indicat în configurare („male” sau „female”, adică masculin sau feminin) sau
+  fără sex dacă nu ați indicat niciunul, către o funcție de server a Ranked la **Supabase** (`body-photo`). Pentru aceasta, aplicația
+  se conectează anonim la Supabase, cu propriul ID de utilizator aleatoriu creat de Supabase, separat de cel pentru fotografiile
+  meselor (§3.6). Acesta nu este un cont: nu conține niciun nume, nicio adresă de e-mail și niciun Cont Apple. Autentificarea
+  este păstrată în keychain-ul iPhone-ului și poate rămâne acolo după ștergerea aplicației.
+- Solicitarea ia același drum ca la §3.6: ajunge mai întâi în rețeaua **Cloudflare**, iar aplicația fixează funcția de server în
+  regiunea Supabase din **Frankfurt, Germania (UE)**, unde se află și baza de date cu contoarele și ID-ul de utilizator anonim
+  descris mai jos.
+- Din Frankfurt, funcția de server transmite fotografia și sexul dvs. către **Anthropic** și modelul său AI Claude, cu o
+  instrucțiune fixă de a aprecia numai compoziția corporală vizibilă și de a estima procentul de grăsime corporală. Dacă nu ați
+  indicat sexul, funcția de server îi transmite lui Claude „male”, deoarece estimarea a fost testată numai astfel; această valoare
+  nu provine de la dvs. Anthropic primește fotografia și această informație, dar nu ID-ul dvs. de utilizator, adresa dvs. de rețea,
+  vârsta, înălțimea sau greutatea dvs. ori alte date de la Ranked. Fotografia nu este folosită pentru a vă identifica.
+- Anthropic răspunde cu un procent estimat de grăsime corporală și un interval sau cu informația că fotografia nu arată suficient.
+  Ranked vă arată un interval și, dacă ați indicat sexul, vă sugerează un nivel de grăsime corporală. Îl confirmați sau alegeți
+  altul. Numai nivelul pe care îl confirmați este salvat pe telefonul dvs. (§2); fotografia, procentul și intervalul nu sunt salvate.
+- Rezultatul este o estimare aproximativă făcută de o AI dintr-o singură fotografie. Nu este o măsurătoare, nu este o evaluare
+  medicală și nu este un diagnostic.
+- Dacă atingeți **Aleg eu etapa** în timp ce fotografia este analizată, Ranked nu mai așteaptă răspunsul. O fotografie care a
+  părăsit deja telefonul dvs. poate fi totuși analizată, dar Ranked renunță la răspuns.
+- Funcția de server nu salvează fotografia, sexul dvs. sau răspunsul și nu le scrie în jurnalul său. Pentru fiecare apel, jurnalul
+  său conține numai starea rezultatului, durata și volumul de procesare AI utilizat (tokeni de intrare și de ieșire). Nu conține
+  nicio fotografie, niciun sex, nicio estimare și niciun ID de utilizator.
+- Pentru o limită zilnică per utilizator și una pentru toți utilizatorii, Supabase stochează ID-ul dvs. de utilizator aleatoriu, data
+  și numărul de fotografii corporale trimise în ziua respectivă. Cât timp sunt păstrate aceste contoare este descris la
+  §7.
+- Pentru conectarea anonimă, jurnalele tehnice ale Supabase și perioada cât păstrează Anthropic o solicitare se aplică același lucru
+  ca la §3.6; ID-ul de utilizator anonim al fotografiei corporale este șters așa cum este descris la §7.
+
+Fotografiile corporale, sexul dvs. trimis împreună cu ele și estimările nu sunt trimise către PostHog sau RevenueCat. Dacă
+partajați statisticile de utilizare, PostHog află numai ce ați ales pe pagină și cum ați stabilit nivelul de grăsime corporală (§3.1).
 
 ---
 
 ## 4. Ce nu face Ranked
 
 - **Fără conturi în aplicație.** Nu creați niciodată un cont și nu vă conectați. Dacă vă dați acordul, PostHog păstrează un profil
-  de utilizare pseudonim; pentru fotografia unei mese, Supabase păstrează un ID de utilizator aleatoriu anonim
-  (§3.6). Ranked nu deține un cont cu numele sau datele dvs. de contact.
+  de utilizare pseudonim; pentru fotografiile meselor și descrierile meselor, și separat pentru fotografia corporală, Supabase păstrează
+  un ID de utilizator aleatoriu anonim (§3.6, §3.7). Ranked nu deține un cont cu numele sau datele dvs. de contact.
 - **Fără scriere în Apple Health.** Ranked citește numai datele enumerate la §2.1, numai după ce le cereți,
   și nu păstrează nicio valoare de somn sau de puls.
 - **Fără încărcarea fotografiilor dvs. salvate.** Fotografiile dvs. de profil, de început și de progres rămân pe dispozitivul dvs.
-  (§2). Numai o fotografie a unei mese pe care alegeți să o analizați este trimisă, așa cum este descris la §3.6, și nu este salvată.
-- **Fără analiză corporală din fotografii.** Această versiune nu analizează fotografii ale corpului dvs.
+  (§2). Numai o fotografie a unei mese pe care alegeți să o analizați (§3.6) sau o fotografie corporală pe care o trimiteți în timpul
+  configurării (§3.7) este trimisă, și niciuna nu este salvată.
+- **Fără analiza fotografiilor dvs. salvate.** Fotografiile dvs. de profil, de început și de progres nu sunt niciodată
+  analizate. Numai o fotografie corporală pe care o trimiteți dvs. înșivă în timpul configurării este folosită pentru o estimare (§3.7).
 - **Fără urmărire între aplicații sau site-uri**, fără identificator publicitar, fără reclame în
   aplicație, fără date vândute sau transmise brokerilor de date.
 - **Fără server de notificări push.** Mementourile pe care le poate trimite Ranked sunt programate local pe telefonul dvs.; nimic
@@ -299,12 +392,13 @@ căutați-le sau scanați un cod de bare.
 
 | Prelucrare | Temei |
 |---|---|
-| Cumpărături și verificarea abonamentului (§3.2) | Executarea unui contract |
+| Cumpărături, verificarea abonamentului și asistența pentru abonamente (§3.2) | Executarea unui contract |
 | Statistici de utilizare (§3.1) | Consimțământul dvs., pe care îl puteți retrage oricând în Setări, a se vedea §8 |
-| Căutarea codului de bare (§3.5) | Executarea unui contract: căutarea pe care o solicitați |
+| Căutarea codului de bare și căutarea de produse (§3.5) | Executarea unui contract: căutarea pe care o solicitați |
 | Date din Apple Health (§2.1) | Consimțământul dvs., pe care îl dați în permisiunea iOS și pe care îl puteți retrage acolo oricând. Datele sunt prelucrate numai pe dispozitivul dvs. |
 | Camera (§2.2) | Solicitarea dvs.: porniți camera dvs. înșivă și o permiteți în iOS. Imaginea unui cod de bare este prelucrată numai pe dispozitivul dvs. |
-| Fotografia unei mese (§3.6) | Consimțământul dvs., pe care îl dați înainte de prima fotografie și pe care îl puteți retrage oricând în Setări, a se vedea §8 |
+| Fotografia unei mese și descrierea unei mese (§3.6) | Consimțământul dvs., pe care îl dați înainte de prima fotografie și pe care îl puteți retrage oricând în Setări, a se vedea §8 |
+| Estimarea grăsimii corporale dintr-o fotografie (§3.7) | Consimțământul dvs. explicit, pe care îl dați pe pagina dinaintea fotografiei prin faptul că faceți sau alegeți acea fotografie. Deoarece fotografia și estimarea privesc corpul dvs., le tratăm ca date privind sănătatea: art. 9 alin. (2) lit. (a) GDPR; potrivit revDSG, ca date personale sensibile (art. 6 alin. 7 lit. a revDSG). |
 
 **Se aplică două legi, nu una.** Ranked este operată din Elveția, deci Legea federală elvețiană
 revizuită privind protecția datelor (**revDSG**, în vigoare din septembrie 2023) guvernează această
@@ -317,16 +411,17 @@ aceleași drepturi de bază enumerate la §8 potrivit art. 25 și următoarele d
 ## 6. Unde sunt prelucrate datele
 
 - **PostHog** prelucrează statisticile de utilizare în Uniunea Europeană.
-- **RevenueCat, Inc.** are sediul în Statele Unite și prelucrează acolo datele despre cumpărături descrise la
-  §3.2.
-- **Open Food Facts** primește căutările de coduri de bare (§3.5) pe propriile servere.
-- **Supabase, Inc.** are sediul în Statele Unite. Rulează funcția de server pentru fotografia
-  unei mese (§3.6) în regiunea sa din Frankfurt, Germania (UE); baza de date cu contoarele și ID-ul de utilizator
-  anonim se află, de asemenea, în Frankfurt.
+- **RevenueCat, Inc.** are sediul în Statele Unite și prelucrează acolo datele despre cumpărături și
+  asistența pentru abonamente descrise la §3.2.
+- **Open Food Facts** primește căutările de coduri de bare și căutările de produse (§3.5) pe propriile servere.
+- **Supabase, Inc.** are sediul în Statele Unite. Rulează funcțiile de server pentru fotografiile meselor
+  și descrierile meselor (§3.6) și pentru fotografia corporală (§3.7) în regiunea sa din Frankfurt, Germania (UE); baza de date cu
+  contoarele și ID-urile de utilizator anonime se află, de asemenea, în Frankfurt.
 - **Cloudflare** este locul în care ajunge mai întâi fiecare solicitare către Supabase; transmite solicitarea
-  către Supabase (§3.6).
-- **Anthropic, PBC** are sediul în Statele Unite și analizează fotografia unei mese, pe care o primește
-  din regiunea Frankfurt a Supabase (§3.6).
+  către Supabase (§3.6, §3.7).
+- **Anthropic, PBC** are sediul în Statele Unite și analizează fotografiile meselor și descrierile meselor
+  (§3.6) și fotografiile corporale împreună cu sexul trimis odată cu ele (§3.7), pe care le primește din regiunea
+  Frankfurt a Supabase.
 
 ---
 
@@ -341,18 +436,24 @@ ceea ce este necesar pentru verificarea unui abonament.
 
 Valorile de somn și de puls din Apple Health nu sunt păstrate: dispar când aplicația este închisă.
 
-Fotografiile meselor nu sunt păstrate nici de Ranked, nici de funcția sa de server. La Supabase, o rulare
+Fotografiile meselor, descrierile meselor, fotografiile corporale, sexul trimis cu o fotografie corporală și răspunsurile
+AI nu sunt păstrate nici de Ranked, nici de funcțiile sale de server. La Supabase, o rulare
 automată o dată pe zi șterge:
 
-- contoarele pentru limitele zilnice de fotografii, după ce depășesc 30 de zile;
-- ID-ul de utilizator anonim, împreună cu conectările sale (adresa IP și user agent-ul), cel târziu
-  la 91 de zile după ultima fotografie a unei mese trimisă cu acesta; un ID de utilizator anonim care nu a trimis
-  niciodată o fotografie este șters la 90 până la 91 de zile după crearea sa.
+- contoarele pentru limitele zilnice ale fotografiilor și descrierilor meselor, precum și cele ale fotografiilor corporale,
+  după ce depășesc 30 de zile;
+- ID-ul de utilizator anonim pentru fotografiile și descrierile meselor, împreună cu conectările sale (adresa IP și user
+  agent-ul), cel târziu la 91 de zile după ultima fotografie sau descriere a unei mese trimisă cu acesta; un ID de utilizator
+  anonim care nu a trimis niciodată una este șters la 90 până la 91 de zile după crearea sa;
+- ID-ul de utilizator anonim pentru fotografia corporală, împreună cu conectările și contoarele sale, la 90 până la 91
+  de zile după crearea sa.
 
 Aceste perioade presupun că rularea zilnică reușește; dacă una eșuează, următoarea rulare șterge ce este scadent.
 Dacă alegeți *Șterge datele locale de antrenament*, Ranked încearcă să șteargă mai devreme ID-ul de utilizator anonim
-(§8). Jurnalele tehnice ale Supabase sunt păstrate așa cum este descris la §3.6. Cât timp păstrează Anthropic o solicitare
-este reglementat de termenii Anthropic.
+pentru fotografiile și descrierile meselor (§8). Jurnalele tehnice ale Supabase sunt păstrate așa cum este descris la §3.6.
+Cât timp păstrează Anthropic o solicitare este reglementat de termenii Anthropic.
+
+Produsele găsite printr-o căutare de produse sunt păstrate pe dispozitivul dvs. cel mult 30 de zile (§3.5).
 
 Tot restul de pe dispozitivul dvs. rămâne acolo până când îl ștergeți în aplicație sau ștergeți aplicația.
 
@@ -366,19 +467,25 @@ Puteți, oricând:
   noi de analiză, fără a fi necesar un motiv. Puteți în schimb să dezactivați numai asocierea
   dintre utilizare și abonament; aceasta oprește noile evenimente asociate, în timp ce partajarea utilizării rămâne activată. Niciuna dintre acțiuni nu anulează
   abonamentul dvs. și nu șterge automat evenimentele deja trimise.
-- **Să retrageți consimțământul pentru fotografiile meselor** în Setări ▸ Cont și date ▸ Confidențialitate cu
-  comutatorul **Trimite fotografiile cu mâncare către Claude**. Când îl dezactivați, nicio fotografie a unei mese nu mai este trimisă, iar
-  Ranked întreabă din nou înainte de următoarea fotografie. O fotografie care este încărcată în acel moment este
-  totuși trimisă. ID-ul dvs. de utilizator anonim de la Supabase rămâne și este șters după perioadele de la §7.
+- **Să retrageți consimțământul pentru fotografiile și descrierile meselor** în Setări ▸ Cont și date ▸ Confidențialitate cu
+  comutatorul **Trimite fotografii și descrieri către Claude**. Când îl dezactivați, nicio fotografie sau descriere a unei mese nu mai
+  este trimisă: descrierile sunt atunci citite pe telefonul dvs., iar Ranked întreabă din nou înainte de următoarea fotografie.
+  O fotografie sau o descriere care este încărcată în acel moment este totuși trimisă. ID-ul dvs. de utilizator anonim de la
+  Supabase rămâne și este șters după perioadele de la §7.
+- **Să decideți pentru fiecare fotografie corporală.** Pentru fotografia corporală nu există un consimțământ stocat de retras:
+  pagina vă întreabă înaintea fiecărei fotografii, iar în loc de aceasta puteți alege **Mai târziu** sau **Nu**. O fotografie corporală
+  care a fost trimisă nu mai poate fi retrasă, dar nimic din ea nu este păstrat (§3.7).
 - **Să opriți accesul la Apple Health** în Setări ▸ Apple Health sau în aplicația Health (§2.1) și
   **să opriți accesul la cameră** în Setări iOS.
 - **Să ștergeți datele locale de antrenament** în Setări ▸ Cont și date ▸ *Șterge datele locale de antrenament*,
   sau să ștergeți aplicația. Aceasta elimină înregistrările locale ale aplicației, inclusiv numerele dvs. corporale, evaluările
-  corporale periodice, înregistrările de nutriție și fotografiile dvs.; nu anulează abonamentul dvs. App Store.
-  *Șterge datele locale de antrenament* elimină, de asemenea, consimțământul dvs. pentru fotografiile meselor și conectarea anonimă la Supabase
-  de pe dispozitiv, iar Ranked încearcă să șteargă imediat ID-ul de utilizator anonim de la Supabase.
-  Dacă aceasta nu reușește, de exemplu fără conexiune la rețea, se aplică perioadele de la §7. Dacă
-  ștergeți doar aplicația, ID-ul de utilizator anonim de la Supabase este șters după perioadele de la §7.
+  corporale periodice, înregistrările de nutriție, cache-ul căutărilor de produse și fotografiile dvs.; nu anulează abonamentul dvs.
+  App Store. *Șterge datele locale de antrenament* elimină, de asemenea, consimțământul dvs. pentru fotografiile și descrierile meselor
+  și ambele conectări anonime la Supabase (pentru mese și pentru fotografia corporală) de pe dispozitiv, iar Ranked încearcă să
+  șteargă imediat ID-ul de utilizator anonim pentru mese de la Supabase.
+  Dacă aceasta nu reușește, de exemplu fără conexiune la rețea, se aplică perioadele de la §7. ID-ul de utilizator anonim
+  pentru fotografia corporală nu este șters imediat; este șters după perioada de la §7. Dacă
+  ștergeți doar aplicația, ambele ID-uri de utilizator anonime de la Supabase sunt șterse după perioadele de la §7.
 - **Să ne întrebați despre datele deja trimise către PostHog.** Ranked nu are un cont de utilizator în aplicație, dar
   referința stabilă opțională de cumpărare poate lega evenimentele de același abonament. O dată
   aproximativă sau modelul dispozitivului singure pot să nu ne permită să identificăm profilul dvs. în mod sigur. Contactați-ne și
@@ -397,7 +504,8 @@ Scrieți la **dylan.schmid538@gmail.com** pentru oricare dintre acestea.
 
 Ranked este destinată persoanelor de **16 ani și peste**. Aplicația vă cere vârsta în timpul configurării deoarece formula
 rangului depinde de ea și nu se adresează celor mai tineri. Nu colectăm cu bună știință date
-de la persoane sub 16 ani.
+de la persoane sub 16 ani. Estimarea grăsimii corporale dintr-o fotografie (§3.7) este oferită numai dacă vârsta pe care
+ați indicat-o este de 18 ani sau mai mult.
 
 ---
 

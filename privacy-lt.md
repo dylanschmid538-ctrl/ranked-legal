@@ -8,39 +8,46 @@ permalink: /privacy/lt/
 
 # Privatumo politika · Calisthenics Skills – Ranked
 
-**Paskutinį kartą atnaujinta: 2026-11-19**
+**Paskutinį kartą atnaujinta: 2026-11-24**
 
 Ši politika aprašo, ką „Ranked“ renka, kur tai keliauja ir ką Jūs galite dėl to padaryti.
 
 „Ranked“ valdo **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Šveicarija**,
-kontaktas **dylan.schmid538@gmail.com**. Ji yra čia aprašyto tvarkymo valdytoja.
+kontaktas **dylan.schmid538@gmail.com**. Monica Dede Schmid yra čia aprašyto tvarkymo valdytoja.
 
 ---
 
 ## 1. Trumpai
 
-**Jūsų amžius, lytis, ūgis ir kūno svoris niekada nepalieka Jūsų įrenginio.** Reitingo formulė juos
-naudoja Jūsų telefone. Jie nesiunčiami nei mums, nei analitikos paslaugai. Tas pats taikoma Jūsų
-kūno patikroms, Jūsų išsaugotoms nuotraukoms (profilio, pradinėms ir pažangos nuotraukoms), mitybos įrašams ir viskam, ką „Ranked“ nuskaito iš „Apple Health“
-(§2).
+**Jūsų amžius, ūgis ir kūno svoris niekada nepalieka Jūsų įrenginio.** Reitingo formulė juos
+naudoja Jūsų telefone. Jie nesiunčiami nei mums, nei analitikos paslaugai. Jūsų lytis taip pat
+lieka Jūsų įrenginyje, nebent sąrankos metu išsiųstumėte kūno nuotrauką įvertinimui: tada ji
+siunčiama kartu su ta nuotrauka (§3.7). Jūsų kūno patikros, Jūsų išsaugotos nuotraukos (profilio,
+pradinės ir pažangos nuotraukos), Jūsų mitybos įrašai ir viskas, ką „Ranked“ nuskaito iš „Apple
+Health“ (§2), taip pat lieka Jūsų įrenginyje.
 
-Jūsų įrenginį gali palikti šešių rūšių duomenys:
+Jūsų įrenginį gali palikti septynių rūšių duomenys:
 
 1. **Naudojimo statistika**, tik jei pasirenkate ja dalytis. Dalijimasis išjungtas, kol
    nepasirenkate kitaip, o savo pasirinkimą galite bet kada atšaukti (§3.1).
-2. **Pirkimo duomenys**, kad būtų galima patikrinti „App Store“ prenumeratą. Mokėjimą tvarko
-   „Apple“; Jūsų mokėjimo duomenų mes niekada nematome (§3.2).
+2. **Pirkimo duomenys**, kad būtų galima patikrinti „App Store“ prenumeratą, ir pasirinkimai,
+   kuriuos atliekate prenumeratos pagalboje, jei ją atidarote. Mokėjimą tvarko „Apple“; Jūsų
+   mokėjimo duomenų mes niekada nematome (§3.2).
 3. **Atsiliepimų ir pagalbos pranešimai**, tik kai patys nusprendžiate juos siųsti. Atsakymui
    galite pateikti ir el. pašto adresą ar telefono numerį, jei sutinkate (§3.3).
 4. **Vaizdo įrašo užklausa „YouTube“**, tik kai paleidžiate pamokos vaizdo įrašą (§3.4).
-5. **Gaminio brūkšninis kodas**, tik kai jį nuskaitote ar įvedate ir gaminio dar nėra išsaugoto
-   Jūsų įrenginyje (§3.5).
-6. **Maisto nuotrauka**, tik kai registruojate valgį iš nuotraukos ir prieš pirmąją nuotrauką su
-   tuo sutikote (§3.6).
+5. **Gaminio brūkšninis kodas arba gaminių paieška**, tik kai nuskaitote ar įvedate brūkšninį
+   kodą, kurio gaminio dar nėra išsaugoto Jūsų įrenginyje, arba kai ieškote gaminių (§3.5).
+6. **Maisto nuotrauka arba valgio aprašymas**, tik kai registruojate valgį iš nuotraukos arba
+   aprašote jį žodžiais ir tik tada, kai prieš pirmąją nuotrauką su tuo sutikote (§3.6).
+7. **Kūno nuotrauka** kartu su Jūsų lytimi, jei ją nurodėte, tik kai sąrankos metu pasirenkate,
+   kad Jūsų kūno riebalai būtų įvertinti, ir tai paaiškinančiame puslapyje nufotografuojate ar
+   pasirenkate nuotrauką (§3.7).
 
 „Ranked“ neseka Jūsų kitose programėlėse ar svetainėse ir nerodo reklamos. Duomenis iš „Apple
 Health“ ji nuskaito tik Jums paprašius ir nieko į „Health“ neįrašo (§2.1). Kamerą ji naudoja tik
-tada, kai skenuojate brūkšninį kodą, fotografuojate pažangos nuotrauką arba fotografuojate valgį (§2.2).
+tada, kai skenuojate brūkšninį kodą, fotografuojate pažangos nuotrauką, fotografuojate valgį arba
+sąrankos metu fotografuojate kūną (§2.2).
 
 ---
 
@@ -53,8 +60,10 @@ Saugoma pačios programėlės duomenų bazėje Jūsų telefone ir niekada neperd
 - Jūsų treniruočių planas, tvarkaraštis, priminimai ir nuostatos
 - Jūsų atsakymai sąrankos metu, pavyzdžiui, tikslas, patirtis, įranga ir treniruočių dienos
 - Jūsų kūno matmenys (amžius, lytis, ūgis, kūno svoris), nesvarbu, ar juos įvedėte patys, ar
-  paėmėte iš „Apple Health“ (§2.1)
-- Jūsų tikslas, įskaitant pradinį ir siekiamą kūno riebalų lygį bei Jūsų pasirinktą aktyvumo lygį
+  paėmėte iš „Apple Health“ (§2.1). Gali būti išsiųsta tik Jūsų lytis, su kūno nuotrauka (§3.7).
+- Jūsų tikslas, įskaitant pradinį ir siekiamą kūno riebalų lygį bei Jūsų pasirinktą aktyvumo
+  lygį. Jei pradinį lygį paėmėte iš kūno nuotraukos įvertinimo, išsaugomas tik Jūsų patvirtintas
+  lygis, o ne nuotrauka ar įvertintas procentas (§3.7).
 - Jūsų kūno patikros: data, svoris ir kūno riebalų lygis, taip pat tai, iš kur tas lygis atsirado
   (Jūsų pasirinktas arba „Nežinau“ (I don't know)). Kūno riebalų lygis yra apytikslis intervalas,
   pavyzdžiui, „Liesas“ (Lean), niekada ne išmatuotas procentas.
@@ -85,17 +94,19 @@ neturėjome.
 
 ### 2.1 „Apple Health“ (tik skaitymas)
 
-„Ranked“ gali skaityti „Apple Health“ duomenis dviejose vietose. Pirmiausia ji paprašo „iOS“
+„Ranked“ gali skaityti dviejų rūšių „Apple Health“ duomenis. Pirmiausia ji paprašo „iOS“
 leidimo ir nieko neįrašo į „Apple Health“.
 
-- **Sąrankos metu.** Jei Jūsų skaičių ekrane bakstelite **Importuoti iš „Apple Health“** (Import
-  from Apple Health), „Ranked“ paprašo leidimo skaityti Jūsų gimimo datą, ūgį ir svorį. Ji
-  nuskaito juos vieną kartą, apskaičiuoja Jūsų amžių pilnais metais ir užpildo Jūsų skaičius. Jų
-  vis tiek galite keisti. Jūsų patvirtinti skaičiai išsaugomi kaip patys įvesti skaičiai (§2).
-  Pati gimimo data neišsaugoma.
-- **Skiltyje Kūnas** (Body). Jei ten prijungiate „Apple Health“ arba Nustatymuose (Settings) ▸
-  „Apple Health“ įjungiate **Skaityti reikšmes iš „Apple Health“** (Read values from Apple
-  Health), „Ranked“ paprašo leidimo skaityti Jūsų miegą (trukmę ir laikus), ramybės būsenos
+- **Jūsų skaičiai, sąrankos metu.** Jei Jūsų skaičių ekrane bakstelite **Importuoti iš „Apple
+  Health“** (Import from Apple Health), „Ranked“ paprašo leidimo skaityti Jūsų gimimo datą, ūgį
+  ir svorį. Ji nuskaito juos vieną kartą, apskaičiuoja Jūsų amžių pilnais metais ir užpildo Jūsų
+  skaičius. Jų vis tiek galite keisti. Jūsų patvirtinti skaičiai išsaugomi kaip patys įvesti
+  skaičiai (§2). Pati gimimo data neišsaugoma.
+- **Miego ir širdies reikšmės, sąrankos metu arba skiltyje Kūnas** (Body). Jei tam skirtame
+  sąrankos puslapyje bakstelite **Connect Apple Health** (Prisijungti prie „Apple Health“),
+  prijungiate „Apple Health“ skiltyje Kūnas arba Nustatymuose (Settings) ▸ „Apple Health“
+  įjungiate **Skaityti reikšmes iš „Apple Health“** (Read values from Apple Health), „Ranked“
+  paprašo leidimo skaityti Jūsų miegą (trukmę ir laikus), ramybės būsenos
   pulsą ir širdies ritmo kintamumą (HRV). Ji nuskaito maždaug paskutinių šešių savaičių reikšmes
   ir parodo jas kartu su atsigavimo įverčiu, kuris apskaičiuojamas Jūsų telefone. Šios reikšmės
   laikomos tik programėlės atmintyje, kol ji veikia: „Ranked“ jų neišsaugo, o valdikliai jų
@@ -115,12 +126,15 @@ leidimo:
   tik numerio, kaip aprašyta §3.5. Vietoj to numerį galite ir įvesti.
 - **Kad nufotografuotumėte pažangos nuotrauką** kūno patikros metu. Nuotrauka saugoma tik Jūsų
   įrenginyje, kaip aprašyta §2. Vietoj to galite pasirinkti ir nuotrauką iš savo bibliotekos.
-- **Kad nufotografuotumėte valgį**, jei mitybos srityje naudojate **Registruoti iš nuotraukos**
-  (Log from photo). Nuotrauka analizei siunčiama, kaip aprašyta §3.6, ir neišsaugoma. Vietoj to
-  galite pasirinkti ir nuotrauką iš savo bibliotekos.
+- **Kad nufotografuotumėte valgį**, jei mitybos srityje registruojate valgį iš nuotraukos.
+  Nuotrauka analizei siunčiama, kaip aprašyta §3.6, ir neišsaugoma. Vietoj to galite pasirinkti
+  ir nuotrauką iš savo bibliotekos.
+- **Kad sąrankos metu nufotografuotumėte kūną**, jei pasirenkate, kad Jūsų kūno riebalai būtų
+  įvertinti. Nuotrauka įvertinimui siunčiama, kaip aprašyta §3.7, ir neišsaugoma, net ir Jūsų
+  telefone. Vietoj to galite pasirinkti ir nuotrauką iš savo bibliotekos.
 
-Ši „Ranked“ versija neanalizuoja Jūsų kūno nuotraukų. Prieigą prie kameros galite bet kada
-atšaukti „iOS“ nustatymuose (Settings).
+Išskyrus kūno nuotrauką, aprašytą §3.7, „Ranked“ neanalizuoja Jūsų kūno nuotraukų. Prieigą prie
+kameros galite bet kada atšaukti „iOS“ nustatymuose (Settings).
 
 ---
 
@@ -134,8 +148,13 @@ Sąjungoje**. Programėlė siunčia jai nustatytą įvykių sąrašą:
 - kurį sąrankos žingsnį pasiekėte, baigėte ar iš kurio grįžote ir kiek laiko kiekvienas truko;
 - kai kuriuos sąrankos atsakymus, tik kaip fiksuotus variantus ar skaičius: tikslo rūšį, įrangos
   lygį, treniruočių dienas per savaitę, pratimus per treniruotę, pagrindinę kliūtį, ar atsakėte į
-  palyginimo ir jėgos klausimus, kurią pirmąją treniruotę pasirinkote ir ar įjungėte priminimus.
-  Kūno matmenų ir laisvo teksto čia niekada nėra;
+  palyginimo ir jėgos klausimus, ką pasirinkote kūno nuotraukos puslapyje (nuotrauka, vėliau, ne
+  arba nutraukta, kol nuotrauka buvo analizuojama), kaip nustatėte pradinį kūno riebalų lygį (pagal
+  kūno nuotrauką, rankiniu būdu ar „Nežinau“), ar bakstelėjote **Connect Apple Health**
+  (Prisijungti prie „Apple Health“) jam skirtame sąrankos puslapyje, kurią pirmąją treniruotę
+  pasirinkote, ar įjungėte priminimus ir ar sąrankos pabaigoje davėte pažadą. Kūno matmenų, Jūsų
+  lyties, kūno nuotraukos, įvertinimo, paties kūno riebalų lygio ir laisvo teksto čia niekada
+  nėra;
 - ką davė pradinis įvertinimas: kiek įgūdžių linijų ir pakopų pasiėmėte, kurį įgūdį pasirinkote
   savo tikslu, Jūsų pradinį reitingą ir kiekvieno iš šešių Jūsų kūno sričių reitingą;
 - kada buvo parodytas ar uždarytas pirkimo ekranas, kokia jo versija, kokius planus, kainas,
@@ -144,8 +163,8 @@ Sąjungoje**. Programėlė siunčia jai nustatytą įvykių sąrašą:
   ar mokamą prenumeratos laikotarpį, ar prieiga aktyvi, ar pasibaigusi, atnaujinimo pasirinkimą ir
   ar aptiktas atšaukimas ar atsiskaitymo problema, nurodant produktą ir ar tai bandomasis
   („sandbox“) pirkimas (tai nėra kiekvieno nurašymo įrašas ir jis nesiunčiamas, kol programėlė
-  uždaryta). Įvykiai apie pirkimus ir prenumeratos būseną siunčiami tik tada, kai įjungtas ir
-  ryšys su Jūsų prenumerata (toliau);
+  uždaryta). Įvykiai apie pirkimus, prenumeratos būseną ir pagalbą dėl prenumeratos (§3.2)
+  siunčiami tik tada, kai įjungtas ir ryšys su Jūsų prenumerata (toliau);
 - kada pasikeitė Jūsų reitingas ir kuris įgūdis tai sukėlė;
 - kada įveikėte pakopą — kurį įgūdį, kurią pakopą ir ar ji atėjo iš užregistruotos serijos,
   atgaline data užpildytos treniruotės ar rankinio pareiškimo;
@@ -165,7 +184,8 @@ IP adresą; iš jo ji gali nustatyti apytikrę vietą (šalį ar miestą).
 
 **Ko ten nėra:** jokio vardo, jokių atsiliepimų formos kontaktinių duomenų, jokio „Apple“ paskyros
 identifikatoriaus, jokio amžiaus, lyties, ūgio ar kūno svorio, jokių „Apple Health“ duomenų,
-jokių nuotraukų, jokių mitybos įrašų ir jokių atskirų treniruočių įrašų.
+jokių nuotraukų, jokio kūno riebalų įvertinimo, jokių valgių aprašymų, jokių mitybos įrašų ir
+jokių atskirų treniruočių įrašų.
 
 **Kaip įvykiai grupuojami:** Jums pasirinkus dalytis naudojimo duomenimis, „PostHog“ sukuria
 nuolatinį atsitiktinį identifikatorių Jūsų įrenginyje ir pagal jį grupuoja įvykius. Jei taip pat
@@ -203,6 +223,16 @@ Kai bakstelite **Atkurti pirkinius** (Restore Purchases), programėlė paklausia
 pirkinius, atliktus įrenginyje prisijungusia „Apple“ paskyra, ir rezultatą tuo pačiu būdu perduoda
 „RevenueCat“.
 
+Pagalba dėl prenumeratų teikiama per „RevenueCat Customer Center“. Kai jį atidarote,
+„RevenueCat“ tvarko Jūsų pasirinktus pagalbos veiksmus ir bet kokį savanorišką pasirinkimą
+apklausoje kartu su Jūsų pirkimo nuoroda, kad galėtų išnagrinėti Jūsų prašymą. Tai yra atskira
+nuo §3.3 aprašytos atsiliepimų formos; tos formos pranešimai ir kontaktiniai duomenys nesiunčiami
+„RevenueCat“. Gavusi Jūsų savanorišką sutikimą dėl naudojimo analitikos ir susiejimo su
+prenumerata, „Ranked“ siunčia „PostHog“ fiksuotas pagalbos veiksmų kategorijas be laisvo teksto ar
+kontaktinių duomenų. Šioje versijoje apklausų atsakymai nesiunčiami „PostHog“. Prenumeratos
+valdymo atidarymas nepatvirtina jos atšaukimo, o prašymo grąžinti pinigus užbaigimas nepatvirtina,
+kad pinigų grąžinimui pritarta.
+
 ### 3.3 Atsiliepimų ir pagalbos pranešimai (Cloudflare ir CloudKit)
 
 Jei nusprendžiate siųsti atsiliepimą ar pagalbos prašymą, „Ranked“ išsiunčia pranešimą, jo
@@ -229,36 +259,54 @@ identifikatoriaus. Pratimu galite naudotis neįkeldami vaizdo įrašo. Atskira n
 [„Google“ privatumo politikoje](https://policies.google.com/privacy) aprašytas jos atliekamas
 tvarkymas ir saugojimas; „Ranked“ negali ištrinti „YouTube“ laikomų duomenų.
 
-### 3.5 Brūkšninio kodo paieška („Open Food Facts“)
+### 3.5 Brūkšninio kodo paieška ir gaminių paieška („Open Food Facts“)
 
 Kai nuskaitote brūkšninį kodą ant maisto pakuotės arba jį įvedate, „Ranked“ pirmiausia ieško tarp
 Jūsų įrenginyje išsaugotų maisto produktų. Tik jei gaminio ten nėra, programėlė išsiunčia vieną
 užklausą **„Open Food Facts“** (world.openfoodfacts.org) — atvirai maisto produktų duomenų bazei.
 Užklausoje yra brūkšninio kodo numeris, programėlei reikalingi gaminio laukai (pavadinimas,
-mitybinės vertės, porcijos dydis ir vienetas) ir bendra programėlės žymė su programėlės versija.
-Kaip ir bet kuri interneto užklausa, ji „Open Food Facts“ perduoda ir Jūsų tinklo adresą. Joje nėra
-jokio identifikatoriaus, jokių kūno duomenų ir nieko iš Jūsų žurnalų. Skenavimui naudotas kameros
-vaizdas nesiunčiamas. Kai užregistruojate taip rastą gaminį, jis išsaugomas Jūsų įrenginyje, todėl
-nuskaitant jį dar kartą užklausos nereikia. „Open Food Facts“ serveriams taikoma jos pačios
-privatumo politika.
+mitybinės vertės, porcijos dydis ir vienetas) ir programėlės žymė su programėlės pavadinimu,
+versija ir jos „App Store“ puslapio adresu. Kaip ir bet kuri interneto užklausa, ji „Open Food
+Facts“ perduoda ir Jūsų tinklo adresą. Joje nėra jokio identifikatoriaus, jokių kūno duomenų ir
+nieko iš Jūsų žurnalų. Skenavimui naudotas kameros vaizdas nesiunčiamas. Kai užregistruojate taip
+rastą gaminį, jis išsaugomas Jūsų įrenginyje, todėl nuskaitant jį dar kartą užklausos nereikia.
 
-### 3.6 Maisto nuotrauka („Supabase“ ir „Anthropic“)
+Mitybos srityje „Open Food Facts“ galite ieškoti ir fasuotų gaminių naudodami **Search products**
+(Ieškoti gaminių). Paieška siunčiama tik tada, kai ją patvirtinate (mygtuku arba klavišu Return),
+niekada Jums rašant ir ne dažniau kaip dešimt kartų per minutę. Užklausoje yra Jūsų įvesti žodžiai,
+programėlės kalba, programėlei reikalingi gaminio laukai ir ta pati programėlės žymė, ir ji „Open
+Food Facts“ perduoda Jūsų tinklo adresą; joje nėra jokio identifikatoriaus, jokių kūno duomenų ir
+nieko iš Jūsų žurnalų. Rasti gaminiai saugomi Jūsų įrenginyje esančioje talpykloje ne ilgiau kaip
+30 dienų (ne daugiau kaip 500 gaminių); ji nėra Jūsų atsarginių kopijų dalis, todėl ta pati paieška
+per tą laiką naujos užklausos nereikalauja. *Ištrinti vietinius treniruočių duomenis* (§8) šią
+talpyklą pašalina.
 
-Jei mitybos sritis įjungta, valgį galite užregistruoti iš nuotraukos naudodami **Registruoti iš
-nuotraukos** (Log from photo). Prieš pirmąją nuotrauką „Ranked“ Jums parodo: „Jūsų nuotrauka
-siunčiama „Anthropic“ dirbtinio intelekto paslaugai „Claude“, kad ši atpažintų maistą. „Ranked“ jos
-neišsaugo. Sutikimą galite atšaukti Nustatymuose.“ (angl. „Your photo is sent to Anthropic’s AI
-service Claude to recognize the food. Ranked does not save it. You can withdraw consent in
-Settings.“) Nuotrauka siunčiama tik Jums bakstelėjus **Siųsti nuotrauką** (Send photo). Jei
-bakstelite **Atšaukti** (Cancel), nieko nesiunčiama. Kaip atšaukti šį sutikimą, aprašyta §8.
+„Open Food Facts“ serveriams taikoma jos pačios privatumo politika.
 
-Kas vyksta su maisto nuotrauka:
+### 3.6 Maisto nuotrauka ir valgio aprašymas („Supabase“ ir „Anthropic“)
+
+Jei mitybos sritis įjungta, valgį galite užregistruoti iš nuotraukos (**Photo**; Nuotrauka) arba
+aprašyti jį žodžiais (**Text**; Tekstas). Prieš pirmąją nuotrauką „Ranked“ Jums parodo: „Jūsų
+nuotrauka ar aprašymas siunčiamas „Anthropic“ dirbtinio intelekto paslaugai „Claude“, kad ši
+atpažintų maistą. „Ranked“ nei vieno iš jų neišsaugo. Sutikimą galite atšaukti Nustatymuose.“
+(angl. „Your photo or description is sent to Anthropic’s AI service Claude to recognize the food.
+Ranked does not save either. You can withdraw consent in Settings.“) Nuotrauka siunčiama tik Jums
+bakstelėjus **Send photo** (Siųsti nuotrauką). Jei bakstelite **Cancel** (Atšaukti), nieko
+nesiunčiama. Kaip atšaukti šį sutikimą, aprašyta §8.
+
+Be šio sutikimo aprašymas niekada nepalieka Jūsų telefono: „Ranked“ jį nuskaito savo maisto
+produktų sąrašu įrenginyje. Su šiuo sutikimu aprašymas siunčiamas, kai bakstelite **Analyze**
+(Analizuoti). Atpažintų maisto produktų sąraše taip pat galite pataisyti sakinį, apibūdinantį, kas
+buvo atpažinta, ir siųsti jį dar kartą kaip aprašymą (**Analyze again**; Analizuoti dar kartą).
+
+Kas vyksta su maisto nuotrauka ar valgio aprašymu:
 
 - „Ranked“ Jūsų telefone sumažina nuotrauką (ilgesnioji kraštinė ne didesnė kaip 1 024 taškai) ir
   paverčia ją nauju vaizdu be vietos ar kitų metaduomenų. „Ranked“ nuotraukos Jūsų telefone
-  nesaugo.
-- Programėlė nusiunčia nuotrauką „Ranked“ serverio funkcijai, veikiančiai **„Supabase“**. Tam
-  programėlė prisijungia prie „Supabase“ anonimiškai, naudodama atsitiktinį naudotojo identifikatorių,
+  nesaugo. Iš aprašymo „Ranked“ pašalina valdymo simbolius ir siunčia ne daugiau kaip pirmuosius
+  500 simbolių.
+- Programėlė nusiunčia nuotrauką ar aprašymą kartu su programėlės kalba (pavyzdžiui, „de-CH“)
+  „Ranked“ serverio funkcijai (`food-scan`), veikiančiai **„Supabase“**. Tam programėlė prisijungia prie „Supabase“ anonimiškai, naudodama atsitiktinį naudotojo identifikatorių,
   kurį sukuria „Supabase“. Tai nėra paskyra: joje nėra vardo, el. pašto adreso ir „Apple“ paskyros.
   Prisijungimas laikomas „iPhone“ raktų pakabuke („keychain“) ir gali ten likti ištrynus
   programėlę.
@@ -267,20 +315,26 @@ Kas vyksta su maisto nuotrauka:
   (ES)**; pasak „Supabase“, į regioną užfiksuota funkcija neperkeliama į kitą regioną, net
   sutrikimo metu. „Supabase“ duomenų bazė, kurioje laikomi toliau aprašyti skaitikliai ir
   anoniminis naudotojo identifikatorius, taip pat yra Frankfurte.
-- Iš Frankfurto serverio funkcija perduoda nuotrauką **„Anthropic“** ir jos dirbtinio intelekto
-  modeliui „Claude“ su nustatyta instrukcija išvardyti matomus maisto produktus ir įvertinti jų
-  svorį gramais. „Anthropic“ gauna nuotrauką, bet negauna nei Jūsų naudotojo identifikatoriaus, nei
-  Jūsų tinklo adreso, nei jokių kitų „Ranked“ duomenų.
-- „Anthropic“ atsako maisto produktų pavadinimais, apskaičiuotais gramais ir patikimumo reikšme.
-  „Ranked“ juos parodo, o Jūs juos pataisote ir patvirtinate. Jūsų telefone išsaugomi tik
-  patvirtinti įrašai, o kalorijos imamos iš programėlės pačios maisto produktų sąrašo.
-- Serverio funkcija neišsaugo nuotraukos ar atsakymo ir neįrašo jų į savo žurnalą. Kiekvienam
-  iškvietimui jos žurnale yra tik rezultato būsena, trukmė, atpažintų maisto produktų skaičius ir
-  sunaudotas dirbtinio intelekto apdorojimo kiekis (įvesties ir išvesties žetonai). Jame nėra
-  nuotraukos, dirbtinio intelekto atsakymo ar naudotojo identifikatoriaus.
+- Iš Frankfurto serverio funkcija perduoda nuotrauką ar aprašymą ir kalbą **„Anthropic“** ir jos
+  dirbtinio intelekto modeliui „Claude“ su nustatyta instrukcija išvardyti maisto produktus ir
+  gėrimus bei įvertinti jų svorį gramais ir mitybines vertes. „Anthropic“ gauna nuotrauką ar
+  aprašymą ir kalbą, bet negauna nei Jūsų naudotojo identifikatoriaus, nei Jūsų tinklo adreso, nei
+  jokių kitų „Ranked“ duomenų.
+- „Anthropic“ atsako maisto produktų pavadinimais Jūsų kalba ir angliškai, apskaičiuotais gramais,
+  patikimumo reikšme, apskaičiuotomis mitybinėmis vertėmis 100 g, nurodymu, ar maisto produktas yra
+  patiekalas, patiekalo dalis ar fasuotas gaminys, ir vienu sakiniu, apibūdinančiu, kas buvo
+  atpažinta. Jūsų telefone „Ranked“ kiekvieną maisto produktą suderina su savo maisto produktų
+  sąrašais ir parodo rezultatą, o Jūs jį pataisote ir patvirtinate. Jūsų telefone išsaugomi tik
+  patvirtinti įrašai — su programėlės maisto produktų sąrašų vertėmis arba, kai joks maisto
+  produktas nesutampa, su apskaičiuotomis vertėmis, kurias programėlė pažymi kaip apskaičiuotas.
+- Serverio funkcija neišsaugo nuotraukos, aprašymo, kalbos ar atsakymo ir neįrašo jų į savo
+  žurnalą. Kiekvienam iškvietimui jos žurnale yra tik rezultato būsena, trukmė, ar buvo siųsta
+  nuotrauka, ar aprašymas, atpažintų maisto produktų skaičius arba, jei jų neatpažinta, priežasties
+  rūšis, ir sunaudotas dirbtinio intelekto apdorojimo kiekis (įvesties ir išvesties žetonai). Jame
+  nėra nuotraukos, aprašymo, dirbtinio intelekto atsakymo ar naudotojo identifikatoriaus.
 - Dienos ribai kiekvienam naudotojui ir bendrai ribai visiems naudotojams „Supabase“ saugo Jūsų
-  atsitiktinį naudotojo identifikatorių, datą ir tą dieną išsiųstų nuotraukų skaičių. Kiek laiko šie
-  skaitikliai saugomi, aprašyta §7.
+  atsitiktinį naudotojo identifikatorių, datą ir tą dieną išsiųstų nuotraukų bei aprašymų skaičių.
+  Kiek laiko šie skaitikliai saugomi, aprašyta §7.
 - Per kiekvieną anoniminį prisijungimą „Supabase“ saugo užklausos IP adresą ir naudotojo agentą
   (programėlės pavadinimą ir versiją bei „iOS“ sistemos identifikatorių). Jie saugomi ne ilgiau,
   nei anoniminis naudotojo identifikatorius (§7).
@@ -293,23 +347,90 @@ Kas vyksta su maisto nuotrauka:
   [„Anthropic“ privatumo politika](https://www.anthropic.com/legal/privacy) ·
   [„Supabase“ privatumo politika](https://supabase.com/privacy).
 
-Maisto nuotraukos nesiunčiamos „PostHog“ ar „RevenueCat“. Maisto produktus galite registruoti ir be
-nuotraukos bet kada: suraskite juos paieškoje arba nuskaitykite brūkšninį kodą.
+Maisto nuotraukos ir valgių aprašymai nesiunčiami „PostHog“ ar „RevenueCat“. Maisto produktus
+galite registruoti ir be „Anthropic“ siunčiamos nuotraukos ar aprašymo bet kada: suraskite juos
+paieškoje, nuskaitykite brūkšninį kodą arba aprašykite juos neduodami pirmiau minėto sutikimo.
+
+### 3.7 Kūno riebalų įvertinimas pagal nuotrauką („Supabase“ ir „Anthropic“)
+
+Sąrankos metu, prieš pasirenkant pradinį kūno riebalų lygį, „Ranked“ gali pasiūlyti įvertinti Jūsų
+kūno riebalus pagal vieną viršutinės kūno dalies nuotrauką. Šis puslapis siūlomas tik jei sąrankoje
+nurodytas amžius yra 18 metų ar daugiau. Tai neprivaloma: galite bakstelėti **Later** (Vėliau)
+arba **No** (Ne) arba lygį pasirinkti patys.
+
+Prieš ką nors išsiunčiant, puslapis Jums nurodo, kur keliauja nuotrauka: „Jūsų nuotrauka ir lytis
+keliauja „Anthropic“ dirbtinio intelekto paslaugai „Claude“ JAV.“ (angl. „Your photo and your sex go
+to Anthropic’s AI service Claude in the USA.“) — arba, jei lyties nenurodėte, „Jūsų nuotrauka
+keliauja „Anthropic“ dirbtinio intelekto paslaugai „Claude“ JAV.“ (angl. „Your photo goes to
+Anthropic’s AI service Claude in the USA.“) — ir kad „Ranked“ nuotraukos neišsaugo, net ir Jūsų
+„iPhone“. Kamera atidaroma tik bakstelėjus **Take photo** (Fotografuoti), o Jūsų nuotraukų
+biblioteka — tik bakstelėjus **Add photo** (Pridėti nuotrauką); „iOS“ prieigos prie kameros
+paprašo tą akimirką. Šiame puslapyje nufotografuota ar pasirinkta nuotrauka siunčiama; tai yra Jūsų
+sutikimas dėl tos nuotraukos. Be jo nieko nesiunčiama.
+
+Kas vyksta su kūno nuotrauka:
+
+- „Ranked“ Jūsų telefone sumažina nuotrauką (ilgesnioji kraštinė ne didesnė kaip 1 024 taškai) ir
+  paverčia ją nauju vaizdu be vietos ar kitų metaduomenų. „Ranked“ laiko ją tik programėlės
+  atmintyje, kol ateis atsakymas, kad po klaidos tą pačią nuotrauką būtų galima išsiųsti dar kartą,
+  ir niekada nesaugo Jūsų telefone.
+- Programėlė nusiunčia nuotrauką kartu su Jūsų lytimi, kaip ją nurodėte sąrankoje („male“ arba
+  „female“ — vyras arba moteris), arba be lyties, jei jos nenurodėte, „Ranked“ serverio funkcijai
+  (`body-photo`), veikiančiai **„Supabase“**. Tam programėlė prisijungia prie „Supabase“
+  anonimiškai, naudodama savo atsitiktinį naudotojo identifikatorių, kurį sukuria „Supabase“ ir
+  kuris yra atskiras nuo naudojamo maisto nuotraukoms (§3.6). Tai nėra paskyra: joje nėra vardo,
+  el. pašto adreso ir „Apple“ paskyros. Prisijungimas laikomas „iPhone“ raktų pakabuke
+  („keychain“) ir gali ten likti ištrynus programėlę.
+- Užklausa keliauja taip pat kaip §3.6: pirmiausia patenka į **„Cloudflare“** tinklą, o programėlė
+  serverio funkciją fiksuoja „Supabase“ regione **Frankfurte, Vokietijoje (ES)**, kur yra ir toliau
+  aprašyta duomenų bazė su skaitikliais ir anoniminiu naudotojo identifikatoriumi.
+- Iš Frankfurto serverio funkcija perduoda nuotrauką ir Jūsų lytį **„Anthropic“** ir jos dirbtinio
+  intelekto modeliui „Claude“ su nustatyta instrukcija vertinti tik matomą kūno sudėtį ir
+  įvertinti kūno riebalų procentą. Jei lyties nenurodėte, serverio funkcija „Claude“ nurodo „male“,
+  nes įvertinimas buvo išbandytas tik taip; ši reikšmė nėra iš Jūsų. „Anthropic“ gauna nuotrauką
+  ir šią informaciją, bet negauna nei Jūsų naudotojo identifikatoriaus, nei Jūsų tinklo adreso, nei
+  Jūsų amžiaus, ūgio ar svorio, nei jokių kitų „Ranked“ duomenų. Nuotrauka nenaudojama Jums
+  atpažinti.
+- „Anthropic“ atsako apskaičiuotu kūno riebalų procentu ir intervalu arba informacija, kad
+  nuotrauka neparodo pakankamai. „Ranked“ parodo Jums intervalą ir, jei nurodėte lytį, pasiūlo
+  kūno riebalų lygį. Jūs jį patvirtinate arba pasirenkate kitą. Jūsų telefone (§2) išsaugomas tik
+  Jūsų patvirtintas lygis; nuotrauka, procentas ir intervalas neišsaugomi.
+- Rezultatas yra apytikslis dirbtinio intelekto įvertinimas pagal vieną nuotrauką. Tai nėra
+  matavimas, medicininis vertinimas ar diagnozė.
+- Jei nuotraukai analizuojant bakstelite **Choose the stage myself** (Pasirinksiu lygį pats),
+  „Ranked“ nustoja laukti atsakymo. Nuotrauka, kuri jau paliko Jūsų telefoną, vis tiek gali būti
+  išanalizuota, bet „Ranked“ atsakymą atmeta.
+- Serverio funkcija neišsaugo nuotraukos, Jūsų lyties ar atsakymo ir neįrašo jų į savo žurnalą.
+  Kiekvienam iškvietimui jos žurnale yra tik rezultato būsena, trukmė ir sunaudotas dirbtinio
+  intelekto apdorojimo kiekis (įvesties ir išvesties žetonai). Jame nėra nuotraukos, lyties,
+  įvertinimo ar naudotojo identifikatoriaus.
+- Dienos ribai kiekvienam naudotojui ir bendrai ribai visiems naudotojams „Supabase“ saugo Jūsų
+  atsitiktinį naudotojo identifikatorių, datą ir tą dieną išsiųstų kūno nuotraukų skaičių. Kiek
+  laiko šie skaitikliai saugomi, aprašyta §7.
+- Dėl anoniminio prisijungimo, „Supabase“ techninių žurnalų ir laiko, kiek „Anthropic“ saugo
+  užklausą, taikoma tai, kas aprašyta §3.6; kūno nuotraukos anoniminis naudotojo identifikatorius
+  ištrinamas, kaip aprašyta §7.
+
+Kūno nuotraukos, kartu su jomis siunčiama Jūsų lytis ir įvertinimai nesiunčiami „PostHog“ ar
+„RevenueCat“. Jei dalijatės naudojimo statistika, „PostHog“ sužino tik tai, ką pasirinkote tame
+puslapyje ir kaip nustatėte savo kūno riebalų lygį (§3.1).
 
 ---
 
 ## 4. Ko „Ranked“ nedaro
 
 - **Jokių programėlės paskyrų.** Jūs niekada nesukuriate paskyros ir neprisijungiate. Jei
-  sutinkate, „PostHog“ laiko pseudoniminį naudojimo profilį; dėl maisto nuotraukos „Supabase“ laiko
-  anoniminį atsitiktinį naudotojo identifikatorių (§3.6). „Ranked“ nelaiko paskyros su Jūsų vardu
-  ar kontaktiniais duomenimis.
+  sutinkate, „PostHog“ laiko pseudoniminį naudojimo profilį; dėl maisto nuotraukų ir valgių
+  aprašymų, o atskirai ir dėl kūno nuotraukos, „Supabase“ laiko anoniminį atsitiktinį naudotojo
+  identifikatorių (§3.6, §3.7). „Ranked“ nelaiko paskyros su Jūsų vardu ar kontaktiniais duomenimis.
 - **Jokio rašymo į „Apple Health“.** „Ranked“ skaito tik §2.1 išvardytus duomenis, tik Jums
   paprašius, ir nesaugo jokių miego ar širdies reikšmių.
 - **Jokio išsaugotų nuotraukų įkėlimo.** Jūsų profilio, pradinė ir pažangos nuotraukos lieka Jūsų
-  įrenginyje (§2). Siunčiama tik maisto nuotrauka, kurią pasirenkate analizuoti, kaip aprašyta
-  §3.6, ir ji neišsaugoma.
-- **Jokios kūno analizės pagal nuotraukas.** Ši versija neanalizuoja Jūsų kūno nuotraukų.
+  įrenginyje (§2). Siunčiama tik maisto nuotrauka, kurią pasirenkate analizuoti (§3.6), arba kūno
+  nuotrauka, kurią siunčiate sąrankos metu (§3.7), ir nė viena iš jų neišsaugoma.
+- **Jokios išsaugotų nuotraukų analizės.** Jūsų profilio, pradinės ir pažangos nuotraukos niekada
+  neanalizuojamos. Įvertinimui naudojama tik kūno nuotrauka, kurią patys išsiunčiate sąrankos metu
+  (§3.7).
 - **Jokio sekimo tarp programėlių ar svetainių**, jokio reklamos identifikatoriaus, jokios reklamos
   programėlėje, jokių duomenų, parduodamų ar perduodamų duomenų tarpininkams.
 - **Jokio pranešimų serverio.** Priminimai, kuriuos „Ranked“ gali siųsti, planuojami vietoje, Jūsų
@@ -322,12 +443,13 @@ nuotraukos bet kada: suraskite juos paieškoje arba nuskaitykite brūkšninį ko
 
 | Kas | Pagrindas |
 |---|---|
-| Pirkiniai ir prenumeratos patikrinimas (§3.2) | Sutarties vykdymas |
+| Pirkiniai, prenumeratos patikrinimas ir pagalba dėl prenumeratos (§3.2) | Sutarties vykdymas |
 | Naudojimo statistika (§3.1) | Jūsų sutikimas, kurį galite bet kada atšaukti Nustatymuose, žr. §8 |
-| Brūkšninio kodo paieška (§3.5) | Sutarties vykdymas: paieška, kurios prašote |
+| Brūkšninio kodo paieška ir gaminių paieška (§3.5) | Sutarties vykdymas: paieška, kurios prašote |
 | „Apple Health“ duomenys (§2.1) | Jūsų sutikimas, kurį duodate „iOS“ leidime ir kurį ten galite bet kada atšaukti. Duomenys tvarkomi tik Jūsų įrenginyje. |
 | Kamera (§2.2) | Jūsų prašymas: kamerą paleidžiate patys ir leidžiate ją „iOS“. Brūkšninio kodo vaizdas apdorojamas tik Jūsų įrenginyje. |
-| Maisto nuotrauka (§3.6) | Jūsų sutikimas, kurį duodate prieš pirmąją nuotrauką ir kurį galite bet kada atšaukti Nustatymuose, žr. §8 |
+| Maisto nuotrauka ir valgio aprašymas (§3.6) | Jūsų sutikimas, kurį duodate prieš pirmąją nuotrauką ir kurį galite bet kada atšaukti Nustatymuose, žr. §8 |
+| Kūno riebalų įvertinimas pagal nuotrauką (§3.7) | Jūsų aiškus sutikimas, kurį duodate puslapyje prieš nuotrauką, nufotografuodami ar pasirinkdami tą nuotrauką. Kadangi nuotrauka ir įvertinimas susiję su Jūsų kūnu, juos traktuojame kaip duomenis apie sveikatą: BDAR 9 straipsnio 2 dalies a punktas; pagal revDSG — kaip neskelbtinus asmens duomenis (revDSG 6 straipsnio 7 dalies a punktas). |
 
 **Čia taikomos dvi teisės sistemos, ne viena.** „Ranked“ valdoma iš Šveicarijos, todėl šį tvarkymą
 reglamentuoja peržiūrėtas Šveicarijos federalinis duomenų apsaugos įstatymas (**revDSG**, galiojantis
@@ -341,15 +463,18 @@ asmenys turi tas pačias pagrindines teises, išvardytas §8, pagal revDSG 25 ir
 
 - **„PostHog“** tvarko naudojimo statistiką Europos Sąjungoje.
 - **„RevenueCat, Inc.“** įsikūrusi Jungtinėse Valstijose ir ten tvarko §3.2 aprašytus pirkimo
-  duomenis.
-- **„Open Food Facts“** brūkšninių kodų paieškos užklausas (§3.5) gauna savo serveriuose.
-- **„Supabase, Inc.“** įsikūrusi Jungtinėse Valstijose. Ji vykdo maisto nuotraukos serverio funkciją
-  (§3.6) savo regione Frankfurte, Vokietijoje (ES); duomenų bazė su skaitikliais ir anoniminiu
-  naudotojo identifikatoriumi taip pat yra Frankfurte.
+  duomenis ir pagalbą dėl prenumeratos.
+- **„Open Food Facts“** brūkšninių kodų paieškos užklausas ir gaminių paieškos užklausas (§3.5)
+  gauna savo serveriuose.
+- **„Supabase, Inc.“** įsikūrusi Jungtinėse Valstijose. Ji vykdo maisto nuotraukų ir valgių
+  aprašymų (§3.6) bei kūno nuotraukos (§3.7) serverio funkcijas savo regione Frankfurte,
+  Vokietijoje (ES); duomenų bazė su skaitikliais ir anoniminiais naudotojo identifikatoriais taip
+  pat yra Frankfurte.
 - **„Cloudflare“** yra vieta, kurioje pirmiausia atsiduria kiekviena užklausa „Supabase“; ji
-  perduoda užklausą „Supabase“ (§3.6).
-- **„Anthropic, PBC“** įsikūrusi Jungtinėse Valstijose ir analizuoja maisto nuotrauką, kurią gauna
-  iš „Supabase“ Frankfurto regiono (§3.6).
+  perduoda užklausą „Supabase“ (§3.6, §3.7).
+- **„Anthropic, PBC“** įsikūrusi Jungtinėse Valstijose ir analizuoja maisto nuotraukas bei valgių
+  aprašymus (§3.6) ir kūno nuotraukas su kartu siunčiama lytimi (§3.7), kuriuos gauna iš
+  „Supabase“ Frankfurto regiono.
 
 ---
 
@@ -364,20 +489,26 @@ reikalauja prenumeratos patikrinimas.
 
 Miego ir širdies reikšmės iš „Apple Health“ nesaugomos: jų nebelieka, kai programėlė uždaroma.
 
-Maisto nuotraukų nesaugo nei „Ranked“, nei jos serverio funkcija. „Supabase“ kartą per dieną
-automatiškai paleidžiama procedūra ištrina:
+Maisto nuotraukų, valgių aprašymų, kūno nuotraukų, kartu su kūno nuotrauka siunčiamos lyties ir
+dirbtinio intelekto atsakymų nesaugo nei „Ranked“, nei jos serverio funkcijos. „Supabase“ kartą per
+dieną automatiškai paleidžiama procedūra ištrina:
 
-- dienos nuotraukų ribų skaitiklius, kai jiems sueina daugiau nei 30 dienų;
-- anoniminį naudotojo identifikatorių kartu su jo prisijungimais (IP adresu ir naudotojo agentu)
-  ne vėliau kaip praėjus 91 dienai po paskutinės su juo išsiųstos maisto nuotraukos; anoniminis
-  naudotojo identifikatorius, kuriuo nuotrauka niekada nebuvo išsiųsta, ištrinamas praėjus 90–91
-  dienai po jo sukūrimo.
+- maisto nuotraukų ir valgių aprašymų dienos ribų skaitiklius bei kūno nuotraukų skaitiklius, kai
+  jiems sueina daugiau nei 30 dienų;
+- maisto nuotraukų ir valgių aprašymų anoniminį naudotojo identifikatorių kartu su jo
+  prisijungimais (IP adresu ir naudotojo agentu) ne vėliau kaip praėjus 91 dienai po paskutinės su
+  juo išsiųstos maisto nuotraukos ar valgio aprašymo; anoniminis naudotojo identifikatorius, kuriuo
+  nieko niekada nebuvo išsiųsta, ištrinamas praėjus 90–91 dienai po jo sukūrimo;
+- kūno nuotraukos anoniminį naudotojo identifikatorių kartu su jo prisijungimais ir skaitikliais
+  praėjus 90–91 dienai po jo sukūrimo.
 
 Šie terminai grindžiami prielaida, kad kasdienė procedūra pavyksta; jei ji nepavyksta, kita
 procedūra ištrina tai, ko terminas jau suėjo. Jei pasirenkate *Ištrinti vietinius treniruočių
-duomenis*, „Ranked“ bando anoniminį naudotojo identifikatorių ištrinti anksčiau (§8). „Supabase“
-techniniai žurnalai saugomi, kaip aprašyta §3.6. Kiek laiko „Anthropic“ saugo užklausą,
-reglamentuoja „Anthropic“ sąlygos.
+duomenis*, „Ranked“ bando maisto nuotraukų ir valgių aprašymų anoniminį naudotojo identifikatorių
+ištrinti anksčiau (§8). „Supabase“ techniniai žurnalai saugomi, kaip aprašyta §3.6. Kiek laiko
+„Anthropic“ saugo užklausą, reglamentuoja „Anthropic“ sąlygos.
+
+Atlikus gaminių paiešką rasti gaminiai Jūsų įrenginyje saugomi ne ilgiau kaip 30 dienų (§3.5).
 
 Viskas, kas yra Jūsų įrenginyje, ten lieka tol, kol ištrinsite tai programėlėje arba ištrinsite
 pačią programėlę.
@@ -393,22 +524,29 @@ Galite bet kada:
   naudojimo ir prenumeratos; tai sustabdo naujus susietus įvykius, o dalijimasis naudojimu lieka
   įjungtas. Nei vienas iš šių veiksmų neatšaukia Jūsų prenumeratos ir automatiškai neištrina jau
   išsiųstų įvykių.
-- **Atšaukti sutikimą dėl maisto nuotraukų** Nustatymuose ▸ Paskyra ir duomenys ▸ Privatumas
-  (Privacy) jungikliu **Siųsti maisto nuotraukas „Claude“** (Send meal photos to Claude). Kai jį
-  išjungiate, maisto nuotraukos nebesiunčiamos, o prieš kitą nuotrauką „Ranked“ paklausia vėl. Tuo
-  metu įkeliama nuotrauka vis tiek išsiunčiama. Jūsų anoniminis naudotojo identifikatorius
+- **Atšaukti sutikimą dėl maisto nuotraukų ir valgių aprašymų** Nustatymuose ▸ Paskyra ir duomenys
+  ▸ Privatumas (Privacy) jungikliu **Send photos and descriptions to Claude** (Siųsti nuotraukas ir
+  aprašymus „Claude“). Kai jį išjungiate, maisto nuotraukos ir valgių aprašymai nebesiunčiami:
+  aprašymai tada nuskaitomi Jūsų telefone, o prieš kitą nuotrauką „Ranked“ paklausia vėl. Tuo metu
+  įkeliama nuotrauka ar aprašymas vis tiek išsiunčiamas. Jūsų anoniminis naudotojo identifikatorius
   „Supabase“ lieka ir ištrinamas praėjus §7 nurodytiems terminams.
+- **Spręsti dėl kiekvienos kūno nuotraukos.** Dėl kūno nuotraukos nėra išsaugoto sutikimo, kurį
+  galėtumėte atšaukti: puslapis klausia prieš kiekvieną nuotrauką, o vietoj to galite pasirinkti
+  **Later** (Vėliau) arba **No** (Ne). Išsiųstos kūno nuotraukos susigrąžinti neįmanoma, tačiau
+  nieko iš jos nesaugoma (§3.7).
 - **Nutraukti prieigą prie „Apple Health“** Nustatymuose ▸ „Apple Health“ arba programėlėje
   „Health“ (§2.1) ir **nutraukti prieigą prie kameros** „iOS“ nustatymuose.
 - **Ištrinti vietinius treniruočių duomenis** Nustatymuose ▸ Paskyra ir duomenys ▸ *Ištrinti
   vietinius treniruočių duomenis* (Delete local training data) arba ištrinti programėlę. Tai
   pašalina programėlės vietinius įrašus, įskaitant Jūsų kūno skaičius, kūno patikras, mitybos
-  įrašus ir Jūsų nuotraukas; tai neatšaukia Jūsų „App Store“ prenumeratos. *Ištrinti vietinius
-  treniruočių duomenis* taip pat pašalina Jūsų sutikimą dėl maisto nuotraukų ir anoniminį
-  „Supabase“ prisijungimą iš įrenginio, o „Ranked“ bando nedelsdama ištrinti anoniminį naudotojo
+  įrašus, gaminių paieškų talpyklą ir Jūsų nuotraukas; tai neatšaukia Jūsų „App Store“
+  prenumeratos. *Ištrinti vietinius treniruočių duomenis* taip pat pašalina Jūsų sutikimą dėl
+  maisto nuotraukų ir valgių aprašymų bei abu anoniminius „Supabase“ prisijungimus (valgiams ir
+  kūno nuotraukai) iš įrenginio, o „Ranked“ bando nedelsdama ištrinti valgių anoniminį naudotojo
   identifikatorių „Supabase“. Jei tai nepavyksta, pavyzdžiui, nesant tinklo ryšio, taikomi §7
-  nurodyti terminai. Jei ištrinate tik programėlę, anoniminis naudotojo identifikatorius „Supabase“
-  ištrinamas praėjus §7 nurodytiems terminams.
+  nurodyti terminai. Kūno nuotraukos anoniminis naudotojo identifikatorius nedelsiant neištrinamas;
+  jis ištrinamas praėjus §7 nurodytam terminui. Jei ištrinate tik programėlę, abu anoniminiai
+  naudotojo identifikatoriai „Supabase“ ištrinami praėjus §7 nurodytiems terminams.
 - **Kreiptis į mus dėl jau „PostHog“ išsiųstų duomenų.** „Ranked“ neturi programėlės vartotojo
   paskyros, tačiau neprivaloma pastovi pirkimo nuoroda gali susieti įvykius su ta pačia
   prenumerata. Vien apytikrė data ar įrenginio modelis gali neleisti mums patikimai nustatyti
@@ -428,7 +566,8 @@ Dėl bet kurio iš šių veiksmų rašykite adresu **dylan.schmid538@gmail.com**
 
 „Ranked“ skirta **16 metų ir vyresniems** asmenims. Programėlė sąrankos metu klausia Jūsų amžiaus,
 nes nuo jo priklauso reitingo formulė, ir ji nėra skirta niekam jaunesniam. Sąmoningai nerenkame
-jaunesnių nei 16 metų asmenų duomenų.
+jaunesnių nei 16 metų asmenų duomenų. Kūno riebalų įvertinimas pagal nuotrauką (§3.7) siūlomas
+tik jei nurodytas amžius yra 18 metų ar daugiau.
 
 ---
 

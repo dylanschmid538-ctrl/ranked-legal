@@ -8,39 +8,48 @@ permalink: /privacy/pl/
 
 # Polityka prywatności · Calisthenics Skills – Ranked
 
-**Ostatnia aktualizacja: 2026-11-19**
+**Ostatnia aktualizacja: 2026-11-24**
 
 Niniejsza polityka opisuje, co Ranked zbiera, dokąd to trafia i co można z tym zrobić.
 
 Ranked prowadzi **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Szwajcaria**, kontakt
-**dylan.schmid538@gmail.com**. Jest ona administratorem opisanego tu przetwarzania.
+**dylan.schmid538@gmail.com**. Monica Dede Schmid jest administratorem opisanego tu przetwarzania.
 
 ---
 
 ## 1. W skrócie
 
-**Wiek, płeć, wzrost i masa ciała nigdy nie opuszczają urządzenia.** Wzór rangi korzysta z nich w
-telefonie. Nie są wysyłane ani do nas, ani do usługi analitycznej. To samo dotyczy Twoich
-kontroli sylwetki, zapisanych zdjęć (zdjęcia profilowego, zdjęcia początkowego i zdjęć postępów), wpisów o żywieniu i wszystkiego, co Ranked odczytuje z Apple Health (§2).
+**Wiek, wzrost i masa ciała nigdy nie opuszczają urządzenia.** Wzór rangi korzysta z nich w
+telefonie. Nie są wysyłane ani do nas, ani do usługi analitycznej. Płeć również pozostaje na
+urządzeniu, chyba że podczas konfiguracji wyślesz zdjęcie ciała w celu oszacowania: wtedy jest
+wysyłana razem z tym zdjęciem (§3.7). Również Twoje kontrole sylwetki, zapisane zdjęcia (zdjęcie
+profilowe, zdjęcie początkowe i zdjęcia postępów), wpisy o żywieniu i wszystko, co Ranked odczytuje
+z Apple Health (§2), pozostają na urządzeniu.
 
-Sześć rodzajów danych może opuścić urządzenie:
+Siedem rodzajów danych może opuścić urządzenie:
 
 1. **Statystyki użycia**, tylko jeśli zdecydujesz się je udostępniać. Udostępnianie jest wyłączone,
    dopóki go nie wybierzesz, a swój wybór możesz w każdej chwili wycofać (§3.1).
-2. **Dane zakupu**, żeby można było zweryfikować subskrypcję App Store. Płatność obsługuje Apple;
-   my nigdy nie widzimy danych płatniczych (§3.2).
+2. **Dane zakupu**, żeby można było zweryfikować subskrypcję App Store, oraz wybory dokonane w
+   pomocy dotyczącej subskrypcji, jeśli ją otworzysz. Płatność obsługuje Apple; my nigdy nie
+   widzimy danych płatniczych (§3.2).
 3. **Wiadomości z opinią i prośby o pomoc**, tylko wtedy, gdy zdecydujesz się je wysłać. Za zgodą
    możesz też podać adres e-mail lub numer telefonu, aby otrzymać odpowiedź (§3.3).
 4. **Żądanie filmu do YouTube**, tylko wtedy, gdy uruchomisz film instruktażowy (§3.4).
-5. **Kod kreskowy produktu**, tylko wtedy, gdy go zeskanujesz lub wpiszesz, a produkt nie jest
-   jeszcze zapisany na Twoim urządzeniu (§3.5).
-6. **Zdjęcie posiłku**, tylko wtedy, gdy zapisujesz posiłek ze zdjęcia i przed pierwszym zdjęciem
-   wyraziłeś(-aś) na to zgodę (§3.6).
+5. **Kod kreskowy produktu lub wyszukiwanie produktów**, tylko wtedy, gdy zeskanujesz lub wpiszesz
+   kod kreskowy, którego produkt nie jest jeszcze zapisany na Twoim urządzeniu, albo gdy
+   wyszukujesz produkty (§3.5).
+6. **Zdjęcie posiłku lub opis posiłku**, tylko wtedy, gdy zapisujesz posiłek ze zdjęcia lub
+   opisujesz go słowami, i tylko po tym, jak przed pierwszym zdjęciem wyraziłeś(-aś) na to zgodę
+   (§3.6).
+7. **Zdjęcie ciała**, wraz z Twoją płcią, jeśli ją podałeś(-aś), tylko wtedy, gdy podczas
+   konfiguracji zdecydujesz się na oszacowanie tkanki tłuszczowej i zrobisz lub wybierzesz zdjęcie
+   na stronie, która to wyjaśnia (§3.7).
 
 Ranked nie śledzi użytkownika w innych aplikacjach ani na stronach internetowych i nie wyświetla
 reklam. Odczytuje dane z Apple Health dopiero wtedy, gdy o to poprosisz, i niczego do Zdrowia nie
 zapisuje (§2.1). Korzysta z aparatu tylko wtedy, gdy skanujesz kod kreskowy, robisz zdjęcie
-postępów lub fotografujesz posiłek (§2.2).
+postępów, fotografujesz posiłek lub robisz zdjęcie ciała podczas konfiguracji (§2.2).
 
 ---
 
@@ -52,8 +61,11 @@ Zapisane we własnej bazie danych aplikacji w telefonie i nigdy nieprzesyłane:
 - Plan treningowy, harmonogram, przypomnienia i preferencje
 - Twoje odpowiedzi z konfiguracji, takie jak cel, doświadczenie, sprzęt i dni treningowe
 - Wymiary ciała (wiek, płeć, wzrost, masa ciała), niezależnie od tego, czy wpisałeś(-aś) je sam(a),
-  czy pobrano je z Apple Health (§2.1)
-- Twój cel, w tym wybrany początkowy i docelowy poziom tkanki tłuszczowej oraz poziom aktywności
+  czy pobrano je z Apple Health (§2.1). Wysłana może być tylko Twoja płeć, razem ze zdjęciem ciała
+  (§3.7).
+- Twój cel, w tym wybrany początkowy i docelowy poziom tkanki tłuszczowej oraz poziom aktywności.
+  Jeśli poziom początkowy przyjąłeś(-łaś) z oszacowania na podstawie zdjęcia ciała, zapisany jest
+  tylko poziom, który potwierdziłeś(-aś), a nie zdjęcie ani oszacowany procent (§3.7).
 - Twoje kontrole sylwetki: data, masa ciała i poziom tkanki tłuszczowej, a także źródło tego
   poziomu (wybrany przez Ciebie albo „Nie wiem”). Poziom tkanki tłuszczowej to zgrubny przedział,
   taki jak „Wyrzeźbiona”, nigdy zmierzony procent.
@@ -84,15 +96,17 @@ nie mieliśmy.
 
 ### 2.1 Apple Health (tylko odczyt)
 
-Ranked może odczytywać dane z Apple Health w dwóch miejscach. Najpierw prosi iOS o Twoją zgodę i
+Ranked może odczytywać dwa rodzaje danych z Apple Health. Najpierw prosi iOS o Twoją zgodę i
 niczego nie zapisuje w Apple Health.
 
-- **Podczas konfiguracji.** Jeśli na ekranie z Twoimi liczbami dotkniesz **Importuj z Apple
-  Health**, Ranked prosi o odczyt daty urodzenia, wzrostu i masy ciała. Odczytuje je jednorazowo,
-  oblicza Twój wiek w pełnych latach i uzupełnia Twoje liczby. Nadal możesz je zmienić. Liczby,
-  które potwierdzisz, są zapisywane tak jak liczby wpisane przez Ciebie samego (§2). Sama data
-  urodzenia nie jest zapisywana.
-- **W sekcji Ciało (Body).** Jeśli połączysz tam Apple Health albo włączysz **Read values from
+- **Twoje liczby, podczas konfiguracji.** Jeśli na ekranie z Twoimi liczbami dotkniesz
+  **Importuj z Apple Health**, Ranked prosi o odczyt daty urodzenia, wzrostu i masy ciała.
+  Odczytuje je jednorazowo, oblicza Twój wiek w pełnych latach i uzupełnia Twoje liczby. Nadal
+  możesz je zmienić. Liczby, które potwierdzisz, są zapisywane tak jak liczby wpisane przez Ciebie
+  samego (§2). Sama data urodzenia nie jest zapisywana.
+- **Wartości snu i tętna, podczas konfiguracji lub w sekcji Ciało (Body).** Jeśli dotkniesz
+  **Connect Apple Health** (Połącz z Apple Health) na odpowiedniej stronie konfiguracji, połączysz
+  Apple Health w sekcji Ciało albo włączysz **Read values from
   Apple Health** (Odczytuj wartości z Apple Health) w Ustawienia ▸ Apple Health, Ranked prosi o
   odczyt Twojego snu (czas trwania i godziny), tętna spoczynkowego oraz zmienności rytmu serca
   (HRV). Odczytuje wartości z mniej więcej ostatnich sześciu tygodni i pokazuje je razem z oceną
@@ -114,12 +128,15 @@ pierwszym razie:
   wyłącznie numer, tak jak opisano w §3.5. Zamiast tego możesz też wpisać numer.
 - **Aby zrobić zdjęcie postępów** podczas kontroli sylwetki. Zdjęcie jest przechowywane tylko na
   Twoim urządzeniu, tak jak opisano w §2. Zamiast tego możesz też wybrać zdjęcie z biblioteki.
-- **Aby sfotografować posiłek**, jeśli w obszarze żywienia korzystasz z **Zapisz ze zdjęcia**.
+- **Aby sfotografować posiłek**, jeśli w obszarze żywienia zapisujesz posiłek ze zdjęcia.
   Zdjęcie jest wysyłane do analizy, tak jak opisano w §3.6, i nie jest zapisywane. Zamiast tego
   możesz też wybrać zdjęcie z biblioteki.
+- **Aby zrobić zdjęcie ciała** podczas konfiguracji, jeśli zdecydujesz się na oszacowanie tkanki
+  tłuszczowej. Zdjęcie jest wysyłane do oszacowania, tak jak opisano w §3.7, i nie jest
+  zapisywane, również w Twoim telefonie. Zamiast tego możesz też wybrać zdjęcie z biblioteki.
 
-Ta wersja Ranked nie analizuje zdjęć Twojego ciała. Dostęp do aparatu możesz w każdej chwili wycofać
-w Ustawieniach iOS.
+Poza zdjęciem ciała z §3.7 Ranked nie analizuje zdjęć Twojego ciała. Dostęp do aparatu możesz w
+każdej chwili wycofać w Ustawieniach iOS.
 
 ---
 
@@ -134,8 +151,13 @@ używana. Aplikacja wysyła do niego ustaloną listę zdarzeń:
   cofnąłeś(-ęłaś) oraz ile każdy z nich trwał;
 - niektóre odpowiedzi z konfiguracji, wyłącznie jako ustalone opcje lub liczby: rodzaj celu,
   poziom wyposażenia, dni treningowe w tygodniu, liczba ćwiczeń na sesję, główna przeszkoda, to,
-  czy odpowiedziałeś(-aś) na pytania porównawcze i o siłę, którą pierwszą sesję wybrałeś(-aś) oraz
-  czy włączyłeś(-aś) przypomnienia. Wymiary ciała i dowolny tekst nigdy nie są jego częścią;
+  czy odpowiedziałeś(-aś) na pytania porównawcze i o siłę, co wybrałeś(-aś) na stronie ze
+  zdjęciem ciała (zdjęcie, później, nie albo przerwanie w trakcie analizy zdjęcia), jak ustawiłeś(-aś)
+  swój początkowy poziom tkanki tłuszczowej (ze zdjęcia ciała, ręcznie albo „Nie wiem”), czy
+  dotknąłeś(-ęłaś) **Connect Apple Health** na odpowiedniej stronie konfiguracji, którą pierwszą
+  sesję wybrałeś(-aś), czy włączyłeś(-aś) przypomnienia oraz czy złożyłeś(-aś) obietnicę na końcu
+  konfiguracji. Wymiary ciała, Twoja płeć, zdjęcie ciała, oszacowanie, sam poziom tkanki
+  tłuszczowej i dowolny tekst nigdy nie są jego częścią;
 - wynik oceny początkowej: ile linii umiejętności i etapów zaliczyłeś(-aś), którą umiejętność
   wybrałeś(-aś) jako cel, Twoja ranga początkowa oraz ranga każdego z sześciu regionów ciała;
 - kiedy pokazano lub zamknięto ekran zakupu, w jakiej wersji, jakie plany, ceny, walutę i kraj
@@ -144,8 +166,8 @@ używana. Aplikacja wysyła do niego ustaloną listę zdarzeń:
   subskrypcji, to, czy dostęp jest aktywny, czy wygasły, wybór dotyczący odnowienia oraz to, czy
   wykryto anulowanie lub problem z rozliczeniem, z produktem i informacją, czy jest to zakup w
   piaskownicy (nie jest to zapis każdego obciążenia i nie jest wysyłane, gdy aplikacja jest
-  zamknięta). Zdarzenia dotyczące zakupów i stanu subskrypcji są wysyłane tylko wtedy, gdy włączone
-  jest także powiązanie z Twoją subskrypcją (poniżej);
+  zamknięta). Zdarzenia dotyczące zakupów, stanu subskrypcji i pomocy dotyczącej subskrypcji (§3.2)
+  są wysyłane tylko wtedy, gdy włączone jest także powiązanie z Twoją subskrypcją (poniżej);
 - kiedy zmieniła się Twoja ranga i która umiejętność ją wywołała;
 - kiedy zaliczyłeś(-aś) etap — jaka umiejętność, jaki etap oraz to, czy wynikało to z zapisanej
   serii, uzupełnionego wstecznie treningu czy ręcznego zgłoszenia;
@@ -165,7 +187,8 @@ podstawie wywnioskować przybliżoną lokalizację (kraj lub miasto).
 
 **Czego tam nie ma:** żadnego imienia i nazwiska, żadnych danych kontaktowych z formularza opinii,
 żadnego identyfikatora konta Apple, żadnego wieku, płci, wzrostu ani masy ciała, żadnych danych z
-Apple Health, żadnych zdjęć, żadnych wpisów o żywieniu i żadnych pojedynczych wpisów treningowych.
+Apple Health, żadnych zdjęć, żadnego oszacowania tkanki tłuszczowej, żadnych opisów posiłków,
+żadnych wpisów o żywieniu i żadnych pojedynczych wpisów treningowych.
 
 **Jak zdarzenia są grupowane:** Po tym, jak zdecydujesz się udostępniać dane o użyciu, PostHog
 generuje na Twoim urządzeniu trwały, losowy identyfikator i grupuje pod nim zdarzenia. Jeśli
@@ -202,6 +225,16 @@ e-mail ani żadnej innej tożsamości, a ponieważ Ranked nie ma kont, nie ma cz
 Po dotknięciu **Przywróć zakupy** aplikacja pyta Apple o zakupy dokonane z konta Apple zalogowanego
 na urządzeniu i przekazuje wynik do RevenueCat w ten sam sposób.
 
+Pomoc dotycząca subskrypcji jest świadczona za pośrednictwem RevenueCat Customer Center. Gdy
+otwierasz tę usługę, RevenueCat przetwarza wybrane przez Ciebie działania związane z pomocą oraz
+ewentualne dobrowolne wybory odpowiedzi w ankiecie wraz z Twoim identyfikatorem zakupu, aby obsłużyć
+Twoją prośbę. Jest to oddzielone od formularza opinii w §3.3; wiadomości i dane kontaktowe z tego
+formularza nie są wysyłane do RevenueCat. Za Twoją dobrowolną zgodą na analitykę użycia i powiązanie
+z subskrypcją Ranked wysyła do PostHog stałe kategorie działań związanych z pomocą, bez swobodnego
+tekstu ani danych kontaktowych. W tej wersji odpowiedzi na ankiety nie są wysyłane do PostHog.
+Otwarcie zarządzania subskrypcją nie potwierdza anulowania, a ukończenie procesu wnioskowania o
+zwrot środków nie potwierdza zatwierdzenia zwrotu.
+
 ### 3.3 Wiadomości z opinią i prośby o pomoc (Cloudflare i CloudKit)
 
 Jeśli zdecydujesz się wysłać opinię lub prośbę o pomoc, Ranked wysyła wiadomość, jej kategorię i
@@ -228,32 +261,51 @@ przenosi poza Ranked. [Polityka prywatności Google](https://policies.google.com
 zasady przetwarzania i przechowywania danych przez Google; Ranked nie może usunąć danych
 przechowywanych przez YouTube.
 
-### 3.5 Wyszukiwanie kodu kreskowego (Open Food Facts)
+### 3.5 Wyszukiwanie kodu kreskowego i produktów (Open Food Facts)
 
 Gdy skanujesz kod kreskowy na opakowaniu żywności lub go wpisujesz, Ranked najpierw szuka wśród
 produktów zapisanych na Twoim urządzeniu. Tylko jeśli produktu tam nie ma, aplikacja wysyła jedno
 żądanie do **Open Food Facts** (world.openfoodfacts.org), otwartej bazy danych o żywności. Żądanie
 zawiera numer kodu kreskowego, pola produktu potrzebne aplikacji (nazwa, wartości odżywcze,
-wielkość porcji i jednostka) oraz ogólną etykietę aplikacji z wersją aplikacji. Jak każde żądanie
-internetowe, przekazuje ono też Open Food Facts Twój adres sieciowy. Nie zawiera żadnego
-identyfikatora, żadnych danych o ciele ani niczego z Twoich zapisów. Obraz z aparatu użyty do
-skanowania nie jest wysyłany. Gdy zapisujesz produkt znaleziony w ten sposób, jest on zapisywany na
-Twoim urządzeniu, więc ponowne zeskanowanie nie wymaga żądania. Do serwerów Open Food Facts
-stosuje się jego własna polityka prywatności.
+wielkość porcji i jednostka) oraz etykietę aplikacji z jej nazwą, wersją i adresem jej strony w App
+Store. Jak każde żądanie internetowe, przekazuje ono też Open Food Facts Twój adres sieciowy. Nie
+zawiera żadnego identyfikatora, żadnych danych o ciele ani niczego z Twoich zapisów. Obraz z aparatu
+użyty do skanowania nie jest wysyłany. Gdy zapisujesz produkt znaleziony w ten sposób, jest on
+zapisywany na Twoim urządzeniu, więc ponowne zeskanowanie nie wymaga żądania.
 
-### 3.6 Zdjęcie posiłku (Supabase i Anthropic)
+W obszarze żywienia możesz też wyszukiwać w Open Food Facts produkty paczkowane za pomocą **Szukaj
+produktów**. Wyszukiwanie jest wysyłane dopiero po jego potwierdzeniu (przyciskiem lub klawiszem
+Return), nigdy podczas pisania, i nie częściej niż dziesięć razy na minutę. Żądanie zawiera wpisane
+przez Ciebie słowa, język aplikacji, pola produktu potrzebne aplikacji oraz tę samą etykietę
+aplikacji, i przekazuje Open Food Facts Twój adres sieciowy; nie zawiera żadnego identyfikatora,
+żadnych danych o ciele ani niczego z Twoich zapisów. Znalezione produkty są przechowywane w pamięci
+podręcznej na Twoim urządzeniu przez najwyżej 30 dni (najwyżej 500 produktów); pamięć ta nie jest
+częścią Twoich kopii zapasowych, więc to samo wyszukiwanie w tym czasie nie wymaga nowego żądania.
+*Usuń lokalne dane treningowe* (§8) usuwa tę pamięć podręczną.
 
-Jeśli obszar żywienia jest włączony, możesz zapisać posiłek ze zdjęcia za pomocą **Zapisz ze
-zdjęcia**. Przed pierwszym zdjęciem Ranked informuje Cię: „Twoje zdjęcie jest wysyłane do Claude,
-usługi AI firmy Anthropic, aby rozpoznać jedzenie. Ranked go nie zapisuje. Zgodę możesz wycofać w
-Ustawieniach.” Zdjęcie jest wysyłane dopiero po dotknięciu **Wyślij zdjęcie**. Jeśli dotkniesz
-**Anuluj**, nic nie jest wysyłane. Jak wycofać tę zgodę, opisano w §8.
+Do serwerów Open Food Facts stosuje się jego własna polityka prywatności.
 
-Co dzieje się ze zdjęciem posiłku:
+### 3.6 Zdjęcie posiłku i opis posiłku (Supabase i Anthropic)
+
+Jeśli obszar żywienia jest włączony, możesz zapisać posiłek ze zdjęcia (**Photo**, czyli Zdjęcie)
+albo opisać go słowami (**Text**, czyli Tekst). Przed pierwszym zdjęciem Ranked informuje Cię:
+„Twoje zdjęcie lub opis jest wysyłane do Claude, usługi AI firmy Anthropic, aby rozpoznać jedzenie.
+Ranked nie zapisuje żadnego z nich. Zgodę możesz wycofać w Ustawieniach.” Zdjęcie jest wysyłane
+dopiero po dotknięciu **Wyślij zdjęcie**. Jeśli dotkniesz **Anuluj**, nic nie jest wysyłane. Jak
+wycofać tę zgodę, opisano w §8.
+
+Bez tej zgody opis nigdy nie opuszcza Twojego telefonu: Ranked odczytuje go za pomocą własnej listy
+produktów spożywczych na urządzeniu. Za tą zgodą opis jest wysyłany po dotknięciu **Analizuj**. Na
+liście rozpoznanych produktów możesz też poprawić zdanie opisujące to, co zostało rozpoznane, i
+wysłać je ponownie jako opis (**Analizuj ponownie**).
+
+Co dzieje się ze zdjęciem posiłku lub opisem posiłku:
 
 - Ranked zmniejsza zdjęcie w telefonie (najwyżej 1 024 piksele na dłuższym boku) i zamienia je w
   nowy obraz bez lokalizacji i innych metadanych. Ranked nie przechowuje zdjęcia w Twoim telefonie.
-- Aplikacja wysyła zdjęcie do funkcji serwerowej Ranked w **Supabase**. W tym celu aplikacja loguje
+  Z opisu Ranked usuwa znaki sterujące i wysyła najwyżej pierwszych 500 znaków.
+- Aplikacja wysyła zdjęcie lub opis, razem z językiem aplikacji (na przykład „de-CH”), do funkcji
+  serwerowej Ranked w **Supabase** (`food-scan`). W tym celu aplikacja loguje
   się do Supabase anonimowo, z losowym identyfikatorem użytkownika, który tworzy Supabase. To nie
   jest konto: nie zawiera imienia i nazwiska, adresu e-mail ani konta Apple. Logowanie jest
   zachowywane w pęku kluczy iPhone’a i może tam pozostać po usunięciu aplikacji.
@@ -262,20 +314,26 @@ Co dzieje się ze zdjęciem posiłku:
   Niemcy (UE)**; według Supabase funkcja przypisana do regionu nie jest przenoszona do innego
   regionu, nawet podczas awarii. Baza danych Supabase, w której znajdują się liczniki i opisany
   poniżej anonimowy identyfikator użytkownika, również znajduje się we Frankfurcie.
-- Z Frankfurtu funkcja serwerowa przekazuje zdjęcie do **Anthropic** i jego modelu AI Claude, ze
-  stałym poleceniem wymienienia widocznych produktów spożywczych i oszacowania ich wagi w gramach.
-  Anthropic otrzymuje zdjęcie, ale nie Twój identyfikator użytkownika, Twój adres sieciowy ani
-  żadne inne dane z Ranked.
-- Anthropic odpowiada nazwami produktów, szacowanymi gramami i wartością pewności. Ranked pokazuje
-  je, a Ty poprawiasz je i potwierdzasz. Tylko wpisy, które potwierdzisz, są zapisywane w Twoim
-  telefonie, z kaloriami z własnej listy produktów aplikacji.
-- Funkcja serwerowa nie zapisuje zdjęcia ani odpowiedzi i nie zapisuje ich w swoim dzienniku.
-  Jej dziennik zawiera dla każdego wywołania tylko status wyniku, czas trwania, liczbę
-  rozpoznanych produktów oraz ilość zużytego przetwarzania AI (tokeny wejściowe i wyjściowe). Nie
-  zawiera żadnego zdjęcia, żadnej odpowiedzi AI ani żadnego identyfikatora użytkownika.
+- Z Frankfurtu funkcja serwerowa przekazuje zdjęcie lub opis oraz język do **Anthropic** i jego
+  modelu AI Claude, ze stałym poleceniem wymienienia produktów spożywczych i napojów oraz
+  oszacowania ich wagi w gramach i wartości odżywczych. Anthropic otrzymuje zdjęcie lub opis oraz
+  język, ale nie Twój identyfikator użytkownika, Twój adres sieciowy ani żadne inne dane z Ranked.
+- Anthropic odpowiada nazwami produktów w Twoim języku i po angielsku, szacowanymi gramami,
+  wartością pewności, szacowanymi wartościami odżywczymi na 100 g, informacją, czy dany produkt jest
+  daniem, częścią dania czy produktem paczkowanym, oraz jednym zdaniem opisującym to, co zostało
+  rozpoznane. W telefonie Ranked dopasowuje każdy produkt do własnych list produktów spożywczych i
+  pokazuje wynik, a Ty poprawiasz go i potwierdzasz. Tylko wpisy, które potwierdzisz, są zapisywane
+  w Twoim telefonie — z wartościami z list produktów aplikacji albo, gdy żaden produkt nie pasuje,
+  z wartościami szacowanymi, które aplikacja oznacza jako szacowane.
+- Funkcja serwerowa nie zapisuje zdjęcia, opisu, języka ani odpowiedzi i nie zapisuje ich w swoim
+  dzienniku. Jej dziennik zawiera dla każdego wywołania tylko status wyniku, czas trwania, to, czy
+  wysłano zdjęcie, czy opis, liczbę rozpoznanych produktów lub, jeśli nie rozpoznano żadnego,
+  rodzaj przyczyny, oraz ilość zużytego przetwarzania AI (tokeny wejściowe i wyjściowe). Nie
+  zawiera żadnego zdjęcia, żadnego opisu, żadnej odpowiedzi AI ani żadnego identyfikatora
+  użytkownika.
 - Na potrzeby dziennego limitu na użytkownika i jednego łącznego dla wszystkich użytkowników
-  Supabase przechowuje Twój losowy identyfikator użytkownika, datę i liczbę zdjęć wysłanych w danym
-  dniu. Jak długo te liczniki są przechowywane, opisano w §7.
+  Supabase przechowuje Twój losowy identyfikator użytkownika, datę i liczbę zdjęć i opisów
+  wysłanych w danym dniu. Jak długo te liczniki są przechowywane, opisano w §7.
 - Przy każdym anonimowym logowaniu Supabase zapisuje adres IP i user agent żądania (nazwę i wersję
   aplikacji oraz identyfikator systemu iOS). Są one przechowywane co najwyżej tak długo, jak
   anonimowy identyfikator użytkownika (§7).
@@ -287,23 +345,91 @@ Co dzieje się ze zdjęciem posiłku:
   serwerowych. To, jak długo Anthropic przechowuje żądanie, reguluje regulamin Anthropic. [Polityka prywatności Anthropic](https://www.anthropic.com/legal/privacy) ·
   [Polityka prywatności Supabase](https://supabase.com/privacy).
 
-Zdjęcia posiłków nie są wysyłane do PostHog ani RevenueCat. Możesz w każdej chwili zapisać jedzenie
-bez zdjęcia: wyszukaj je lub zeskanuj kod kreskowy.
+Zdjęcia posiłków i opisy posiłków nie są wysyłane do PostHog ani RevenueCat. Możesz w każdej chwili
+zapisać jedzenie bez zdjęcia lub opisu wysyłanego do Anthropic: wyszukaj je, zeskanuj kod kreskowy
+albo opisz je bez powyższej zgody.
+
+### 3.7 Oszacowanie tkanki tłuszczowej na podstawie zdjęcia (Supabase i Anthropic)
+
+Podczas konfiguracji, zanim wybierzesz swój początkowy poziom tkanki tłuszczowej, Ranked może
+zaproponować oszacowanie Twojej tkanki tłuszczowej na podstawie jednego zdjęcia górnej części ciała.
+Strona ta jest oferowana tylko wtedy, gdy wiek podany w konfiguracji wynosi 18 lat lub więcej. Jest
+dobrowolna: możesz dotknąć **Później** lub **Nie** albo wybrać poziom samodzielnie.
+
+Zanim cokolwiek zostanie wysłane, strona informuje Cię, dokąd trafia zdjęcie: „Twoje zdjęcie i Twoja
+płeć trafiają do usługi AI Claude firmy Anthropic w USA.” — albo, jeśli nie podałeś(-aś) płci,
+„Twoje zdjęcie trafia do usługi AI Claude firmy Anthropic w USA.” — oraz że Ranked nie zapisuje
+zdjęcia, również w Twoim iPhonie. Aparat otwiera się dopiero po dotknięciu **Zrób zdjęcie**, a
+biblioteka zdjęć dopiero po dotknięciu **Dodaj zdjęcie**; iOS prosi o dostęp do aparatu właśnie
+wtedy. Zdjęcie, które zrobisz lub wybierzesz na tej stronie, jest wysyłane; jest to Twoja zgoda na
+to zdjęcie. Bez niej nic nie jest wysyłane.
+
+Co dzieje się ze zdjęciem ciała:
+
+- Ranked zmniejsza zdjęcie w telefonie (najwyżej 1 024 piksele na dłuższym boku) i zamienia je w
+  nowy obraz bez lokalizacji i innych metadanych. Ranked trzyma go tylko w pamięci aplikacji do
+  czasu nadejścia odpowiedzi, aby to samo zdjęcie można było wysłać ponownie po błędzie, i nigdy
+  nie zapisuje go w Twoim telefonie.
+- Aplikacja wysyła zdjęcie, razem z Twoją płcią podaną w konfiguracji („male” lub „female”,
+  czyli mężczyzna lub kobieta) albo bez płci, jeśli jej nie podałeś(-aś), do funkcji serwerowej
+  Ranked w **Supabase** (`body-photo`). W tym celu aplikacja loguje się do Supabase anonimowo, z
+  własnym losowym identyfikatorem użytkownika, który tworzy Supabase, oddzielnym od identyfikatora
+  dla zdjęć posiłków (§3.6). To nie jest konto: nie zawiera imienia i nazwiska, adresu e-mail ani
+  konta Apple. Logowanie jest zachowywane w pęku kluczy iPhone’a i może tam pozostać po usunięciu
+  aplikacji.
+- Żądanie przebiega tak samo jak w §3.6: trafia najpierw do sieci **Cloudflare**, a aplikacja
+  przypisuje funkcję serwerową do regionu Supabase we **Frankfurcie, Niemcy (UE)**, gdzie znajduje
+  się również baza danych z licznikami i opisanym poniżej anonimowym identyfikatorem użytkownika.
+- Z Frankfurtu funkcja serwerowa przekazuje zdjęcie i Twoją płeć do **Anthropic** i jego modelu AI
+  Claude, ze stałym poleceniem oceny wyłącznie widocznej budowy ciała i oszacowania procentowej
+  zawartości tkanki tłuszczowej. Jeśli nie podałeś(-aś) płci, funkcja serwerowa przekazuje Claude
+  „male”, ponieważ oszacowanie przetestowano tylko w ten sposób; ta wartość nie pochodzi od Ciebie.
+  Anthropic otrzymuje zdjęcie i tę informację, ale nie Twój identyfikator użytkownika, Twój adres
+  sieciowy, Twój wiek, wzrost ani wagę, ani żadne inne dane z Ranked. Zdjęcie nie służy do
+  identyfikacji Twojej osoby.
+- Anthropic odpowiada szacowanym procentem tkanki tłuszczowej i zakresem albo informacją, że zdjęcie
+  nie pokazuje wystarczająco dużo. Ranked pokazuje Ci zakres i, jeśli podałeś(-aś) płeć,
+  proponuje poziom tkanki tłuszczowej. Potwierdzasz go albo wybierasz inny. Tylko poziom, który
+  potwierdzisz, jest zapisywany w Twoim telefonie (§2); zdjęcie, procent i zakres nie są
+  zapisywane.
+- Wynik jest zgrubnym oszacowaniem wykonanym przez AI na podstawie jednego zdjęcia. Nie jest
+  pomiarem, oceną medyczną ani diagnozą.
+- Jeśli dotkniesz **Wybiorę etap ręcznie**, gdy zdjęcie jest analizowane, Ranked przestaje czekać
+  na odpowiedź. Zdjęcie, które już opuściło Twój telefon, może nadal zostać przeanalizowane, ale
+  Ranked odrzuca odpowiedź.
+- Funkcja serwerowa nie zapisuje zdjęcia, Twojej płci ani odpowiedzi i nie zapisuje ich w swoim
+  dzienniku. Jej dziennik zawiera dla każdego wywołania tylko status wyniku, czas trwania oraz
+  ilość zużytego przetwarzania AI (tokeny wejściowe i wyjściowe). Nie zawiera żadnego zdjęcia,
+  żadnej płci, żadnego oszacowania ani żadnego identyfikatora użytkownika.
+- Na potrzeby dziennego limitu na użytkownika i jednego łącznego dla wszystkich użytkowników
+  Supabase przechowuje Twój losowy identyfikator użytkownika, datę i liczbę zdjęć ciała wysłanych w
+  danym dniu. Jak długo te liczniki są przechowywane, opisano w §7.
+- Co do anonimowego logowania, dzienników technicznych Supabase i czasu, przez jaki Anthropic
+  przechowuje żądanie, obowiązuje to samo, co opisano w §3.6; anonimowy identyfikator użytkownika
+  dla zdjęcia ciała jest usuwany tak, jak opisano w §7.
+
+Zdjęcia ciała, wysyłana z nimi płeć i oszacowania nie są wysyłane do PostHog ani RevenueCat. Jeśli
+udostępniasz statystyki użycia, PostHog dowiaduje się tylko, co wybrałeś(-aś) na tej stronie i jak
+ustawiłeś(-aś) swój poziom tkanki tłuszczowej (§3.1).
 
 ---
 
 ## 4. Czego Ranked nie robi
 
 - **Żadnych kont w aplikacji.** Nigdy nie zakładasz konta ani się nie logujesz. Jeśli wyrazisz
-  zgodę, PostHog przechowuje pseudonimowy profil użycia; w przypadku zdjęcia posiłku Supabase
-  przechowuje anonimowy, losowy identyfikator użytkownika (§3.6). Ranked nie prowadzi konta z
-  Twoim imieniem i nazwiskiem ani danymi kontaktowymi.
+  zgodę, PostHog przechowuje pseudonimowy profil użycia; w przypadku zdjęć posiłków i opisów
+  posiłków, a oddzielnie w przypadku zdjęcia ciała, Supabase przechowuje anonimowy, losowy
+  identyfikator użytkownika (§3.6, §3.7). Ranked nie prowadzi konta z Twoim imieniem i nazwiskiem
+  ani danymi kontaktowymi.
 - **Żadnego zapisu do Apple Health.** Ranked tylko odczytuje dane wymienione w §2.1, wyłącznie
   wtedy, gdy o to poprosisz, i nie przechowuje żadnych wartości dotyczących snu ani tętna.
 - **Żadnego przesyłania Twoich zapisanych zdjęć.** Twoje zdjęcie profilowe, początkowe i zdjęcia
   postępów pozostają na Twoim urządzeniu (§2). Wysyłane jest tylko zdjęcie posiłku, które sam
-  zdecydujesz się przeanalizować, tak jak opisano w §3.6, i nie jest ono zapisywane.
-- **Żadnej analizy ciała na podstawie zdjęć.** Ta wersja nie analizuje zdjęć Twojego ciała.
+  zdecydujesz się przeanalizować (§3.6), lub zdjęcie ciała, które wyślesz podczas konfiguracji
+  (§3.7), i żadne z nich nie jest zapisywane.
+- **Żadnej analizy Twoich zapisanych zdjęć.** Twoje zdjęcie profilowe, początkowe i zdjęcia
+  postępów nigdy nie są analizowane. Do oszacowania służy wyłącznie zdjęcie ciała, które sam
+  wyślesz podczas konfiguracji (§3.7).
 - **Żadnego śledzenia między aplikacjami ani stronami**, żadnego identyfikatora reklamowego, żadnych
   reklam w aplikacji, żadnych danych sprzedawanych ani przekazywanych brokerom danych.
 - **Żadnego serwera powiadomień.** Przypomnienia, które Ranked może wysyłać, są planowane lokalnie w
@@ -316,12 +442,13 @@ bez zdjęcia: wyszukaj je lub zeskanuj kod kreskowy.
 
 | Co | Podstawa |
 |---|---|
-| Zakupy i weryfikacja subskrypcji (§3.2) | Wykonanie umowy |
+| Zakupy, weryfikacja subskrypcji i pomoc dotycząca subskrypcji (§3.2) | Wykonanie umowy |
 | Statystyki użycia (§3.1) | Twoja zgoda, którą możesz w każdej chwili wycofać w Ustawieniach, zob. §8 |
-| Wyszukiwanie kodu kreskowego (§3.5) | Wykonanie umowy: wyszukiwanie, o które prosisz |
+| Wyszukiwanie kodu kreskowego i produktów (§3.5) | Wykonanie umowy: wyszukiwanie, o które prosisz |
 | Dane z Apple Health (§2.1) | Twoja zgoda, której udzielasz w zezwoleniu iOS i którą możesz tam w każdej chwili wycofać. Dane są przetwarzane wyłącznie na Twoim urządzeniu. |
 | Aparat (§2.2) | Twoja prośba: sam uruchamiasz aparat i zezwalasz na niego w iOS. Obraz kodu kreskowego jest przetwarzany wyłącznie na Twoim urządzeniu. |
-| Zdjęcie posiłku (§3.6) | Twoja zgoda, której udzielasz przed pierwszym zdjęciem i którą możesz w każdej chwili wycofać w Ustawieniach, zob. §8 |
+| Zdjęcie posiłku i opis posiłku (§3.6) | Twoja zgoda, której udzielasz przed pierwszym zdjęciem i którą możesz w każdej chwili wycofać w Ustawieniach, zob. §8 |
+| Oszacowanie tkanki tłuszczowej na podstawie zdjęcia (§3.7) | Twoja wyraźna zgoda, której udzielasz na stronie przed zdjęciem, robiąc lub wybierając to zdjęcie. Ponieważ zdjęcie i oszacowanie dotyczą Twojego ciała, traktujemy je jako dane dotyczące zdrowia: art. 9 ust. 2 lit. a RODO; według revDSG jako wrażliwe dane osobowe (art. 6 ust. 7 lit. a revDSG). |
 
 **Obowiązują tu dwa porządki prawne, nie jeden.** Ranked jest prowadzony ze Szwajcarii, więc to
 zrewidowana szwajcarska federalna ustawa o ochronie danych (**revDSG**, obowiązująca od września
@@ -335,16 +462,19 @@ mocy art. 25 i nast. revDSG.
 ## 6. Gdzie dane są przetwarzane
 
 - **PostHog** przetwarza statystyki użycia w Unii Europejskiej.
-- **RevenueCat, Inc.** ma siedzibę w Stanach Zjednoczonych i tam przetwarza dane zakupu opisane w
-  §3.2.
-- **Open Food Facts** otrzymuje zapytania o kody kreskowe (§3.5) na swoich własnych serwerach.
-- **Supabase, Inc.** ma siedzibę w Stanach Zjednoczonych. Prowadzi funkcję serwerową dla zdjęcia
-  posiłku (§3.6) w swoim regionie we Frankfurcie, Niemcy (UE); baza danych z licznikami i
-  anonimowym identyfikatorem użytkownika również znajduje się we Frankfurcie.
+- **RevenueCat, Inc.** ma siedzibę w Stanach Zjednoczonych i tam przetwarza dane zakupu oraz pomoc
+  dotyczącą subskrypcji opisane w §3.2.
+- **Open Food Facts** otrzymuje zapytania o kody kreskowe i wyszukiwania produktów (§3.5) na
+  swoich własnych serwerach.
+- **Supabase, Inc.** ma siedzibę w Stanach Zjednoczonych. Prowadzi funkcje serwerowe dla zdjęć
+  posiłków i opisów posiłków (§3.6) oraz dla zdjęcia ciała (§3.7) w swoim regionie we Frankfurcie,
+  Niemcy (UE); baza danych z licznikami i anonimowymi identyfikatorami użytkowników również
+  znajduje się we Frankfurcie.
 - **Cloudflare** to miejsce, do którego każde żądanie do Supabase trafia najpierw; przekazuje je
-  dalej do Supabase (§3.6).
-- **Anthropic, PBC** ma siedzibę w Stanach Zjednoczonych i analizuje zdjęcie posiłku, które
-  otrzymuje z regionu Supabase we Frankfurcie (§3.6).
+  dalej do Supabase (§3.6, §3.7).
+- **Anthropic, PBC** ma siedzibę w Stanach Zjednoczonych i analizuje zdjęcia posiłków i opisy
+  posiłków (§3.6) oraz zdjęcia ciała wraz z wysyłaną z nimi płcią (§3.7), które otrzymuje z
+  regionu Supabase we Frankfurcie.
 
 ---
 
@@ -359,19 +489,27 @@ tego wymaga weryfikacja subskrypcji.
 
 Wartości snu i tętna z Apple Health nie są przechowywane: znikają, gdy aplikacja zostaje zamknięta.
 
-Zdjęć posiłków nie przechowuje ani Ranked, ani jego funkcja serwerowa. W Supabase automatyczne
-uruchomienie raz dziennie usuwa:
+Zdjęć posiłków, opisów posiłków, zdjęć ciała, płci wysyłanej ze zdjęciem ciała ani odpowiedzi AI
+nie przechowuje ani Ranked, ani jego funkcje serwerowe. W Supabase automatyczne uruchomienie raz
+dziennie usuwa:
 
-- liczniki dziennych limitów zdjęć, gdy są starsze niż 30 dni;
-- anonimowy identyfikator użytkownika wraz z jego logowaniami (adres IP i user agent) najpóźniej
-  91 dni po ostatnim zdjęciu posiłku wysłanym z jego użyciem; anonimowy identyfikator użytkownika,
-  który nigdy nie wysłał zdjęcia, jest usuwany 90 do 91 dni po jego utworzeniu.
+- liczniki dziennych limitów zdjęć i opisów posiłków oraz liczniki zdjęć ciała, gdy są starsze niż
+  30 dni;
+- anonimowy identyfikator użytkownika dla zdjęć posiłków i opisów posiłków wraz z jego logowaniami
+  (adres IP i user agent) najpóźniej 91 dni po ostatnim zdjęciu posiłku lub opisie posiłku wysłanym
+  z jego użyciem; anonimowy identyfikator użytkownika, który nigdy nie wysłał żadnego z nich, jest
+  usuwany 90 do 91 dni po jego utworzeniu;
+- anonimowy identyfikator użytkownika dla zdjęcia ciała wraz z jego logowaniami i licznikami, 90 do
+  91 dni po jego utworzeniu.
 
 Okresy te zakładają, że codzienne uruchomienie się powiedzie; jeśli któreś się nie powiedzie,
 następne usuwa to, co jest do usunięcia. Jeśli wybierzesz *Usuń lokalne dane treningowe*, Ranked
-próbuje usunąć anonimowy identyfikator użytkownika wcześniej (§8). Dzienniki techniczne Supabase są
-przechowywane w sposób opisany w §3.6. To, jak długo Anthropic przechowuje żądanie, reguluje
-regulamin Anthropic.
+próbuje usunąć anonimowy identyfikator użytkownika dla zdjęć posiłków i opisów posiłków wcześniej
+(§8). Dzienniki techniczne Supabase są przechowywane w sposób opisany w §3.6. To, jak długo
+Anthropic przechowuje żądanie, reguluje regulamin Anthropic.
+
+Produkty znalezione za pomocą wyszukiwania produktów są przechowywane na Twoim urządzeniu przez
+najwyżej 30 dni (§3.5).
 
 Wszystko inne na Twoim urządzeniu pozostaje tam do momentu, gdy usuniesz to w aplikacji lub usuniesz
 aplikację.
@@ -387,21 +525,27 @@ Możesz w każdej chwili:
   tego wyłączyć tylko powiązanie użycia z subskrypcją; zatrzymuje to nowe zdarzenia powiązane,
   podczas gdy udostępnianie użycia pozostaje włączone. Żadne z tych działań nie anuluje Twojej
   subskrypcji ani automatycznie nie usuwa zdarzeń już wysłanych.
-- **Wycofać zgodę na zdjęcia posiłków** w Ustawienia ▸ Konto i dane (Account and data) ▸
-  Prywatność przełącznikiem **Wysyłaj zdjęcia posiłków do Claude**. Po jego wyłączeniu żadne
-  zdjęcie posiłku nie jest już wysyłane, a Ranked pyta ponownie przed następnym zdjęciem. Zdjęcie,
-  które jest w tym momencie przesyłane, jest nadal wysyłane. Twój anonimowy identyfikator
-  użytkownika w Supabase pozostaje i jest usuwany po upływie okresów z §7.
+- **Wycofać zgodę na zdjęcia posiłków i opisy posiłków** w Ustawienia ▸ Konto i dane (Account and
+  data) ▸ Prywatność przełącznikiem **Wysyłaj zdjęcia posiłków i opisy do Claude**. Po jego
+  wyłączeniu żadne zdjęcie posiłku ani opis posiłku nie jest już wysyłane: opisy są wtedy
+  odczytywane w Twoim telefonie, a Ranked pyta ponownie przed następnym zdjęciem. Zdjęcie lub opis,
+  które są w tym momencie przesyłane, są nadal wysyłane. Twój anonimowy identyfikator użytkownika w
+  Supabase pozostaje i jest usuwany po upływie okresów z §7.
+- **Zdecydować przy każdym zdjęciu ciała.** Dla zdjęcia ciała nie ma zapisanej zgody do wycofania:
+  strona pyta przed każdym zdjęciem, a zamiast tego możesz wybrać **Później** lub **Nie**. Zdjęcia
+  ciała, które zostało wysłane, nie da się odwołać, ale nic z niego nie jest przechowywane (§3.7).
 - **Zatrzymać dostęp do Apple Health** w Ustawienia ▸ Apple Health lub w aplikacji Zdrowie (§2.1)
   oraz **zatrzymać dostęp do aparatu** w Ustawieniach iOS.
 - **Usunąć lokalne dane treningowe** w Ustawienia ▸ Konto i dane (Account and data) ▸ *Usuń lokalne
   dane treningowe* albo usunąć aplikację. Usuwa to lokalne zapisy aplikacji, w tym Twoje wymiary
-  ciała, kontrole sylwetki, wpisy o żywieniu i Twoje zdjęcia; nie anuluje to Twojej subskrypcji
-  App Store. *Usuń lokalne dane treningowe* usuwa też z urządzenia Twoją zgodę na zdjęcia posiłków
-  i anonimowe logowanie do Supabase, a Ranked próbuje od razu usunąć anonimowy identyfikator
-  użytkownika w Supabase. Jeśli się to nie powiedzie, na przykład bez połączenia z siecią,
-  obowiązują okresy z §7. Jeśli usuniesz tylko aplikację, anonimowy identyfikator użytkownika w
-  Supabase jest usuwany po upływie okresów z §7.
+  ciała, kontrole sylwetki, wpisy o żywieniu, pamięć podręczną wyszukiwań produktów i Twoje
+  zdjęcia; nie anuluje to Twojej subskrypcji App Store. *Usuń lokalne dane treningowe* usuwa też z
+  urządzenia Twoją zgodę na zdjęcia posiłków i opisy posiłków oraz oba anonimowe logowania do
+  Supabase (dla posiłków i dla zdjęcia ciała), a Ranked próbuje od razu usunąć anonimowy
+  identyfikator użytkownika dla posiłków w Supabase. Jeśli się to nie powiedzie, na przykład bez
+  połączenia z siecią, obowiązują okresy z §7. Anonimowy identyfikator użytkownika dla zdjęcia
+  ciała nie jest usuwany od razu; jest usuwany po upływie okresu z §7. Jeśli usuniesz tylko
+  aplikację, oba anonimowe identyfikatory użytkownika w Supabase są usuwane po upływie okresów z §7.
 - **Zapytać nas o dane już wysłane do PostHog.** Ranked nie ma konta użytkownika w aplikacji, ale
   opcjonalne stałe odniesienie do zakupu może powiązać zdarzenia z tą samą subskrypcją.
   Przybliżona data lub sam model urządzenia mogą nie pozwolić nam wiarygodnie zidentyfikować
@@ -421,7 +565,8 @@ W każdej z tych spraw napisz na **dylan.schmid538@gmail.com**.
 
 Ranked jest przeznaczony dla osób w wieku **16 lat i starszych**. Aplikacja pyta o wiek podczas
 konfiguracji, ponieważ zależy od niego wzór rangi, i nie jest skierowana do nikogo młodszego. Nie
-zbieramy świadomie danych osób poniżej 16 roku życia.
+zbieramy świadomie danych osób poniżej 16 roku życia. Oszacowanie tkanki tłuszczowej na podstawie
+zdjęcia (§3.7) jest oferowane tylko wtedy, gdy podany wiek wynosi 18 lat lub więcej.
 
 ---
 
