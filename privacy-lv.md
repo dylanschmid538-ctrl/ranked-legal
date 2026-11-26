@@ -8,7 +8,7 @@ permalink: /privacy/lv/
 
 # Privātuma politika · Calisthenics Skills – Ranked
 
-**Pēdējoreiz atjaunināts: 2026-11-24**
+**Pēdējoreiz atjaunināts: 2026-11-26**
 
 Šī politika apraksta, ko Ranked vāc, kurp tas nonāk un ko Jūs varat ar to darīt.
 
@@ -21,9 +21,10 @@ Ranked pārvalda **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Šveice*
 
 **Jūsu vecums, augums un ķermeņa svars nekad neatstāj Jūsu ierīci.** Ranga formula tos izmanto
 Jūsu tālrunī. Tie netiek sūtīti ne mums, ne analītikas pakalpojumam. Arī Jūsu dzimums paliek Jūsu
-ierīcē, ja vien iestatīšanas laikā nenosūtāt ķermeņa fotoattēlu aplēsei: tad tas tiek nosūtīts kopā
-ar šo fotoattēlu (§3.7). Arī Jūsu ķermeņa reģistrācijas, Jūsu saglabātie fotoattēli (profila,
-sākuma un progresa fotoattēli), Jūsu uztura ieraksti un viss, ko Ranked nolasa no Apple Health
+ierīcē, ja vien nesākat ķermeņa pārbaudi (“Body check”): tad tas tiek nosūtīts kopā ar tās
+fotoattēliem (§3.7). Arī Jūsu ķermeņa reģistrācijas, Jūsu ķermeņa pārbaužu rezultāti, Jūsu
+saglabātie fotoattēli (profila, sākuma un progresa fotoattēli, kā arī ķermeņa pārbaužu
+fotoattēli, ko izvēlaties paturēt), Jūsu uztura ieraksti un viss, ko Ranked nolasa no Apple Health
 (§2), paliek Jūsu ierīcē.
 
 Jūsu ierīci var atstāt septiņi datu veidi:
@@ -41,14 +42,14 @@ Jūsu ierīci var atstāt septiņi datu veidi:
 6. **Ēdienreizes fotoattēls vai ēdienreizes apraksts**, tikai tad, ja reģistrējat ēdienreizi no
    fotoattēla vai aprakstāt to vārdiem, un tikai pēc tam, kad pirms pirmā fotoattēla tam esat
    piekrituši (§3.6).
-7. **Ķermeņa fotoattēls** kopā ar Jūsu dzimumu, ja to norādījāt, tikai tad, ja iestatīšanas laikā
-   izvēlaties, lai Jūsu ķermeņa tauku daudzums tiek aplēsts, un uzņemat vai izvēlaties fotoattēlu
-   lapā, kas to paskaidro (§3.7).
+7. **Ķermeņa fotoattēli** — viens no priekšpuses un, ja vēlaties, viens no mugurpuses — kopā ar
+   Jūsu dzimumu, ja to norādījāt, tikai tad, ja iestatīšanas laikā vai lietotnē sākat ķermeņa
+   pārbaudi, pēc lapas, kas to paskaidro, un uzņemat vai izvēlaties fotoattēlus (§3.7).
 
 Ranked neseko Jums citās lietotnēs vai tīmekļa vietnēs un nerāda reklāmas. Tas nolasa datus no
 Apple Health tikai pēc tam, kad Jūs to esat pieprasījuši, un nekā Health neraksta (§2.1). Tas
 izmanto kameru tikai tad, kad skenējat svītrkodu, uzņemat progresa fotoattēlu, fotografējat
-ēdienreizi vai iestatīšanas laikā uzņemat ķermeņa fotoattēlu (§2.2).
+ēdienreizi vai uzņemat ķermeņa pārbaudes fotoattēlus (§2.2).
 
 ---
 
@@ -61,13 +62,13 @@ Glabājas lietotnes pašas datubāzē Jūsu tālrunī un nekad netiek pārsūtī
 - Jūsu atbildes iestatīšanas laikā, piemēram, Jūsu mērķis, pieredze, aprīkojums un treniņu dienas
 - Jūsu ķermeņa mēri (vecums, dzimums, augums, ķermeņa svars), neatkarīgi no tā, vai tos ievadījāt
   paši vai pārņēmāt no Apple Health (§2.1). Tikai Jūsu dzimumu var nosūtīt, kopā ar ķermeņa
-  fotoattēlu (§3.7).
+  pārbaudes fotoattēliem (§3.7).
 - Jūsu mērķis, ieskaitot sākuma un mērķa ķermeņa tauku līmeni un aktivitātes līmeni, ko izvēlējāties.
-  Ja sākuma līmeni pārņēmāt no ķermeņa fotoattēla aplēses, tiek saglabāts tikai līmenis, ko
-  apstiprinājāt, nevis fotoattēls vai aplēstais procents (§3.7).
+  Ja sākuma līmeni pārņēmāt no ķermeņa pārbaudes, mērķī ir līmenis, ko apstiprinājāt; pašas
+  pārbaudes rezultāts tiek glabāts, kā aprakstīts tālāk.
 - Jūsu ķermeņa reģistrācijas: datums, svars un ķermeņa tauku līmenis, kā arī tas, no kurienes šis
-  līmenis nācis (Jūsu izvēlēts vai „Nezinu” (“I don't know”)). Ķermeņa tauku līmenis ir rupja
-  josla, piemēram, „Tievs” (“Lean”), nekad nav izmērīta procentuālā vērtība.
+  līmenis nācis (Jūsu izvēlēts, aplēsts ķermeņa pārbaudē vai „Nezinu” (“I don't know”)). Ķermeņa
+  tauku līmenis ir rupja josla, piemēram, „Tievs” (“Lean”), nekad nav izmērīta procentuālā vērtība.
 - Jūsu uzturs, ja ieslēdzat uztura sadaļu: ēdienreizes un ēdieni, ko reģistrējat, ēdienkartes,
   ēdieni, ko saglabājat vai skenējat (skenēšana tiek meklēta, kā aprakstīts §3.5), un uztura
   bagātinātāji, kurus izsekojat. Kaloriju un olbaltumvielu mērķi tiek aprēķināti Jūsu tālrunī no
@@ -78,12 +79,15 @@ Lietotne šo datubāzi neizslēdz no Jūsu ierīces rezerves kopijas. Ja izmanto
 (iCloud rezerves kopiju) vai kopiju datorā, Jūsu treniņu, ķermeņa reģistrāciju un uztura dati ir
 tās daļa un atgriežas, veicot atjaunošanu — saskaņā ar Apple noteikumiem, nevis mūsu.
 
-Jūsu vārds, profila fotoattēls, sākuma (pirms) fotoattēls un progresa fotoattēli tiek glabāti
-atsevišķi no šīs datubāzes, tikai šajā ierīcē: ar iOS stingrāko failu aizsardzību (nolasāmi tikai
-tad, kad ierīce ir atbloķēta), izslēgti no iCloud un datora rezerves kopijām un nekad netiek
-sinhronizēti vai augšupielādēti. Katrs fotoattēls tiek pārkodēts saglabāšanas brīdī, tāpēc
-oriģināla atrašanās vieta un citi metadati netiek saglabāti. Tā kā tie nav rezerves kopijā, šie
-fotoattēli neatgriežas, kad atjaunojat vai pārceļat uz jaunu ierīci.
+Jūsu vārds, profila fotoattēls, sākuma (pirms) fotoattēls un progresa fotoattēli, ķermeņa pārbaužu
+fotoattēli, ko izvēlaties paturēt, un Jūsu ķermeņa pārbaužu rezultāti (§3.7: aplēstais procents un
+diapazons, ķermeņa tauku līmenis, stiprās puses un fokusa jomas, kā arī Jūsu treniņu rangs un Power
+Level tajā brīdī) tiek glabāti atsevišķi no šīs datubāzes, tikai šajā ierīcē: ar iOS stingrāko
+failu aizsardzību (nolasāmi tikai tad, kad ierīce ir atbloķēta), izslēgti no iCloud un datora
+rezerves kopijām un nekad netiek sinhronizēti vai augšupielādēti. Katrs fotoattēls tiek pārkodēts
+saglabāšanas brīdī, tāpēc oriģināla atrašanās vieta un citi metadati netiek saglabāti. Tā kā tie nav
+rezerves kopijā, šie fotoattēli un rezultāti neatgriežas, kad atjaunojat vai pārceļat uz jaunu
+ierīci.
 
 Logrīki Jūsu sākuma ekrānā un bloķēšanas ekrānā rāda dažas vērtības no lietotnes, piemēram, Jūsu
 rangu, Jūsu treniņu nedēļu vai šodienas kalorijas un olbaltumvielas. Tie tās nolasa no īsa
@@ -130,12 +134,14 @@ atļauju:
 - **Lai fotografētu ēdienreizi**, ja uztura sadaļā reģistrējat ēdienreizi no fotoattēla.
   Fotoattēls tiek nosūtīts analīzei, kā aprakstīts §3.6, un netiek saglabāts. Varat arī izvēlēties
   fotoattēlu no savas bibliotēkas.
-- **Lai uzņemtu ķermeņa fotoattēlu** iestatīšanas laikā, ja izvēlaties, lai Jūsu ķermeņa tauku
-  daudzums tiek aplēsts. Fotoattēls tiek nosūtīts aplēsei, kā aprakstīts §3.7, un netiek
-  saglabāts, arī ne Jūsu tālrunī. Varat arī izvēlēties fotoattēlu no savas bibliotēkas.
+- **Lai uzņemtu ķermeņa pārbaudes fotoattēlus** iestatīšanas laikā vai lietotnē. Fotoattēli tiek
+  nosūtīti aplēsei, kā aprakstīts §3.7, un Jūsu tālrunī tiek saglabāti tikai tad, ja izvēlaties
+  **Keep photo** (Paturēt foto). Kamēr kadrējat fotoattēlu, kameras attēls Jūsu tālrunī tiek
+  pārbaudīts attiecībā uz Jūsu pozu un apgaismojumu; nekas no šīs pozas pārbaudes netiek nosūtīts.
+  Varat arī izvēlēties fotoattēlus no savas bibliotēkas.
 
-Izņemot ķermeņa fotoattēlu §3.7, Ranked neanalizē Jūsu ķermeņa fotoattēlus. Piekļuvi kamerai
-varat jebkurā brīdī atsaukt iOS iestatījumos.
+Izņemot ķermeņa pārbaudi §3.7 un tās pozas pārbaudi Jūsu tālrunī, Ranked neanalizē Jūsu ķermeņa
+fotoattēlus. Piekļuvi kamerai varat jebkurā brīdī atsaukt iOS iestatījumos.
 
 ---
 
@@ -148,14 +154,16 @@ tiek lietota. Lietotne tam sūta fiksētu notikumu sarakstu:
 
 - kuru iestatīšanas soli Jūs sasniedzāt, pabeidzāt vai no kura atgriezāties, un cik ilgi katrs
   ilga;
-- dažas atbildes iestatīšanas laikā, tikai kā fiksētas opcijas vai skaitļi: mērķa veids, Jūsu
+- dažas atbildes iestatīšanas laikā, tikai kā fiksētas opcijas vai skaitļi: kur atradāt Ranked
+  (viena no deviņām fiksētām atbildēm uz jautājumu “How did you find Ranked?” („Kā Jūs atradāt
+  Ranked?”), piemēram, Instagram, App Store vai draugi vai ģimene), mērķa veids, Jūsu
   aprīkojuma līmenis, treniņu dienas nedēļā, vingrinājumi vienā treniņā, Jūsu galvenais šķērslis,
-  vai atbildējāt uz salīdzināšanas un spēka jautājumiem, ko izvēlējāties ķermeņa fotoattēla lapā
-  (fotoattēls, vēlāk, nē vai apturēts, kamēr fotoattēls tika analizēts), kā iestatījāt savu
-  sākuma ķermeņa tauku līmeni (no ķermeņa fotoattēla, ar roku vai „Nezinu” (“I don't know”)), vai
+  vai atbildējāt uz salīdzināšanas un spēka jautājumiem, ko izvēlējāties ķermeņa pārbaudes lapā
+  (fotoattēls, vēlāk, nē vai apturēts, kamēr fotoattēli tika analizēti), kā iestatījāt savu
+  sākuma ķermeņa tauku līmeni (no ķermeņa pārbaudes, ar roku vai „Nezinu” (“I don't know”)), vai
   pieskārāties **Connect Apple Health** (Pievienot Apple Health) tam paredzētajā iestatīšanas
   lapā, kuru pirmo treniņu izvēlējāties, vai ieslēdzāt atgādinājumus un vai iestatīšanas beigās
-  devāt solījumu. Ķermeņa mēri, Jūsu dzimums, ķermeņa fotoattēls, aplēse, pats ķermeņa tauku
+  devāt solījumu. Ķermeņa mēri, Jūsu dzimums, ķermeņa fotoattēli, aplēse, pats ķermeņa tauku
   līmenis un brīvs teksts nekad nav šī daļa;
 - ko sākotnējais novērtējums radīja: cik prasmju līniju un posmu pieprasījāt, kuru prasmi izvēlējāties
   par savu mērķi, Jūsu sākuma rangu un katra no Jūsu sešiem ķermeņa reģioniem rangu;
@@ -184,10 +192,17 @@ pievieno valodu, ko izvēlējāties Ranked, un to, vai tā tika instalēta no Ap
 versijas. Tāpat kā jebkurš interneta pakalpojums, PostHog saņem pieprasījuma IP adresi; no tās
 tas var iegūt aptuvenu atrašanās vietu (valsti vai pilsētu).
 
+**Kur atradāt Ranked:** Jūsu atbilde uz jautājumu “How did you find Ranked?” („Kā Jūs atradāt
+Ranked?”) tiek glabāta Jūsu ierīcē, tāpēc jautājums tiek uzdots tikai vienreiz. Ar Jūsu piekrišanu
+tā tiek nosūtīta kopā ar šī iestatīšanas soļa notikumu, un pēc tam lietotne to pievieno katram
+nākamajam notikumam (`acquisition_source`), lai mēs redzētu, kā cilvēki atrod Ranked. Tā tiek
+sūtīta tikai kā notikumu daļa: Ranked to neiestata kā profila īpašību pakalpojumā PostHog. *Dzēst
+vietējos treniņu datus* (§8) noņem saglabāto atbildi.
+
 **Kas tur nav:** nav vārda, nav kontaktinformācijas no atsauksmju veidlapas, nav Apple konta
 identifikatora, nav vecuma, dzimuma, auguma vai ķermeņa svara, nav Apple Health datu, nav
-fotoattēlu, nav ķermeņa tauku aplēses, nav ēdienreižu aprakstu, nav uztura ierakstu un nav
-atsevišķu treniņu ierakstu.
+fotoattēlu, nav ķermeņa tauku aplēses, nav stipro pušu vai fokusa jomu no ķermeņa pārbaudes, nav
+ēdienreižu aprakstu, nav uztura ierakstu un nav atsevišķu treniņu ierakstu.
 
 **Kā notikumi tiek grupēti:** Pēc tam, kad izvēlaties kopīgot lietojuma datus, PostHog Jūsu
 ierīcē izveido pastāvīgu nejaušu identifikatoru un grupē notikumus zem tā. Ja piekrītat arī
@@ -248,8 +263,11 @@ automātiskas dzēšanas termiņš. Piekļuvi vai dzēšanu varat pieprasīt, ra
 
 ### 3.4 Pamācību video (YouTube)
 
-Vingrinājumu lapās tiek rādīts vietējs priekšskatījuma attēls. Tikai tad, kad pieskaraties tam, lai
-atskaņotu video, Ranked ielādē iegulto YouTube atskaņotāju. Šis pieprasījums nodod Google/YouTube
+Vingrinājumu lapās tiek rādīta lietotnes zīmēta video flīze, un iestatīšanas spēka jautājumos —
+vingrinājuma zīmējums ar atskaņošanas zīmi un uzrakstu “Video from YouTube” („Video no YouTube”).
+Atverot lapu, no YouTube nekas netiek ielādēts: tikai tad, kad pieskaraties flīzei vai zīmējumam,
+lai atskaņotu video, Ranked ielādē iegulto YouTube atskaņotāju. Iestatīšanā klips tad tiek
+atskaņots bez skaņas un atkārtoti tajā pašā lapā. Šis pieprasījums nodod Google/YouTube
 Jūsu tīkla adresi un pārlūka/atskaņotāja pieprasījuma datus, fiksēto video ID un lietotnes
 atsauces (referer) informāciju, kas identificē Ranked. Ranked nepievieno Jūsu vārdu, ķermeņa mērus,
 treniņu žurnālu, treniņu plānu, PostHog identifikatoru vai RevenueCat identifikatoru. Vingrinājumu
@@ -327,7 +345,8 @@ Kas notiek ar ēdienreizes fotoattēlu vai ēdienreizes aprakstu:
 - Servera funkcija nesaglabā ne fotoattēlu, ne aprakstu, ne valodu, ne atbildi un neraksta tos
   savā žurnālā. Par katru izsaukumu tās žurnālā ir tikai rezultāta statuss, ilgums, tas, vai tika
   nosūtīts fotoattēls vai apraksts, atpazīto ēdienu skaits vai, ja neviens netika atpazīts,
-  iemesla veids, un izmantotais mākslīgā intelekta apstrādes apjoms (tokeni ievadei un izvadei).
+  iemesla veids, un izmantotais mākslīgā intelekta apstrādes apjoms (tokeni ievadei un izvadei,
+  ieskaitot fiksētā norādījuma tokenus, ko Anthropic atkārtoti izmanto no īslaicīgas kešatmiņas).
   Tajā nav ne fotoattēla, ne apraksta, ne mākslīgā intelekta atbildes, ne lietotāja ID.
 - Dienas ierobežojumam katram lietotājam un vienam visiem lietotājiem Supabase glabā Jūsu nejaušo
   lietotāja ID, datumu un tajā dienā nosūtīto fotoattēlu un aprakstu skaitu. Cik ilgi šie
@@ -348,68 +367,102 @@ Kas notiek ar ēdienreizes fotoattēlu vai ēdienreizes aprakstu:
 reģistrēt bez fotoattēla vai apraksta, kas tiek sūtīts Anthropic, jebkurā brīdī: meklējiet to,
 skenējiet svītrkodu vai aprakstiet to bez iepriekš minētās piekrišanas.
 
-### 3.7 Ķermeņa tauku aplēse no fotoattēla (Supabase un Anthropic)
+### 3.7 Ķermeņa pārbaude: ķermeņa tauku aplēse no fotoattēliem (Supabase un Anthropic)
 
-Iestatīšanas laikā, pirms izvēlaties savu sākuma ķermeņa tauku līmeni, Ranked var piedāvāt aplēst
-Jūsu ķermeņa tauku daudzumu no viena Jūsu augšdaļas fotoattēla. Lapa tiek piedāvāta tikai tad, ja
-iestatīšanā norādītais vecums ir 18 vai vairāk. Tas ir neobligāti: varat pieskarties **Later**
-(Vēlāk) vai **No** (Nē), vai pats izvēlēties līmeni.
+Ķermeņa pārbaude (“Body check”) aplēš Jūsu ķermeņa tauku daudzumu no Jūsu ķermeņa fotoattēla no
+priekšpuses un, ja vēlaties, otra fotoattēla no mugurpuses, un nosauc divas stiprās puses un divas
+fokusa jomas starp sešiem ķermeņa reģioniem (pleci, krūtis, mugura, rokas, vēders un kājas). To
+varat veikt iestatīšanas laikā, pirms izvēlaties savu sākuma ķermeņa tauku līmeni, un vēlāk
+lietotnē, kur Ranked ik pēc četrām nedēļām iesaka jaunu pārbaudi. Tā tiek piedāvāta tikai tad, ja
+iestatīšanā norādītais vecums ir 18 vai vairāk. Tā ir neobligāta: iestatīšanas laikā varat
+pieskarties **Later** (Vēlāk) vai **No** (Nē), turpināt bez skenēšanas vai pats izvēlēties
+līmeni; lietotnē tā vietā vienmēr varat pievienot ķermeņa reģistrāciju bez fotoattēliem
+(**Log without a photo**; Reģistrēt bez foto).
 
-Pirms kaut kas tiek nosūtīts, lapa Jums paziņo, kurp fotoattēls nonāk: “Your photo and your sex go
-to Anthropic’s AI service Claude in the USA.” („Jūsu fotoattēls un Jūsu dzimums nonāk Anthropic
-mākslīgā intelekta pakalpojumā Claude ASV.”) — vai, ja dzimumu nenorādījāt, “Your photo goes to
-Anthropic’s AI service Claude in the USA.” („Jūsu fotoattēls nonāk Anthropic mākslīgā intelekta
-pakalpojumā Claude ASV.”) — un ka Ranked fotoattēlu nesaglabā, arī ne Jūsu iPhone. Kamera tiek
-atvērta tikai tad, kad pieskaraties **Take photo** (Uzņemt foto), un Jūsu fotoattēlu bibliotēka
-tikai tad, kad pieskaraties **Add photo** (Pievienot foto); iOS pieprasa piekļuvi kamerai tajā
-brīdī. Fotoattēls, ko uzņemat vai izvēlaties šajā lapā, tiek nosūtīts; šī ir Jūsu piekrišana
-attiecībā uz šo fotoattēlu. Bez tās nekas netiek nosūtīts.
+Pirms kaut kas tiek nosūtīts, lapa Jums paziņo, kurp fotoattēli nonāk: “Your photos and your sex go
+to Anthropic’s AI service Claude in the USA.” („Jūsu fotoattēli un Jūsu dzimums nonāk Anthropic
+mākslīgā intelekta pakalpojumā Claude ASV.”) — vai, ja dzimumu nenorādījāt, “Your photos go to
+Anthropic’s AI service Claude in the USA.” („Jūsu fotoattēli nonāk Anthropic mākslīgā intelekta
+pakalpojumā Claude ASV.”) — un ka Ranked patur fotoattēlu tikai tad, ja izvēlaties to paturēt, un
+tikai šajā iPhone. Iestatīšanas laikā šī lapa ir pirms skenēšanas, un kamera tiek atvērta tikai
+tad, kad pieskaraties **Take photo** (Uzņemt foto) vai **Add photo** (Pievienot foto). Lietotnē
+lapa ir pirms Jūsu pirmās pārbaudes, ja vien jau neesat veikuši pārbaudi iestatīšanas laikā, un Jūs
+piekrītat ar **Continue** (Turpināt); Ranked to atzīmē Jūsu tālrunī un turpmākās pārbaudes atver
+uzreiz ar kameru. iOS pieprasa piekļuvi kamerai, kad kamera tiek atvērta pirmo reizi; varat arī
+izvēlēties fotoattēlus no savas bibliotēkas. Fotoattēli tiek nosūtīti tikai pēc tam, kad tos esat
+uzņēmuši vai izvēlējušies un atbildējuši, vai tos paturēt. Uzņemot vai izvēloties pārbaudes
+fotoattēlus, Jūs sniedzat piekrišanu šai pārbaudei; bez tā nekas netiek nosūtīts.
 
-Kas notiek ar ķermeņa fotoattēlu:
+Kamēr kadrējat fotoattēlu, Ranked Jūsu tālrunī kameras attēlā pārbauda Jūsu pozu un apgaismojumu.
+Vēlākai pārbaudei tas caur kameru rāda Jūsu pēdējos paturētos fotoattēlus, lai Jūs varētu nostāties
+tāpat, un salīdzina pozu Jūsu tālrunī. Nekas no tā netiek nosūtīts.
 
-- Ranked samazina fotoattēlu Jūsu tālrunī (ne vairāk kā 1 024 pikseļi garākajā malā) un pārveido
-  to jaunā attēlā bez atrašanās vietas un citiem metadatiem. Ranked to glabā tikai lietotnes
-  atmiņā, līdz atbilde ir saņemta, lai to pašu fotoattēlu varētu nosūtīt vēlreiz pēc kļūdas, un
-  nekad to nesaglabā Jūsu tālrunī.
-- Lietotne nosūta fotoattēlu kopā ar Jūsu dzimumu, kā to norādījāt iestatīšanā ("male" vai
-  "female" — vīrietis vai sieviete), vai bez dzimuma, ja to nenorādījāt, Ranked servera funkcijai
-  pakalpojumā **Supabase** (`body-photo`). Šim nolūkam lietotne anonīmi pierakstās Supabase ar
-  savu nejaušu lietotāja ID, ko izveido Supabase, atsevišķu no ēdienreižu fotoattēlu ID (§3.6).
-  Tas nav konts: tajā nav ne vārda, ne e-pasta adreses, ne Apple konta. Pieteikšanās tiek glabāta
-  iPhone atslēgu saišķī (keychain) un var tur palikt arī pēc lietotnes dzēšanas.
+Kas notiek ar ķermeņa pārbaudes fotoattēliem:
+
+- Ranked katru fotoattēlu pārveido jaunā attēlā bez atrašanās vietas un citiem metadatiem un
+  nosūtīšanai to samazina Jūsu tālrunī (ne vairāk kā 1 200 pikseļi garākajā malā).
+- Lietotne vienā pieprasījumā nosūta fotoattēlu no priekšpuses, fotoattēlu no mugurpuses, ja to
+  uzņēmāt, un Jūsu dzimumu, kā to norādījāt iestatīšanā ("male" vai "female" — vīrietis vai
+  sieviete), vai dzimumu nenosūta, ja to nenorādījāt, Ranked servera funkcijai pakalpojumā
+  **Supabase** (`body-photo`). Šim nolūkam lietotne anonīmi pierakstās Supabase ar savu nejaušu
+  lietotāja ID, ko izveido Supabase, atsevišķu no ēdienreižu fotoattēlu ID (§3.6). Tas nav konts:
+  tajā nav ne vārda, ne e-pasta adreses, ne Apple konta. Pieteikšanās tiek glabāta iPhone atslēgu
+  saišķī (keychain) un var tur palikt arī pēc lietotnes dzēšanas.
 - Pieprasījums iet tāpat kā §3.6: tas vispirms nonāk **Cloudflare** tīklā, un lietotne servera
   funkciju piesaista Supabase reģionam **Frankfurtē, Vācijā (ES)**, kur atrodas arī tālāk
   aprakstītā datubāze ar skaitītājiem un anonīmo lietotāja ID.
-- No Frankfurtes servera funkcija nodod fotoattēlu un Jūsu dzimumu **Anthropic** un tā mākslīgā
-  intelekta modelim Claude ar fiksētu norādījumu vērtēt tikai redzamo ķermeņa sastāvu un aplēst
-  ķermeņa tauku procentu. Ja dzimumu nenorādījāt, servera funkcija Claude norāda "male"
-  (vīrietis), jo aplēse ir pārbaudīta tikai tā; šī vērtība nenāk no Jums. Anthropic saņem
-  fotoattēlu un šo informāciju, bet ne Jūsu lietotāja ID, ne Jūsu tīkla adresi, ne Jūsu vecumu,
-  augumu vai svaru, ne citus datus no Ranked. Fotoattēls netiek izmantots, lai Jūs
-  identificētu.
-- Anthropic atbild ar aplēstu ķermeņa tauku procentu un diapazonu vai ar informāciju, ka
-  fotoattēls neuzrāda pietiekami. Ranked Jums parāda diapazonu un, ja norādījāt dzimumu, ierosina
-  ķermeņa tauku līmeni. Jūs to apstiprināt vai izvēlaties citu. Tikai līmenis, ko apstiprināt,
-  tiek saglabāts Jūsu tālrunī (§2); fotoattēls, procents un diapazons netiek saglabāti.
-- Rezultāts ir mākslīgā intelekta rupja aplēse no viena fotoattēla. Tas nav mērījums, nav
-  medicīnisks novērtējums un nav diagnoze.
-- Ja, kamēr fotoattēls tiek analizēts, pieskaraties **Choose the stage myself** (Izvēlēties
-  posmu pats), Ranked pārstāj gaidīt atbildi. Fotoattēls, kas jau atstājis Jūsu tālruni, joprojām
-  var tikt analizēts, taču Ranked atbildi atmet.
-- Servera funkcija nesaglabā ne fotoattēlu, ne Jūsu dzimumu, ne atbildi un neraksta tos savā
+- No Frankfurtes servera funkcija nodod fotoattēlus un Jūsu dzimumu **Anthropic** un tā mākslīgā
+  intelekta modelim Claude ar fiksētu norādījumu vērtēt tikai redzamo ķermeņa sastāvu, aplēst
+  ķermeņa tauku procentu un nosaukt divus visattīstītākos reģionus un divus reģionus, kuros treniņš
+  radītu visredzamāko atšķirību, katru salīdzinot ar pārējo tā paša ķermeņa daļu, nevērtējot
+  izskatu un nesalīdzinot Jūs ar citiem cilvēkiem. Bez fotoattēla no mugurpuses mugura netiek
+  vērtēta. Ja dzimumu nenorādījāt, servera funkcija Claude norāda "male" (vīrietis), jo aplēse ir
+  pārbaudīta tikai tā; šī vērtība nenāk no Jums. Anthropic saņem fotoattēlus un šo informāciju, bet
+  ne Jūsu lietotāja ID, ne Jūsu tīkla adresi, ne Jūsu vecumu, augumu vai svaru, ne citus datus no
+  Ranked. Fotoattēli netiek izmantoti, lai Jūs identificētu.
+- Anthropic atbild ar aplēstu ķermeņa tauku procentu un diapazonu, divām stiprajām pusēm un divām
+  fokusa jomām vai ar informāciju, ka fotoattēli neuzrāda pietiekami. Ranked Jums parāda
+  diapazonu, ķermeņa tauku līmeni, ja norādījāt dzimumu, un reģionus vārdos — nekad ne punktu
+  skaitu katram reģionam. Iestatīšanas laikā Jūs apstiprināt līmeni vai izvēlaties citu. Ja atbildē
+  reģioni nav nosaukti skaidri, Ranked nerāda nevienu.
+- Rezultāts ir mākslīgā intelekta rupja aplēse no viena vai diviem fotoattēliem. Tas nav mērījums,
+  nav medicīnisks novērtējums un nav diagnoze.
+- Jūsu tālrunī Ranked saglabā pārbaudes rezultātu: datumu, aplēsto procentu un diapazonu, ķermeņa
+  tauku līmeni, stiprās puses un fokusa jomas, to, vai bija fotoattēls no mugurpuses, kā arī Jūsu
+  treniņu rangu un Power Level tajā brīdī, lai nākamo pārbaudi varētu ar to salīdzināt; turklāt
+  ķermeņa reģistrāciju (§2). Iestatīšanas laikā veikta pārbaude tiek saglabāta tikai tad, kad
+  pabeidzat iestatīšanu. Fotoattēli tiek saglabāti tikai tad, ja izvēlaties **Keep photo**
+  (Paturēt foto); tad tie tiek glabāti tāpat kā Jūsu progresa fotoattēli (§2). Ja izvēlaties
+  **Don’t keep** (Nepaturēt), fotoattēli nekad netiek ierakstīti Jūsu tālruņa krātuvē: Ranked tos
+  glabā tikai lietotnes atmiņā, kamēr tie ir vajadzīgi (līdz atbilde ir saņemta, lai tos varētu
+  nosūtīt vēlreiz pēc kļūdas, un iestatīšanas laikā — līdz to pabeidzat), un pēc tam tos atmet.
+- Kad Ranked veido nākamās Jūsu treniņu plāna nedēļas, tas Jūsu tālrunī izmanto Jūsu jaunākās
+  pārbaudes fokusa jomas.
+- Ja iestatīšanas laikā, kamēr fotoattēli tiek analizēti, pieskaraties **Choose the stage myself**
+  (Izvēlēties posmu pats), Ranked pārstāj gaidīt atbildi. Fotoattēli, kas jau atstājuši Jūsu
+  tālruni, joprojām var tikt analizēti, taču Ranked atbildi atmet.
+- Servera funkcija nesaglabā ne fotoattēlus, ne Jūsu dzimumu, ne atbildi un neraksta tos savā
   žurnālā. Par katru izsaukumu tās žurnālā ir tikai rezultāta statuss, ilgums un izmantotais
   mākslīgā intelekta apstrādes apjoms (tokeni ievadei un izvadei). Tajā nav ne fotoattēla, ne
-  dzimuma, ne aplēses, ne lietotāja ID.
+  dzimuma, ne aplēses, ne reģionu, ne lietotāja ID.
 - Dienas ierobežojumam katram lietotājam un vienam visiem lietotājiem Supabase glabā Jūsu nejaušo
-  lietotāja ID, datumu un tajā dienā nosūtīto ķermeņa fotoattēlu skaitu. Cik ilgi šie
-  skaitītāji tiek glabāti, aprakstīts §7.
+  lietotāja ID, datumu un tajā dienā nosūtīto ķermeņa pārbaužu skaitu; fotoattēls no priekšpuses un
+  fotoattēls no mugurpuses tiek skaitīti kā viena pārbaude. Cik ilgi šie skaitītāji tiek glabāti,
+  aprakstīts §7.
 - Attiecībā uz anonīmo pieteikšanos, Supabase tehniskajiem žurnāliem un laiku, cik ilgi Anthropic
-  glabā pieprasījumu, piemēro to pašu, kas aprakstīts §3.6; ķermeņa fotoattēla anonīmais
+  glabā pieprasījumu, piemēro to pašu, kas aprakstīts §3.6; ķermeņa pārbaudes anonīmais
   lietotāja ID tiek dzēsts, kā aprakstīts §7.
 
-Ķermeņa fotoattēli, kopā ar tiem nosūtītais Jūsu dzimums un aplēses netiek sūtīti PostHog vai
-RevenueCat. Ja kopīgojat lietojuma statistiku, PostHog uzzina tikai to, ko izvēlējāties lapā un kā
-iestatījāt savu ķermeņa tauku līmeni (§3.1).
+Četras nedēļas pēc Jūsu jaunākās pārbaudes Ranked var Jums atgādināt par nākamo ar lokālu
+paziņojumu, tikai ja jau esat atļāvuši paziņojumus no Ranked; tā tekstā nav minēta neviena ķermeņa
+vērtība (§4). Ja kopīgojat savu ķermeņa pārbaudes karti, tā rāda Jūsu treniņu rangu, cik mēnešus
+piedalāties, un Jūsu pārbaužu sēriju — nekad ne fotoattēlu, diapazonu, ķermeņa tauku līmeni vai
+reģionu —, un tā atstāj Jūsu tālruni tikai caur iOS kopīgošanas lapu, uz vietu, ko izvēlaties.
+
+Ķermeņa fotoattēli, kopā ar tiem nosūtītais Jūsu dzimums, aplēses, kā arī stiprās puses un fokusa
+jomas netiek sūtīti PostHog vai RevenueCat. Ja kopīgojat lietojuma statistiku, PostHog uzzina tikai
+to, ko izvēlējāties iestatīšanas lapā un kā iestatījāt savu ķermeņa tauku līmeni (§3.1), un kurus
+ekrānus atverat.
 
 ---
 
@@ -417,22 +470,24 @@ iestatījāt savu ķermeņa tauku līmeni (§3.1).
 
 - **Nekādu lietotnes kontu.** Jūs nekad neizveidojat kontu un nepiesakāties. Ja piekrītat, PostHog
   glabā pseidonīmu lietojuma profilu; ēdienreizes fotoattēliem un ēdienreižu aprakstiem un
-  atsevišķi ķermeņa fotoattēlam Supabase glabā anonīmu nejaušu lietotāja ID (§3.6, §3.7). Ranked
+  atsevišķi ķermeņa pārbaudei Supabase glabā anonīmu nejaušu lietotāja ID (§3.6, §3.7). Ranked
   neglabā kontu ar Jūsu vārdu vai kontaktinformāciju.
 - **Nekāda rakstīšana Apple Health.** Ranked tikai nolasa §2.1 uzskaitītos datus, tikai pēc Jūsu
   pieprasījuma, un neglabā nevienu no miega un sirds vērtībām.
 - **Nekāda Jūsu saglabāto fotoattēlu augšupielāde.** Jūsu profila, sākuma un progresa fotoattēli
-  paliek Jūsu ierīcē (§2). Tiek sūtīts tikai ēdienreizes fotoattēls, ko izvēlaties analizēt (§3.6),
-  vai ķermeņa fotoattēls, ko nosūtāt iestatīšanas laikā (§3.7), un neviens no tiem netiek
-  saglabāts.
-- **Nekāda Jūsu saglabāto fotoattēlu analīze.** Jūsu profila, sākuma un progresa fotoattēli
-  nekad netiek analizēti. Aplēsei tiek izmantots tikai ķermeņa fotoattēls, ko pats nosūtāt
-  iestatīšanas laikā (§3.7).
+  un ķermeņa pārbaužu fotoattēli, ko paturat, paliek Jūsu ierīcē (§2). Tiek sūtīts tikai
+  ēdienreizes fotoattēls, ko izvēlaties analizēt (§3.6), vai tās ķermeņa pārbaudes fotoattēli, ko
+  sākat (§3.7), un serveris nepatur nevienu no tiem.
+- **Nekāda Jūsu saglabāto fotoattēlu analīze ar mākslīgo intelektu.** Jūsu profila, sākuma un
+  progresa fotoattēli un ķermeņa pārbaužu fotoattēli, ko paturat, nekad netiek sūtīti analīzei.
+  Jaunai ķermeņa pārbaudei Ranked tikai rāda caur kameru Jūsu pēdējos paturētos fotoattēlus un
+  Jūsu tālrunī salīdzina ar tiem Jūsu pozu; aplēsei tiek izmantoti tikai jaunie fotoattēli, ko
+  pārbaudei uzņemat vai izvēlaties (§3.7).
 - **Nekādas izsekošanas starp lietotnēm vai vietnēm**, nekāda reklāmas identifikatora, nekādas
   reklāmas lietotnē, nekādu datu, kas pārdoti vai nodoti datu tirgotājiem.
-- **Nekāda push servera.** Atgādinājumi, ko Ranked var nosūtīt, tiek plānoti lokāli Jūsu tālrunī;
-  nekas par tiem ierīci neatstāj. Pirms pirmā Jums tiek jautāts, un izslēgt tos varat jebkurā
-  brīdī iOS iestatījumos.
+- **Nekāda push servera.** Atgādinājumi, ko Ranked var nosūtīt, ieskaitot atgādinājumu par nākamo
+  ķermeņa pārbaudi (§3.7), tiek plānoti lokāli Jūsu tālrunī; nekas par tiem ierīci neatstāj. Pirms
+  pirmā Jums tiek jautāts, un izslēgt tos varat jebkurā brīdī iOS iestatījumos.
 
 ---
 
@@ -446,7 +501,7 @@ iestatījāt savu ķermeņa tauku līmeni (§3.1).
 | Apple Health dati (§2.1) | Jūsu piekrišana, ko sniedzat iOS atļaujā un ko tur varat jebkurā brīdī atsaukt. Dati tiek apstrādāti tikai Jūsu ierīcē. |
 | Kamera (§2.2) | Jūsu pieprasījums: kameru palaižat paši un atļaujat iOS. Svītrkoda attēls tiek apstrādāts tikai Jūsu ierīcē. |
 | Ēdienreizes fotoattēls un ēdienreizes apraksts (§3.6) | Jūsu piekrišana, ko sniedzat pirms pirmā fotoattēla un ko varat jebkurā brīdī atsaukt Iestatījumos, skatīt §8 |
-| Ķermeņa tauku aplēse no fotoattēla (§3.7) | Jūsu nepārprotama piekrišana, ko sniedzat lapā pirms fotoattēla, uzņemot vai izvēloties šo fotoattēlu. Tā kā fotoattēls un aplēse attiecas uz Jūsu ķermeni, mēs tos uzskatām par datiem par veselību: VDAR 9. panta 2. punkta a) apakšpunkts; saskaņā ar revDSG kā sensitīvus personas datus (revDSG 6. panta 7. punkta a) apakšpunkts). |
+| Ķermeņa pārbaude: ķermeņa tauku aplēse no fotoattēliem (§3.7) | Jūsu nepārprotama piekrišana, ko sniedzat lapā pirms fotoattēliem: iestatīšanas laikā, tur uzņemot vai izvēloties fotoattēlus; lietotnē ar **Continue** (Turpināt) pirms Jūsu pirmās pārbaudes (ja vien jau neesat veikuši pārbaudi iestatīšanas laikā) un pēc tam, uzņemot vai izvēloties katras pārbaudes fotoattēlus. Tā kā fotoattēli, aplēse un stiprās puses un fokusa jomas attiecas uz Jūsu ķermeni, mēs tos uzskatām par datiem par veselību: VDAR 9. panta 2. punkta a) apakšpunkts; saskaņā ar revDSG kā sensitīvus personas datus (revDSG 6. panta 7. punkta a) apakšpunkts). |
 
 **Šeit piemēro divas tiesību sistēmas, ne vienu.** Ranked tiek pārvaldīta no Šveices, tāpēc šo
 apstrādi regulē pārskatītais Šveices federālais datu aizsardzības likums (**revDSG**, spēkā kopš
@@ -465,14 +520,14 @@ pantiem.
 - **Open Food Facts** saņem svītrkodu meklēšanas pieprasījumus un produktu meklēšanas
   pieprasījumus (§3.5) savos serveros.
 - **Supabase, Inc.** atrodas Amerikas Savienotajās Valstīs. Tā darbina servera funkcijas
-  ēdienreižu fotoattēliem un ēdienreižu aprakstiem (§3.6) un ķermeņa fotoattēlam (§3.7) savā
+  ēdienreižu fotoattēliem un ēdienreižu aprakstiem (§3.6) un ķermeņa pārbaudei (§3.7) savā
   reģionā Frankfurtē, Vācijā (ES); datubāze ar skaitītājiem un anonīmajiem lietotāju ID arī
   atrodas Frankfurtē.
 - **Cloudflare** ir vieta, kur vispirms nonāk katrs pieprasījums Supabase; tas nodod pieprasījumu
   tālāk Supabase (§3.6, §3.7).
 - **Anthropic, PBC** atrodas Amerikas Savienotajās Valstīs un analizē ēdienreižu fotoattēlus un
-  ēdienreižu aprakstus (§3.6) un ķermeņa fotoattēlus kopā ar tiem nosūtīto dzimumu (§3.7), ko tā
-  saņem no Supabase Frankfurtes reģiona.
+  ēdienreižu aprakstus (§3.6) un ķermeņa pārbaudes fotoattēlus kopā ar tiem nosūtīto dzimumu
+  (§3.7), ko tā saņem no Supabase Frankfurtes reģiona.
 
 ---
 
@@ -487,18 +542,18 @@ abonementa pārbaude.
 
 Miega un sirds vērtības no Apple Health netiek glabātas: tās pazūd, kad lietotne tiek aizvērta.
 
-Ēdienreižu fotoattēlus, ēdienreižu aprakstus, ķermeņa fotoattēlus, kopā ar ķermeņa fotoattēlu
-nosūtīto dzimumu un mākslīgā intelekta atbildes neglabā ne Ranked, ne tā servera funkcijas.
-Pakalpojumā Supabase automātiska palaide reizi dienā dzēš:
+Ēdienreižu fotoattēlus, ēdienreižu aprakstus, ķermeņa fotoattēlus, kopā ar tiem nosūtīto dzimumu
+un mākslīgā intelekta atbildes Ranked servera funkcijas neglabā. Jūsu tālrunī Ranked glabā tikai to,
+kas aprakstīts §2 un §3.7. Pakalpojumā Supabase automātiska palaide reizi dienā dzēš:
 
 - skaitītājus ēdienreižu fotoattēlu un ēdienreižu aprakstu dienas ierobežojumiem, kā arī
-  ķermeņa fotoattēlu dienas ierobežojumiem, tiklīdz tie ir vecāki par 30 dienām;
+  ķermeņa pārbaužu dienas ierobežojumiem, tiklīdz tie ir vecāki par 30 dienām;
 - anonīmo lietotāja ID ēdienreižu fotoattēliem un ēdienreižu aprakstiem kopā ar tā pieteikšanās
   reizēm (IP adresi un lietotāja aģentu) ne vēlāk kā 91 dienu pēc pēdējā ar to nosūtītā
   ēdienreizes fotoattēla vai ēdienreizes apraksta; anonīmais lietotāja ID, kas nekad nav
   nosūtījis nevienu no tiem, tiek dzēsts 90 līdz 91 dienu pēc tā izveides;
-- anonīmo lietotāja ID ķermeņa fotoattēlam kopā ar tā pieteikšanās reizēm un skaitītājiem 90
-  līdz 91 dienu pēc tā izveides.
+- anonīmo lietotāja ID ķermeņa pārbaudei kopā ar tā pieteikšanās reizēm un skaitītājiem 90
+  līdz 91 dienu pēc tā izveides. Nākamā ķermeņa pārbaude tad pierakstās ar jaunu ID.
 
 Šie termiņi paredz, ka ikdienas palaide izdodas; ja kāda neizdodas, nākamā palaide izdzēš to, kam
 pienācis laiks. Ja izvēlaties *Dzēst vietējos treniņu datus*, Ranked mēģina anonīmo lietotāja ID
@@ -508,6 +563,9 @@ noteikumi.
 
 Produkti, kas atrasti ar produktu meklēšanu, tiek glabāti Jūsu ierīcē ne ilgāk kā 30 dienas
 (§3.5).
+
+Jūsu ķermeņa pārbaužu rezultāti un ķermeņa pārbaužu fotoattēli, ko paturat, paliek Jūsu ierīcē,
+līdz lietotnē izdzēšat pārbaudi vai tās fotoattēlus vai visus vietējos datus (§8).
 
 Viss pārējais Jūsu ierīcē tur paliek, līdz to izdzēšat lietotnē vai izdzēšat lietotni.
 
@@ -529,21 +587,27 @@ Jūs varat jebkurā brīdī:
   nākamā fotoattēla jautā vēlreiz. Fotoattēls vai apraksts, kas tieši tobrīd tiek augšupielādēts,
   tomēr tiek nosūtīts. Jūsu anonīmais lietotāja ID pakalpojumā Supabase paliek un tiek dzēsts pēc
   §7 minētajiem termiņiem.
-- **Lemt par katru ķermeņa fotoattēlu.** Ķermeņa fotoattēlam nav saglabātas piekrišanas, ko
-  atsaukt: lapa jautā pirms katra fotoattēla, un tā vietā varat izvēlēties **Later** (Vēlāk) vai
-  **No** (Nē). Ķermeņa fotoattēlu, kas jau nosūtīts, atsaukt nevar, taču no tā nekas netiek
-  glabāts (§3.7).
+- **Lemt par katru ķermeņa pārbaudi.** Nekas netiek nosūtīts, ja vien nesākat pārbaudi un
+  neuzņemat vai neizvēlaties tās fotoattēlus; lietotnē tā vietā vienmēr varat pievienot ķermeņa
+  reģistrāciju bez fotoattēla, un iestatīšanas laikā varat izvēlēties **Later** (Vēlāk) vai **No**
+  (Nē). Jūsu piekrišana pirms pirmās pārbaudes lietotnē tiek atzīmēta tikai Jūsu tālrunī; *Dzēst
+  vietējos treniņu datus* to noņem, un tad Ranked pirms nākamās pārbaudes jautā vēlreiz.
+  Nosūtītus fotoattēlus atsaukt nevar, taču serveris no tiem neko neglabā (§3.7). Lietotnē varat
+  izdzēst ķermeņa pārbaudi, kas izdzēš arī tās rezultātu un paturētos fotoattēlus, vai noņemt tikai
+  tās fotoattēlus.
 - **Apturēt piekļuvi Apple Health** sadaļā Iestatījumi ▸ Apple Health vai lietotnē Veselība
   (Health) (§2.1) un **apturēt piekļuvi kamerai** iOS iestatījumos.
 - **Dzēst vietējos treniņu datus** sadaļā Iestatījumi ▸ Konts un dati ▸ *Dzēst vietējos treniņu
   datus*, vai izdzēst lietotni. Tas noņem lietotnes vietējos ierakstus, ieskaitot Jūsu ķermeņa
-  rādītājus, ķermeņa reģistrācijas, uztura ierakstus, produktu meklēšanas kešatmiņu un Jūsu
-  fotoattēlus; tas neatceļ Jūsu App Store abonementu. *Dzēst vietējos treniņu datus* noņem arī
-  Jūsu piekrišanu ēdienreižu fotoattēliem un ēdienreižu aprakstiem un abas anonīmās Supabase
-  pieteikšanās (ēdienreizēm un ķermeņa fotoattēlam) no ierīces, un Ranked mēģina nekavējoties
+  rādītājus, ķermeņa reģistrācijas, Jūsu ķermeņa pārbaužu rezultātus, uztura ierakstus, produktu
+  meklēšanas kešatmiņu, Jūsu atbildi uz jautājumu “How did you find Ranked?” („Kā Jūs atradāt
+  Ranked?”) un Jūsu fotoattēlus; tas neatceļ Jūsu App Store abonementu. *Dzēst vietējos treniņu
+  datus* noņem arī Jūsu piekrišanu ēdienreižu fotoattēliem un ēdienreižu aprakstiem, Jūsu
+  piekrišanu ķermeņa pārbaudei, ieplānoto ķermeņa pārbaudes atgādinājumu un abas anonīmās Supabase
+  pieteikšanās (ēdienreizēm un ķermeņa pārbaudei) no ierīces, un Ranked mēģina nekavējoties
   izdzēst anonīmo lietotāja ID ēdienreizēm pakalpojumā Supabase. Ja tas neizdodas, piemēram, ja
   nav tīkla savienojuma, piemēro §7 minētos termiņus. Anonīmais lietotāja ID ķermeņa
-  fotoattēlam netiek dzēsts nekavējoties; tas tiek dzēsts pēc §7 minētā termiņa. Ja izdzēšat
+  pārbaudei netiek dzēsts nekavējoties; tas tiek dzēsts pēc §7 minētā termiņa. Ja izdzēšat
   tikai lietotni, abi anonīmie lietotāju ID pakalpojumā Supabase tiek dzēsti pēc §7 minētajiem
   termiņiem.
 - **Pajautāt mums par datiem, kas jau nosūtīti PostHog.** Ranked nav lietotnes lietotāja konta,
@@ -565,8 +629,8 @@ Rakstiet uz **dylan.schmid538@gmail.com** par jebkuru no šiem jautājumiem.
 
 Ranked ir paredzēta personām no **16 gadu vecuma**. Lietotne iestatīšanas laikā jautā Jūsu vecumu,
 jo no tā ir atkarīga ranga formula, un tā nav paredzēta nevienam jaunākam. Mēs apzināti nevācam datus
-par personām, kas jaunākas par 16 gadiem. Ķermeņa tauku aplēse no fotoattēla (§3.7) tiek piedāvāta
-tikai tad, ja norādītais vecums ir 18 vai vairāk.
+par personām, kas jaunākas par 16 gadiem. Ķermeņa pārbaude (§3.7) iestatīšanas laikā un lietotnē
+tiek piedāvāta tikai tad, ja norādītais vecums ir 18 vai vairāk.
 
 ---
 

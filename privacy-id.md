@@ -7,7 +7,7 @@ permalink: /privacy/id/
 
 # Kebijakan Privasi · Calisthenics Skills – Ranked
 
-**Terakhir diperbarui: 2026-11-24**
+**Terakhir diperbarui: 2026-11-26**
 
 Kebijakan ini menjelaskan data apa yang dikumpulkan Ranked, ke mana data tersebut dikirim, dan apa yang dapat Anda lakukan.
 
@@ -20,9 +20,10 @@ kontak **dylan.schmid538@gmail.com**. Monica Dede Schmid adalah pengendali pemro
 
 **Usia, tinggi badan, dan berat badan Anda tidak pernah meninggalkan perangkat.** Rumus peringkat menggunakannya di
 ponsel Anda. Data itu tidak dikirim kepada kami, dan tidak dikirim ke layanan analitik. Jenis kelamin Anda
-juga tetap di perangkat, kecuali Anda mengirim foto tubuh untuk perkiraan saat penyiapan: maka jenis kelamin
-dikirim bersama foto itu (§3.7). Check-in tubuh, foto tersimpan Anda (foto profil, foto awal, dan foto progres),
-catatan nutrisi Anda, dan semua yang dibaca Ranked dari Apple Health (§2) juga tetap di perangkat Anda.
+juga tetap di perangkat, kecuali Anda memulai cek bentuk tubuh: maka jenis kelamin dikirim bersama foto-fotonya
+(§3.7). Check-in tubuh, hasil cek bentuk tubuh Anda, foto tersimpan Anda (foto profil, foto awal, dan foto
+progres, serta foto cek bentuk tubuh yang Anda pilih untuk disimpan), catatan nutrisi Anda, dan semua yang dibaca
+Ranked dari Apple Health (§2) juga tetap di perangkat Anda.
 
 Tujuh jenis data dapat meninggalkan perangkat Anda:
 
@@ -38,13 +39,14 @@ Tujuh jenis data dapat meninggalkan perangkat Anda:
    belum tersimpan di perangkat Anda, atau jika Anda mencari produk (§3.5).
 6. **Foto makanan atau deskripsi makanan**, hanya jika Anda mencatat makanan dari foto atau mendeskripsikannya
    dengan kata-kata, dan hanya setelah Anda menyetujuinya sebelum foto pertama (§3.6).
-7. **Foto tubuh**, beserta jenis kelamin Anda jika Anda memberikannya, hanya jika Anda memilih agar lemak
-   tubuh Anda diperkirakan saat penyiapan dan mengambil atau memilih foto di halaman yang menjelaskan hal ini (§3.7).
+7. **Foto tubuh** — satu dari depan, dan satu dari belakang jika Anda mau — beserta jenis kelamin Anda jika Anda
+   memberikannya, hanya jika Anda memulai cek bentuk tubuh saat penyiapan atau di aplikasi, setelah halaman yang
+   menjelaskan hal ini, dan mengambil atau memilih foto-fotonya (§3.7).
 
 Ranked tidak melacak Anda di aplikasi atau situs web lain dan tidak menampilkan iklan. Ranked membaca data
 dari Apple Health hanya setelah Anda memintanya, dan tidak menulis apa pun ke Health (§2.1). Ranked menggunakan
-kamera hanya saat Anda memindai barcode, mengambil foto progres, memotret makanan, atau mengambil foto tubuh
-saat penyiapan (§2.2).
+kamera hanya saat Anda memindai barcode, mengambil foto progres, memotret makanan, atau mengambil foto-foto cek
+bentuk tubuh (§2.2).
 
 ---
 
@@ -56,13 +58,14 @@ Disimpan di basis data aplikasi pada ponsel Anda dan tidak pernah dikirim:
 - Rencana latihan, jadwal, pengingat, dan preferensi Anda
 - Jawaban Anda dari penyiapan, seperti tujuan, pengalaman, peralatan, dan hari latihan Anda
 - Ukuran tubuh Anda (usia, jenis kelamin, tinggi badan, berat badan), baik yang Anda ketik maupun yang
-  diambil dari Apple Health (§2.1). Hanya jenis kelamin Anda yang dapat dikirim, bersama foto tubuh (§3.7).
+  diambil dari Apple Health (§2.1). Hanya jenis kelamin Anda yang dapat dikirim, bersama foto-foto cek bentuk
+  tubuh (§3.7).
 - Tujuan Anda, termasuk tingkat lemak tubuh awal dan target serta tingkat aktivitas yang Anda pilih. Jika
-  Anda mengambil tingkat awal dari perkiraan foto tubuh, hanya tingkat yang Anda konfirmasi yang disimpan,
-  bukan fotonya atau persentase perkiraannya (§3.7).
+  Anda mengambil tingkat awal dari cek bentuk tubuh, tujuan memuat tingkat yang Anda konfirmasi; hasil cek itu
+  sendiri disimpan sebagaimana dijelaskan di bawah.
 - Check-in tubuh Anda: tanggal, berat badan, dan tingkat lemak tubuh, serta asal tingkat tersebut (dipilih
-  oleh Anda, atau "Tidak tahu"). Tingkat lemak tubuh berupa rentang kasar seperti "Terdefinisi", bukan
-  persentase hasil pengukuran.
+  oleh Anda, diperkirakan dari cek bentuk tubuh, atau "Tidak tahu"). Tingkat lemak tubuh berupa rentang kasar
+  seperti "Terdefinisi", bukan persentase hasil pengukuran.
 - Nutrisi Anda, jika Anda mengaktifkan bagian nutrisi: makanan dan hidangan yang Anda catat, rencana makan, makanan
   yang Anda simpan atau pindai (pemindaian dicari seperti pada §3.5), dan suplemen yang Anda lacak. Target kalori dan
   protein dihitung di ponsel Anda dari profil dan tujuan Anda.
@@ -72,11 +75,13 @@ Aplikasi tidak mengecualikan basis data ini dari cadangan perangkat Anda. Jika A
 cadangan komputer, data latihan, check-in tubuh, dan nutrisi Anda menjadi bagian dari cadangan itu dan
 kembali saat Anda memulihkannya — sesuai ketentuan Apple, bukan ketentuan kami.
 
-Nama, foto profil, foto awal (sebelum) dan foto progres Anda disimpan terpisah dari basis data tersebut,
+Nama, foto profil, foto awal (sebelum) dan foto progres Anda, foto cek bentuk tubuh yang Anda pilih untuk disimpan,
+dan hasil cek bentuk tubuh Anda (§3.7: perkiraan persentase dan rentangnya, tingkat lemak tubuh, keunggulan dan
+area fokus, serta peringkat latihan dan Power Level Anda pada saat itu) disimpan terpisah dari basis data tersebut,
 hanya di perangkat ini: dengan perlindungan berkas terkuat iOS (hanya dapat dibaca saat
 perangkat tidak terkunci), dikecualikan dari cadangan iCloud dan komputer, serta tidak pernah disinkronkan atau diunggah.
 Setiap foto dienkode ulang saat disimpan, sehingga lokasi dan metadata lain dari foto asli tidak
-disimpan. Karena tidak berada dalam cadangan, foto-foto ini tidak kembali saat Anda memulihkan atau berpindah
+disimpan. Karena tidak berada dalam cadangan, foto dan hasil ini tidak kembali saat Anda memulihkan atau berpindah
 ke perangkat baru.
 
 Widget di Layar Utama dan Layar Kunci menampilkan beberapa nilai dari aplikasi, misalnya
@@ -121,12 +126,13 @@ pada pertama kali:
 - **Untuk memotret makanan**, jika Anda mencatat makanan dari foto di bagian nutrisi. Foto dikirim
   untuk dianalisis seperti dijelaskan pada §3.6 dan tidak disimpan. Anda juga dapat memilih foto dari
   pustaka Anda.
-- **Untuk mengambil foto tubuh** saat penyiapan, jika Anda memilih agar lemak tubuh Anda diperkirakan. Foto
-  dikirim untuk perkiraan itu seperti dijelaskan pada §3.7 dan tidak disimpan, juga tidak di ponsel Anda.
-  Anda juga dapat memilih foto dari pustaka Anda.
+- **Untuk mengambil foto-foto cek bentuk tubuh**, saat penyiapan atau di aplikasi. Foto-foto itu dikirim untuk
+  perkiraan seperti dijelaskan pada §3.7 dan disimpan di ponsel Anda hanya jika Anda memilih **Keep photo**.
+  Selama Anda membidik foto, gambar kamera diperiksa di ponsel Anda untuk pose dan pencahayaan; tidak ada apa
+  pun dari pemeriksaan itu yang dikirim. Anda juga dapat memilih foto dari pustaka Anda.
 
-Selain foto tubuh pada §3.7, Ranked tidak menganalisis foto tubuh Anda. Anda dapat mencabut akses kamera
-kapan saja di Pengaturan iOS.
+Selain cek bentuk tubuh pada §3.7 dan pemeriksaan posenya di ponsel Anda, Ranked tidak menganalisis foto tubuh
+Anda. Anda dapat mencabut akses kamera kapan saja di Pengaturan iOS.
 
 ---
 
@@ -138,13 +144,14 @@ Kami menggunakan **PostHog**, yang dihosting di **Uni Eropa**, untuk memahami ca
 mengirimkan daftar peristiwa yang tetap kepadanya:
 
 - langkah penyiapan mana yang Anda capai, selesaikan, atau kembali darinya, dan berapa lama masing-masing berlangsung;
-- beberapa jawaban penyiapan, hanya sebagai pilihan tetap atau jumlah: jenis tujuan, tingkat peralatan Anda,
-  hari latihan per minggu, latihan per sesi, hambatan utama Anda, apakah Anda menjawab pertanyaan
-  perbandingan dan kekuatan, apa yang Anda pilih di halaman foto tubuh (foto, nanti, tidak, atau
-  berhenti saat foto sedang dianalisis), bagaimana Anda menetapkan tingkat lemak tubuh awal Anda (dari
-  foto tubuh, secara manual, atau "Aku tidak tahu"), apakah Anda mengetuk **Connect Apple Health**
+- beberapa jawaban penyiapan, hanya sebagai pilihan tetap atau jumlah: dari mana Anda mengetahui Ranked (salah satu
+  dari sembilan jawaban tetap untuk "How did you find Ranked?", seperti Instagram, App Store, atau teman atau
+  keluarga), jenis tujuan, tingkat peralatan Anda, hari latihan per minggu, latihan per sesi, hambatan utama Anda,
+  apakah Anda menjawab pertanyaan perbandingan dan kekuatan, apa yang Anda pilih di halaman cek bentuk tubuh (foto,
+  nanti, tidak, atau berhenti saat foto-foto sedang dianalisis), bagaimana Anda menetapkan tingkat lemak tubuh awal
+  Anda (dari cek bentuk tubuh, secara manual, atau "Aku tidak tahu"), apakah Anda mengetuk **Connect Apple Health**
   di halaman penyiapannya, sesi pertama mana yang Anda pilih, apakah Anda mengaktifkan pengingat, dan
-  apakah Anda membuat janji di akhir penyiapan. Ukuran tubuh, jenis kelamin Anda, foto tubuh, perkiraannya,
+  apakah Anda membuat janji di akhir penyiapan. Ukuran tubuh, jenis kelamin Anda, foto-foto tubuh, perkiraannya,
   tingkat lemak tubuh itu sendiri, dan teks bebas tidak pernah menjadi bagian dari ini;
 - hasil penilaian awal: berapa banyak jalur keterampilan dan tahap yang Anda klaim, keterampilan
   mana yang Anda pilih sebagai tujuan, peringkat awal Anda, dan peringkat masing-masing dari enam wilayah tubuh Anda;
@@ -173,9 +180,17 @@ bahasa yang Anda pilih di Ranked dan apakah aplikasi dipasang dari App Store ata
 Seperti layanan internet lainnya, PostHog menerima alamat IP dari permintaan; PostHog dapat menurunkan
 perkiraan lokasi (negara atau kota) darinya.
 
+**Dari mana Anda mengetahui Ranked:** Jawaban Anda atas "How did you find Ranked?" disimpan di perangkat Anda,
+sehingga pertanyaan itu hanya diajukan sekali. Dengan persetujuan Anda, jawaban itu dikirim bersama peristiwa
+langkah penyiapan tersebut, dan sejak itu aplikasi menambahkannya ke setiap peristiwa berikutnya
+(`acquisition_source`), agar kami dapat melihat bagaimana orang menemukan Ranked. Jawaban itu hanya dikirim sebagai
+bagian dari peristiwa: Ranked tidak menetapkannya sebagai properti profil di PostHog. *Hapus data latihan lokal*
+(§8) menghapus jawaban yang tersimpan.
+
 **Yang tidak ada di dalamnya:** tidak ada nama, tidak ada informasi kontak dari formulir masukan, tidak ada pengenal Akun Apple,
 tidak ada usia, jenis kelamin, tinggi badan, atau berat badan, tidak ada data Apple Health, tidak ada foto, tidak ada perkiraan
-lemak tubuh, tidak ada deskripsi makanan, tidak ada catatan nutrisi, dan tidak ada catatan latihan individual.
+lemak tubuh, tidak ada keunggulan atau area fokus dari cek bentuk tubuh, tidak ada deskripsi makanan, tidak ada
+catatan nutrisi, dan tidak ada catatan latihan individual.
 
 **Cara peristiwa dikelompokkan:** Setelah Anda memilih untuk membagikan data penggunaan, PostHog membuat pengenal
 acak yang tetap di perangkat Anda dan mengelompokkan peristiwa di bawahnya. Jika Anda juga menyetujui pengaitan penggunaan
@@ -226,8 +241,11 @@ melalui email ke **dylan.schmid538@gmail.com**.
 
 ### 3.4 Video panduan (YouTube)
 
-Halaman latihan menampilkan gambar pratinjau lokal. Hanya saat Anda mengetuknya untuk memutar video, Ranked
-memuat pemutar YouTube tertanam. Permintaan tersebut memberikan kepada Google/YouTube alamat jaringan Anda dan
+Halaman latihan menampilkan petak video yang digambar oleh aplikasi, dan pertanyaan kekuatan saat penyiapan
+menampilkan gambar latihan dengan tanda putar dan baris "Video from YouTube". Tidak ada apa pun yang dimuat dari
+YouTube saat halaman dibuka: hanya saat Anda mengetuk petak atau gambar tersebut untuk memutar video, Ranked
+memuat pemutar YouTube tertanam. Saat penyiapan, klip itu lalu diputar tanpa suara dan berulang di halaman yang
+sama. Permintaan tersebut memberikan kepada Google/YouTube alamat jaringan Anda dan
 data permintaan peramban/pemutar, ID video yang tetap, serta rujukan aplikasi yang menunjukkan Ranked. Ranked
 tidak menambahkan nama, ukuran tubuh, catatan latihan, rencana latihan, pengenal PostHog, atau
 pengenal RevenueCat Anda. Anda dapat menggunakan latihan tanpa memuat video. Tautan terpisah
@@ -299,8 +317,8 @@ Yang terjadi pada foto makanan atau deskripsi makanan:
 - Fungsi server tidak menyimpan foto, deskripsi, bahasa, maupun jawabannya dan tidak menuliskannya ke
   lognya. Untuk setiap panggilan, lognya hanya berisi status hasil, durasi, apakah foto atau deskripsi
   yang dikirim, jumlah makanan yang dikenali atau, jika tidak ada, jenis alasannya, dan jumlah pemrosesan AI
-  yang digunakan (token untuk masukan dan keluaran). Log itu tidak berisi foto, deskripsi, jawaban dari
-  AI, maupun ID pengguna.
+  yang digunakan (token untuk masukan dan keluaran, termasuk token instruksi tetap yang digunakan ulang oleh
+  Anthropic dari cache berumur pendek). Log itu tidak berisi foto, deskripsi, jawaban dari AI, maupun ID pengguna.
 - Untuk batas harian per pengguna dan satu batas untuk semua pengguna, Supabase menyimpan ID pengguna acak Anda,
   tanggal, dan jumlah foto dan deskripsi yang dikirim pada hari itu. Berapa lama penghitung ini disimpan
   dijelaskan pada §7.
@@ -320,66 +338,94 @@ Foto makanan dan deskripsi makanan tidak dikirim ke PostHog atau RevenueCat. And
 tanpa foto atau deskripsi yang dikirim ke Anthropic kapan saja: cari makanannya, pindai barcode, atau
 deskripsikan tanpa persetujuan di atas.
 
-### 3.7 Perkiraan lemak tubuh dari foto (Supabase dan Anthropic)
+### 3.7 Cek bentuk tubuh: perkiraan lemak tubuh dari foto (Supabase dan Anthropic)
 
-Saat penyiapan, sebelum Anda memilih tingkat lemak tubuh awal, Ranked dapat menawarkan untuk memperkirakan
-lemak tubuh Anda dari satu foto tubuh bagian atas Anda. Halaman ini hanya ditawarkan jika usia yang Anda
-berikan saat penyiapan adalah 18 tahun atau lebih. Ini opsional: Anda dapat mengetuk **Nanti** atau **Tidak**,
-atau memilih tingkatnya sendiri.
+Cek bentuk tubuh memperkirakan lemak tubuh Anda dari foto tubuh Anda dari depan dan, jika Anda mau, foto kedua
+dari belakang, serta menyebutkan dua keunggulan dan dua area fokus di antara enam wilayah tubuh (bahu, dada,
+punggung, lengan, perut, dan kaki). Anda dapat melakukannya saat penyiapan, sebelum Anda memilih tingkat lemak
+tubuh awal, dan kemudian di aplikasi, tempat Ranked menyarankan cek baru setiap empat minggu. Cek ini hanya
+ditawarkan jika usia yang Anda berikan saat penyiapan adalah 18 tahun atau lebih. Ini opsional: saat penyiapan,
+Anda dapat mengetuk **Nanti** atau **Tidak**, melanjutkan tanpa pemindaian (**Continue without a scan**), atau
+memilih tingkatnya sendiri; di aplikasi, Anda selalu dapat mencatat check-in tubuh tanpa foto sebagai gantinya
+(**Log without a photo**).
 
-Sebelum apa pun dikirim, halaman tersebut memberi tahu Anda ke mana foto pergi: "Fotomu dan jenis kelaminmu dikirim ke layanan AI Claude dari Anthropic di AS." —
-atau, jika Anda tidak memberikan jenis kelamin, "Fotomu dikirim ke layanan AI Claude dari Anthropic di AS." — dan bahwa Ranked
-tidak menyimpan foto itu, juga tidak di iPhone Anda. Kamera dibuka hanya saat Anda mengetuk **Ambil foto**,
-dan pustaka foto Anda hanya saat Anda mengetuk **Tambah foto**; iOS meminta akses kamera pada saat itu.
-Foto yang Anda ambil atau pilih di halaman ini dikirim; ini adalah persetujuan Anda untuk foto tersebut.
-Tanpa itu, tidak ada yang dikirim.
+Sebelum apa pun dikirim, sebuah halaman memberi tahu Anda ke mana foto-foto pergi: "Your photos and your sex go to
+Anthropic’s AI service Claude in the USA." — atau, jika Anda tidak memberikan jenis kelamin, "Your photos go to
+Anthropic’s AI service Claude in the USA." — dan bahwa Ranked menyimpan foto hanya jika Anda memilih untuk
+menyimpannya, dan hanya di iPhone ini. Saat penyiapan, halaman ini muncul sebelum pemindaian, dan kamera dibuka
+hanya saat Anda mengetuk **Ambil foto** (atau **Tambah foto**). Di aplikasi, halaman ini muncul sebelum cek
+pertama Anda, kecuali Anda sudah melakukannya saat penyiapan, dan Anda menyatakan setuju dengan **Lanjut**; Ranked
+mencatat hal ini di ponsel Anda dan membuka cek berikutnya langsung dengan kamera. iOS meminta akses kamera saat
+kamera pertama kali dibuka; Anda juga dapat memilih foto dari pustaka Anda. Foto-foto itu baru dikirim setelah
+Anda mengambil atau memilihnya dan menjawab apakah akan menyimpannya. Mengambil atau memilih foto-foto suatu cek
+adalah persetujuan Anda untuk cek tersebut; tanpa itu, tidak ada yang dikirim.
 
-Yang terjadi pada foto tubuh:
+Selama Anda membidik foto, Ranked memeriksa pose dan pencahayaan pada gambar kamera di ponsel Anda. Untuk cek
+berikutnya, Ranked menampilkan foto terakhir yang Anda simpan melalui kamera, agar Anda dapat berdiri dengan cara
+yang sama, dan membandingkan pose di ponsel Anda. Tidak ada apa pun dari ini yang dikirim.
 
-- Ranked memperkecil foto di ponsel Anda (paling besar 1.024 piksel pada sisi terpanjang) dan mengubahnya
-  menjadi gambar baru tanpa lokasi atau metadata lain. Ranked menyimpannya hanya di memori aplikasi
-  sampai jawaban tiba, agar foto yang sama dapat dikirim lagi setelah terjadi kesalahan, dan tidak pernah
-  menyimpannya di ponsel Anda.
-- Aplikasi mengirim foto, bersama jenis kelamin Anda seperti yang Anda berikan saat penyiapan ("male" atau
-  "female") atau tanpa jenis kelamin jika Anda tidak memberikannya, ke fungsi server milik Ranked di
-  **Supabase** (`body-photo`). Untuk itu, aplikasi masuk ke Supabase secara anonim, dengan ID pengguna acak
-  miliknya sendiri yang dibuat oleh Supabase, terpisah dari ID untuk foto makanan (§3.6). Ini bukan akun:
-  tidak berisi nama, alamat email, maupun Akun Apple. Status masuk itu disimpan di keychain iPhone dan dapat
-  tetap ada di sana setelah aplikasi dihapus.
+Yang terjadi pada foto-foto cek bentuk tubuh:
+
+- Ranked mengubah setiap foto menjadi gambar baru tanpa lokasi atau metadata lain dan, untuk pengiriman,
+  memperkecilnya di ponsel Anda (paling besar 1.200 piksel pada sisi terpanjang).
+- Aplikasi mengirim foto dari depan, foto dari belakang jika Anda mengambilnya, dan jenis kelamin Anda seperti
+  yang Anda berikan saat penyiapan ("male" atau "female"), atau tanpa jenis kelamin jika Anda tidak
+  memberikannya, dalam satu permintaan ke fungsi server milik Ranked di **Supabase** (`body-photo`). Untuk itu,
+  aplikasi masuk ke Supabase secara anonim, dengan ID pengguna acak miliknya sendiri yang dibuat oleh Supabase,
+  terpisah dari ID untuk foto makanan (§3.6). Ini bukan akun: tidak berisi nama, alamat email, maupun Akun Apple.
+  Status masuk itu disimpan di keychain iPhone dan dapat tetap ada di sana setelah aplikasi dihapus.
 - Permintaan ini berjalan dengan cara yang sama seperti pada §3.6: permintaan tiba lebih dulu di jaringan
   **Cloudflare**, dan aplikasi menetapkan fungsi server pada wilayah Supabase di **Frankfurt, Jerman (UE)**,
   tempat basis data dengan penghitung dan ID pengguna anonim yang dijelaskan di bawah juga berada.
-- Dari Frankfurt, fungsi server meneruskan foto dan jenis kelamin Anda ke **Anthropic** dan model AI-nya,
-  Claude, dengan instruksi tetap untuk menilai hanya komposisi tubuh yang terlihat dan memperkirakan
-  persentase lemak tubuh. Jika Anda tidak memberikan jenis kelamin, fungsi server memberi tahu Claude
-  "male", karena perkiraan ini hanya diuji dengan cara itu; nilai ini tidak berasal dari Anda. Anthropic
-  menerima foto dan informasi ini, tetapi tidak menerima ID pengguna Anda, alamat jaringan Anda, usia,
-  tinggi badan, atau berat badan Anda, maupun data lain dari Ranked. Foto itu tidak digunakan untuk
-  mengidentifikasi Anda.
-- Anthropic menjawab dengan perkiraan persentase lemak tubuh dan suatu rentang, atau dengan informasi
-  bahwa foto tidak cukup menunjukkan. Ranked menampilkan suatu rentang kepada Anda dan, jika Anda
-  memberikan jenis kelamin, menyarankan suatu tingkat lemak tubuh. Anda mengonfirmasinya atau memilih
-  tingkat lain. Hanya tingkat yang Anda konfirmasi yang disimpan di ponsel Anda (§2); foto, persentase,
-  dan rentangnya tidak disimpan.
-- Hasilnya adalah perkiraan kasar oleh AI dari satu foto. Ini bukan pengukuran, bukan penilaian medis,
+- Dari Frankfurt, fungsi server meneruskan foto-foto dan jenis kelamin Anda ke **Anthropic** dan model AI-nya,
+  Claude, dengan instruksi tetap untuk menilai hanya komposisi tubuh yang terlihat, memperkirakan persentase lemak
+  tubuh, dan menyebutkan dua wilayah yang paling berkembang serta dua wilayah tempat latihan akan memberikan
+  perbedaan yang paling terlihat, masing-masing dibandingkan dengan bagian lain dari tubuh yang sama, tanpa menilai
+  penampilan dan tanpa membandingkan Anda dengan orang lain. Tanpa foto dari belakang, punggung tidak dinilai. Jika
+  Anda tidak memberikan jenis kelamin, fungsi server memberi tahu Claude "male", karena perkiraan ini hanya diuji
+  dengan cara itu; nilai ini tidak berasal dari Anda. Anthropic menerima foto-foto dan informasi ini, tetapi tidak
+  menerima ID pengguna Anda, alamat jaringan Anda, usia, tinggi badan, atau berat badan Anda, maupun data lain dari
+  Ranked. Foto-foto itu tidak digunakan untuk mengidentifikasi Anda.
+- Anthropic menjawab dengan perkiraan persentase lemak tubuh dan suatu rentang, dua keunggulan dan dua area fokus,
+  atau dengan informasi bahwa foto-foto tidak cukup menunjukkan. Ranked menampilkan kepada Anda suatu rentang, suatu
+  tingkat lemak tubuh jika Anda memberikan jenis kelamin, dan wilayah-wilayah itu dalam kata-kata — tidak pernah
+  skor per wilayah. Saat penyiapan, Anda mengonfirmasi tingkat itu atau memilih tingkat lain. Jika jawaban tidak
+  menyebutkan wilayah dengan jelas, Ranked tidak menampilkan wilayah apa pun.
+- Hasilnya adalah perkiraan kasar oleh AI dari satu atau dua foto. Ini bukan pengukuran, bukan penilaian medis,
   dan bukan diagnosis.
-- Jika Anda mengetuk **Pilih tahap sendiri** saat foto sedang dianalisis, Ranked berhenti menunggu
-  jawabannya. Foto yang sudah meninggalkan ponsel Anda mungkin tetap dianalisis, tetapi Ranked membuang
+- Di ponsel Anda, Ranked menyimpan hasil cek: tanggal, perkiraan persentase dan rentangnya, tingkat lemak tubuh,
+  keunggulan dan area fokus, apakah ada foto dari belakang, serta peringkat latihan dan Power Level Anda pada saat
+  itu, agar cek berikutnya dapat dibandingkan dengannya; ditambah satu check-in tubuh (§2). Cek dari penyiapan
+  baru disimpan saat Anda menyelesaikan penyiapan. Foto-foto hanya disimpan jika Anda memilih **Keep photo**;
+  foto-foto itu kemudian disimpan seperti foto progres Anda (§2). Jika Anda memilih **Don’t keep**, foto-foto itu
+  tidak pernah ditulis ke penyimpanan ponsel Anda: Ranked menyimpannya hanya di memori aplikasi selama diperlukan
+  (sampai jawaban tiba, agar dapat dikirim lagi setelah terjadi kesalahan, dan saat penyiapan sampai Anda
+  menyelesaikannya) lalu membuangnya.
+- Saat Ranked membuat minggu-minggu berikutnya dari rencana latihan Anda, Ranked menggunakan area fokus dari cek
+  terbaru Anda, di ponsel Anda.
+- Jika Anda mengetuk **Pilih tahap sendiri** saat foto-foto sedang dianalisis selama penyiapan, Ranked berhenti
+  menunggu jawabannya. Foto yang sudah meninggalkan ponsel Anda mungkin tetap dianalisis, tetapi Ranked membuang
   jawabannya.
-- Fungsi server tidak menyimpan foto, jenis kelamin Anda, maupun jawabannya dan tidak menuliskannya ke
+- Fungsi server tidak menyimpan foto-foto, jenis kelamin Anda, maupun jawabannya dan tidak menuliskannya ke
   lognya. Untuk setiap panggilan, lognya hanya berisi status hasil, durasi, dan jumlah pemrosesan AI yang
-  digunakan (token untuk masukan dan keluaran). Log itu tidak berisi foto, jenis kelamin, perkiraan, maupun
-  ID pengguna.
+  digunakan (token untuk masukan dan keluaran). Log itu tidak berisi foto, jenis kelamin, perkiraan, wilayah,
+  maupun ID pengguna.
 - Untuk batas harian per pengguna dan satu batas untuk semua pengguna, Supabase menyimpan ID pengguna acak Anda,
-  tanggal, dan jumlah foto tubuh yang dikirim pada hari itu. Berapa lama penghitung ini disimpan
-  dijelaskan pada §7.
+  tanggal, dan jumlah cek bentuk tubuh yang dikirim pada hari itu; foto dari depan dan foto dari belakang dihitung
+  sebagai satu cek. Berapa lama penghitung ini disimpan dijelaskan pada §7.
 - Untuk proses masuk anonim, log teknis Supabase, dan lama Anthropic menyimpan suatu permintaan, berlaku
-  hal yang sama seperti dijelaskan pada §3.6; ID pengguna anonim untuk foto tubuh dihapus sebagaimana
+  hal yang sama seperti dijelaskan pada §3.6; ID pengguna anonim untuk cek bentuk tubuh dihapus sebagaimana
   dijelaskan pada §7.
 
-Foto tubuh, jenis kelamin Anda yang dikirim bersamanya, dan perkiraannya tidak dikirim ke PostHog atau
-RevenueCat. Jika Anda membagikan statistik penggunaan, PostHog hanya mengetahui apa yang Anda pilih di
-halaman itu dan bagaimana Anda menetapkan tingkat lemak tubuh Anda (§3.1).
+Empat minggu setelah cek terbaru Anda, Ranked dapat mengingatkan Anda tentang cek berikutnya dengan notifikasi
+lokal, hanya jika Anda sudah mengizinkan notifikasi untuk Ranked; teksnya tidak menyebutkan nilai tubuh apa pun
+(§4). Jika Anda membagikan kartu cek bentuk tubuh Anda, kartu itu menampilkan peringkat latihan Anda, berapa bulan
+Anda telah ikut serta, dan rangkaian cek Anda — tidak pernah foto, rentang, tingkat lemak tubuh, atau wilayah — dan
+kartu itu meninggalkan ponsel Anda hanya melalui lembar berbagi iOS, ke tujuan yang Anda pilih.
+
+Foto tubuh, jenis kelamin Anda yang dikirim bersamanya, perkiraannya, serta keunggulan dan area fokus tidak dikirim
+ke PostHog atau RevenueCat. Jika Anda membagikan statistik penggunaan, PostHog hanya mengetahui apa yang Anda pilih
+di halaman penyiapan dan bagaimana Anda menetapkan tingkat lemak tubuh Anda (§3.1), serta layar mana yang Anda buka.
 
 ---
 
@@ -387,20 +433,23 @@ halaman itu dan bagaimana Anda menetapkan tingkat lemak tubuh Anda (§3.1).
 
 - **Tidak ada akun aplikasi.** Anda tidak pernah membuat akun atau masuk. Jika Anda memilih ikut serta, PostHog
   menyimpan profil penggunaan pseudonim; untuk foto makanan dan deskripsi makanan, dan secara terpisah untuk
-  foto tubuh, Supabase menyimpan ID pengguna acak anonim (§3.6, §3.7). Ranked tidak memegang akun dengan nama
+  cek bentuk tubuh, Supabase menyimpan ID pengguna acak anonim (§3.6, §3.7). Ranked tidak memegang akun dengan nama
   atau informasi kontak Anda.
 - **Tidak menulis ke Apple Health.** Ranked hanya membaca data yang tercantum pada §2.1, hanya setelah Anda memintanya,
   dan tidak menyimpan satu pun nilai tidur dan detak jantung.
-- **Tidak ada unggahan foto tersimpan Anda.** Foto profil, foto awal, dan foto progres Anda tetap di perangkat Anda
-  (§2). Hanya foto makanan yang Anda pilih untuk dianalisis (§3.6) atau foto tubuh yang Anda kirim saat penyiapan (§3.7)
-  yang dikirim, dan keduanya tidak disimpan.
-- **Tidak ada analisis foto tersimpan Anda.** Foto profil, foto awal, dan foto progres Anda tidak pernah
-  dianalisis. Hanya foto tubuh yang Anda kirim sendiri saat penyiapan yang digunakan untuk perkiraan (§3.7).
+- **Tidak ada unggahan foto tersimpan Anda.** Foto profil, foto awal, dan foto progres Anda serta foto cek bentuk
+  tubuh yang Anda simpan tetap di perangkat Anda (§2). Hanya foto makanan yang Anda pilih untuk dianalisis (§3.6)
+  atau foto-foto cek bentuk tubuh yang Anda mulai (§3.7) yang dikirim, dan server tidak menyimpan satu pun darinya.
+- **Tidak ada analisis AI atas foto tersimpan Anda.** Foto profil, foto awal, dan foto progres Anda serta foto cek
+  bentuk tubuh yang Anda simpan tidak pernah dikirim untuk dianalisis. Untuk cek bentuk tubuh baru, Ranked hanya
+  menampilkan foto terakhir yang Anda simpan melalui kamera dan membandingkan pose Anda dengannya di ponsel Anda;
+  hanya foto baru yang Anda ambil atau pilih untuk suatu cek yang digunakan untuk perkiraan (§3.7).
 - **Tidak ada pelacakan lintas aplikasi atau situs web**, tidak ada pengenal iklan, tidak ada iklan di dalam
   aplikasi, tidak ada data yang dijual atau diberikan kepada pialang data.
-- **Tidak ada server push.** Pengingat yang dapat dikirim Ranked dijadwalkan secara lokal di ponsel Anda; tidak ada informasi
-  tentangnya yang meninggalkan perangkat. Anda ditanya sebelum pengingat pertama dijadwalkan, dan Anda dapat mematikannya
-  di Pengaturan iOS kapan saja.
+- **Tidak ada server push.** Pengingat yang dapat dikirim Ranked, termasuk pengingat untuk cek bentuk tubuh
+  berikutnya (§3.7), dijadwalkan secara lokal di ponsel Anda; tidak ada informasi tentangnya yang meninggalkan
+  perangkat. Anda ditanya sebelum pengingat pertama dijadwalkan, dan Anda dapat mematikannya di Pengaturan iOS
+  kapan saja.
 
 ---
 
@@ -414,7 +463,7 @@ halaman itu dan bagaimana Anda menetapkan tingkat lemak tubuh Anda (§3.1).
 | Data Apple Health (§2.1) | Persetujuan Anda, yang Anda berikan pada izin iOS dan dapat Anda tarik di sana kapan saja. Data hanya diproses di perangkat Anda. |
 | Kamera (§2.2) | Permintaan Anda: Anda sendiri memulai kamera dan mengizinkannya di iOS. Gambar barcode hanya diproses di perangkat Anda. |
 | Foto makanan dan deskripsi makanan (§3.6) | Persetujuan Anda, yang Anda berikan sebelum foto pertama dan dapat Anda tarik kapan saja di Pengaturan, lihat §8 |
-| Perkiraan lemak tubuh dari foto (§3.7) | Persetujuan eksplisit Anda, yang Anda berikan di halaman sebelum foto dengan mengambil atau memilih foto tersebut. Karena foto dan perkiraannya menyangkut tubuh Anda, kami memperlakukannya sebagai data terkait kesehatan: Pasal 9 ayat (2) huruf a GDPR; menurut revDSG sebagai data pribadi yang sensitif (Pasal 6 ayat 7 huruf a revDSG). |
+| Cek bentuk tubuh: perkiraan lemak tubuh dari foto (§3.7) | Persetujuan eksplisit Anda, yang Anda berikan di halaman sebelum foto-foto: saat penyiapan dengan mengambil atau memilih foto-foto di sana; di aplikasi dengan **Lanjut** sebelum cek pertama Anda (kecuali Anda sudah melakukannya saat penyiapan) dan kemudian dengan mengambil atau memilih foto-foto setiap cek. Karena foto-foto, perkiraannya, serta keunggulan dan area fokus menyangkut tubuh Anda, kami memperlakukannya sebagai data terkait kesehatan: Pasal 9 ayat (2) huruf a GDPR; menurut revDSG sebagai data pribadi yang sensitif (Pasal 6 ayat 7 huruf a revDSG). |
 
 **Dua hukum berlaku di sini, bukan satu.** Ranked dioperasikan dari Swiss, sehingga Undang-Undang
 Federal Swiss tentang Perlindungan Data yang direvisi (**revDSG**, berlaku sejak September 2023) mengatur
@@ -431,13 +480,13 @@ hak-hak pokok yang sama sebagaimana tercantum pada §8 berdasarkan Pasal 25 dan 
   dijelaskan pada §3.2 di sana.
 - **Open Food Facts** menerima pencarian barcode dan pencarian produk (§3.5) di servernya sendiri.
 - **Supabase, Inc.** berkedudukan di Amerika Serikat. Perusahaan ini menjalankan fungsi server untuk foto
-  makanan dan deskripsi makanan (§3.6) serta untuk foto tubuh (§3.7) di wilayahnya di Frankfurt, Jerman (UE);
+  makanan dan deskripsi makanan (§3.6) serta untuk cek bentuk tubuh (§3.7) di wilayahnya di Frankfurt, Jerman (UE);
   basis data dengan penghitung dan ID pengguna anonim juga berada di Frankfurt.
 - **Cloudflare** adalah tempat setiap permintaan ke Supabase tiba lebih dulu; Cloudflare meneruskan permintaan itu ke
   Supabase (§3.6, §3.7).
 - **Anthropic, PBC** berkedudukan di Amerika Serikat dan menganalisis foto makanan dan deskripsi makanan
-  (§3.6) serta foto tubuh beserta jenis kelamin yang dikirim bersamanya (§3.7), yang diterimanya dari wilayah
-  Supabase di Frankfurt.
+  (§3.6) serta foto-foto cek bentuk tubuh beserta jenis kelamin yang dikirim bersamanya (§3.7), yang diterimanya
+  dari wilayah Supabase di Frankfurt.
 
 ---
 
@@ -452,17 +501,17 @@ sebagaimana diperlukan untuk memverifikasi langganan.
 
 Nilai tidur dan detak jantung dari Apple Health tidak disimpan: nilai tersebut hilang saat aplikasi ditutup.
 
-Foto makanan, deskripsi makanan, foto tubuh, jenis kelamin yang dikirim bersama foto tubuh, dan jawaban dari AI
-tidak disimpan oleh Ranked maupun oleh fungsi servernya. Di Supabase, proses otomatis yang berjalan
-sekali sehari menghapus:
+Foto makanan, deskripsi makanan, foto tubuh, jenis kelamin yang dikirim bersamanya, dan jawaban dari AI
+tidak disimpan oleh fungsi server Ranked. Di ponsel Anda, Ranked hanya menyimpan apa yang dijelaskan pada §2 dan
+§3.7. Di Supabase, proses otomatis yang berjalan sekali sehari menghapus:
 
-- penghitung untuk batas harian foto makanan dan deskripsi makanan, serta untuk foto tubuh, setelah berusia
+- penghitung untuk batas harian foto makanan dan deskripsi makanan, serta untuk cek bentuk tubuh, setelah berusia
   lebih dari 30 hari;
 - ID pengguna anonim untuk foto makanan dan deskripsi makanan, beserta proses masuknya (alamat IP dan user
   agent), paling lambat 91 hari setelah foto makanan atau deskripsi makanan terakhir yang dikirim dengannya;
   ID pengguna anonim yang tidak pernah mengirim salah satunya dihapus 90 hingga 91 hari setelah dibuat;
-- ID pengguna anonim untuk foto tubuh, beserta proses masuk dan penghitungnya, 90 hingga 91 hari setelah
-  dibuat.
+- ID pengguna anonim untuk cek bentuk tubuh, beserta proses masuk dan penghitungnya, 90 hingga 91 hari setelah
+  dibuat. Cek bentuk tubuh berikutnya kemudian masuk dengan ID baru.
 
 Jangka waktu ini mengasumsikan bahwa proses harian berhasil dijalankan; jika satu proses gagal, proses berikutnya menghapus apa yang sudah jatuh tempo.
 Jika Anda memilih *Hapus data latihan lokal*, Ranked mencoba menghapus ID pengguna anonim untuk foto makanan
@@ -470,6 +519,9 @@ dan deskripsi makanan lebih cepat (§8). Log teknis Supabase disimpan sebagaiman
 diatur oleh ketentuan Anthropic.
 
 Produk yang ditemukan dengan pencarian produk disimpan di perangkat Anda paling lama 30 hari (§3.5).
+
+Hasil cek bentuk tubuh Anda dan foto cek bentuk tubuh yang Anda simpan tetap di perangkat Anda sampai Anda
+menghapus cek tersebut atau foto-fotonya di aplikasi, atau menghapus semua data lokal (§8).
 
 Semua data lainnya di perangkat Anda tetap di sana hingga Anda menghapusnya di aplikasi atau menghapus aplikasi.
 
@@ -488,20 +540,25 @@ Anda dapat, kapan saja:
   makanan yang dikirim: deskripsi lalu dibaca di ponsel Anda, dan Ranked bertanya lagi sebelum foto berikutnya.
   Foto atau deskripsi yang sedang diunggah pada saat itu tetap dikirim. ID pengguna anonim Anda di Supabase
   tetap ada dan dihapus setelah jangka waktu pada §7.
-- **Memutuskan untuk setiap foto tubuh.** Untuk foto tubuh tidak ada persetujuan tersimpan yang dapat ditarik:
-  halaman tersebut bertanya sebelum setiap foto, dan Anda dapat memilih **Nanti** atau **Tidak** sebagai
-  gantinya. Foto tubuh yang sudah dikirim tidak dapat ditarik kembali, tetapi tidak ada bagian darinya yang
-  disimpan (§3.7).
+- **Memutuskan untuk setiap cek bentuk tubuh.** Tidak ada yang dikirim kecuali Anda memulai suatu cek dan
+  mengambil atau memilih foto-fotonya; di aplikasi Anda selalu dapat mencatat check-in tanpa foto sebagai
+  gantinya, dan saat penyiapan Anda dapat memilih **Nanti** atau **Tidak**. Pernyataan setuju Anda sebelum cek
+  pertama di aplikasi hanya dicatat di ponsel Anda; *Hapus data latihan lokal* menghapusnya, dan Ranked kemudian
+  bertanya lagi sebelum cek berikutnya. Foto yang sudah dikirim tidak dapat ditarik kembali, tetapi server tidak
+  menyimpan apa pun darinya (§3.7). Anda dapat menghapus cek bentuk tubuh di aplikasi, yang juga menghapus hasilnya
+  dan foto yang disimpan darinya, atau hanya menghapus foto-fotonya.
 - **Menghentikan akses Apple Health** di Pengaturan ▸ Apple Health atau di aplikasi Kesehatan (§2.1), dan
   **menghentikan akses kamera** di Pengaturan iOS.
 - **Hapus data latihan lokal** di Pengaturan ▸ Akun dan data ▸ *Hapus data latihan lokal*,
   atau hapus aplikasi. Ini menghapus catatan lokal aplikasi, termasuk angka tubuh Anda, check-in
-  tubuh, catatan nutrisi, cache pencarian produk, dan foto Anda; ini tidak membatalkan langganan App Store Anda.
-  *Hapus data latihan lokal* juga menghapus persetujuan Anda untuk foto makanan dan deskripsi makanan serta kedua
-  proses masuk Supabase anonim (untuk makanan dan untuk foto tubuh) dari perangkat, dan Ranked mencoba menghapus
+  tubuh, hasil cek bentuk tubuh Anda, catatan nutrisi, cache pencarian produk, jawaban Anda atas "How did you find
+  Ranked?", dan foto Anda; ini tidak membatalkan langganan App Store Anda.
+  *Hapus data latihan lokal* juga menghapus persetujuan Anda untuk foto makanan dan deskripsi makanan, pernyataan
+  setuju Anda untuk cek bentuk tubuh, pengingat cek bentuk tubuh yang sudah dijadwalkan, serta kedua proses masuk
+  Supabase anonim (untuk makanan dan untuk cek bentuk tubuh) dari perangkat, dan Ranked mencoba menghapus
   ID pengguna anonim untuk makanan di Supabase saat itu juga.
   Jika tidak berhasil, misalnya tanpa koneksi jaringan, jangka waktu pada §7 berlaku. ID pengguna anonim untuk
-  foto tubuh tidak dihapus saat itu juga; ID itu dihapus setelah jangka waktu pada §7. Jika
+  cek bentuk tubuh tidak dihapus saat itu juga; ID itu dihapus setelah jangka waktu pada §7. Jika
   Anda hanya menghapus aplikasi, kedua ID pengguna anonim di Supabase dihapus setelah jangka waktu pada §7.
 - **Bertanya kepada kami tentang data yang sudah dikirim ke PostHog.** Ranked tidak memiliki akun pengguna dalam aplikasi, tetapi
   referensi pembelian stabil yang opsional dapat menghubungkan peristiwa dengan langganan yang sama. Tanggal perkiraan
@@ -521,8 +578,8 @@ Tulis ke **dylan.schmid538@gmail.com** untuk semua hal di atas.
 
 Ranked ditujukan bagi orang yang berusia **16 tahun ke atas**. Aplikasi menanyakan usia Anda saat penyiapan karena rumus
 peringkat bergantung padanya, dan tidak ditujukan kepada siapa pun yang lebih muda. Kami tidak dengan sengaja mengumpulkan data
-dari siapa pun di bawah 16 tahun. Perkiraan lemak tubuh dari foto (§3.7) hanya ditawarkan jika usia yang Anda
-berikan adalah 18 tahun atau lebih.
+dari siapa pun di bawah 16 tahun. Cek bentuk tubuh (§3.7) hanya ditawarkan, saat penyiapan dan di aplikasi, jika
+usia yang Anda berikan adalah 18 tahun atau lebih.
 
 ---
 
