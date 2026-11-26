@@ -8,7 +8,7 @@ permalink: /privacy/de/
 
 # Datenschutzerklärung · Calisthenics Skills – Ranked
 
-**Zuletzt aktualisiert: 2026-11-24**
+**Zuletzt aktualisiert: 2026-11-26**
 
 Diese Erklärung beschreibt, was Ranked erhebt, wohin es geht und was Sie dagegen tun können.
 
@@ -22,10 +22,11 @@ Bearbeitung ist Monica Dede Schmid.
 
 **Ihr Alter, Ihre Grösse und Ihr Körpergewicht verlassen Ihr Gerät nie.** Die Rangformel verwendet
 sie auf Ihrem Telefon. Sie werden weder an uns noch an den Analysedienst gesendet. Auch Ihr
-Geschlecht bleibt auf Ihrem Gerät, ausser Sie senden bei der Einrichtung ein Körperfoto für eine
-Schätzung: Dann wird es zusammen mit diesem Foto gesendet (§3.7). Ebenso auf Ihrem Gerät bleiben
-Ihre Körper-Check-ins, Ihre gespeicherten Fotos (Profil-, Start- und Fortschrittsfotos), Ihre
-Ernährungseinträge und alles, was Ranked aus Apple Health liest (§2).
+Geschlecht bleibt auf Ihrem Gerät, ausser Sie starten einen Körper-Check: Dann wird es zusammen mit
+dessen Fotos gesendet (§3.7). Ebenso auf Ihrem Gerät bleiben Ihre Körper-Check-ins, die Ergebnisse
+Ihrer Körper-Checks, Ihre gespeicherten Fotos (Profil-, Start- und Fortschrittsfotos sowie die
+Fotos von Körper-Checks, die Sie behalten), Ihre Ernährungseinträge und alles, was Ranked aus
+Apple Health liest (§2).
 
 Sieben Arten von Daten können Ihr Gerät verlassen:
 
@@ -43,14 +44,15 @@ Sieben Arten von Daten können Ihr Gerät verlassen:
 6. **Ein Foto oder eine Beschreibung einer Mahlzeit**, nur wenn Sie eine Mahlzeit mit einem Foto
    erfassen oder in Worten beschreiben, und nur, nachdem Sie vor dem ersten Foto zugestimmt haben
    (§3.6).
-7. **Ein Körperfoto**, zusammen mit Ihrem Geschlecht, falls Sie es angegeben haben, nur wenn Sie bei
-   der Einrichtung Ihren Körperfettanteil schätzen lassen wollen und das Foto auf der Seite
-   aufnehmen oder auswählen, die das erklärt (§3.7).
+7. **Körperfotos** — eines von vorne und, wenn Sie wollen, eines von hinten — zusammen mit Ihrem
+   Geschlecht, falls Sie es angegeben haben, nur wenn Sie bei der Einrichtung oder in der App einen
+   Körper-Check starten, nach der Seite, die das erklärt, und die Fotos aufnehmen oder auswählen
+   (§3.7).
 
 Ranked verfolgt Sie nicht über andere Apps oder Websites hinweg und zeigt keine Werbung. Es liest
 Daten aus Apple Health nur, wenn Sie das veranlassen, und es schreibt nichts in Health (§2.1). Die
 Kamera nutzt es nur, wenn Sie einen Barcode scannen, ein Fortschrittsfoto aufnehmen, eine Mahlzeit
-fotografieren oder bei der Einrichtung ein Körperfoto aufnehmen (§2.2).
+fotografieren oder die Fotos eines Körper-Checks aufnehmen (§2.2).
 
 ---
 
@@ -64,15 +66,14 @@ In der eigenen Datenbank der App auf Ihrem Telefon gespeichert und niemals über
 - Ihre Antworten aus der Einrichtung, etwa Ihr Ziel, Ihre Erfahrung, Ihre Ausrüstung und Ihre
   Trainingstage
 - Ihre Körpermasse (Alter, Geschlecht, Grösse, Körpergewicht), ob Sie sie eingetippt oder aus
-  Apple Health übernommen haben (§2.1). Nur Ihr Geschlecht kann gesendet werden, mit einem
-  Körperfoto (§3.7).
+  Apple Health übernommen haben (§2.1). Nur Ihr Geschlecht kann gesendet werden, mit den Fotos
+  eines Körper-Checks (§3.7).
 - Ihr Ziel, einschliesslich des gewählten Start- und Ziel-Körperfettniveaus und Aktivitätsniveaus.
-  Wenn Sie das Startniveau aus der Schätzung eines Körperfotos übernommen haben, wird nur das
-  Niveau gespeichert, das Sie bestätigt haben, weder das Foto noch der geschätzte Prozentwert
-  (§3.7).
+  Wenn Sie das Startniveau aus einem Körper-Check übernommen haben, enthält das Ziel das Niveau, das
+  Sie bestätigt haben; das Ergebnis des Checks selbst wird wie unten beschrieben aufbewahrt.
 - Ihre Körper-Check-ins: Datum, Gewicht und Körperfettniveau, dazu, woher dieses Niveau stammt (von
-  Ihnen gewählt oder «Weiss ich nicht»). Das Körperfettniveau ist eine grobe Stufe wie
-  «Definiert», nie ein gemessener Prozentwert.
+  Ihnen gewählt, aus einem Körper-Check geschätzt oder «Weiss ich nicht»). Das Körperfettniveau ist
+  eine grobe Stufe wie «Definiert», nie ein gemessener Prozentwert.
 - Ihre Ernährung, wenn Sie den Bereich Ernährung einschalten: Mahlzeiten und Lebensmittel, die Sie
   erfassen, Essenspläne, gespeicherte oder gescannte Lebensmittel (ein Scan wird wie in §3.5
   nachgeschlagen) und Nahrungsergänzungen, die Sie verfolgen. Kalorien- und Proteinziele berechnet
@@ -84,12 +85,16 @@ oder eine Sicherung über einen Computer nutzen, sind Ihre Trainings-, Check-in-
 Teil dieser Sicherung und kommen beim Wiederherstellen zurück — zu Apples Bedingungen, nicht zu
 unseren.
 
-Ihr Name, Ihr Profilfoto, Ihr Start- (Vorher-)Foto und Ihre Fortschrittsfotos liegen getrennt von
-dieser Datenbank und nur auf diesem Gerät: mit dem stärksten Dateischutz von iOS (nur lesbar,
+Ihr Name, Ihr Profilfoto, Ihr Start- (Vorher-)Foto und Ihre Fortschrittsfotos, die Fotos von
+Körper-Checks, die Sie behalten, und die Ergebnisse Ihrer Körper-Checks (§3.7: der geschätzte
+Prozentwert und die Spanne, das Körperfettniveau, die Stärken und Fokusbereiche sowie Ihr
+Trainingsrang und Ihr Power Level zu diesem Zeitpunkt) liegen getrennt von dieser Datenbank und nur
+auf diesem Gerät: mit dem stärksten Dateischutz von iOS (nur lesbar,
 solange das Gerät entsperrt ist), von iCloud- und Computer-Sicherungen ausgeschlossen und nie
 synchronisiert oder hochgeladen. Jedes Foto wird beim Speichern neu kodiert, sodass Standort und
 andere Metadaten des Originals nicht erhalten bleiben. Weil sie in keiner Sicherung enthalten sind,
-kommen diese Fotos beim Wiederherstellen oder beim Wechsel auf ein neues Gerät nicht zurück.
+kommen diese Fotos und Ergebnisse beim Wiederherstellen oder beim Wechsel auf ein neues Gerät nicht
+zurück.
 
 Widgets auf Ihrem Home-Bildschirm und Sperrbildschirm zeigen einige Werte aus der App, zum
 Beispiel Ihren Rang, Ihre Trainingswoche oder die Kalorien und das Protein von heute. Sie lesen sie
@@ -137,12 +142,14 @@ Erlaubnis:
 - **Zum Fotografieren einer Mahlzeit**, wenn Sie im Bereich Ernährung eine Mahlzeit mit einem Foto
   erfassen. Das Foto wird wie in §3.6 beschrieben zur Auswertung gesendet und nicht gespeichert.
   Sie können stattdessen auch ein Foto aus Ihrer Mediathek wählen.
-- **Zum Aufnehmen eines Körperfotos** bei der Einrichtung, wenn Sie Ihren Körperfettanteil
-  schätzen lassen wollen. Das Foto wird wie in §3.7 beschrieben für die Schätzung gesendet und
-  nicht gespeichert, auch nicht auf Ihrem Telefon. Sie können stattdessen auch ein Foto aus Ihrer
-  Mediathek wählen.
+- **Zum Aufnehmen der Fotos eines Körper-Checks**, bei der Einrichtung oder in der App. Die Fotos
+  werden wie in §3.7 beschrieben für die Schätzung gesendet und nur dann auf Ihrem Telefon
+  gespeichert, wenn Sie **Foto behalten** wählen. Während Sie ein Foto ausrichten, prüft Ranked das
+  Kamerabild auf Ihrem Telefon auf Ihre Haltung und das Licht; nichts von dieser Prüfung wird
+  gesendet. Sie können stattdessen auch Fotos aus Ihrer Mediathek wählen.
 
-Ausser dem Körperfoto in §3.7 wertet Ranked keine Fotos Ihres Körpers aus. Den Kamerazugriff
+Ausser dem Körper-Check in §3.7 und seiner Prüfung der Haltung auf Ihrem Telefon wertet Ranked
+keine Fotos Ihres Körpers aus. Den Kamerazugriff
 können Sie jederzeit in den iOS-Einstellungen entziehen.
 
 ---
@@ -156,15 +163,17 @@ genutzt wird. Die App sendet eine feste Liste von Ereignissen:
 
 - welchen Schritt der Einrichtung Sie erreicht, abgeschlossen oder zurückgegangen sind und wie
   lange jeder dauerte;
-- einige Antworten aus der Einrichtung, nur als feste Auswahl oder Anzahl: die Art des Ziels, Ihre
-  Ausrüstungsstufe, Trainingstage pro Woche, Übungen pro Einheit, Ihr grösstes Hindernis, ob Sie
-  die Vergleichs- und Kraftfragen beantwortet haben, was Sie auf der Seite zum Körperfoto gewählt
-  haben (Foto, später, nein oder abgebrochen, während das Foto ausgewertet wurde), wie Sie Ihr
-  Start-Körperfettniveau festgelegt haben (aus dem Körperfoto, von Hand oder «Ich weiss es
-  nicht»), ob Sie auf der Seite der Einrichtung **Apple Health verbinden** getippt haben, welche
-  erste Einheit Sie gewählt haben, ob Sie Erinnerungen eingeschaltet haben und ob Sie am Ende der
-  Einrichtung das Versprechen abgegeben haben. Körpermasse, Ihr Geschlecht, das Körperfoto, die
-  Schätzung, das Körperfettniveau selbst und freier Text gehören nie dazu;
+- einige Antworten aus der Einrichtung, nur als feste Auswahl oder Anzahl: wo Sie Ranked gefunden
+  haben (eine von neun festen Antworten auf «Wie hast du Ranked gefunden?», etwa Instagram, App
+  Store oder Freunde oder Familie), die Art des Ziels, Ihre Ausrüstungsstufe, Trainingstage pro
+  Woche, Übungen pro Einheit, Ihr grösstes Hindernis, ob Sie die Vergleichs- und Kraftfragen
+  beantwortet haben, was Sie auf der Seite zum Körper-Check gewählt haben (Foto, später, nein oder
+  abgebrochen, während die Fotos ausgewertet wurden), wie Sie Ihr Start-Körperfettniveau festgelegt
+  haben (aus dem Körper-Check, von Hand oder «Ich weiss es nicht»), ob Sie auf der Seite der
+  Einrichtung **Apple Health verbinden** getippt haben, welche erste Einheit Sie gewählt haben, ob
+  Sie Erinnerungen eingeschaltet haben und ob Sie am Ende der Einrichtung das Versprechen abgegeben
+  haben. Körpermasse, Ihr Geschlecht, die Körperfotos, die Schätzung, das Körperfettniveau selbst
+  und freier Text gehören nie dazu;
 - was die Ersteinstufung ergab: wie viele Skill-Linien und Stufen Sie angegeben haben, welchen
   Skill Sie als Ziel gewählt haben, Ihr Startrang und der Rang jeder Ihrer sechs Körperregionen;
 - wann der Kaufbildschirm gezeigt oder geschlossen wurde, welche Version davon, welche Pläne,
@@ -194,10 +203,18 @@ die Sie in Ranked gewählt haben, und ob sie aus dem App Store oder als Testvers
 wurde. Wie jeder Internetdienst erhält PostHog die IP-Adresse der Anfrage; daraus kann es einen
 ungefähren Ort (Land oder Stadt) ableiten.
 
+**Wo Sie Ranked gefunden haben:** Ihre Antwort auf «Wie hast du Ranked gefunden?» wird auf Ihrem
+Gerät gespeichert, damit die Frage nur einmal kommt. Mit Ihrer Einwilligung wird sie mit dem
+Ereignis dieses Schritts der Einrichtung gesendet, und danach fügt die App sie jedem späteren
+Ereignis hinzu (`acquisition_source`), damit wir sehen, wie Menschen Ranked finden. Sie wird nur
+als Teil von Ereignissen gesendet: Ranked legt sie bei PostHog nicht als Eigenschaft eines Profils
+ab. *Lokale Trainingsdaten löschen* (§8) entfernt die gespeicherte Antwort.
+
 **Was nicht darin ist:** kein Name, keine Kontaktdaten aus dem Feedback-Formular, keine Kennung
 Ihres Apple-Accounts, kein Alter, kein Geschlecht, keine Grösse und kein Körpergewicht, keine Daten
-aus Apple Health, keine Fotos, keine Schätzung des Körperfettanteils, keine Beschreibungen von
-Mahlzeiten, keine Ernährungseinträge und keine einzelnen Trainingseinträge.
+aus Apple Health, keine Fotos, keine Schätzung des Körperfettanteils, keine Stärken oder
+Fokusbereiche aus einem Körper-Check, keine Beschreibungen von Mahlzeiten, keine Ernährungseinträge
+und keine einzelnen Trainingseinträge.
 
 **Wie Ereignisse zusammengefasst werden:** Nachdem Sie das Teilen von Nutzungsdaten gewählt haben,
 erzeugt PostHog auf Ihrem Gerät eine dauerhafte, zufällige Kennung und fasst die Ereignisse
@@ -263,15 +280,18 @@ verlangen.
 
 ### 3.4 Anleitungsvideos (YouTube)
 
-Auf Übungsseiten erscheint zunächst ein lokal gespeichertes Vorschaubild. Erst wenn Sie darauf
-tippen, um das Video abzuspielen, lädt Ranked den eingebetteten YouTube-Player. Bei dieser Anfrage
-erhält Google/YouTube Ihre Netzwerkadresse, Browser- und Player-Anfragedaten, die feste Video-ID und
-eine Herkunftsangabe, die Ranked als App nennt. Ranked fügt weder Ihren Namen noch Körpermasse,
-Trainingsprotokolle, Trainingspläne oder Kennungen von PostHog oder RevenueCat hinzu. Sie können die
-Übung auch ohne das Video verwenden. Über den gesonderten Link **Auf YouTube ansehen** verlassen Sie
-Ranked. Die [Datenschutzerklärung von Google](https://policies.google.com/privacy) beschreibt die
-dortige Datenbearbeitung und Aufbewahrung; Ranked kann Daten, die YouTube gespeichert hat, nicht
-löschen.
+Übungsseiten zeigen eine Video-Kachel, die die App selbst zeichnet, und die Kraftfragen der
+Einrichtung zeigen eine Zeichnung der Übung mit einem Abspielzeichen und dem Hinweis «Video von
+YouTube». Beim Öffnen einer Seite wird nichts von YouTube geladen: Erst wenn Sie auf die Kachel oder
+die Zeichnung tippen, um das Video abzuspielen, lädt Ranked den eingebetteten YouTube-Player. In der
+Einrichtung läuft der Ausschnitt dann stumm und in einer Schleife auf derselben Seite. Bei dieser
+Anfrage erhält Google/YouTube Ihre Netzwerkadresse, Browser- und Player-Anfragedaten, die feste
+Video-ID und eine Herkunftsangabe, die Ranked als App nennt. Ranked fügt weder Ihren Namen noch
+Körpermasse, Trainingsprotokolle, Trainingspläne oder Kennungen von PostHog oder RevenueCat hinzu.
+Sie können die Übung auch ohne das Video verwenden. Über den gesonderten Link **Auf YouTube
+ansehen** verlassen Sie Ranked. Die [Datenschutzerklärung von
+Google](https://policies.google.com/privacy) beschreibt die dortige Datenbearbeitung und
+Aufbewahrung; Ranked kann Daten, die YouTube gespeichert hat, nicht löschen.
 
 ### 3.5 Barcode-Suche und Produktsuche (Open Food Facts)
 
@@ -346,8 +366,9 @@ Was mit einem Foto oder einer Beschreibung einer Mahlzeit geschieht:
   und schreibt nichts davon in ihr Protokoll. Pro Aufruf enthält ihr Protokoll nur den Status des
   Ergebnisses, die Dauer, ob ein Foto oder eine Beschreibung gesendet wurde, die Anzahl der
   erkannten Lebensmittel oder, wenn keines erkannt wurde, die Art des Grundes, und den Umfang der
-  KI-Verarbeitung (Token für Eingabe und Ausgabe). Es enthält kein Foto, keine Beschreibung, keine
-  Antwort der KI und keine Nutzerkennung.
+  KI-Verarbeitung (Token für Eingabe und Ausgabe, einschliesslich derer der festen Anweisung, die
+  Anthropic aus einem kurzlebigen Zwischenspeicher wiederverwendet). Es enthält kein Foto, keine
+  Beschreibung, keine Antwort der KI und keine Nutzerkennung.
 - Für ein Tageslimit pro Nutzer und eines über alle Nutzer speichert Supabase Ihre zufällige
   Nutzerkennung, das Datum und die Anzahl der an diesem Tag gesendeten Fotos und Beschreibungen.
   Wie lange diese Zähler aufbewahrt werden, steht in §7.
@@ -368,69 +389,107 @@ Fotos und Beschreibungen von Mahlzeiten gehen weder an PostHog noch an RevenueCa
 Lebensmittel jederzeit erfassen, ohne dass ein Foto oder eine Beschreibung an Anthropic geht: indem
 Sie sie suchen, einen Barcode scannen oder sie ohne die oben genannte Zustimmung beschreiben.
 
-### 3.7 Schätzung des Körperfettanteils aus einem Foto (Supabase und Anthropic)
+### 3.7 Körper-Check: Schätzung des Körperfettanteils aus Fotos (Supabase und Anthropic)
 
-Bei der Einrichtung kann Ranked anbieten, Ihren Körperfettanteil aus einem Foto Ihres Oberkörpers
-zu schätzen, bevor Sie Ihr Start-Körperfettniveau wählen. Die Seite wird nur angeboten, wenn das
-Alter, das Sie bei der Einrichtung angegeben haben, 18 Jahre oder mehr beträgt. Sie ist freiwillig:
-Sie können **Später** oder **Nein** tippen oder das Niveau selbst wählen.
+Der Körper-Check schätzt Ihren Körperfettanteil aus einem Foto Ihres Körpers von vorne und, wenn Sie
+wollen, einem zweiten von hinten, und nennt zwei Stärken und zwei Fokusbereiche unter sechs
+Körperregionen (Schultern, Brust, Rücken, Arme, Bauch und Beine). Sie können ihn bei der
+Einrichtung machen, bevor Sie Ihr Start-Körperfettniveau wählen, und später in der App, wo Ranked
+alle vier Wochen einen neuen Check vorschlägt. Er wird nur angeboten, wenn das Alter, das Sie bei
+der Einrichtung angegeben haben, 18 Jahre oder mehr beträgt. Er ist freiwillig: Bei der Einrichtung
+können Sie **Später** oder **Nein** tippen, **Ohne Scan weiter** gehen oder das Niveau selbst
+wählen; in der App können Sie stattdessen jederzeit ein Körper-Check-in ohne Fotos eintragen
+(**Ohne Foto eintragen**).
 
-Bevor etwas gesendet wird, sagt Ihnen die Seite, wohin das Foto geht: «Dein Foto und dein
+Bevor etwas gesendet wird, sagt Ihnen eine Seite, wohin die Fotos gehen: «Deine Fotos und dein
 Geschlecht gehen an den KI-Dienst Claude von Anthropic in den USA.» — oder, wenn Sie Ihr Geschlecht
-nicht angegeben haben, «Dein Foto geht an den KI-Dienst Claude von Anthropic in den USA.» — und dass
-Ranked das Foto nicht speichert, auch nicht auf Ihrem iPhone. Die Kamera öffnet sich erst, wenn Sie
-auf **Foto aufnehmen** tippen, und Ihre Mediathek erst, wenn Sie auf **Foto hinzufügen** tippen;
-iOS fragt in diesem Moment nach dem Kamerazugriff. Ein Foto, das Sie auf dieser Seite aufnehmen oder
-auswählen, wird gesendet; das ist Ihre Einwilligung für dieses Foto. Ohne sie wird nichts gesendet.
+nicht angegeben haben, «Deine Fotos gehen an den KI-Dienst Claude von Anthropic in den USA.» — und
+dass Ranked ein Foto nur behält, wenn Sie das wählen, und nur auf diesem iPhone. Bei der
+Einrichtung kommt diese Seite vor dem Scan, und die Kamera öffnet sich erst, wenn Sie auf **Foto
+aufnehmen** (oder **Foto hinzufügen**) tippen. In der App kommt die Seite vor Ihrem ersten Check,
+ausser Sie haben schon bei der Einrichtung einen gemacht, und Sie stimmen mit **Weiter** zu; Ranked
+vermerkt das auf Ihrem Telefon und öffnet spätere Checks direkt mit der Kamera. iOS fragt beim
+ersten Öffnen der Kamera nach dem Kamerazugriff; Sie können auch Fotos aus Ihrer Mediathek wählen.
+Die Fotos werden erst gesendet, nachdem Sie sie aufgenommen oder ausgewählt und beantwortet haben,
+ob Sie sie behalten wollen. Indem Sie die Fotos eines Checks aufnehmen oder auswählen, willigen Sie
+für diesen Check ein; ohne das wird nichts gesendet.
 
-Was mit einem Körperfoto geschieht:
+Während Sie ein Foto ausrichten, prüft Ranked im Kamerabild auf Ihrem Telefon Ihre Haltung und das
+Licht. Für einen späteren Check zeigt es Ihre zuletzt behaltenen Fotos durch die Kamera, damit Sie
+gleich stehen können, und vergleicht die Haltung auf Ihrem Telefon. Nichts davon wird gesendet.
 
-- Ranked verkleinert das Foto auf Ihrem Telefon (höchstens 1'024 Pixel an der langen Seite) und
-  macht daraus ein neues Bild ohne Standort und andere Metadaten. Ranked behält es nur im
-  Arbeitsspeicher der App, bis die Antwort da ist, damit dasselbe Foto nach einem Fehler noch einmal
-  gesendet werden kann, und speichert es nie auf Ihrem Telefon.
-- Die App sendet das Foto zusammen mit Ihrem Geschlecht, wie Sie es bei der Einrichtung angegeben
-  haben («männlich» oder «weiblich»), oder ohne Geschlecht, wenn Sie keines angegeben haben, an
-  eine Serverfunktion von Ranked bei **Supabase** (`body-photo`). Dafür meldet sich die App anonym
-  bei Supabase an, mit einer eigenen zufälligen Nutzerkennung, die Supabase erzeugt und die von der
-  für Fotos von Mahlzeiten getrennt ist (§3.6). Das ist kein Konto: Es enthält keinen Namen, keine
-  E-Mail-Adresse und keinen Apple-Account. Die Anmeldung liegt im Schlüsselbund des iPhones und kann
-  dort bleiben, nachdem die App gelöscht wurde.
+Was mit den Fotos eines Körper-Checks geschieht:
+
+- Ranked macht aus jedem Foto ein neues Bild ohne Standort und andere Metadaten und verkleinert es
+  für das Senden auf Ihrem Telefon (höchstens 1'200 Pixel an der langen Seite).
+- Die App sendet das Foto von vorne, das Foto von hinten, falls Sie eines aufgenommen haben, und Ihr
+  Geschlecht, wie Sie es bei der Einrichtung angegeben haben («männlich» oder «weiblich»), oder kein
+  Geschlecht, wenn Sie keines angegeben haben, in einer einzigen Anfrage an eine Serverfunktion von
+  Ranked bei **Supabase** (`body-photo`). Dafür meldet sich die App anonym bei Supabase an, mit
+  einer eigenen zufälligen Nutzerkennung, die Supabase erzeugt und die von der für Fotos von
+  Mahlzeiten getrennt ist (§3.6). Das ist kein Konto: Es enthält keinen Namen, keine E-Mail-Adresse
+  und keinen Apple-Account. Die Anmeldung liegt im Schlüsselbund des iPhones und kann dort bleiben,
+  nachdem die App gelöscht wurde.
 - Die Anfrage nimmt denselben Weg wie in §3.6: Sie kommt zuerst im Netzwerk von **Cloudflare** an,
   und die App legt die Serverfunktion auf die Region von Supabase in **Frankfurt, Deutschland (EU)**
   fest, wo auch die Datenbank mit den unten beschriebenen Zählern und der anonymen Nutzerkennung
   steht.
-- Von Frankfurt aus gibt die Serverfunktion das Foto und Ihr Geschlecht an **Anthropic** und dessen
+- Von Frankfurt aus gibt die Serverfunktion die Fotos und Ihr Geschlecht an **Anthropic** und dessen
   KI-Modell Claude weiter, mit einer festen Anweisung, nur die sichtbare Körperzusammensetzung zu
-  beurteilen und den Körperfettanteil zu schätzen. Wenn Sie kein Geschlecht angegeben haben, teilt
-  die Serverfunktion Claude «männlich» mit, weil die Schätzung nur so getestet wurde; dieser Wert
-  stammt nicht von Ihnen. Anthropic erhält das Foto und diese Angabe, aber weder Ihre
-  Nutzerkennung noch Ihre Netzwerkadresse, Ihr Alter, Ihre Grösse oder Ihr Gewicht noch andere
-  Daten von Ranked. Das Foto wird nicht verwendet, um Sie zu identifizieren.
-- Anthropic antwortet mit einem geschätzten Körperfettanteil in Prozent und einer Spanne oder mit
-  der Angabe, dass das Foto zu wenig zeigt. Ranked zeigt Ihnen eine Spanne an und schlägt, wenn Sie
-  Ihr Geschlecht angegeben haben, ein Körperfettniveau vor. Sie bestätigen es oder wählen ein
-  anderes. Gespeichert wird auf Ihrem Telefon nur das Niveau, das Sie bestätigen (§2); das Foto,
-  der Prozentwert und die Spanne werden nicht gespeichert.
-- Das Ergebnis ist eine grobe Schätzung einer KI aus einem einzigen Foto. Es ist keine Messung,
+  beurteilen, den Körperfettanteil zu schätzen und die zwei am stärksten entwickelten Regionen sowie
+  die zwei Regionen zu nennen, in denen Training den sichtbarsten Unterschied machen würde, jeweils
+  im Vergleich mit dem übrigen Körper derselben Person, ohne das Aussehen zu bewerten und ohne Sie
+  mit anderen Menschen zu vergleichen. Ohne Foto von hinten wird der Rücken nicht beurteilt. Wenn
+  Sie kein Geschlecht angegeben haben, teilt die Serverfunktion Claude «männlich» mit, weil die
+  Schätzung nur so getestet wurde; dieser Wert stammt nicht von Ihnen. Anthropic erhält die Fotos
+  und diese Angabe, aber weder Ihre Nutzerkennung noch Ihre Netzwerkadresse, Ihr Alter, Ihre Grösse
+  oder Ihr Gewicht noch andere Daten von Ranked. Die Fotos werden nicht verwendet, um Sie zu
+  identifizieren.
+- Anthropic antwortet mit einem geschätzten Körperfettanteil in Prozent und einer Spanne, zwei
+  Stärken und zwei Fokusbereichen oder mit der Angabe, dass die Fotos zu wenig zeigen. Ranked zeigt
+  Ihnen eine Spanne, ein Körperfettniveau, wenn Sie Ihr Geschlecht angegeben haben, und die Regionen
+  in Worten — nie einen Wert pro Region. Bei der Einrichtung bestätigen Sie das Niveau oder wählen
+  ein anderes. Nennt die Antwort die Regionen nicht eindeutig, zeigt Ranked keine.
+- Das Ergebnis ist eine grobe Schätzung einer KI aus einem oder zwei Fotos. Es ist keine Messung,
   keine medizinische Beurteilung und keine Diagnose.
-- Wenn Sie auf **Stufe selbst wählen** tippen, während das Foto ausgewertet wird, wartet Ranked
-  nicht mehr auf die Antwort. Ein Foto, das Ihr Telefon bereits verlassen hat, kann trotzdem noch
-  ausgewertet werden, aber Ranked verwirft die Antwort.
-- Die Serverfunktion speichert weder das Foto noch Ihr Geschlecht noch die Antwort und schreibt
+- Auf Ihrem Telefon speichert Ranked das Ergebnis des Checks: das Datum, den geschätzten Prozentwert
+  und die Spanne, das Körperfettniveau, die Stärken und Fokusbereiche, ob es ein Foto von hinten gab,
+  und Ihren Trainingsrang und Ihr Power Level in diesem Moment, damit der nächste Check damit
+  verglichen werden kann; dazu ein Körper-Check-in (§2). Ein Check aus der Einrichtung wird erst
+  gespeichert, wenn Sie die Einrichtung abschliessen. Die Fotos werden nur gespeichert, wenn Sie
+  **Foto behalten** wählen; dann werden sie wie Ihre Fortschrittsfotos aufbewahrt (§2). Wenn Sie
+  **Nicht behalten** wählen, werden die Fotos nie in den Speicher Ihres Telefons geschrieben: Ranked
+  hält sie nur im Arbeitsspeicher der App, solange es sie braucht (bis die Antwort da ist, damit sie
+  nach einem Fehler noch einmal gesendet werden können, und bei der Einrichtung, bis Sie sie
+  abschliessen), und verwirft sie dann.
+- Wenn Ranked die nächsten Wochen Ihres Trainingsplans erstellt, verwendet es dafür auf Ihrem
+  Telefon die Fokusbereiche Ihres neuesten Checks.
+- Wenn Sie bei der Einrichtung auf **Stufe selbst wählen** tippen, während die Fotos ausgewertet
+  werden, wartet Ranked nicht mehr auf die Antwort. Fotos, die Ihr Telefon bereits verlassen haben,
+  können trotzdem noch ausgewertet werden, aber Ranked verwirft die Antwort.
+- Die Serverfunktion speichert weder die Fotos noch Ihr Geschlecht noch die Antwort und schreibt
   nichts davon in ihr Protokoll. Pro Aufruf enthält ihr Protokoll nur den Status des Ergebnisses,
   die Dauer und den Umfang der KI-Verarbeitung (Token für Eingabe und Ausgabe). Es enthält kein
-  Foto, kein Geschlecht, keine Schätzung und keine Nutzerkennung.
+  Foto, kein Geschlecht, keine Schätzung, keine Regionen und keine Nutzerkennung.
 - Für ein Tageslimit pro Nutzer und eines über alle Nutzer speichert Supabase Ihre zufällige
-  Nutzerkennung, das Datum und die Anzahl der an diesem Tag gesendeten Körperfotos. Wie lange diese
-  Zähler aufbewahrt werden, steht in §7.
+  Nutzerkennung, das Datum und die Anzahl der an diesem Tag gesendeten Körper-Checks; ein Foto von
+  vorne und eines von hinten zählen als ein Check. Wie lange diese Zähler aufbewahrt werden, steht
+  in §7.
 - Für die anonyme Anmeldung, die technischen Protokolle von Supabase und die Dauer, während der
   Anthropic eine Anfrage aufbewahrt, gilt dasselbe wie in §3.6; die anonyme Nutzerkennung des
-  Körperfotos wird wie in §7 beschrieben gelöscht.
+  Körper-Checks wird wie in §7 beschrieben gelöscht.
 
-Körperfotos, das mit ihnen gesendete Geschlecht und die Schätzungen gehen weder an PostHog noch an
-RevenueCat. Wenn Sie Nutzungsstatistiken teilen, erfährt PostHog nur, was Sie auf der Seite gewählt
-und wie Sie Ihr Körperfettniveau festgelegt haben (§3.1).
+Vier Wochen nach Ihrem neuesten Check kann Ranked Sie mit einer lokalen Mitteilung an den nächsten
+erinnern, nur wenn Sie Mitteilungen für Ranked bereits erlaubt haben; ihr Text nennt keinen
+Körperwert (§4). Wenn Sie Ihre Körper-Check-Karte teilen, zeigt sie Ihren Trainingsrang, wie viele
+Monate Sie dabei sind, und Ihre Serie von Checks — nie ein Foto, eine Spanne, ein Körperfettniveau
+oder eine Region — und sie verlässt Ihr Telefon nur über das Teilen-Menü von iOS, dorthin, wohin Sie
+wählen.
+
+Körperfotos, das mit ihnen gesendete Geschlecht, die Schätzungen sowie die Stärken und
+Fokusbereiche gehen weder an PostHog noch an RevenueCat. Wenn Sie Nutzungsstatistiken teilen,
+erfährt PostHog nur, was Sie auf der Seite der Einrichtung gewählt und wie Sie Ihr
+Körperfettniveau festgelegt haben (§3.1), und welche Bildschirme Sie öffnen.
 
 ---
 
@@ -438,22 +497,24 @@ und wie Sie Ihr Körperfettniveau festgelegt haben (§3.1).
 
 - **Keine App-Konten.** Sie legen nie ein Konto an und melden sich nie an. Wenn Sie zustimmen,
   führt PostHog ein pseudonymes Nutzungsprofil; für Fotos und Beschreibungen von Mahlzeiten und
-  getrennt davon für das Körperfoto führt Supabase je eine anonyme, zufällige Nutzerkennung (§3.6,
+  getrennt davon für den Körper-Check führt Supabase je eine anonyme, zufällige Nutzerkennung (§3.6,
   §3.7). Ranked führt kein Konto mit Ihrem Namen oder Ihren Kontaktdaten.
 - **Kein Schreiben in Apple Health.** Ranked liest nur die in §2.1 genannten Daten, nur wenn Sie
   das veranlassen, und behält keinen der Schlaf- und Herzwerte.
-- **Kein Hochladen Ihrer gespeicherten Fotos.** Ihr Profilfoto, Ihr Startfoto und Ihre
-  Fortschrittsfotos bleiben auf Ihrem Gerät (§2). Gesendet wird nur ein Foto einer Mahlzeit, das
-  Sie auswerten lassen (§3.6), oder ein Körperfoto, das Sie bei der Einrichtung senden (§3.7), und
-  keines davon wird gespeichert.
-- **Keine Auswertung Ihrer gespeicherten Fotos.** Ihr Profilfoto, Ihr Startfoto und Ihre
-  Fortschrittsfotos werden nie ausgewertet. Nur ein Körperfoto, das Sie bei der Einrichtung selbst
-  senden, wird für eine Schätzung verwendet (§3.7).
+- **Kein Hochladen Ihrer gespeicherten Fotos.** Ihr Profilfoto, Ihr Startfoto, Ihre
+  Fortschrittsfotos und die Fotos von Körper-Checks, die Sie behalten, bleiben auf Ihrem Gerät (§2).
+  Gesendet werden nur ein Foto einer Mahlzeit, das Sie auswerten lassen (§3.6), oder die Fotos eines
+  Körper-Checks, den Sie starten (§3.7), und der Server bewahrt keines davon auf.
+- **Keine KI-Auswertung Ihrer gespeicherten Fotos.** Ihr Profilfoto, Ihr Startfoto, Ihre
+  Fortschrittsfotos und die Fotos von Körper-Checks, die Sie behalten, werden nie zur Auswertung
+  gesendet. Für einen neuen Körper-Check zeigt Ranked Ihre zuletzt behaltenen Fotos nur durch die
+  Kamera und vergleicht Ihre Haltung damit auf Ihrem Telefon; für eine Schätzung werden nur die
+  neuen Fotos verwendet, die Sie für einen Check aufnehmen oder auswählen (§3.7).
 - **Kein Tracking über Apps oder Websites hinweg**, keine Werbe-ID, keine Werbung in der App, keine
   Daten, die an Datenhändler verkauft oder weitergegeben werden.
-- **Kein Push-Server.** Die Erinnerungen, die Ranked senden kann, werden lokal auf Ihrem Telefon
-  geplant; nichts davon verlässt das Gerät. Sie werden vor der ersten gefragt, und Sie können sie
-  in den iOS-Einstellungen jederzeit abschalten.
+- **Kein Push-Server.** Die Erinnerungen, die Ranked senden kann, auch die an den nächsten
+  Körper-Check (§3.7), werden lokal auf Ihrem Telefon geplant; nichts davon verlässt das Gerät. Sie
+  werden vor der ersten gefragt, und Sie können sie in den iOS-Einstellungen jederzeit abschalten.
 
 ---
 
@@ -467,7 +528,7 @@ und wie Sie Ihr Körperfettniveau festgelegt haben (§3.1).
 | Daten aus Apple Health (§2.1) | Ihre Einwilligung, die Sie in der Abfrage von iOS geben und dort jederzeit widerrufen können. Die Daten werden nur auf Ihrem Gerät bearbeitet. |
 | Kamera (§2.2) | Ihre Anfrage: Sie starten die Kamera selbst und erlauben sie in iOS. Ein Barcode-Bild wird nur auf Ihrem Gerät bearbeitet. |
 | Foto oder Beschreibung einer Mahlzeit (§3.6) | Ihre Einwilligung, die Sie vor dem ersten Foto geben und jederzeit in den Einstellungen widerrufen können, siehe §8 |
-| Schätzung des Körperfettanteils aus einem Foto (§3.7) | Ihre ausdrückliche Einwilligung, die Sie auf der Seite vor dem Foto geben, indem Sie dieses Foto aufnehmen oder auswählen. Weil das Foto und die Schätzung Ihren Körper betreffen, behandeln wir sie als Gesundheitsdaten: Art. 9 Abs. 2 lit. a DSGVO; nach revDSG als besonders schützenswerte Personendaten (Art. 6 Abs. 7 lit. a revDSG). |
+| Körper-Check: Schätzung des Körperfettanteils aus Fotos (§3.7) | Ihre ausdrückliche Einwilligung, die Sie auf der Seite vor den Fotos geben: bei der Einrichtung, indem Sie dort die Fotos aufnehmen oder auswählen; in der App mit **Weiter** vor Ihrem ersten Check (ausser Sie haben schon bei der Einrichtung einen gemacht) und danach, indem Sie die Fotos jedes Checks aufnehmen oder auswählen. Weil die Fotos, die Schätzung und die Stärken und Fokusbereiche Ihren Körper betreffen, behandeln wir sie als Gesundheitsdaten: Art. 9 Abs. 2 lit. a DSGVO; nach revDSG als besonders schützenswerte Personendaten (Art. 6 Abs. 7 lit. a revDSG). |
 
 **Hier gelten zwei Rechtsordnungen, nicht eine.** Ranked wird aus der Schweiz betrieben, daher
 regelt das revidierte Schweizer Datenschutzgesetz (**revDSG**, in Kraft seit September 2023) diese
@@ -485,14 +546,14 @@ revDSG.
   beschriebenen Kaufdaten und die Hilfe zu Abonnements dort.
 - **Open Food Facts** erhält Barcode-Anfragen und Produktsuchen (§3.5) auf seinen eigenen Servern.
 - **Supabase, Inc.** hat seinen Sitz in den Vereinigten Staaten. Es betreibt die Serverfunktionen
-  für Fotos und Beschreibungen von Mahlzeiten (§3.6) und für das Körperfoto (§3.7) in seiner Region
+  für Fotos und Beschreibungen von Mahlzeiten (§3.6) und für den Körper-Check (§3.7) in seiner Region
   in Frankfurt, Deutschland (EU); die Datenbank mit den Zählern und den anonymen Nutzerkennungen
   steht ebenfalls in Frankfurt.
 - Bei **Cloudflare** kommt jede Anfrage an Supabase zuerst an; Cloudflare leitet sie an Supabase
   weiter (§3.6, §3.7).
 - **Anthropic, PBC** hat seinen Sitz in den Vereinigten Staaten und wertet Fotos und Beschreibungen
-  von Mahlzeiten (§3.6) sowie Körperfotos mit dem dazu gesendeten Geschlecht (§3.7) aus, die es aus
-  der Region Frankfurt von Supabase erhält.
+  von Mahlzeiten (§3.6) sowie die Fotos eines Körper-Checks mit dem dazu gesendeten Geschlecht
+  (§3.7) aus, die es aus der Region Frankfurt von Supabase erhält.
 
 ---
 
@@ -508,18 +569,19 @@ genau das verlangt die Überprüfung eines Abonnements.
 Schlaf- und Herzwerte aus Apple Health werden nicht aufbewahrt: Sie sind weg, wenn die App
 geschlossen wird.
 
-Fotos und Beschreibungen von Mahlzeiten, Körperfotos, das mit einem Körperfoto gesendete Geschlecht
-und die Antworten der KI bewahren weder Ranked noch seine Serverfunktionen auf. Bei Supabase löscht
-ein automatischer Lauf einmal am Tag:
+Fotos und Beschreibungen von Mahlzeiten, Körperfotos, das mit ihnen gesendete Geschlecht und die
+Antworten der KI bewahren die Serverfunktionen von Ranked nicht auf. Auf Ihrem Telefon bewahrt
+Ranked nur auf, was §2 und §3.7 beschreiben. Bei Supabase löscht ein automatischer Lauf einmal am
+Tag:
 
 - die Zähler für die täglichen Limits der Fotos und Beschreibungen von Mahlzeiten und die der
-  Körperfotos, sobald sie älter als 30 Tage sind;
+  Körper-Checks, sobald sie älter als 30 Tage sind;
 - die anonyme Nutzerkennung für Fotos und Beschreibungen von Mahlzeiten samt ihren Anmeldungen
   (IP-Adresse und User-Agent) spätestens 91 Tage nach dem letzten Foto oder der letzten
   Beschreibung einer Mahlzeit, die mit ihr gesendet wurden; eine anonyme Nutzerkennung, mit der nie
   etwas gesendet wurde, 90 bis 91 Tage nach ihrem Anlegen;
-- die anonyme Nutzerkennung für das Körperfoto samt ihren Anmeldungen und Zählern 90 bis 91 Tage
-  nach ihrem Anlegen.
+- die anonyme Nutzerkennung für den Körper-Check samt ihren Anmeldungen und Zählern 90 bis 91 Tage
+  nach ihrem Anlegen. Der nächste Körper-Check meldet sich dann mit einer neuen an.
 
 Diese Fristen setzen voraus, dass der tägliche Lauf gelingt; fällt einer aus, löscht der nächste,
 was fällig ist. Wenn Sie *Lokale Trainingsdaten löschen* wählen, versucht Ranked, die anonyme
@@ -528,6 +590,10 @@ Protokolle von Supabase werden wie in §3.6 beschrieben aufbewahrt. Wie lange An
 aufbewahrt, regeln die Bedingungen von Anthropic.
 
 Die mit einer Produktsuche gefundenen Produkte bleiben höchstens 30 Tage auf Ihrem Gerät (§3.5).
+
+Die Ergebnisse Ihrer Körper-Checks und die Fotos von Körper-Checks, die Sie behalten, bleiben auf
+Ihrem Gerät, bis Sie den Check oder seine Fotos in der App löschen oder alle lokalen Daten löschen
+(§8).
 
 Alles andere auf Ihrem Gerät bleibt dort, bis Sie es in der App löschen oder die App löschen.
 
@@ -549,21 +615,27 @@ Sie können jederzeit:
   wieder. Ein Foto oder eine Beschreibung, die in diesem Moment hochgeladen wird, wird noch
   gesendet. Ihre anonyme Nutzerkennung bei Supabase bleibt bestehen und wird nach den Fristen in §7
   gelöscht.
-- **Über jedes Körperfoto entscheiden.** Für das Körperfoto gibt es keine gespeicherte
-  Einwilligung, die zu widerrufen wäre: Die Seite fragt vor jedem Foto, und Sie können stattdessen
-  **Später** oder **Nein** wählen. Ein gesendetes Körperfoto lässt sich nicht zurückholen, aber
-  nichts davon wird aufbewahrt (§3.7).
+- **Über jeden Körper-Check entscheiden.** Es wird nichts gesendet, solange Sie keinen Check
+  starten und seine Fotos aufnehmen oder auswählen; in der App können Sie stattdessen jederzeit ein
+  Check-in ohne Foto eintragen, und bei der Einrichtung können Sie **Später** oder **Nein** wählen.
+  Ihre Zustimmung vor dem ersten Check in der App wird nur auf Ihrem Telefon vermerkt; *Lokale
+  Trainingsdaten löschen* entfernt sie, und Ranked fragt dann vor dem nächsten Check erneut.
+  Gesendete Fotos lassen sich nicht zurückholen, aber der Server bewahrt nichts davon auf (§3.7).
+  Sie können einen Körper-Check in der App löschen, was auch sein Ergebnis und seine behaltenen
+  Fotos löscht, oder nur seine Fotos entfernen.
 - **Den Zugriff auf Apple Health beenden** unter Einstellungen ▸ Apple Health oder in der
   Health-App (§2.1), und **den Kamerazugriff beenden** in den iOS-Einstellungen.
 - **Lokale Trainingsdaten löschen** unter Einstellungen ▸ Konto und Daten ▸ *Lokale Trainingsdaten
   löschen*, oder die App löschen. Das entfernt die lokalen Daten der App, einschliesslich Ihrer
-  Körperzahlen, Körper-Check-ins, Ernährungseinträge, des Zwischenspeichers der Produktsuche und
-  Ihrer Fotos; Ihr App-Store-Abonnement wird dadurch nicht gekündigt. *Lokale Trainingsdaten
-  löschen* entfernt ausserdem Ihre Zustimmung zu Fotos und Beschreibungen von Mahlzeiten und beide
-  anonymen Anmeldungen bei Supabase (für Mahlzeiten und für das Körperfoto) vom Gerät, und Ranked
+  Körperzahlen, Körper-Check-ins, der Ergebnisse Ihrer Körper-Checks, Ernährungseinträge, des
+  Zwischenspeichers der Produktsuche, Ihrer Antwort auf «Wie hast du Ranked gefunden?» und Ihrer
+  Fotos; Ihr App-Store-Abonnement wird dadurch nicht gekündigt. *Lokale Trainingsdaten löschen*
+  entfernt ausserdem Ihre Zustimmung zu Fotos und Beschreibungen von Mahlzeiten, Ihre Zustimmung
+  zum Körper-Check, die geplante Erinnerung an den Körper-Check und beide anonymen Anmeldungen bei
+  Supabase (für Mahlzeiten und für den Körper-Check) vom Gerät, und Ranked
   versucht, die anonyme Nutzerkennung für Mahlzeiten bei Supabase sofort zu löschen. Gelingt das
   nicht, zum Beispiel ohne Netzverbindung, gelten die Fristen in §7. Die anonyme Nutzerkennung für
-  das Körperfoto wird nicht sofort gelöscht, sondern nach der Frist in §7. Wenn Sie nur die App
+  den Körper-Check wird nicht sofort gelöscht, sondern nach der Frist in §7. Wenn Sie nur die App
   löschen, werden beide anonymen Nutzerkennungen bei Supabase nach den Fristen in §7 gelöscht.
 - **Uns zu Daten fragen, die bereits an PostHog gesendet wurden.** Ranked hat kein Nutzerkonto in
   der App, aber der freiwillige, stabile Kaufwert kann Ereignisse mit demselben Abonnement
@@ -585,8 +657,8 @@ Schreiben Sie für jedes dieser Anliegen an **dylan.schmid538@gmail.com**.
 
 Ranked ist für Personen ab **16 Jahren**. Die App fragt bei der Einrichtung nach Ihrem Alter, weil
 die Rangformel davon abhängt, und sie richtet sich an niemanden, der jünger ist. Wir erheben
-wissentlich keine Daten von Personen unter 16 Jahren. Die Schätzung des Körperfettanteils aus einem
-Foto (§3.7) wird nur angeboten, wenn das angegebene Alter 18 Jahre oder mehr beträgt.
+wissentlich keine Daten von Personen unter 16 Jahren. Der Körper-Check (§3.7) wird bei der
+Einrichtung und in der App nur angeboten, wenn das angegebene Alter 18 Jahre oder mehr beträgt.
 
 ---
 
