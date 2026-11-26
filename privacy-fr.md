@@ -47,8 +47,8 @@ Sept types de données peuvent quitter votre appareil :
    avant la première photo (§3.6).
 7. **Des photos de votre corps** — une de face et, si vous le souhaitez, une de dos — avec votre
    sexe si vous l’avez indiqué, uniquement lorsque vous lancez un Body check pendant la
-   configuration ou dans l’application, après la page qui l’explique, et que vous prenez ou
-   choisissez les photos (§3.7).
+   configuration ou dans l’application et que vous prenez ou choisissez les photos ; une page
+   l’explique avant votre premier Body check (§3.7).
 
 Ranked ne vous suit pas à travers d’autres applications ou sites web et n’affiche aucune publicité.
 Elle ne lit des données d’Apple Santé qu’après que vous le lui avez demandé, et n’écrit rien dans
@@ -290,8 +290,8 @@ Les pages des exercices affichent une vignette vidéo dessinée par l’applicat
 force de la configuration affichent un dessin de l’exercice avec un symbole de lecture et la mention
 « Video from YouTube » (« vidéo de YouTube »). Rien n’est chargé depuis YouTube à l’ouverture d’une
 page : Ranked ne charge le lecteur YouTube intégré que lorsque vous touchez la vignette ou le dessin
-pour lire la vidéo. Dans la configuration, l’extrait est alors lu sans le son et en boucle sur la
-même page. Cette requête transmet à Google/YouTube votre adresse réseau et les données de requête
+pour lire la vidéo ; dans la configuration, l’extrait est alors lu sans le son et en boucle sur la
+même page. Le chargement du lecteur transmet à Google/YouTube votre adresse réseau et les données de requête
 du navigateur/lecteur, l’identifiant fixe de la vidéo, et une référence d’application identifiant
 Ranked. Ranked n’y ajoute ni votre nom, ni vos mesures corporelles, ni votre journal
 d’entraînement, ni votre plan d’entraînement, ni votre identifiant PostHog, ni votre identifiant
@@ -407,8 +407,8 @@ régions du corps (épaules, poitrine, dos, bras, abdominaux et jambes). Vous po
 la configuration, avant de choisir votre niveau de masse grasse de départ, puis plus tard dans
 l’application, où Ranked propose un nouveau Body check toutes les quatre semaines. Il n’est proposé
 que si l’âge que vous avez indiqué lors de la configuration est de 18 ans ou plus. Il est
-facultatif : pendant la configuration, vous pouvez toucher **Plus tard** ou **Non**, continuer sans
-scan (**Continue without a scan**) ou choisir vous-même le niveau ; dans l’application, vous pouvez
+facultatif : pendant la configuration, vous pouvez toucher **Plus tard** ou **Non**,
+**Continue without a scan** (« continuer sans scan ») ou choisir vous-même le niveau ; dans l’application, vous pouvez
 toujours enregistrer à la place un bilan corporel sans photos (**Log without a photo**,
 « enregistrer sans photo »).
 
@@ -420,7 +420,8 @@ vous n’avez pas indiqué votre sexe, « Your photos go to Anthropic’s AI ser
 — et que Ranked ne conserve une photo que si vous choisissez de la conserver, uniquement sur cet
 iPhone. Pendant la configuration, cette page précède le scan, et l’appareil photo ne s’ouvre que
 lorsque vous touchez
-**Prendre une photo** (ou **Ajouter une photo**). Dans l’application, la page précède votre premier
+**Prendre une photo** (sur un appareil dépourvu d’appareil photo, le bouton s’intitule
+**Ajouter une photo** et propose votre photothèque). Dans l’application, la page précède votre premier
 Body check, sauf si vous en avez déjà fait un pendant la configuration, et vous donnez votre accord
 avec **Continuer** ; Ranked le note sur votre téléphone et ouvre les Body checks suivants
 directement avec l’appareil photo. iOS demande l’accès à l’appareil photo la première fois que
@@ -505,9 +506,9 @@ quitte votre téléphone que par la feuille de partage d’iOS, vers la destinat
 
 Les photos de corps, votre sexe envoyé avec elles, les estimations ainsi que les points forts et les
 zones prioritaires ne sont envoyés ni à PostHog ni à RevenueCat. Si vous partagez des statistiques
-d’utilisation, PostHog apprend seulement ce que vous avez choisi sur la page de configuration et la
-manière dont vous avez fixé votre niveau de masse grasse (§3.1), ainsi que les écrans que vous
-ouvrez.
+d’utilisation, PostHog n’apprend au sujet du Body check que ce que vous avez choisi sur la page de
+configuration, la manière dont vous avez fixé votre niveau de masse grasse (§3.1) et, comme pour
+toute partie de l’application, ceux de ses écrans que vous ouvrez.
 
 ---
 
@@ -526,8 +527,9 @@ ouvrez.
   (§2). Seules une photo de repas que vous choisissez d’analyser (§3.6) ou les photos d’un Body
   check que vous lancez (§3.7) sont envoyées, et le serveur n’en conserve aucune.
 - **Aucune analyse par IA de vos photos enregistrées.** Votre photo de profil, votre photo de
-  départ, vos photos de progression et les photos de Body check que vous conservez ne sont jamais
-  envoyées pour analyse. Pour un nouveau Body check, Ranked se contente d’afficher vos dernières
+  départ et vos photos de progression ne sont jamais envoyées ni analysées. Une photo de Body check
+  que vous conservez a été envoyée une seule fois, pour son propre Body check (§3.7), et n’est plus
+  jamais envoyée ni analysée. Pour un nouveau Body check, Ranked se contente d’afficher vos dernières
   photos conservées à travers l’appareil photo et d’y comparer votre posture sur votre téléphone ;
   seules les nouvelles photos que vous prenez ou choisissez pour un Body check servent à une
   estimation (§3.7).
@@ -617,9 +619,10 @@ pendant laquelle Anthropic conserve une requête est régie par les conditions d
 Les produits trouvés par une recherche de produits sont conservés sur votre appareil pendant 30
 jours au plus (§3.5).
 
-Les résultats de vos Body checks et les photos de Body check que vous conservez restent sur votre
-appareil jusqu’à ce que vous supprimiez le Body check ou ses photos dans l’application, ou toutes les
-données locales (§8).
+Les résultats de vos Body checks restent sur votre appareil jusqu’à ce que vous supprimiez le Body
+check dans l’application ; les photos de Body check que vous conservez y restent jusqu’à ce que vous
+supprimiez le Body check ou seulement ses photos. La suppression de toutes les données locales ou de
+l’application supprime les uns et les autres (§8).
 
 Tout le reste sur votre appareil y reste jusqu’à ce que vous le supprimiez dans l’application ou que
 vous supprimiez l’application.

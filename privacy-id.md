@@ -40,8 +40,8 @@ Tujuh jenis data dapat meninggalkan perangkat Anda:
 6. **Foto makanan atau deskripsi makanan**, hanya jika Anda mencatat makanan dari foto atau mendeskripsikannya
    dengan kata-kata, dan hanya setelah Anda menyetujuinya sebelum foto pertama (§3.6).
 7. **Foto tubuh** — satu dari depan, dan satu dari belakang jika Anda mau — beserta jenis kelamin Anda jika Anda
-   memberikannya, hanya jika Anda memulai cek bentuk tubuh saat penyiapan atau di aplikasi, setelah halaman yang
-   menjelaskan hal ini, dan mengambil atau memilih foto-fotonya (§3.7).
+   memberikannya, hanya jika Anda memulai cek bentuk tubuh saat penyiapan atau di aplikasi dan mengambil atau
+   memilih foto-fotonya; sebuah halaman menjelaskan hal ini sebelum cek pertama Anda (§3.7).
 
 Ranked tidak melacak Anda di aplikasi atau situs web lain dan tidak menampilkan iklan. Ranked membaca data
 dari Apple Health hanya setelah Anda memintanya, dan tidak menulis apa pun ke Health (§2.1). Ranked menggunakan
@@ -244,8 +244,8 @@ melalui email ke **dylan.schmid538@gmail.com**.
 Halaman latihan menampilkan petak video yang digambar oleh aplikasi, dan pertanyaan kekuatan saat penyiapan
 menampilkan gambar latihan dengan tanda putar dan baris "Video from YouTube". Tidak ada apa pun yang dimuat dari
 YouTube saat halaman dibuka: hanya saat Anda mengetuk petak atau gambar tersebut untuk memutar video, Ranked
-memuat pemutar YouTube tertanam. Saat penyiapan, klip itu lalu diputar tanpa suara dan berulang di halaman yang
-sama. Permintaan tersebut memberikan kepada Google/YouTube alamat jaringan Anda dan
+memuat pemutar YouTube tertanam; saat penyiapan, klip itu lalu diputar tanpa suara dan berulang di halaman yang
+sama. Pemuatan pemutar memberikan kepada Google/YouTube alamat jaringan Anda dan
 data permintaan peramban/pemutar, ID video yang tetap, serta rujukan aplikasi yang menunjukkan Ranked. Ranked
 tidak menambahkan nama, ukuran tubuh, catatan latihan, rencana latihan, pengenal PostHog, atau
 pengenal RevenueCat Anda. Anda dapat menggunakan latihan tanpa memuat video. Tautan terpisah
@@ -345,7 +345,7 @@ dari belakang, serta menyebutkan dua keunggulan dan dua area fokus di antara ena
 punggung, lengan, perut, dan kaki). Anda dapat melakukannya saat penyiapan, sebelum Anda memilih tingkat lemak
 tubuh awal, dan kemudian di aplikasi, tempat Ranked menyarankan cek baru setiap empat minggu. Cek ini hanya
 ditawarkan jika usia yang Anda berikan saat penyiapan adalah 18 tahun atau lebih. Ini opsional: saat penyiapan,
-Anda dapat mengetuk **Nanti** atau **Tidak**, melanjutkan tanpa pemindaian (**Continue without a scan**), atau
+Anda dapat mengetuk **Nanti**, **Tidak**, atau **Continue without a scan**, atau
 memilih tingkatnya sendiri; di aplikasi, Anda selalu dapat mencatat check-in tubuh tanpa foto sebagai gantinya
 (**Log without a photo**).
 
@@ -353,7 +353,8 @@ Sebelum apa pun dikirim, sebuah halaman memberi tahu Anda ke mana foto-foto perg
 Anthropic’s AI service Claude in the USA." — atau, jika Anda tidak memberikan jenis kelamin, "Your photos go to
 Anthropic’s AI service Claude in the USA." — dan bahwa Ranked menyimpan foto hanya jika Anda memilih untuk
 menyimpannya, dan hanya di iPhone ini. Saat penyiapan, halaman ini muncul sebelum pemindaian, dan kamera dibuka
-hanya saat Anda mengetuk **Ambil foto** (atau **Tambah foto**). Di aplikasi, halaman ini muncul sebelum cek
+hanya saat Anda mengetuk **Ambil foto** (pada perangkat tanpa kamera, tombolnya bertuliskan **Tambah foto** dan
+menawarkan pustaka foto Anda). Di aplikasi, halaman ini muncul sebelum cek
 pertama Anda, kecuali Anda sudah melakukannya saat penyiapan, dan Anda menyatakan setuju dengan **Lanjut**; Ranked
 mencatat hal ini di ponsel Anda dan membuka cek berikutnya langsung dengan kamera. iOS meminta akses kamera saat
 kamera pertama kali dibuka; Anda juga dapat memilih foto dari pustaka Anda. Foto-foto itu baru dikirim setelah
@@ -424,8 +425,9 @@ Anda telah ikut serta, dan rangkaian cek Anda — tidak pernah foto, rentang, ti
 kartu itu meninggalkan ponsel Anda hanya melalui lembar berbagi iOS, ke tujuan yang Anda pilih.
 
 Foto tubuh, jenis kelamin Anda yang dikirim bersamanya, perkiraannya, serta keunggulan dan area fokus tidak dikirim
-ke PostHog atau RevenueCat. Jika Anda membagikan statistik penggunaan, PostHog hanya mengetahui apa yang Anda pilih
-di halaman penyiapan dan bagaimana Anda menetapkan tingkat lemak tubuh Anda (§3.1), serta layar mana yang Anda buka.
+ke PostHog atau RevenueCat. Jika Anda membagikan statistik penggunaan, tentang cek bentuk tubuh PostHog hanya
+mengetahui apa yang Anda pilih di halaman penyiapan, bagaimana Anda menetapkan tingkat lemak tubuh Anda (§3.1), dan,
+seperti untuk setiap bagian aplikasi, layar mana darinya yang Anda buka.
 
 ---
 
@@ -440,8 +442,9 @@ di halaman penyiapan dan bagaimana Anda menetapkan tingkat lemak tubuh Anda (§3
 - **Tidak ada unggahan foto tersimpan Anda.** Foto profil, foto awal, dan foto progres Anda serta foto cek bentuk
   tubuh yang Anda simpan tetap di perangkat Anda (§2). Hanya foto makanan yang Anda pilih untuk dianalisis (§3.6)
   atau foto-foto cek bentuk tubuh yang Anda mulai (§3.7) yang dikirim, dan server tidak menyimpan satu pun darinya.
-- **Tidak ada analisis AI atas foto tersimpan Anda.** Foto profil, foto awal, dan foto progres Anda serta foto cek
-  bentuk tubuh yang Anda simpan tidak pernah dikirim untuk dianalisis. Untuk cek bentuk tubuh baru, Ranked hanya
+- **Tidak ada analisis AI atas foto tersimpan Anda.** Foto profil, foto awal, dan foto progres Anda
+  tidak pernah diunggah atau dianalisis. Foto cek bentuk tubuh yang Anda simpan telah dikirim satu kali, untuk ceknya
+  sendiri (§3.7), dan tidak pernah dikirim atau dianalisis lagi. Untuk cek bentuk tubuh baru, Ranked hanya
   menampilkan foto terakhir yang Anda simpan melalui kamera dan membandingkan pose Anda dengannya di ponsel Anda;
   hanya foto baru yang Anda ambil atau pilih untuk suatu cek yang digunakan untuk perkiraan (§3.7).
 - **Tidak ada pelacakan lintas aplikasi atau situs web**, tidak ada pengenal iklan, tidak ada iklan di dalam
@@ -520,8 +523,9 @@ diatur oleh ketentuan Anthropic.
 
 Produk yang ditemukan dengan pencarian produk disimpan di perangkat Anda paling lama 30 hari (§3.5).
 
-Hasil cek bentuk tubuh Anda dan foto cek bentuk tubuh yang Anda simpan tetap di perangkat Anda sampai Anda
-menghapus cek tersebut atau foto-fotonya di aplikasi, atau menghapus semua data lokal (§8).
+Hasil cek bentuk tubuh Anda tetap di perangkat Anda sampai Anda menghapus cek tersebut di aplikasi; foto cek bentuk
+tubuh yang Anda simpan tetap ada sampai Anda menghapus cek tersebut atau hanya foto-fotonya. Menghapus semua data
+lokal atau aplikasi menghapus keduanya (§8).
 
 Semua data lainnya di perangkat Anda tetap di sana hingga Anda menghapusnya di aplikasi atau menghapus aplikasi.
 

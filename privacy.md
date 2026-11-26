@@ -41,8 +41,8 @@ Seven kinds of data can leave your device:
 6. **A meal photo or a meal description**, only when you log a meal from a photo or describe it in
    words, and only after you have agreed to this before the first photo (§3.6).
 7. **Body photos** — one from the front, and one from behind if you like — together with your sex
-   if you gave it, only when you start a body check during setup or in the app, after the page that
-   explains this, and take or choose the photos (§3.7).
+   if you gave it, only when you start a body check during setup or in the app and take or choose
+   the photos; a page explains this before your first check (§3.7).
 
 Ranked does not track you across other apps or websites and shows no advertising. It reads data
 from Apple Health only after you ask it to, and it writes nothing to Health (§2.1). It uses the
@@ -251,9 +251,9 @@ by emailing **dylan.schmid538@gmail.com**.
 Exercise pages show a video tile drawn by the app, and the strength questions in setup show a
 drawing of the exercise with a play mark and the line "Video from YouTube". Nothing is loaded from
 YouTube when a page opens: only when you tap the tile or the drawing to play the video does Ranked
-load the embedded YouTube player. In setup, the clip then plays muted and in a loop on the same
-page. That request gives Google/YouTube your network address and browser/player request data, the
-fixed video ID, and an app referer identifying Ranked. Ranked does not add your name, body
+load the embedded YouTube player; in setup, the clip then plays muted and in a loop on the same
+page. Loading the player gives Google/YouTube your network address and browser/player request data,
+the fixed video ID, and an app referer identifying Ranked. Ranked does not add your name, body
 measurements, workout log, training plan, PostHog identifier or RevenueCat identifier. You can use
 the exercise without loading the video. The separate **Watch on YouTube** link leaves Ranked.
 [Google's privacy policy](https://policies.google.com/privacy) describes its processing and
@@ -354,14 +354,15 @@ a second one from behind, and names two strengths and two focus areas among six 
 (shoulders, chest, back, arms, abs and legs). You can do it during setup, before you choose your
 starting body-fat level, and later in the app, where Ranked suggests a new check every four
 weeks. It is only offered if the age you gave in setup is 18 or over. It is optional: during setup
-you can tap **Later** or **No**, continue without a scan or choose the level yourself; in the app
+you can tap **Later** or **No**, **Continue without a scan** or choose the level yourself; in the app
 you can always log a body check-in without photos instead (**Log without a photo**).
 
 Before anything is sent, a page tells you where the photos go: "Your photos and your sex go to
 Anthropic’s AI service Claude in the USA." — or, if you did not give your sex, "Your photos go to
 Anthropic’s AI service Claude in the USA." — and that Ranked keeps a photo only if you choose to
 keep it, only on this iPhone. During setup this page comes before the scan, and the camera opens
-only when you tap **Take photo** (or **Add photo**). In the app, the page comes before your first
+only when you tap **Take photo** (on a device without a camera, the button says **Add photo** and
+offers your photo library). In the app, the page comes before your first
 check, unless you already did one during setup, and you agree with **Continue**; Ranked notes this
 on your phone and opens later checks directly with the camera. iOS asks for camera access the first
 time the camera opens; you can also choose photos from your library. The photos are sent only after
@@ -433,8 +434,9 @@ have taken part and your series of checks — never a photo, a range, a body-fat
 and it leaves your phone only through the iOS share sheet, to where you choose.
 
 Body photos, your sex sent with them, the estimates and the strengths and focus areas are not sent
-to PostHog or RevenueCat. If you share usage statistics, PostHog only learns what you chose on the
-setup page and how you set your body-fat level (§3.1), and which screens you open.
+to PostHog or RevenueCat. If you share usage statistics, PostHog learns about the body check only
+what you chose on the setup page, how you set your body-fat level (§3.1) and, as for every part of
+the app, which of its screens you open.
 
 ---
 
@@ -449,10 +451,11 @@ setup page and how you set your body-fat level (§3.1), and which screens you op
 - **No upload of your saved photos.** Your profile, start and progress photos and the body check
   photos you keep stay on your device (§2). Only a meal photo you choose to analyse (§3.6) or the
   photos of a body check you start (§3.7) are sent, and the server keeps none of them.
-- **No AI analysis of your saved photos.** Your profile, start and progress photos and the body
-  check photos you keep are never sent for analysis. For a new body check, Ranked only shows your
-  last kept photos through the camera and compares your pose with them on your phone; only the new
-  photos you take or choose for a check are used for an estimate (§3.7).
+- **No AI analysis of your saved photos.** Your profile, start and progress photos are never
+  uploaded or analysed. A body check photo you keep was sent once, for its own check (§3.7), and is
+  never sent or analysed again. For a new body check, Ranked only shows your last kept photos
+  through the camera and compares your pose with them on your phone; only the new photos you take or
+  choose for a check are used for an estimate (§3.7).
 - **No tracking across apps or websites**, no advertising identifier, no advertising inside the
   app, no data sold or given to data brokers.
 - **No push server.** The reminders Ranked can send, including the reminder of the next body
@@ -529,8 +532,9 @@ How long Anthropic keeps a request is governed by Anthropic's terms.
 
 The products found with a product search are kept on your device for at most 30 days (§3.5).
 
-The results of your body checks and the body check photos you keep stay on your device until you
-delete the check or its photos in the app, or all local data (§8).
+The results of your body checks stay on your device until you delete the check in the app; the
+body check photos you keep stay until you delete the check or only its photos. Deleting all local
+data or the app removes both (§8).
 
 Everything else on your device stays there until you delete it in the app or delete the app.
 

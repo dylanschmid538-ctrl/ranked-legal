@@ -43,8 +43,8 @@ Sete tipos de dados podem sair do dispositivo:
    partir de uma fotografia ou a descreve por palavras, e só depois de ter dado o seu acordo antes
    da primeira fotografia (§3.6).
 7. **Fotografias do corpo** — uma de frente e, se quiser, uma de costas — juntamente com o seu
-   sexo, se o indicou, apenas quando inicia um Body check durante a configuração ou na aplicação,
-   depois da página que o explica, e tira ou escolhe as fotografias (§3.7).
+   sexo, se o indicou, apenas quando inicia um Body check durante a configuração ou na aplicação e
+   tira ou escolhe as fotografias; uma página explica isto antes do seu primeiro Body check (§3.7).
 
 O Ranked não o segue entre outras aplicações ou sites e não apresenta publicidade. Só lê dados do
 Apple Health depois de lhe pedir que o faça e não escreve nada na aplicação Saúde (§2.1). Só usa a
@@ -273,8 +273,8 @@ As páginas dos exercícios mostram uma miniatura de vídeo desenhada pela aplic
 força da configuração mostram um desenho do exercício com um símbolo de reprodução e a indicação
 “Video from YouTube” (em inglês; vídeo do YouTube). Nada é carregado do YouTube quando uma página
 abre: só quando toca na miniatura ou no desenho para reproduzir o vídeo é que o Ranked carrega o
-leitor incorporado do YouTube. Na configuração, o excerto é então reproduzido sem som e em ciclo na
-mesma página. Esse pedido dá à
+leitor incorporado do YouTube; na configuração, o excerto é então reproduzido sem som e em ciclo na
+mesma página. O carregamento do leitor dá à
 Google/YouTube o seu endereço de rede e dados do pedido do navegador/leitor, o ID fixo do vídeo e
 uma referência de aplicação que identifica o Ranked. O Ranked não acrescenta o seu nome, medidas
 corporais, registo de treino, plano de treino, identificador do PostHog nem identificador da
@@ -386,7 +386,7 @@ regiões do corpo (ombros, peito, costas, braços, abdominais e pernas). Pode fa
 configuração, antes de escolher o seu nível inicial de gordura corporal, e mais tarde na aplicação,
 onde o Ranked sugere um novo Body check a cada quatro semanas. Só é oferecido se a idade que indicou
 na configuração for 18 anos ou mais. É facultativo: durante a configuração pode tocar em **Mais
-tarde** ou **Não**, continuar sem digitalização (em inglês: **Continue without a scan**) ou escolher
+tarde** ou **Não**, **Continue without a scan** (em inglês; continuar sem digitalização) ou escolher
 o nível você mesmo; na aplicação pode sempre fazer, em vez disso, um registo corporal sem
 fotografias (**Log without a photo**, em inglês; registar sem fotografia).
 
@@ -396,8 +396,8 @@ fotografias e o teu sexo vão para o serviço de IA Claude, da Anthropic, nos EU
 sexo, “Your photos go to Anthropic’s AI service Claude in the USA.” (em português: “As tuas
 fotografias vão para o serviço de IA Claude, da Anthropic, nos EUA.”) — e que o Ranked só conserva
 uma fotografia se escolher conservá-la, e apenas neste iPhone. Durante a configuração, esta página
-surge antes da digitalização, e a câmara só abre quando toca em **Tirar fotografia** (ou **Adicionar
-fotografia**). Na aplicação, a página surge antes do seu primeiro Body check, a não ser que já tenha
+surge antes da digitalização, e a câmara só abre quando toca em **Tirar fotografia** (num dispositivo sem câmara, o botão
+chama-se **Adicionar fotografia** e oferece a sua fototeca). Na aplicação, a página surge antes do seu primeiro Body check, a não ser que já tenha
 feito um durante a configuração, e dá o seu acordo com **Continuar**; o Ranked anota isso no seu
 telemóvel e abre os Body checks seguintes diretamente com a câmara. O iOS pede a autorização para a
 câmara na primeira vez que a câmara abre; pode também escolher fotografias da sua fototeca. As
@@ -479,8 +479,9 @@ partilha do iOS, para onde escolher.
 
 As fotografias do corpo, o seu sexo enviado com elas, as estimativas e os pontos fortes e as áreas
 prioritárias não são enviados ao PostHog nem à RevenueCat. Se partilhar estatísticas de utilização,
-o PostHog só fica a saber o que escolheu na página da configuração e como definiu o seu nível de
-gordura corporal (§3.1), e que ecrãs abre.
+o PostHog só fica a saber, sobre o Body check, o que escolheu na página da configuração, como definiu
+o seu nível de gordura corporal (§3.1) e, como para qualquer parte da aplicação, quais dos seus ecrãs
+abre.
 
 ---
 
@@ -497,10 +498,11 @@ gordura corporal (§3.1), e que ecrãs abre.
   enviadas uma fotografia de refeição que escolha analisar (§3.6) ou as fotografias de um Body check
   que inicie (§3.7), e o servidor não conserva nenhuma delas.
 - **Sem análise por IA das suas fotografias guardadas.** As suas fotografias de perfil, inicial e de
-  progresso e as fotografias de Body check que conservar nunca são enviadas para análise. Para um
-  novo Body check, o Ranked apenas mostra as suas últimas fotografias conservadas através da câmara
-  e compara com elas a sua pose no seu telemóvel; apenas as novas fotografias que tirar ou escolher
-  para um Body check são usadas para uma estimativa (§3.7).
+  progresso nunca são carregadas nem analisadas. Uma fotografia de Body check que conservar foi
+  enviada uma única vez, para o seu próprio Body check (§3.7), e nunca volta a ser enviada nem
+  analisada. Para um novo Body check, o Ranked apenas mostra as suas últimas fotografias conservadas
+  através da câmara e compara com elas a sua pose no seu telemóvel; apenas as novas fotografias que
+  tirar ou escolher para um Body check são usadas para uma estimativa (§3.7).
 - **Sem rastreamento entre aplicações ou sites**, sem identificador de publicidade, sem publicidade
   dentro da aplicação, sem dados vendidos ou entregues a corretores de dados.
 - **Sem servidor de notificações push.** Os lembretes que o Ranked pode enviar, incluindo o lembrete
@@ -586,9 +588,9 @@ Anthropic conserva um pedido é regido pelos termos da Anthropic.
 Os produtos encontrados com uma pesquisa de produtos são conservados no seu dispositivo durante, no
 máximo, 30 dias (§3.5).
 
-Os resultados dos seus Body checks e as fotografias de Body check que conservar ficam no seu
-dispositivo até eliminar o Body check ou as respetivas fotografias na aplicação, ou todos os dados
-locais (§8).
+Os resultados dos seus Body checks ficam no seu dispositivo até eliminar o Body check na aplicação;
+as fotografias de Body check que conservar ficam até eliminar o Body check ou apenas as respetivas
+fotografias. Eliminar todos os dados locais ou a aplicação remove ambos (§8).
 
 Tudo o resto no seu dispositivo permanece lá até o eliminar na aplicação ou eliminar a aplicação.
 

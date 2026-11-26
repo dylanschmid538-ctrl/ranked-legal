@@ -44,8 +44,8 @@ Vašo napravo lahko zapusti sedem vrst podatkov:
 6. **Fotografija obroka ali opis obroka**, samo ko zabeležite obrok iz fotografije ali ga opišete z
    besedami, in samo potem ko ste se s tem strinjali pred prvo fotografijo (§3.6).
 7. **Fotografije telesa** — ena od spredaj in, če želite, ena od zadaj — skupaj z vašim spolom, če
-   ste ga navedli, samo ko med nastavitvijo ali v aplikaciji zaženete analizo telesa, po strani, ki
-   to pojasnjuje, ter posnamete ali izberete fotografije (§3.7).
+   ste ga navedli, samo ko med nastavitvijo ali v aplikaciji zaženete analizo telesa ter posnamete
+   ali izberete fotografije; to pred vašo prvo analizo pojasni stran (§3.7).
 
 Ranked vas ne sledi po drugih aplikacijah ali spletnih straneh in ne prikazuje oglasov. Podatke iz
 aplikacije Apple Health bere šele, ko to zahtevate, in vanjo ničesar ne zapisuje (§2.1). Kamero
@@ -264,8 +264,8 @@ kontaktnih podatkov. Dostop do podatkov ali izbris lahko zahtevate na **dylan.sc
 Na straneh vaj se prikaže videoploščica, ki jo nariše aplikacija, vprašanja o moči v nastavitvi pa
 prikažejo risbo vaje z znakom za predvajanje in napisom „Video from YouTube". Ob odprtju strani se
 iz storitve YouTube ne naloži nič: šele ko se dotaknete ploščice ali risbe, da bi predvajali
-videoposnetek, Ranked naloži vdelani predvajalnik YouTube. V nastavitvi se posnetek nato predvaja
-brez zvoka in v zanki na isti strani. Ob tej zahtevi Google/YouTube prejme vaš
+videoposnetek, Ranked naloži vdelani predvajalnik YouTube; v nastavitvi se posnetek nato predvaja
+brez zvoka in v zanki na isti strani. Ob nalaganju predvajalnika Google/YouTube prejme vaš
 omrežni naslov in podatke o zahtevi brskalnika/predvajalnika, stalni ID videoposnetka ter referer
 aplikacije, ki označuje Ranked. Ranked ne doda vašega imena, telesnih mer, dnevnika vadbe, načrta
 vadbe, identifikatorja PostHog ali identifikatorja RevenueCat. Vajo lahko uporabljate brez nalaganja
@@ -368,8 +368,8 @@ druge fotografije od zadaj ter med šestimi telesnimi regijami (ramena, prsi, hr
 noge) navede dve močni točki in dve področji za napredek. Opravite jo lahko med nastavitvijo, preden
 izberete svojo začetno raven telesne maščobe, in pozneje v aplikaciji, kjer Ranked vsake štiri tedne
 predlaga novo analizo. Ponudi se samo, če je starost, ki ste jo navedli med nastavitvijo, 18 let ali
-več. Je neobvezna: med nastavitvijo se lahko dotaknete **Later** (Pozneje) ali **No** (Ne),
-nadaljujete brez skeniranja (**Continue without a scan**) ali pa raven izberete sami; v aplikaciji
+več. Je neobvezna: med nastavitvijo se lahko dotaknete **Later** (Pozneje), **No** (Ne) ali
+**Continue without a scan** (Nadaljuj brez skeniranja) ali pa raven izberete sami; v aplikaciji
 lahko namesto tega vedno zabeležite telesno kontrolo brez fotografij (**Log without a photo**).
 
 Preden se karkoli pošlje, vam stran sporoči, kam gredo fotografije: „Your photos and your sex go to
@@ -378,7 +378,8 @@ umetne inteligence Claude v ZDA.) — ali, če spola niste navedli, „Your phot
 service Claude in the USA." (Vaše fotografije gredo Anthropicovi storitvi umetne inteligence Claude
 v ZDA.) — in da Ranked fotografijo obdrži samo, če se odločite, da jo obdržite, in sicer samo v tem
 telefonu iPhone. Med nastavitvijo je ta stran pred skeniranjem, kamera pa se odpre šele, ko se
-dotaknete **Take photo** (Posnemi fotografijo) oziroma **Add photo** (Dodaj fotografijo). V
+dotaknete **Take photo** (Posnemi fotografijo) (v napravi brez kamere gumb piše **Add photo**
+(Dodaj fotografijo) in ponudi vašo knjižnico fotografij). V
 aplikaciji je stran pred vašo prvo analizo, razen če ste eno že opravili med nastavitvijo, strinjate
 pa se s **Continue** (Nadaljuj); Ranked to zabeleži v vašem telefonu in poznejše analize odpre
 neposredno s kamero. Sistem iOS zahteva dostop do kamere, ko se kamera prvič odpre; fotografije
@@ -452,9 +453,9 @@ maščobe ali regije — in vaš telefon zapusti samo prek lista za deljenje sis
 izberete.
 
 Fotografije telesa, vaš spol, poslan z njimi, ocene ter močne točke in področja za napredek se ne
-pošiljajo družbama PostHog ali RevenueCat. Če delite statistiko uporabe, PostHog izve samo, kaj ste
-izbrali na strani nastavitve in kako ste določili svojo raven telesne maščobe (§3.1), ter katere
-zaslone odprete.
+pošiljajo družbama PostHog ali RevenueCat. Če delite statistiko uporabe, PostHog o analizi telesa izve
+samo, kaj ste izbrali na strani nastavitve, kako ste določili svojo raven telesne maščobe (§3.1)
+in, tako kot za vsak del aplikacije, katere njene zaslone odprete.
 
 ---
 
@@ -471,8 +472,9 @@ zaslone odprete.
   fotografija obroka, ki jo izberete za analizo (§3.6), ali fotografije analize telesa, ki jo
   zaženete (§3.7), strežnik pa ne hrani nobene od njih.
 - **Brez analize vaših shranjenih fotografij z umetno inteligenco.** Vaša profilna, začetna in
-  fotografije napredka ter fotografije analize telesa, ki jih obdržite, se nikoli ne pošljejo v
-  analizo. Pri novi analizi telesa vam Ranked skozi kamero samo prikaže vaše zadnje obdržane
+  fotografije napredka se nikoli ne naložijo ali analizirajo. Fotografija analize telesa, ki jo
+  obdržite, je bila poslana enkrat, za svojo analizo (§3.7), in se nikoli več ne pošlje ali
+  analizira. Pri novi analizi telesa vam Ranked skozi kamero samo prikaže vaše zadnje obdržane
   fotografije in v vašem telefonu z njimi primerja vašo držo; za oceno se uporabijo samo nove
   fotografije, ki jih za analizo posnamete ali izberete (§3.7).
 - **Brez sledenja po aplikacijah ali spletnih straneh**, brez oglaševalskega identifikatorja, brez
@@ -553,9 +555,9 @@ kot je opisano v §3.6. Kako dolgo Anthropic hrani zahtevo, urejajo pogoji druž
 
 Izdelki, najdeni z iskanjem izdelkov, se v vaši napravi hranijo največ 30 dni (§3.5).
 
-Rezultati vaših analiz telesa in fotografije analize telesa, ki jih obdržite, ostanejo v vaši
-napravi, dokler v aplikaciji ne izbrišete analize ali njenih fotografij ali vseh lokalnih podatkov
-(§8).
+Rezultati vaših analiz telesa ostanejo v vaši napravi, dokler v aplikaciji ne izbrišete analize;
+fotografije analize telesa, ki jih obdržite, ostanejo, dokler ne izbrišete analize ali samo njenih
+fotografij. Izbris vseh lokalnih podatkov ali aplikacije odstrani oboje (§8).
 
 Vse drugo v vaši napravi tam ostane, dokler tega ne izbrišete v aplikaciji ali ne izbrišete
 aplikacije.

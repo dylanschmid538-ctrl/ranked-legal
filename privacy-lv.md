@@ -44,7 +44,8 @@ Jūsu ierīci var atstāt septiņi datu veidi:
    piekrituši (§3.6).
 7. **Ķermeņa fotoattēli** — viens no priekšpuses un, ja vēlaties, viens no mugurpuses — kopā ar
    Jūsu dzimumu, ja to norādījāt, tikai tad, ja iestatīšanas laikā vai lietotnē sākat ķermeņa
-   pārbaudi, pēc lapas, kas to paskaidro, un uzņemat vai izvēlaties fotoattēlus (§3.7).
+   pārbaudi un uzņemat vai izvēlaties fotoattēlus; lapa to paskaidro pirms Jūsu pirmās pārbaudes
+   (§3.7).
 
 Ranked neseko Jums citās lietotnēs vai tīmekļa vietnēs un nerāda reklāmas. Tas nolasa datus no
 Apple Health tikai pēc tam, kad Jūs to esat pieprasījuši, un nekā Health neraksta (§2.1). Tas
@@ -266,8 +267,8 @@ automātiskas dzēšanas termiņš. Piekļuvi vai dzēšanu varat pieprasīt, ra
 Vingrinājumu lapās tiek rādīta lietotnes zīmēta video flīze, un iestatīšanas spēka jautājumos —
 vingrinājuma zīmējums ar atskaņošanas zīmi un uzrakstu “Video from YouTube” („Video no YouTube”).
 Atverot lapu, no YouTube nekas netiek ielādēts: tikai tad, kad pieskaraties flīzei vai zīmējumam,
-lai atskaņotu video, Ranked ielādē iegulto YouTube atskaņotāju. Iestatīšanā klips tad tiek
-atskaņots bez skaņas un atkārtoti tajā pašā lapā. Šis pieprasījums nodod Google/YouTube
+lai atskaņotu video, Ranked ielādē iegulto YouTube atskaņotāju; iestatīšanā klips tad tiek
+atskaņots bez skaņas un atkārtoti tajā pašā lapā. Atskaņotāja ielāde nodod Google/YouTube
 Jūsu tīkla adresi un pārlūka/atskaņotāja pieprasījuma datus, fiksēto video ID un lietotnes
 atsauces (referer) informāciju, kas identificē Ranked. Ranked nepievieno Jūsu vārdu, ķermeņa mērus,
 treniņu žurnālu, treniņu plānu, PostHog identifikatoru vai RevenueCat identifikatoru. Vingrinājumu
@@ -375,9 +376,9 @@ fokusa jomas starp sešiem ķermeņa reģioniem (pleci, krūtis, mugura, rokas, 
 varat veikt iestatīšanas laikā, pirms izvēlaties savu sākuma ķermeņa tauku līmeni, un vēlāk
 lietotnē, kur Ranked ik pēc četrām nedēļām iesaka jaunu pārbaudi. Tā tiek piedāvāta tikai tad, ja
 iestatīšanā norādītais vecums ir 18 vai vairāk. Tā ir neobligāta: iestatīšanas laikā varat
-pieskarties **Later** (Vēlāk) vai **No** (Nē), turpināt bez skenēšanas vai pats izvēlēties
-līmeni; lietotnē tā vietā vienmēr varat pievienot ķermeņa reģistrāciju bez fotoattēliem
-(**Log without a photo**; Reģistrēt bez foto).
+pieskarties **Later** (Vēlāk), **No** (Nē) vai **Continue without a scan** (Turpināt bez
+skenēšanas), vai pats izvēlēties līmeni; lietotnē tā vietā vienmēr varat pievienot ķermeņa
+reģistrāciju bez fotoattēliem (**Log without a photo**; Reģistrēt bez foto).
 
 Pirms kaut kas tiek nosūtīts, lapa Jums paziņo, kurp fotoattēli nonāk: “Your photos and your sex go
 to Anthropic’s AI service Claude in the USA.” („Jūsu fotoattēli un Jūsu dzimums nonāk Anthropic
@@ -385,7 +386,8 @@ mākslīgā intelekta pakalpojumā Claude ASV.”) — vai, ja dzimumu nenorād�
 Anthropic’s AI service Claude in the USA.” („Jūsu fotoattēli nonāk Anthropic mākslīgā intelekta
 pakalpojumā Claude ASV.”) — un ka Ranked patur fotoattēlu tikai tad, ja izvēlaties to paturēt, un
 tikai šajā iPhone. Iestatīšanas laikā šī lapa ir pirms skenēšanas, un kamera tiek atvērta tikai
-tad, kad pieskaraties **Take photo** (Uzņemt foto) vai **Add photo** (Pievienot foto). Lietotnē
+tad, kad pieskaraties **Take photo** (Uzņemt foto) (ierīcē bez kameras poga saucas **Add photo**
+(Pievienot foto) un piedāvā Jūsu fotoattēlu bibliotēku). Lietotnē
 lapa ir pirms Jūsu pirmās pārbaudes, ja vien jau neesat veikuši pārbaudi iestatīšanas laikā, un Jūs
 piekrītat ar **Continue** (Turpināt); Ranked to atzīmē Jūsu tālrunī un turpmākās pārbaudes atver
 uzreiz ar kameru. iOS pieprasa piekļuvi kamerai, kad kamera tiek atvērta pirmo reizi; varat arī
@@ -460,9 +462,9 @@ piedalāties, un Jūsu pārbaužu sēriju — nekad ne fotoattēlu, diapazonu, �
 reģionu —, un tā atstāj Jūsu tālruni tikai caur iOS kopīgošanas lapu, uz vietu, ko izvēlaties.
 
 Ķermeņa fotoattēli, kopā ar tiem nosūtītais Jūsu dzimums, aplēses, kā arī stiprās puses un fokusa
-jomas netiek sūtīti PostHog vai RevenueCat. Ja kopīgojat lietojuma statistiku, PostHog uzzina tikai
-to, ko izvēlējāties iestatīšanas lapā un kā iestatījāt savu ķermeņa tauku līmeni (§3.1), un kurus
-ekrānus atverat.
+jomas netiek sūtīti PostHog vai RevenueCat. Ja kopīgojat lietojuma statistiku, PostHog par
+ķermeņa pārbaudi uzzina tikai to, ko izvēlējāties iestatīšanas lapā, kā iestatījāt savu ķermeņa
+tauku līmeni (§3.1) un, tāpat kā par jebkuru lietotnes daļu, kurus tās ekrānus atverat.
 
 ---
 
@@ -479,9 +481,10 @@ ekrānus atverat.
   ēdienreizes fotoattēls, ko izvēlaties analizēt (§3.6), vai tās ķermeņa pārbaudes fotoattēli, ko
   sākat (§3.7), un serveris nepatur nevienu no tiem.
 - **Nekāda Jūsu saglabāto fotoattēlu analīze ar mākslīgo intelektu.** Jūsu profila, sākuma un
-  progresa fotoattēli un ķermeņa pārbaužu fotoattēli, ko paturat, nekad netiek sūtīti analīzei.
-  Jaunai ķermeņa pārbaudei Ranked tikai rāda caur kameru Jūsu pēdējos paturētos fotoattēlus un
-  Jūsu tālrunī salīdzina ar tiem Jūsu pozu; aplēsei tiek izmantoti tikai jaunie fotoattēli, ko
+  progresa fotoattēli nekad netiek augšupielādēti vai analizēti. Ķermeņa pārbaudes fotoattēls, ko
+  paturat, tika nosūtīts vienreiz, savai pārbaudei (§3.7), un nekad netiek nosūtīts vai analizēts
+  atkārtoti. Jaunai ķermeņa pārbaudei Ranked tikai rāda caur kameru Jūsu pēdējos
+  paturētos fotoattēlus un Jūsu tālrunī salīdzina ar tiem Jūsu pozu; aplēsei tiek izmantoti tikai jaunie fotoattēli, ko
   pārbaudei uzņemat vai izvēlaties (§3.7).
 - **Nekādas izsekošanas starp lietotnēm vai vietnēm**, nekāda reklāmas identifikatora, nekādas
   reklāmas lietotnē, nekādu datu, kas pārdoti vai nodoti datu tirgotājiem.
@@ -564,8 +567,9 @@ noteikumi.
 Produkti, kas atrasti ar produktu meklēšanu, tiek glabāti Jūsu ierīcē ne ilgāk kā 30 dienas
 (§3.5).
 
-Jūsu ķermeņa pārbaužu rezultāti un ķermeņa pārbaužu fotoattēli, ko paturat, paliek Jūsu ierīcē,
-līdz lietotnē izdzēšat pārbaudi vai tās fotoattēlus vai visus vietējos datus (§8).
+Jūsu ķermeņa pārbaužu rezultāti paliek Jūsu ierīcē, līdz lietotnē izdzēšat pārbaudi; ķermeņa
+pārbaužu fotoattēli, ko paturat, paliek, līdz izdzēšat pārbaudi vai tikai tās fotoattēlus. Dzēšot
+visus vietējos datus vai lietotni, tiek noņemts gan viens, gan otrs (§8).
 
 Viss pārējais Jūsu ierīcē tur paliek, līdz to izdzēšat lietotnē vai izdzēšat lietotni.
 

@@ -41,8 +41,8 @@ Zařízení může opustit sedm druhů údajů:
 6. **Fotografie jídla nebo popis jídla**, pouze když zaznamenáváte jídlo z fotografie nebo je popíšete
    slovy, a pouze poté, co jste s tím před první fotografií souhlasili (§3.6).
 7. **Fotografie těla** — jedna zepředu a, pokud chcete, jedna zezadu — spolu s vaším pohlavím, pokud
-   jste je uvedli, pouze když spustíte analýzu postavy během nastavení nebo v aplikaci, po stránce,
-   která to vysvětluje, a fotografie pořídíte nebo vyberete (§3.7).
+   jste je uvedli, pouze když spustíte analýzu postavy během nastavení nebo v aplikaci a fotografie
+   pořídíte nebo vyberete; stránka to vysvětluje před vaší první analýzou (§3.7).
 
 Ranked vás nesleduje v jiných aplikacích ani na webových stránkách a nezobrazuje reklamy. Data
 z Apple Health čte teprve poté, co o to požádáte, a do Health nic nezapisuje (§2.1). Fotoaparát
@@ -244,8 +244,8 @@ můžete požádat e-mailem na **dylan.schmid538@gmail.com**.
 Stránky cviků zobrazují dlaždici videa, kterou vykresluje aplikace, a otázky o síle v nastavení
 zobrazují kresbu cviku se symbolem přehrávání a textem „Video from YouTube“. Při otevření stránky se
 z YouTube nic nenačítá: teprve když klepnete na dlaždici nebo kresbu, aby se video přehrálo, Ranked
-načte vložený přehrávač YouTube. V nastavení se klip pak přehrává bez zvuku a ve smyčce na téže
-stránce. Tento požadavek poskytne Google/YouTube vaši síťovou adresu
+načte vložený přehrávač YouTube; v nastavení se klip pak přehrává bez zvuku a ve smyčce na téže
+stránce. Načtení přehrávače poskytne Google/YouTube vaši síťovou adresu
 a údaje o požadavku prohlížeče/přehrávače, pevné ID videa a odkazující adresu aplikace označující Ranked. Ranked
 nepřidává vaše jméno, tělesné míry, záznam tréninků, tréninkový plán, identifikátor PostHog ani
 identifikátor RevenueCat. Cvik můžete používat bez načtení videa. Samostatný odkaz
@@ -343,11 +343,11 @@ fotografie zezadu a určí dvě silné stránky a dvě prioritní oblasti mezi �
 (ramena, hrudník, záda, paže, břicho a nohy). Můžete ji provést během nastavení, než zvolíte svou
 počáteční úroveň tělesného tuku, a později v aplikaci, kde Ranked každé čtyři týdny navrhne novou
 analýzu. Nabízí se, pouze pokud je věk, který jste v nastavení uvedli, 18 let nebo více. Je
-nepovinná: během nastavení můžete klepnout na **Později** nebo **Ne**, pokračovat bez skenování nebo
-zvolit úroveň sami; v aplikaci můžete místo toho vždy zaznamenat tělesnou kontrolu bez fotografií
+nepovinná: během nastavení můžete klepnout na **Později**, **Ne** nebo **Continue without a scan**,
+nebo zvolit úroveň sami; v aplikaci můžete místo toho vždy zaznamenat tělesnou kontrolu bez fotografií
 (**Log without a photo**).
 
-Než se cokoli odešle, stránka vám sdělí, kam fotografie putují: „Your photos and your sex go to Anthropic’s AI service Claude in the USA.“ — nebo, pokud jste své pohlaví neuvedli, „Your photos go to Anthropic’s AI service Claude in the USA.“ — a že Ranked fotografii ponechá, pouze pokud se rozhodnete ji ponechat, a pouze v tomto iPhonu. Během nastavení je tato stránka před skenováním a fotoaparát se otevře, teprve když klepnete na **Pořídit fotku** (nebo **Přidat fotku**). V aplikaci je stránka před vaší první analýzou, pokud jste již jednu neprovedli během nastavení, a vy ji odsouhlasíte tlačítkem **Pokračovat**; Ranked si to poznamená ve vašem telefonu a další analýzy otevírá rovnou s fotoaparátem. iOS požádá o přístup k fotoaparátu při prvním otevření fotoaparátu; můžete také vybrat fotografie ze své knihovny. Fotografie se odešlou, teprve když je pořídíte nebo vyberete a odpovíte, zda je ponechat. Pořízení nebo výběr fotografií analýzy je vaším souhlasem pro tuto analýzu; bez něj se nic neodešle.
+Než se cokoli odešle, stránka vám sdělí, kam fotografie putují: „Your photos and your sex go to Anthropic’s AI service Claude in the USA.“ — nebo, pokud jste své pohlaví neuvedli, „Your photos go to Anthropic’s AI service Claude in the USA.“ — a že Ranked fotografii ponechá, pouze pokud se rozhodnete ji ponechat, a pouze v tomto iPhonu. Během nastavení je tato stránka před skenováním a fotoaparát se otevře, teprve když klepnete na **Pořídit fotku** (na zařízení bez fotoaparátu má tlačítko název **Přidat fotku** a nabídne vaši knihovnu fotografií). V aplikaci je stránka před vaší první analýzou, pokud jste již jednu neprovedli během nastavení, a vy ji odsouhlasíte tlačítkem **Pokračovat**; Ranked si to poznamená ve vašem telefonu a další analýzy otevírá rovnou s fotoaparátem. iOS požádá o přístup k fotoaparátu při prvním otevření fotoaparátu; můžete také vybrat fotografie ze své knihovny. Fotografie se odešlou, teprve když je pořídíte nebo vyberete a odpovíte, zda je ponechat. Pořízení nebo výběr fotografií analýzy je vaším souhlasem pro tuto analýzu; bez něj se nic neodešle.
 
 Zatímco fotografii rámujete, Ranked ve vašem telefonu ověřuje v obrazu z fotoaparátu váš postoj a
 světlo. Pro pozdější analýzu zobrazí přes fotoaparát vaše naposledy ponechané fotografie, abyste se
@@ -415,9 +415,9 @@ vaši řadu analýz — nikdy fotografii, rozmezí, úroveň tělesného tuku an
 opouští pouze přes nabídku sdílení iOS, tam, kam zvolíte.
 
 Fotografie těla, vaše pohlaví odeslané s nimi, odhady a silné stránky a prioritní oblasti se
-neodesílají PostHogu ani RevenueCat. Pokud sdílíte statistiky používání, PostHog se dozví pouze to,
-co jste zvolili na stránce nastavení a jak jste nastavili svou úroveň tělesného tuku (§3.1), a které
-obrazovky otevíráte.
+neodesílají PostHogu ani RevenueCat. Pokud sdílíte statistiky používání, PostHog se o analýze
+postavy dozví pouze to, co jste zvolili na stránce nastavení, jak jste nastavili svou úroveň tělesného
+tuku (§3.1) a, stejně jako u každé části aplikace, které její obrazovky otevíráte.
 
 ---
 
@@ -434,9 +434,10 @@ obrazovky otevíráte.
   pouze fotografie jídla, kterou se rozhodnete analyzovat (§3.6), nebo fotografie analýzy postavy,
   kterou spustíte (§3.7), a server žádnou z nich neuchovává.
 - **Žádná AI analýza vašich uložených fotografií.** Vaše profilová fotografie, úvodní fotografie a
-  fotografie pokroku a fotografie z analýzy postavy, které ponecháte, se nikdy neodesílají k analýze.
-  Pro novou analýzu postavy Ranked pouze zobrazí přes fotoaparát vaše naposledy ponechané fotografie a
-  porovná s nimi váš postoj ve vašem telefonu; k odhadu se používají pouze nové fotografie, které pro
+  fotografie pokroku se nikdy nenahrávají ani neanalyzují. Fotografie analýzy postavy, kterou
+  ponecháte, byla odeslána jednou, pro svou vlastní analýzu (§3.7), a už se nikdy znovu neodešle ani
+  neanalyzuje. Pro novou analýzu postavy Ranked pouze zobrazí přes fotoaparát vaše naposledy
+  ponechané fotografie a porovná s nimi váš postoj ve vašem telefonu; k odhadu se používají pouze nové fotografie, které pro
   analýzu pořídíte nebo vyberete (§3.7).
 - **Žádné sledování napříč aplikacemi nebo webovými stránkami**, žádný reklamní identifikátor, žádná reklama
   v aplikaci, žádné údaje prodávané ani předávané obchodníkům s daty.
@@ -514,8 +515,9 @@ jak je popsáno v §3.6. To, jak dlouho Anthropic uchovává požadavek, upravuj
 
 Produkty nalezené vyhledáváním produktů se uchovávají ve vašem zařízení nejvýše 30 dnů (§3.5).
 
-Výsledky vašich analýz postavy a fotografie z analýzy postavy, které ponecháte, zůstávají ve vašem
-zařízení, dokud v aplikaci nesmažete analýzu nebo její fotografie, nebo všechna místní data (§8).
+Výsledky vašich analýz postavy zůstávají ve vašem zařízení, dokud analýzu v aplikaci nesmažete;
+fotografie z analýzy postavy, které ponecháte, zůstávají, dokud nesmažete analýzu nebo pouze její
+fotografie. Smazání všech místních dat nebo aplikace odstraní obojí (§8).
 
 Vše ostatní ve vašem zařízení tam zůstává, dokud to nesmažete v aplikaci nebo nesmažete aplikaci.
 

@@ -42,8 +42,8 @@ Vaše zariadenie môže opustiť sedem druhov údajov:
 6. **Fotka jedla alebo popis jedla**, len keď zapisujete jedlo z fotky alebo ho opíšete slovami
    a len ak ste s tým súhlasili pred prvou fotkou (§3.6).
 7. **Fotky tela** — jedna spredu a, ak chcete, jedna zozadu — spolu s vaším pohlavím, ak ste ho
-   uviedli, len keď spustíte analýzu postavy počas nastavenia alebo v aplikácii, po stránke, ktorá
-   to vysvetľuje, a odfotíte alebo vyberiete fotky (§3.7).
+   uviedli, len keď spustíte analýzu postavy počas nastavenia alebo v aplikácii a odfotíte alebo
+   vyberiete fotky; stránka to vysvetľuje pred vašou prvou analýzou (§3.7).
 
 Ranked vás nesleduje naprieč inými aplikáciami ani webovými stránkami a nezobrazuje reklamu. Údaje
 z Apple Health číta, až keď o to požiadate, a do aplikácie Zdravie nič nezapisuje (§2.1). Kameru
@@ -261,8 +261,8 @@ vymazania. O prístup alebo vymazanie môžete požiadať e-mailom na **dylan.sc
 Stránky cvikov zobrazujú dlaždicu videa, ktorú vykresľuje aplikácia, a otázky o sile v nastavení
 zobrazujú kresbu cviku so symbolom prehrávania a textom „Video from YouTube“. Pri otvorení stránky
 sa z YouTube nič nenačítava: až keď ťuknete na dlaždicu alebo kresbu a video sa má prehrať, Ranked
-načíta vložený prehrávač YouTube. V nastavení sa klip potom prehráva bez zvuku a v slučke na tej
-istej stránke. Pri tejto požiadavke Google/YouTube získa vašu sieťovú
+načíta vložený prehrávač YouTube; v nastavení sa klip potom prehráva bez zvuku a v slučke na tej
+istej stránke. Pri načítaní prehrávača Google/YouTube získa vašu sieťovú
 adresu a údaje požiadavky prehliadača/prehrávača, pevné ID videa a údaj o zdroji (referer)
 aplikácie, ktorý označuje Ranked. Ranked nepridáva vaše meno, telesné miery, tréningový záznam,
 tréningový plán, identifikátor PostHog ani identifikátor RevenueCat. Cvik môžete používať aj bez
@@ -365,15 +365,16 @@ zozadu a určí dve silné stránky a dve prioritné oblasti spomedzi šiestich 
 hrudník, chrbát, ruky, brucho a nohy). Môžete ju urobiť počas nastavenia, skôr než zvolíte svoju
 východiskovú úroveň telesného tuku, a neskôr v aplikácii, kde Ranked každé štyri týždne navrhne
 novú analýzu. Ponúka sa, len ak je vek, ktorý ste uviedli pri nastavení, 18 rokov alebo viac. Je
-nepovinná: počas nastavenia môžete klepnúť na **Neskôr** alebo **Nie**, pokračovať bez skenovania
-alebo si úroveň zvoliť sami; v aplikácii môžete namiesto toho vždy zaznamenať telesnú kontrolu bez
+nepovinná: počas nastavenia môžete klepnúť na **Neskôr**, **Nie** alebo
+**Continue without a scan**, alebo si úroveň zvoliť sami; v aplikácii môžete namiesto toho vždy zaznamenať telesnú kontrolu bez
 fotiek (**Log without a photo**).
 
 Skôr než sa čokoľvek odošle, stránka vám oznámi, kam fotky idú: „Your photos and your sex go to
 Anthropic’s AI service Claude in the USA.“ — alebo, ak ste pohlavie neuviedli, „Your photos go to
 Anthropic’s AI service Claude in the USA.“ — a že Ranked fotku ponechá, len ak sa rozhodnete ju
 ponechať, a len v tomto iPhone. Počas nastavenia je táto stránka pred skenovaním a kamera sa otvorí,
-až keď klepnete na **Odfotiť** (alebo **Pridať fotku**). V aplikácii je stránka pred vašou prvou
+až keď klepnete na **Odfotiť** (na zariadení bez kamery má tlačidlo názov **Pridať fotku** a ponúkne
+vašu knižnicu fotiek). V aplikácii je stránka pred vašou prvou
 analýzou, pokiaľ ste už jednu neurobili počas nastavenia, a vy ju odsúhlasíte tlačidlom
 **Pokračovať**; Ranked si to poznačí vo vašom telefóne a ďalšie analýzy otvára rovno s kamerou.
 Systém iOS sa opýta na prístup ku kamere pri prvom otvorení kamery; fotky môžete vybrať aj
@@ -445,9 +446,9 @@ vašu sériu analýz — nikdy fotku, rozsah, úroveň telesného tuku ani oblas
 len cez ponuku zdieľania systému iOS, tam, kam zvolíte.
 
 Fotky tela, vaše pohlavie odoslané s nimi, odhady a silné stránky a prioritné oblasti sa
-neodosielajú PostHogu ani RevenueCatu. Ak zdieľate štatistiky používania, PostHog sa dozvie len to,
-čo ste zvolili na stránke nastavenia, a ako ste nastavili svoju úroveň telesného tuku (§3.1), a
-ktoré obrazovky otvárate.
+neodosielajú PostHogu ani RevenueCatu. Ak zdieľate štatistiky používania, PostHog sa o analýze
+postavy dozvie len to, čo ste zvolili na stránke nastavenia, ako ste nastavili svoju úroveň
+telesného tuku (§3.1) a, rovnako ako pri každej časti aplikácie, ktoré jej obrazovky otvárate.
 
 ---
 
@@ -464,7 +465,8 @@ ktoré obrazovky otvárate.
   fotka jedla, ktorú sa rozhodnete analyzovať (§3.6), alebo fotky analýzy postavy, ktorú spustíte
   (§3.7), a server žiadnu z nich neuchováva.
 - **Žiadna AI analýza vašich uložených fotiek.** Vaša profilová fotka, úvodná fotka a fotky pokroku
-  a fotky z analýzy postavy, ktoré ponecháte, sa nikdy neodosielajú na analýzu. Pri novej analýze
+  sa nikdy nenahrávajú ani neanalyzujú. Fotka analýzy postavy, ktorú ponecháte, bola odoslaná raz,
+  pre svoju vlastnú analýzu (§3.7), a už sa nikdy znova neodošle ani neanalyzuje. Pri novej analýze
   postavy Ranked len zobrazí cez kameru vaše naposledy ponechané fotky a porovná s nimi váš postoj vo
   vašom telefóne; na odhad sa používajú len nové fotky, ktoré na analýzu odfotíte alebo vyberiete
   (§3.7).
@@ -546,8 +548,9 @@ ako je opísané v §3.6. Ako dlho Anthropic uchováva požiadavku, upravujú po
 
 Produkty nájdené vyhľadávaním produktov sa uchovávajú vo vašom zariadení najviac 30 dní (§3.5).
 
-Výsledky vašich analýz postavy a fotky z analýzy postavy, ktoré ponecháte, zostávajú vo vašom
-zariadení, kým v aplikácii neodstránite analýzu alebo jej fotky, alebo všetky miestne údaje (§8).
+Výsledky vašich analýz postavy zostávajú vo vašom zariadení, kým analýzu v aplikácii neodstránite;
+fotky z analýzy postavy, ktoré ponecháte, zostávajú, kým neodstránite analýzu alebo len jej fotky.
+Odstránenie všetkých miestnych údajov alebo aplikácie odstráni oboje (§8).
 
 Všetko ostatné vo vašom zariadení tam zostáva, kým to neodstránite v aplikácii alebo neodstránite
 aplikáciu.

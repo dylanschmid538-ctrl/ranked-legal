@@ -46,8 +46,8 @@ Sieben Arten von Daten können Ihr Gerät verlassen:
    (§3.6).
 7. **Körperfotos** — eines von vorne und, wenn Sie wollen, eines von hinten — zusammen mit Ihrem
    Geschlecht, falls Sie es angegeben haben, nur wenn Sie bei der Einrichtung oder in der App einen
-   Körper-Check starten, nach der Seite, die das erklärt, und die Fotos aufnehmen oder auswählen
-   (§3.7).
+   Körper-Check starten und die Fotos aufnehmen oder auswählen; eine Seite erklärt das vor Ihrem
+   ersten Check (§3.7).
 
 Ranked verfolgt Sie nicht über andere Apps oder Websites hinweg und zeigt keine Werbung. Es liest
 Daten aus Apple Health nur, wenn Sie das veranlassen, und es schreibt nichts in Health (§2.1). Die
@@ -283,9 +283,9 @@ verlangen.
 Übungsseiten zeigen eine Video-Kachel, die die App selbst zeichnet, und die Kraftfragen der
 Einrichtung zeigen eine Zeichnung der Übung mit einem Abspielzeichen und dem Hinweis «Video von
 YouTube». Beim Öffnen einer Seite wird nichts von YouTube geladen: Erst wenn Sie auf die Kachel oder
-die Zeichnung tippen, um das Video abzuspielen, lädt Ranked den eingebetteten YouTube-Player. In der
-Einrichtung läuft der Ausschnitt dann stumm und in einer Schleife auf derselben Seite. Bei dieser
-Anfrage erhält Google/YouTube Ihre Netzwerkadresse, Browser- und Player-Anfragedaten, die feste
+die Zeichnung tippen, um das Video abzuspielen, lädt Ranked den eingebetteten YouTube-Player; in der
+Einrichtung läuft der Ausschnitt dann stumm und in einer Schleife auf derselben Seite. Beim Laden
+des Players erhält Google/YouTube Ihre Netzwerkadresse, Browser- und Player-Anfragedaten, die feste
 Video-ID und eine Herkunftsangabe, die Ranked als App nennt. Ranked fügt weder Ihren Namen noch
 Körpermasse, Trainingsprotokolle, Trainingspläne oder Kennungen von PostHog oder RevenueCat hinzu.
 Sie können die Übung auch ohne das Video verwenden. Über den gesonderten Link **Auf YouTube
@@ -406,7 +406,8 @@ Geschlecht gehen an den KI-Dienst Claude von Anthropic in den USA.» — oder, w
 nicht angegeben haben, «Deine Fotos gehen an den KI-Dienst Claude von Anthropic in den USA.» — und
 dass Ranked ein Foto nur behält, wenn Sie das wählen, und nur auf diesem iPhone. Bei der
 Einrichtung kommt diese Seite vor dem Scan, und die Kamera öffnet sich erst, wenn Sie auf **Foto
-aufnehmen** (oder **Foto hinzufügen**) tippen. In der App kommt die Seite vor Ihrem ersten Check,
+aufnehmen** tippen (auf einem Gerät ohne Kamera heisst die Schaltfläche **Foto hinzufügen** und
+bietet Ihre Mediathek an). In der App kommt die Seite vor Ihrem ersten Check,
 ausser Sie haben schon bei der Einrichtung einen gemacht, und Sie stimmen mit **Weiter** zu; Ranked
 vermerkt das auf Ihrem Telefon und öffnet spätere Checks direkt mit der Kamera. iOS fragt beim
 ersten Öffnen der Kamera nach dem Kamerazugriff; Sie können auch Fotos aus Ihrer Mediathek wählen.
@@ -488,8 +489,9 @@ wählen.
 
 Körperfotos, das mit ihnen gesendete Geschlecht, die Schätzungen sowie die Stärken und
 Fokusbereiche gehen weder an PostHog noch an RevenueCat. Wenn Sie Nutzungsstatistiken teilen,
-erfährt PostHog nur, was Sie auf der Seite der Einrichtung gewählt und wie Sie Ihr
-Körperfettniveau festgelegt haben (§3.1), und welche Bildschirme Sie öffnen.
+erfährt PostHog über den Körper-Check nur, was Sie auf der Seite der Einrichtung gewählt und wie Sie
+Ihr Körperfettniveau festgelegt haben (§3.1), und, wie für jeden Teil der App, welche seiner
+Bildschirme Sie öffnen.
 
 ---
 
@@ -505,11 +507,12 @@ Körperfettniveau festgelegt haben (§3.1), und welche Bildschirme Sie öffnen.
   Fortschrittsfotos und die Fotos von Körper-Checks, die Sie behalten, bleiben auf Ihrem Gerät (§2).
   Gesendet werden nur ein Foto einer Mahlzeit, das Sie auswerten lassen (§3.6), oder die Fotos eines
   Körper-Checks, den Sie starten (§3.7), und der Server bewahrt keines davon auf.
-- **Keine KI-Auswertung Ihrer gespeicherten Fotos.** Ihr Profilfoto, Ihr Startfoto, Ihre
-  Fortschrittsfotos und die Fotos von Körper-Checks, die Sie behalten, werden nie zur Auswertung
-  gesendet. Für einen neuen Körper-Check zeigt Ranked Ihre zuletzt behaltenen Fotos nur durch die
-  Kamera und vergleicht Ihre Haltung damit auf Ihrem Telefon; für eine Schätzung werden nur die
-  neuen Fotos verwendet, die Sie für einen Check aufnehmen oder auswählen (§3.7).
+- **Keine KI-Auswertung Ihrer gespeicherten Fotos.** Ihr Profilfoto, Ihr Startfoto und Ihre
+  Fortschrittsfotos werden nie hochgeladen oder ausgewertet. Ein Foto eines Körper-Checks, das Sie
+  behalten, wurde einmal gesendet, für seinen eigenen Check (§3.7), und wird nie erneut gesendet
+  oder ausgewertet. Für einen neuen Körper-Check zeigt Ranked Ihre zuletzt behaltenen Fotos nur
+  durch die Kamera und vergleicht Ihre Haltung damit auf Ihrem Telefon; für eine Schätzung werden
+  nur die neuen Fotos verwendet, die Sie für einen Check aufnehmen oder auswählen (§3.7).
 - **Kein Tracking über Apps oder Websites hinweg**, keine Werbe-ID, keine Werbung in der App, keine
   Daten, die an Datenhändler verkauft oder weitergegeben werden.
 - **Kein Push-Server.** Die Erinnerungen, die Ranked senden kann, auch die an den nächsten
@@ -591,9 +594,9 @@ aufbewahrt, regeln die Bedingungen von Anthropic.
 
 Die mit einer Produktsuche gefundenen Produkte bleiben höchstens 30 Tage auf Ihrem Gerät (§3.5).
 
-Die Ergebnisse Ihrer Körper-Checks und die Fotos von Körper-Checks, die Sie behalten, bleiben auf
-Ihrem Gerät, bis Sie den Check oder seine Fotos in der App löschen oder alle lokalen Daten löschen
-(§8).
+Die Ergebnisse Ihrer Körper-Checks bleiben auf Ihrem Gerät, bis Sie den Check in der App löschen;
+die Fotos von Körper-Checks, die Sie behalten, bleiben, bis Sie den Check oder nur seine Fotos
+löschen. Wenn Sie alle lokalen Daten oder die App löschen, wird beides entfernt (§8).
 
 Alles andere auf Ihrem Gerät bleibt dort, bis Sie es in der App löschen oder die App löschen.
 

@@ -45,7 +45,8 @@ Siedem rodzajów danych może opuścić urządzenie:
    (§3.6).
 7. **Zdjęcia ciała** — jedno z przodu i, jeśli chcesz, jedno z tyłu — wraz z Twoją płcią, jeśli ją
    podałeś(-aś), tylko wtedy, gdy rozpoczniesz analizę sylwetki podczas konfiguracji lub w
-   aplikacji, po stronie, która to wyjaśnia, i zrobisz lub wybierzesz zdjęcia (§3.7).
+   aplikacji i zrobisz lub wybierzesz zdjęcia; strona wyjaśnia to przed Twoją pierwszą analizą
+   (§3.7).
 
 Ranked nie śledzi użytkownika w innych aplikacjach ani na stronach internetowych i nie wyświetla
 reklam. Odczytuje dane z Apple Health dopiero wtedy, gdy o to poprosisz, i niczego do Zdrowia nie
@@ -270,8 +271,8 @@ wiadomości ani danych kontaktowych. O dostęp lub usunięcie możesz poprosić,
 Strony ćwiczeń pokazują kafelek wideo rysowany przez aplikację, a pytania o siłę w konfiguracji
 pokazują rysunek ćwiczenia ze znakiem odtwarzania i napisem „Video from YouTube”. Przy otwieraniu
 strony nic nie jest wczytywane z YouTube: dopiero gdy dotkniesz kafelka lub rysunku, aby odtworzyć
-film, Ranked wczytuje osadzony odtwarzacz YouTube. W konfiguracji klip jest wtedy odtwarzany bez
-dźwięku i w pętli na tej samej stronie. To żądanie przekazuje Google/YouTube Twój adres
+film, Ranked wczytuje osadzony odtwarzacz YouTube; w konfiguracji klip jest wtedy odtwarzany bez
+dźwięku i w pętli na tej samej stronie. Wczytanie odtwarzacza przekazuje Google/YouTube Twój adres
 sieciowy oraz dane żądania przeglądarki i odtwarzacza, stały identyfikator filmu oraz informację o
 aplikacji odsyłającej, wskazującą Ranked. Ranked nie dodaje Twojego imienia i nazwiska, wymiarów
 ciała, dziennika treningów, planu treningowego, identyfikatora PostHog ani identyfikatora
@@ -377,15 +378,15 @@ sześciu regionów ciała (barki, klatka piersiowa, plecy, ręce, brzuch i nogi)
 podczas konfiguracji, zanim wybierzesz swój początkowy poziom tkanki tłuszczowej, a później w
 aplikacji, gdzie Ranked co cztery tygodnie proponuje nową analizę. Jest oferowana tylko wtedy, gdy
 wiek podany w konfiguracji wynosi 18 lat lub więcej. Jest dobrowolna: podczas konfiguracji możesz
-dotknąć **Później** lub **Nie**, kontynuować bez skanowania albo wybrać poziom samodzielnie; w
+dotknąć **Później**, **Nie** lub **Continue without a scan** albo wybrać poziom samodzielnie; w
 aplikacji zamiast tego zawsze możesz zapisać kontrolę sylwetki bez zdjęć (**Log without a photo**).
 
 Zanim cokolwiek zostanie wysłane, strona informuje Cię, dokąd trafiają zdjęcia: „Your photos and
 your sex go to Anthropic’s AI service Claude in the USA.” — albo, jeśli nie podałeś(-aś) płci,
 „Your photos go to Anthropic’s AI service Claude in the USA.” — oraz że Ranked zachowuje zdjęcie
 tylko wtedy, gdy zdecydujesz się je zachować, i tylko na tym iPhonie. Podczas konfiguracji ta strona
-pojawia się przed skanowaniem, a aparat otwiera się dopiero po dotknięciu **Zrób zdjęcie** (lub
-**Dodaj zdjęcie**). W aplikacji strona pojawia się przed Twoją pierwszą analizą, chyba że
+pojawia się przed skanowaniem, a aparat otwiera się dopiero po dotknięciu **Zrób zdjęcie** (na
+urządzeniu bez aparatu przycisk nazywa się **Dodaj zdjęcie** i otwiera bibliotekę zdjęć). W aplikacji strona pojawia się przed Twoją pierwszą analizą, chyba że
 wykonałeś(-aś) już jedną podczas konfiguracji, a Ty wyrażasz akceptację przyciskiem **Dalej**;
 Ranked odnotowuje to w Twoim telefonie i kolejne analizy otwiera od razu z aparatem. iOS prosi o
 dostęp do aparatu przy pierwszym otwarciu aparatu; możesz też wybrać zdjęcia z biblioteki. Zdjęcia
@@ -461,9 +462,10 @@ zakresu, poziomu tkanki tłuszczowej ani regionu — i opuszcza Twój telefon wy
 udostępniania iOS, tam, gdzie wybierzesz.
 
 Zdjęcia ciała, wysyłana z nimi płeć, oszacowania oraz mocne strony i obszary priorytetowe nie są
-wysyłane do PostHog ani RevenueCat. Jeśli udostępniasz statystyki użycia, PostHog dowiaduje się
-tylko, co wybrałeś(-aś) na stronie konfiguracji i jak ustawiłeś(-aś) swój poziom tkanki tłuszczowej
-(§3.1), oraz które ekrany otwierasz.
+wysyłane do PostHog ani RevenueCat. Jeśli udostępniasz statystyki użycia, PostHog dowiaduje się o
+analizie sylwetki tylko, co wybrałeś(-aś) na stronie konfiguracji, jak ustawiłeś(-aś) swój poziom
+tkanki tłuszczowej (§3.1) oraz, jak w przypadku każdej części aplikacji, które z jej ekranów
+otwierasz.
 
 ---
 
@@ -481,9 +483,10 @@ tylko, co wybrałeś(-aś) na stronie konfiguracji i jak ustawiłeś(-aś) swój
   (§2). Wysyłane jest tylko zdjęcie posiłku, które sam zdecydujesz się przeanalizować (§3.6), lub
   zdjęcia z analizy sylwetki, którą rozpoczniesz (§3.7), a serwer nie przechowuje żadnego z nich.
 - **Żadnej analizy AI Twoich zapisanych zdjęć.** Twoje zdjęcie profilowe, początkowe i zdjęcia
-  postępów oraz zachowane przez Ciebie zdjęcia z analizy sylwetki nigdy nie są wysyłane do analizy.
-  Przy nowej analizie sylwetki Ranked jedynie pokazuje przez aparat Twoje ostatnio zachowane zdjęcia
-  i porównuje z nimi Twoją pozę w telefonie; do oszacowania służą wyłącznie nowe zdjęcia, które
+  postępów nigdy nie są przesyłane ani analizowane. Zachowane przez Ciebie zdjęcie z analizy
+  sylwetki zostało wysłane raz, na potrzeby jego własnej analizy (§3.7), i nigdy nie jest ponownie
+  wysyłane ani analizowane. Przy nowej analizie sylwetki Ranked jedynie pokazuje przez aparat Twoje
+  ostatnio zachowane zdjęcia i porównuje z nimi Twoją pozę w telefonie; do oszacowania służą wyłącznie nowe zdjęcia, które
   zrobisz lub wybierzesz do analizy (§3.7).
 - **Żadnego śledzenia między aplikacjami ani stronami**, żadnego identyfikatora reklamowego, żadnych
   reklam w aplikacji, żadnych danych sprzedawanych ani przekazywanych brokerom danych.
@@ -567,9 +570,9 @@ Anthropic przechowuje żądanie, reguluje regulamin Anthropic.
 Produkty znalezione za pomocą wyszukiwania produktów są przechowywane na Twoim urządzeniu przez
 najwyżej 30 dni (§3.5).
 
-Wyniki Twoich analiz sylwetki i zachowane przez Ciebie zdjęcia z analizy sylwetki pozostają na Twoim
-urządzeniu, dopóki nie usuniesz analizy lub jej zdjęć w aplikacji albo wszystkich danych lokalnych
-(§8).
+Wyniki Twoich analiz sylwetki pozostają na Twoim urządzeniu, dopóki nie usuniesz analizy w
+aplikacji; zachowane przez Ciebie zdjęcia z analizy sylwetki pozostają, dopóki nie usuniesz analizy
+albo tylko jej zdjęć. Usunięcie wszystkich danych lokalnych lub aplikacji usuwa jedno i drugie (§8).
 
 Wszystko inne na Twoim urządzeniu pozostaje tam do momentu, gdy usuniesz to w aplikacji lub usuniesz
 aplikację.

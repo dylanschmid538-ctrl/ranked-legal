@@ -42,8 +42,9 @@ Jūsų įrenginį gali palikti septynių rūšių duomenys:
 6. **Maisto nuotrauka arba valgio aprašymas**, tik kai registruojate valgį iš nuotraukos arba
    aprašote jį žodžiais ir tik tada, kai prieš pirmąją nuotrauką su tuo sutikote (§3.6).
 7. **Kūno nuotraukos** — viena iš priekio ir, jei norite, viena iš nugaros — kartu su Jūsų lytimi,
-   jei ją nurodėte, tik kai sąrankos metu arba programėlėje pradedate kūno analizę, po tai
-   paaiškinančio puslapio, ir nufotografuojate ar pasirenkate nuotraukas (§3.7).
+   jei ją nurodėte, tik kai sąrankos metu arba programėlėje pradedate kūno analizę ir
+   nufotografuojate ar pasirenkate nuotraukas; prieš pirmąją Jūsų analizę tai paaiškina puslapis
+   (§3.7).
 
 „Ranked“ neseka Jūsų kitose programėlėse ar svetainėse ir nerodo reklamos. Duomenis iš „Apple
 Health“ ji nuskaito tik Jums paprašius ir nieko į „Health“ neįrašo (§2.1). Kamerą ji naudoja tik
@@ -269,10 +270,11 @@ fiksuotas automatinio ištrynimo terminas. Prašyti prieigos ar ištrynimo galit
 Pratimų puslapiuose rodoma programėlės nupiešta vaizdo įrašo plytelė, o sąrankos jėgos
 klausimuose — pratimo piešinys su paleidimo ženklu ir užrašu „Video from YouTube“ (Vaizdo įrašas
 iš „YouTube“). Atidarant puslapį iš „YouTube“ nieko neįkeliama: įterptąjį „YouTube“ grotuvą
-„Ranked“ įkelia tik tada, kai bakstelite plytelę ar piešinį, kad paleistumėte vaizdo įrašą.
-Sąrankoje ištrauka tada rodoma be garso ir kartojama tame pačiame puslapyje. Ta užklausa
-„Google“ / „YouTube“ perduoda Jūsų tinklo adresą ir naršyklės bei grotuvo užklausos duomenis,
-nustatytą vaizdo įrašo ID ir programėlės nuorodą (referer), nurodančią „Ranked“. „Ranked“ neprideda Jūsų vardo, kūno
+„Ranked“ įkelia tik tada, kai bakstelite plytelę ar piešinį, kad paleistumėte vaizdo įrašą;
+sąrankoje ištrauka tada rodoma be garso ir kartojama tame pačiame puslapyje. Įkeliant grotuvą
+„Google“ / „YouTube“ gauna Jūsų tinklo adresą ir naršyklės bei grotuvo užklausos duomenis,
+nustatytą vaizdo įrašo ID ir programėlės nuorodą (referer), nurodančią „Ranked“. „Ranked“
+neprideda Jūsų vardo, kūno
 matmenų, treniruočių žurnalo, treniruočių plano, „PostHog“ identifikatoriaus ar „RevenueCat“
 identifikatoriaus. Pratimu galite naudotis neįkeldami vaizdo įrašo. Atskira nuoroda **Žiūrėti
 „YouTube“** (Watch on YouTube) išveda iš „Ranked“.
@@ -380,9 +382,9 @@ jei norite, antrąją iš nugaros, ir nurodo dvi stipriąsias puses ir dvi dėme
 sričių (pečiai, krūtinė, nugara, rankos, pilvas ir kojos). Ją galite atlikti sąrankos metu, prieš
 pasirinkdami pradinį kūno riebalų lygį, ir vėliau programėlėje, kur „Ranked“ kas keturias savaites
 siūlo naują analizę. Ji siūloma tik jei sąrankoje nurodytas amžius yra 18 metų ar daugiau. Tai
-neprivaloma: sąrankos metu galite bakstelėti **Later** (Vėliau) arba **No** (Ne), tęsti be
-skenavimo arba lygį pasirinkti patys; programėlėje vietoj to visada galite užregistruoti kūno
-patikrą be nuotraukų (**Log without a photo**; Registruoti be nuotraukos).
+neprivaloma: sąrankos metu galite bakstelėti **Later** (Vėliau), **No** (Ne) arba
+**Continue without a scan** (Tęsti be skenavimo), arba lygį pasirinkti patys; programėlėje vietoj
+to visada galite užregistruoti kūno patikrą be nuotraukų (**Log without a photo**; Registruoti be nuotraukos).
 
 Prieš ką nors išsiunčiant, puslapis Jums nurodo, kur keliauja nuotraukos: „Your photos and your sex
 go to Anthropic’s AI service Claude in the USA.“ (liet. „Jūsų nuotraukos ir lytis keliauja
@@ -390,8 +392,9 @@ go to Anthropic’s AI service Claude in the USA.“ (liet. „Jūsų nuotraukos
 photos go to Anthropic’s AI service Claude in the USA.“ (liet. „Jūsų nuotraukos keliauja
 „Anthropic“ dirbtinio intelekto paslaugai „Claude“ JAV.“) — ir kad „Ranked“ nuotrauką pasilieka tik
 tada, jei nusprendžiate ją palikti, ir tik šiame „iPhone“. Sąrankos metu šis puslapis rodomas prieš
-skenavimą, o kamera atidaroma tik bakstelėjus **Take photo** (Fotografuoti) arba **Add photo**
-(Pridėti nuotrauką). Programėlėje puslapis rodomas prieš pirmąją Jūsų analizę, nebent ją jau
+skenavimą, o kamera atidaroma tik bakstelėjus **Take photo** (Fotografuoti)
+(įrenginyje be kameros mygtukas vadinasi **Add photo** (Pridėti nuotrauką) ir siūlo Jūsų nuotraukų
+biblioteką). Programėlėje puslapis rodomas prieš pirmąją Jūsų analizę, nebent ją jau
 atlikote sąrankos metu, ir Jūs sutinkate bakstelėdami **Continue** (Tęsti); „Ranked“ tai pažymi
 Jūsų telefone ir vėlesnes analizes atidaro iškart su kamera. „iOS“ prieigos prie kameros paprašo
 pirmą kartą atidarant kamerą; nuotraukas galite pasirinkti ir iš savo bibliotekos. Nuotraukos
@@ -468,9 +471,9 @@ mėnesių dalyvaujate, ir Jūsų analizių serija — niekada ne nuotrauka, inte
 ar sritis — ir ji palieka Jūsų telefoną tik per „iOS“ bendrinimo langą, ten, kur pasirenkate.
 
 Kūno nuotraukos, kartu su jomis siunčiama Jūsų lytis, įvertinimai, stipriosios pusės ir dėmesio
-sritys nesiunčiami „PostHog“ ar „RevenueCat“. Jei dalijatės naudojimo statistika, „PostHog“ sužino
-tik tai, ką pasirinkote sąrankos puslapyje ir kaip nustatėte savo kūno riebalų lygį (§3.1), ir
-kuriuos ekranus atidarote.
+sritys nesiunčiami „PostHog“ ar „RevenueCat“. Jei dalijatės naudojimo statistika, „PostHog“ apie
+kūno analizę sužino tik tai, ką pasirinkote sąrankos puslapyje, kaip nustatėte savo kūno riebalų
+lygį (§3.1) ir, kaip ir apie bet kurią programėlės dalį, kuriuos jos ekranus atidarote.
 
 ---
 
@@ -487,9 +490,10 @@ kuriuos ekranus atidarote.
   kurią pasirenkate analizuoti (§3.6), arba Jūsų pradėtos kūno analizės nuotraukos (§3.7), ir
   serveris nė vienos iš jų nesaugo.
 - **Jokios išsaugotų nuotraukų dirbtinio intelekto analizės.** Jūsų profilio, pradinės ir pažangos
-  nuotraukos bei Jūsų paliktos kūno analizės nuotraukos niekada nesiunčiamos analizuoti. Naujai
-  kūno analizei „Ranked“ tik rodo per kamerą paskutines Jūsų paliktas nuotraukas ir Jūsų telefone
-  palygina su jomis Jūsų pozą; įvertinimui naudojamos tik naujos nuotraukos, kurias analizei
+  nuotraukos niekada neįkeliamos ir neanalizuojamos. Jūsų palikta kūno analizės nuotrauka buvo
+  išsiųsta vieną kartą, savo pačios analizei (§3.7), ir niekada nebesiunčiama ir nebeanalizuojama.
+  Naujai kūno analizei „Ranked“ tik rodo per kamerą paskutines Jūsų paliktas nuotraukas ir Jūsų
+  telefone palygina su jomis Jūsų pozą; įvertinimui naudojamos tik naujos nuotraukos, kurias analizei
   nufotografuojate ar pasirenkate (§3.7).
 - **Jokio sekimo tarp programėlių ar svetainių**, jokio reklamos identifikatoriaus, jokios reklamos
   programėlėje, jokių duomenų, parduodamų ar perduodamų duomenų tarpininkams.
@@ -572,8 +576,9 @@ ištrinti anksčiau (§8). „Supabase“ techniniai žurnalai saugomi, kaip apr
 
 Atlikus gaminių paiešką rasti gaminiai Jūsų įrenginyje saugomi ne ilgiau kaip 30 dienų (§3.5).
 
-Jūsų kūno analizių rezultatai ir Jūsų paliktos kūno analizės nuotraukos lieka Jūsų įrenginyje, kol
-programėlėje ištrinate analizę ar jos nuotraukas arba visus vietinius duomenis (§8).
+Jūsų kūno analizių rezultatai lieka Jūsų įrenginyje, kol programėlėje ištrinate analizę; Jūsų
+paliktos kūno analizės nuotraukos lieka, kol ištrinate analizę arba tik jos nuotraukas. Ištrynus
+visus vietinius duomenis arba programėlę, pašalinama ir viena, ir kita (§8).
 
 Viskas, kas yra Jūsų įrenginyje, ten lieka tol, kol ištrinsite tai programėlėje arba ištrinsite
 pačią programėlę.

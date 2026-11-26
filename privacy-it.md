@@ -42,8 +42,8 @@ Sette tipi di dati possono lasciare il tuo dispositivo:
 6. **Una foto di un pasto o una descrizione di un pasto**, solo quando registri un pasto da una foto o
    lo descrivi a parole, e solo dopo che hai dato il tuo consenso prima della prima foto (§3.6).
 7. **Foto del corpo** — una di fronte e, se vuoi, una da dietro — insieme al tuo sesso se lo hai
-   indicato, solo quando avvii un Body check durante la configurazione o nell'app, dopo la pagina che
-   lo spiega, e scatti o scegli le foto (§3.7).
+   indicato, solo quando avvii un Body check durante la configurazione o nell'app e scatti o scegli
+   le foto; una pagina lo spiega prima del tuo primo Body check (§3.7).
 
 Ranked non ti traccia su altre app o siti web e non mostra pubblicità. Legge dati da Apple Health
 solo dopo che glielo chiedi e non scrive nulla in Salute (§2.1). Usa la fotocamera solo quando scansioni
@@ -261,8 +261,8 @@ Le pagine degli esercizi mostrano un riquadro video disegnato dall'app e le doma
 configurazione mostrano un disegno dell'esercizio con un simbolo di riproduzione e la scritta
 «Video from YouTube» (cioè «Video da YouTube»). All'apertura di una pagina non viene caricato nulla da
 YouTube: solo quando tocchi il riquadro o il disegno per riprodurre il video Ranked carica il lettore
-YouTube incorporato. Nella configurazione, la clip viene poi riprodotta senza audio e in loop nella
-stessa pagina. Tale richiesta fornisce a Google/YouTube il tuo indirizzo di rete e
+YouTube incorporato; nella configurazione, la clip viene poi riprodotta senza audio e in loop nella
+stessa pagina. Il caricamento del lettore fornisce a Google/YouTube il tuo indirizzo di rete e
 i dati di richiesta del browser/lettore, l'ID fisso del video e un referer dell'app che identifica Ranked. Ranked
 non aggiunge il tuo nome, le tue misure corporee, il tuo registro degli allenamenti, il tuo piano di allenamento, il tuo identificativo PostHog né
 il tuo identificativo RevenueCat. Puoi usare l'esercizio senza caricare il video. Il link separato
@@ -365,7 +365,7 @@ seconda da dietro, e indica due punti di forza e due aree prioritarie tra sei re
 scegliere il tuo livello di grasso corporeo iniziale, e più tardi nell'app, dove Ranked ti propone un
 nuovo Body check ogni quattro settimane. Viene proposto solo se l'età che hai indicato nella
 configurazione è pari o superiore a 18 anni. È facoltativo: durante la configurazione puoi toccare
-**Dopo** o **No**, continuare senza scansione (**Continue without a scan**) oppure scegliere tu il
+**Dopo** o **No**, **Continue without a scan** (cioè «Continua senza scansione») oppure scegliere tu il
 livello; nell'app puoi sempre registrare invece un check-in corporeo senza foto
 (**Log without a photo**, cioè «Registra senza foto»).
 
@@ -375,7 +375,8 @@ foto e il tuo sesso vanno a Claude, il servizio di IA di Anthropic, negli USA.»
 hai indicato il tuo sesso, «Your photos go to Anthropic’s AI service Claude in the USA.» (in
 italiano: «Le tue foto vanno a Claude, il servizio di IA di Anthropic, negli USA.») — e che Ranked conserva una foto solo se scegli di
 conservarla, e solo su questo iPhone. Durante la configurazione questa pagina viene prima della
-scansione e la fotocamera si apre solo quando tocchi **Scatta foto** (o **Aggiungi foto**). Nell'app
+scansione e la fotocamera si apre solo quando tocchi **Scatta foto** (su un dispositivo senza fotocamera, il pulsante si chiama
+**Aggiungi foto** e offre la tua libreria fotografica). Nell'app
 la pagina viene prima del tuo primo Body check, a meno che tu non ne abbia già fatto uno durante la
 configurazione, e dai il tuo assenso con **Continua**; Ranked lo annota sul tuo telefono e apre i Body
 check successivi direttamente con la fotocamera. iOS chiede l'accesso alla fotocamera la prima volta
@@ -455,8 +456,8 @@ condivisione di iOS, verso la destinazione che scegli.
 
 Le foto del corpo, il tuo sesso inviato con esse, le stime e i punti di forza e le aree prioritarie
 non vengono inviati a PostHog né a RevenueCat. Se condividi le statistiche d'uso, PostHog viene a
-sapere solo cosa hai scelto nella pagina della configurazione e come hai impostato il tuo livello di
-grasso corporeo (§3.1), e quali schermate apri.
+sapere sul Body check solo cosa hai scelto nella pagina della configurazione, come hai impostato il
+tuo livello di grasso corporeo (§3.1) e, come per ogni parte dell'app, quali delle sue schermate apri.
 
 ---
 
@@ -472,11 +473,12 @@ grasso corporeo (§3.1), e quali schermate apri.
   progressi e le foto dei Body check che conservi restano sul tuo dispositivo (§2). Vengono inviate
   solo la foto di un pasto che scegli di analizzare (§3.6) o le foto di un Body check che avvii (§3.7),
   e il server non ne conserva nessuna.
-- **Nessuna analisi tramite IA delle tue foto salvate.** La tua foto profilo, la foto iniziale, le foto
-  dei progressi e le foto dei Body check che conservi non vengono mai inviate per l'analisi. Per un
-  nuovo Body check, Ranked si limita a mostrare le tue ultime foto conservate attraverso la fotocamera
-  e a confrontare con esse la tua posa sul tuo telefono; solo le nuove foto che scatti o scegli per un
-  Body check vengono usate per una stima (§3.7).
+- **Nessuna analisi tramite IA delle tue foto salvate.** La tua foto profilo, la foto iniziale e le
+  foto dei progressi non vengono mai caricate né analizzate. Una foto di un Body check che conservi è
+  stata inviata una sola volta, per il proprio Body check (§3.7), e non viene mai più inviata né
+  analizzata. Per un nuovo Body check, Ranked si limita a mostrare le tue ultime foto conservate
+  attraverso la fotocamera e a confrontare con esse la tua posa sul tuo telefono; solo le nuove foto
+  che scatti o scegli per un Body check vengono usate per una stima (§3.7).
 - **Nessun tracciamento su altre app o siti web**, nessun identificativo pubblicitario, nessuna pubblicità all'interno
   dell'app, nessun dato venduto o ceduto a intermediari di dati.
 - **Nessun server push.** I promemoria che Ranked può inviare, compreso il promemoria del prossimo Body
@@ -555,8 +557,9 @@ per le foto e le descrizioni dei pasti (§8). I registri tecnici di Supabase son
 
 I prodotti trovati con una ricerca di prodotti sono conservati sul tuo dispositivo per al massimo 30 giorni (§3.5).
 
-I risultati dei tuoi Body check e le foto dei Body check che conservi restano sul tuo dispositivo
-finché non elimini il Body check o le sue foto nell'app, oppure tutti i dati locali (§8).
+I risultati dei tuoi Body check restano sul tuo dispositivo finché non elimini il Body check
+nell'app; le foto dei Body check che conservi restano finché non elimini il Body check o solo le sue
+foto. Eliminando tutti i dati locali o l'app si rimuovono entrambi (§8).
 
 Tutto il resto sul tuo dispositivo vi rimane finché non lo elimini nell'app o non elimini l'app.
 

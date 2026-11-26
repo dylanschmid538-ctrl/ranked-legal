@@ -39,8 +39,8 @@ Zeven soorten gegevens kunnen uw apparaat verlaten:
 6. **Een maaltijdfoto of een maaltijdbeschrijving**, alleen wanneer u een maaltijd vastlegt met een foto
    of in woorden beschrijft, en alleen nadat u hiervoor vóór de eerste foto toestemming hebt gegeven (§3.6).
 7. **Lichaamsfoto's** — één van voren en, als u wilt, één van achteren — samen met uw geslacht als u
-   dat hebt opgegeven, alleen wanneer u tijdens de inrichting of in de app een lichaamscheck start, na de
-   pagina die dit uitlegt, en de foto's neemt of kiest (§3.7).
+   dat hebt opgegeven, alleen wanneer u tijdens de inrichting of in de app een lichaamscheck start en de
+   foto's neemt of kiest; een pagina legt dit uit vóór uw eerste check (§3.7).
 
 Ranked volgt u niet in andere apps of op websites en toont geen advertenties. Het leest alleen gegevens uit
 Apple Health nadat u erom hebt gevraagd, en schrijft niets naar Health (§2.1). Het gebruikt de camera alleen
@@ -254,8 +254,8 @@ berichten of contactgegevens toegepast. U kunt inzage of verwijdering verzoeken 
 Oefenpagina's tonen een videotegel die door de app is getekend, en de krachtvragen in de inrichting tonen
 een tekening van de oefening met een afspeelteken en de regel "Video from YouTube". Er wordt niets van
 YouTube geladen wanneer een pagina opent: pas wanneer u op de tegel of de tekening tikt om de video af te
-spelen, laadt Ranked de ingesloten YouTube-speler. In de inrichting wordt de clip dan zonder geluid en in
-een lus op dezelfde pagina afgespeeld. Dat verzoek geeft Google/YouTube uw netwerkadres en
+spelen, laadt Ranked de ingesloten YouTube-speler; in de inrichting wordt de clip dan zonder geluid en in
+een lus op dezelfde pagina afgespeeld. Het laden van de speler geeft Google/YouTube uw netwerkadres en
 verzoekgegevens van browser en speler, de vaste video-ID en een app-referer die Ranked aanduidt. Ranked
 voegt uw naam, lichaamsmaten, trainingslogboek, trainingsplan, PostHog-ID of RevenueCat-ID niet toe. U
 kunt de oefening gebruiken zonder de video te laden. De afzonderlijke link **Bekijk op YouTube** brengt u
@@ -357,15 +357,16 @@ een tweede foto van achteren, en noemt twee sterke punten en twee focusgebieden 
 (schouders, borst, rug, armen, buikspieren en benen). U kunt hem doen tijdens de inrichting, voordat u uw
 beginniveau van het lichaamsvet kiest, en later in de app, waar Ranked elke vier weken een nieuwe check
 voorstelt. Hij wordt alleen aangeboden als de leeftijd die u tijdens de inrichting hebt opgegeven 18 jaar
-of ouder is. Het is optioneel: tijdens de inrichting kunt u op **Later** of **Nee** tikken, zonder scan
-doorgaan (**Continue without a scan**) of het niveau zelf kiezen; in de app kunt u in plaats daarvan altijd
+of ouder is. Het is optioneel: tijdens de inrichting kunt u op **Later**, **Nee** of
+**Continue without a scan** tikken of het niveau zelf kiezen; in de app kunt u in plaats daarvan altijd
 een lichaamscheck-in zonder foto's vastleggen (**Log without a photo**).
 
 Voordat er iets wordt verzonden, vertelt een pagina u waar de foto's naartoe gaan: "Your photos and your
 sex go to Anthropic’s AI service Claude in the USA." — of, als u uw geslacht niet hebt opgegeven, "Your
 photos go to Anthropic’s AI service Claude in the USA." — en dat Ranked een foto alleen bewaart als u
 ervoor kiest die te bewaren, en alleen op deze iPhone. Tijdens de inrichting komt deze pagina vóór de
-scan, en de camera gaat alleen open wanneer u op **Foto maken** (of **Foto toevoegen**) tikt. In de app
+scan, en de camera gaat alleen open wanneer u op **Foto maken** tikt (op een apparaat zonder camera
+heet de knop **Foto toevoegen** en biedt die uw fotobibliotheek aan). In de app
 komt de pagina vóór uw eerste check, tenzij u er tijdens de inrichting al een hebt gedaan, en u stemt in
 met **Doorgaan**; Ranked legt dit op uw telefoon vast en opent latere checks direct met de camera. iOS
 vraagt om cameratoegang wanneer de camera voor het eerst opengaat; u kunt ook foto's uit uw bibliotheek
@@ -440,8 +441,9 @@ alleen via het deelmenu van iOS, naar waar u kiest.
 
 Lichaamsfoto's, het geslacht dat ermee wordt verzonden, de schattingen en de sterke punten en
 focusgebieden worden niet naar PostHog of RevenueCat verzonden. Als u gebruiksstatistieken deelt, leert
-PostHog alleen wat u op de inrichtingspagina hebt gekozen en hoe u uw lichaamsvetniveau hebt ingesteld
-(§3.1), en welke schermen u opent.
+PostHog over de lichaamscheck alleen wat u op de inrichtingspagina hebt gekozen, hoe u uw
+lichaamsvetniveau hebt ingesteld (§3.1) en, zoals voor elk onderdeel van de app, welke schermen ervan u
+opent.
 
 ---
 
@@ -456,8 +458,9 @@ PostHog alleen wat u op de inrichtingspagina hebt gekozen en hoe u uw lichaamsve
   lichaamschecks die u bewaart, blijven op uw apparaat (§2). Alleen een maaltijdfoto die u laat analyseren
   (§3.6) of de foto's van een lichaamscheck die u start (§3.7) worden verzonden, en de server bewaart er
   geen van.
-- **Geen AI-analyse van uw opgeslagen foto's.** Uw profielfoto, startfoto en voortgangsfoto's en de foto's
-  van lichaamschecks die u bewaart, worden nooit voor analyse verzonden. Voor een nieuwe lichaamscheck toont
+- **Geen AI-analyse van uw opgeslagen foto's.** Uw profielfoto, startfoto en voortgangsfoto's worden nooit
+  geüpload of geanalyseerd. Een foto van een lichaamscheck die u bewaart, is één keer verzonden, voor zijn
+  eigen check (§3.7), en wordt nooit opnieuw verzonden of geanalyseerd. Voor een nieuwe lichaamscheck toont
   Ranked alleen uw laatst bewaarde foto's in het camerabeeld en vergelijkt het uw houding daarmee op uw
   telefoon; alleen de nieuwe foto's die u voor een check neemt of kiest, worden gebruikt voor een schatting
   (§3.7).
@@ -540,8 +543,9 @@ wordt bepaald door de voorwaarden van Anthropic.
 De producten die met een productzoekopdracht zijn gevonden, worden hooguit 30 dagen op uw apparaat bewaard
 (§3.5).
 
-De resultaten van uw lichaamschecks en de foto's van lichaamschecks die u bewaart, blijven op uw apparaat
-totdat u de check of de foto's ervan in de app verwijdert, of alle lokale gegevens (§8).
+De resultaten van uw lichaamschecks blijven op uw apparaat totdat u de check in de app verwijdert; de
+foto's van lichaamschecks die u bewaart, blijven totdat u de check of alleen de foto's ervan verwijdert.
+Als u alle lokale gegevens of de app verwijdert, worden beide verwijderd (§8).
 
 Al het andere op uw apparaat blijft daar totdat u het in de app verwijdert of de app verwijdert.
 
