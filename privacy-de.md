@@ -8,7 +8,7 @@ permalink: /privacy/de/
 
 # Datenschutzerklärung · Calisthenics Skills – Ranked
 
-**Zuletzt aktualisiert: 2026-11-26**
+**Zuletzt aktualisiert: 2026-11-29**
 
 Diese Erklärung beschreibt, was Ranked erhebt, wohin es geht und was Sie dagegen tun können.
 
@@ -169,11 +169,15 @@ genutzt wird. Die App sendet eine feste Liste von Ereignissen:
   Woche, Übungen pro Einheit, Ihr grösstes Hindernis, ob Sie die Vergleichs- und Kraftfragen
   beantwortet haben, was Sie auf der Seite zum Körper-Check gewählt haben (Foto, später, nein oder
   abgebrochen, während die Fotos ausgewertet wurden), wie Sie Ihr Start-Körperfettniveau festgelegt
-  haben (aus dem Körper-Check, von Hand oder «Ich weiss es nicht»), ob Sie auf der Seite der
-  Einrichtung **Apple Health verbinden** getippt haben, welche erste Einheit Sie gewählt haben, ob
-  Sie Erinnerungen eingeschaltet haben und ob Sie am Ende der Einrichtung das Versprechen abgegeben
-  haben. Körpermasse, Ihr Geschlecht, die Körperfotos, die Schätzung, das Körperfettniveau selbst
-  und freier Text gehören nie dazu;
+  haben (aus dem Körper-Check, von Hand oder «Ich weiss es nicht»), die Art Ihres Körperziels und
+  welches der festen Zielbilder der App Sie gewählt haben (nur sein Name in der App, keine Zahl und
+  kein Körperwert), ob Sie den Krafttest begonnen haben, wie Sie geantwortet haben, als die App
+  sagte, ob Ihr Ziel in der gewählten Zeit realistisch ist, ob Sie die vorgeschlagenen Ziele für
+  Kalorien und Eiweiss geändert haben (nur ja oder nein), ob Sie auf der Seite der Einrichtung
+  **Apple Health verbinden** getippt haben, welche erste Einheit Sie gewählt haben, ob Sie
+  Erinnerungen eingeschaltet haben und ob Sie am Ende der Einrichtung das Versprechen abgegeben
+  haben. Körpermasse, Ihr Geschlecht, die Körperfotos, die Schätzung, das Körperfettniveau selbst,
+  Zahlen zu Kalorien oder Eiweiss und freier Text gehören nie dazu;
 - was die Ersteinstufung ergab: wie viele Skill-Linien und Stufen Sie angegeben haben, welchen
   Skill Sie als Ziel gewählt haben, Ihr Startrang und der Rang jeder Ihrer sechs Körperregionen;
 - wann der Kaufbildschirm gezeigt oder geschlossen wurde, welche Version davon, welche Pläne,
@@ -195,13 +199,27 @@ genutzt wird. Die App sendet eine feste Liste von Ereignissen:
   abgebrochen wird. Diese Trainingsereignisse enthalten die verstrichenen Sekunden, die Anzahl
   geloggter Sätze, die Anzahl unterschiedlicher Skills und ob es Ihr erstes abgeschlossenes
   Live-Training war. Sie enthalten keine einzelnen Übungsnamen, Wiederholungen, Haltezeiten,
-  Zusatzgewichte oder Notizen.
+  Zusatzgewichte oder Notizen;
+- wie Sie den Körper-Check und den Ernährungsbereich nutzen, ohne jeden Wert: wann ein Körper-Check
+  gestartet (und von wo, etwa aus der Erinnerung), abgeschlossen (mit der Anzahl Fotos und der
+  Dauer), fehlgeschlagen (nur die Art des Grundes, etwa kein Netz) oder gelöscht wurde; wann eine
+  Mahlzeit eingetragen wurde und auf welchem Weg (Suche, Barcode, Foto, von Hand oder aus den
+  letzten Lebensmitteln), wann eine Suche nichts fand (nur der Weg und die Art des Grundes) und wann
+  Sie Ihre Ernährungsziele oder Ihr Ziel ändern (nur wo Sie es geändert haben und die Art des
+  Ziels);
+- wann die App iOS um die Erlaubnis für Mitteilungen oder Apple Health bittet und ob Sie sie
+  erteilt haben, wann Sie eine Erinnerung ein- oder ausschalten und wann Sie die Sprache der App
+  wechseln (von welcher zu welcher).
 
 Die PostHog-Software in der App fügt jedem Ereignis ausserdem übliche technische Angaben hinzu —
 etwa Gerätemodell, iOS-Version, App-Version, Sprache und Zeitzone. Die App ergänzt die Sprache,
 die Sie in Ranked gewählt haben, und ob sie aus dem App Store oder als Testversion installiert
-wurde. Wie jeder Internetdienst erhält PostHog die IP-Adresse der Anfrage; daraus kann es einen
-ungefähren Ort (Land oder Stadt) ableiten.
+wurde.
+
+**Ungefährer Standort:** Wie jeder Internetdienst erhält PostHog die IP-Adresse jeder Anfrage.
+PostHog leitet daraus einen ungefähren Standort ab — Land, Region und Stadt, nie Ihre genaue
+Position — und speichert ihn zusammen mit der IP-Adresse bei den Ereignissen. Ranked fragt nicht
+nach Ihrem Standort und nutzt die Ortungsdienste Ihres iPhones nicht.
 
 **Wo Sie Ranked gefunden haben:** Ihre Antwort auf «Wie hast du Ranked gefunden?» wird auf Ihrem
 Gerät gespeichert, damit die Frage nur einmal kommt. Mit Ihrer Einwilligung wird sie mit dem
@@ -212,8 +230,8 @@ ab. *Lokale Trainingsdaten löschen* (§8) entfernt die gespeicherte Antwort.
 
 **Was nicht darin ist:** kein Name, keine Kontaktdaten aus dem Feedback-Formular, keine Kennung
 Ihres Apple-Accounts, kein Alter, kein Geschlecht, keine Grösse und kein Körpergewicht, keine Daten
-aus Apple Health, keine Fotos, keine Schätzung des Körperfettanteils, keine Stärken oder
-Fokusbereiche aus einem Körper-Check, keine Beschreibungen von Mahlzeiten, keine Ernährungseinträge
+aus Apple Health, keine Fotos, keine Schätzung des Körperfettanteils, keine Stärken, Fokusbereiche
+oder Hinweise aus einem Körper-Check, keine Beschreibungen von Mahlzeiten, keine Ernährungseinträge
 und keine einzelnen Trainingseinträge.
 
 **Wie Ereignisse zusammengefasst werden:** Nachdem Sie das Teilen von Nutzungsdaten gewählt haben,
@@ -380,8 +398,10 @@ Was mit einem Foto oder einer Beschreibung einer Mahlzeit geschieht:
   Beispiel zu eingehenden Anfragen und zu Anmeldungen. Für unseren derzeitigen Tarif nennt
   Supabase für seine API und Datenbank eine Aufbewahrung der Protokolle von 1 Tag; ob dieselbe
   Frist für seine übrigen Protokolle gilt, etwa die zu Anmeldungen und Serverfunktionen, gibt
-  Supabase nicht an. Wie lange Anthropic eine Anfrage aufbewahrt, regeln die Bedingungen von
-  Anthropic.
+  Supabase nicht an. Anthropic gibt an, Anfragen und Antworten seiner API innerhalb von 30 Tagen
+  zu löschen; länger nur, wenn es nötig ist, um seine Nutzungsrichtlinie durchzusetzen (dann bis zu
+  2 Jahre), oder wenn das Gesetz es verlangt. Nach seinen Bedingungen darf Anthropic sie nicht
+  verwenden, um seine Modelle zu trainieren.
   [Datenschutzerklärung von Anthropic](https://www.anthropic.com/legal/privacy) ·
   [Datenschutzerklärung von Supabase](https://supabase.com/privacy).
 
@@ -447,14 +467,20 @@ Was mit den Fotos eines Körper-Checks geschieht:
   oder Ihr Gewicht noch andere Daten von Ranked. Die Fotos werden nicht verwendet, um Sie zu
   identifizieren.
 - Anthropic antwortet mit einem geschätzten Körperfettanteil in Prozent und einer Spanne, zwei
-  Stärken und zwei Fokusbereichen oder mit der Angabe, dass die Fotos zu wenig zeigen. Ranked zeigt
-  Ihnen eine Spanne, ein Körperfettniveau, wenn Sie Ihr Geschlecht angegeben haben, und die Regionen
-  in Worten — nie einen Wert pro Region. Bei der Einrichtung bestätigen Sie das Niveau oder wählen
-  ein anderes. Nennt die Antwort die Regionen nicht eindeutig, zeigt Ranked keine.
+  Stärken und zwei Fokusbereichen und, für jede Region, die es sehen konnte, einem kurzen
+  Trainingshinweis aus einer festen Liste (wie weit die Region im Vergleich mit dem Rest desselben
+  Körpers entwickelt ist und der nächste Schwerpunkt im Training, zum Beispiel «hintere
+  Schultern»), oder mit der Angabe, dass die Fotos zu wenig zeigen. Die Serverfunktion gibt nur
+  Antworten weiter, die sich an diese feste Liste halten; die Worte, die Sie lesen, stammen von der
+  App selbst. Ranked zeigt Ihnen eine Spanne, ein Körperfettniveau, wenn Sie Ihr Geschlecht
+  angegeben haben, und die Regionen und ihre Hinweise in Worten — nie einen Wert, eine Note oder
+  eine Zahl pro Region. Bei der Einrichtung bestätigen Sie das Niveau oder wählen ein anderes. Nennt
+  die Antwort die Regionen oder die Hinweise nicht eindeutig, zeigt Ranked keine.
 - Das Ergebnis ist eine grobe Schätzung einer KI aus einem oder zwei Fotos. Es ist keine Messung,
   keine medizinische Beurteilung und keine Diagnose.
 - Auf Ihrem Telefon speichert Ranked das Ergebnis des Checks: das Datum, den geschätzten Prozentwert
-  und die Spanne, das Körperfettniveau, die Stärken und Fokusbereiche, ob es ein Foto von hinten gab,
+  und die Spanne, das Körperfettniveau, die Stärken und Fokusbereiche, die Trainingshinweise pro
+  Region, ob es ein Foto von hinten gab,
   und Ihren Trainingsrang und Ihr Power Level in diesem Moment, damit der nächste Check damit
   verglichen werden kann; dazu ein Körper-Check-in (§2). Ein Check aus der Einrichtung wird erst
   gespeichert, wenn Sie die Einrichtung abschliessen. Die Fotos werden nur gespeichert, wenn Sie
@@ -471,7 +497,7 @@ Was mit den Fotos eines Körper-Checks geschieht:
 - Die Serverfunktion speichert weder die Fotos noch Ihr Geschlecht noch die Antwort und schreibt
   nichts davon in ihr Protokoll. Pro Aufruf enthält ihr Protokoll nur den Status des Ergebnisses,
   die Dauer und den Umfang der KI-Verarbeitung (Token für Eingabe und Ausgabe). Es enthält kein
-  Foto, kein Geschlecht, keine Schätzung, keine Regionen und keine Nutzerkennung.
+  Foto, kein Geschlecht, keine Schätzung, keine Regionen, keine Hinweise und keine Nutzerkennung.
 - Für ein Tageslimit pro Nutzer und eines über alle Nutzer speichert Supabase Ihre zufällige
   Nutzerkennung, das Datum und die Anzahl der an diesem Tag gesendeten Körper-Checks; ein Foto von
   vorne und eines von hinten zählen als ein Check. Wie lange diese Zähler aufbewahrt werden, steht
@@ -487,8 +513,8 @@ Monate Sie dabei sind, und Ihre Serie von Checks — nie ein Foto, eine Spanne, 
 oder eine Region — und sie verlässt Ihr Telefon nur über das Teilen-Menü von iOS, dorthin, wohin Sie
 wählen.
 
-Körperfotos, das mit ihnen gesendete Geschlecht, die Schätzungen sowie die Stärken und
-Fokusbereiche gehen weder an PostHog noch an RevenueCat. Wenn Sie Nutzungsstatistiken teilen,
+Körperfotos, das mit ihnen gesendete Geschlecht, die Schätzungen, die Stärken und Fokusbereiche
+sowie die Hinweise gehen weder an PostHog noch an RevenueCat. Wenn Sie Nutzungsstatistiken teilen,
 erfährt PostHog über den Körper-Check nur, was Sie auf der Seite der Einrichtung gewählt und wie Sie
 Ihr Körperfettniveau festgelegt haben (§3.1), und, wie für jeden Teil der App, welche seiner
 Bildschirme Sie öffnen.
@@ -554,9 +580,22 @@ revDSG.
   steht ebenfalls in Frankfurt.
 - Bei **Cloudflare** kommt jede Anfrage an Supabase zuerst an; Cloudflare leitet sie an Supabase
   weiter (§3.6, §3.7).
-- **Anthropic, PBC** hat seinen Sitz in den Vereinigten Staaten und wertet Fotos und Beschreibungen
-  von Mahlzeiten (§3.6) sowie die Fotos eines Körper-Checks mit dem dazu gesendeten Geschlecht
-  (§3.7) aus, die es aus der Region Frankfurt von Supabase erhält.
+- **Anthropic** wertet Fotos und Beschreibungen von Mahlzeiten (§3.6) sowie die Fotos eines
+  Körper-Checks mit dem dazu gesendeten Geschlecht (§3.7) aus, die es aus der Region Frankfurt von
+  Supabase erhält. Unser Vertragspartner ist Anthropic Ireland, Limited; die Bearbeitung findet bei
+  Anthropic, PBC in den Vereinigten Staaten statt.
+- **Cloudflare, Inc.** (Vereinigte Staaten) betreibt den Worker, der Nachrichten für Feedback und
+  Support entgegennimmt (§3.3), und **Apple** speichert sie in CloudKit.
+
+**Übermittlung in die Vereinigten Staaten.** Die Vereinigten Staaten haben kein Datenschutzniveau,
+das für jedes Unternehmen als angemessen anerkannt ist. Für RevenueCat, Supabase und Anthropic
+stützt sich die Übermittlung auf die Standardvertragsklauseln der Europäischen Kommission
+(Beschluss 2021/914). Sie sind Teil der Bedingungen dieser Anbieter zur Auftragsverarbeitung, die
+Ranked mit ihren Nutzungsbedingungen angenommen hat, zusammen mit den Anpassungen, die diese
+Bedingungen für die Schweiz und das Vereinigte Königreich vorsehen. Wir stützen uns nicht auf eine
+Zertifizierung nach dem EU-U.S. oder dem Swiss-U.S. Data Privacy Framework. Beim Körper-Check sagt
+Ihnen zudem die Seite vor den Fotos, dass sie in die USA gehen. Eine Kopie dieser Garantien
+erhalten Sie auf Anfrage an die oben genannte Adresse.
 
 ---
 
@@ -589,8 +628,8 @@ Tag:
 Diese Fristen setzen voraus, dass der tägliche Lauf gelingt; fällt einer aus, löscht der nächste,
 was fällig ist. Wenn Sie *Lokale Trainingsdaten löschen* wählen, versucht Ranked, die anonyme
 Nutzerkennung für Fotos und Beschreibungen von Mahlzeiten früher zu löschen (§8). Die technischen
-Protokolle von Supabase werden wie in §3.6 beschrieben aufbewahrt. Wie lange Anthropic eine Anfrage
-aufbewahrt, regeln die Bedingungen von Anthropic.
+Protokolle von Supabase werden wie in §3.6 beschrieben aufbewahrt. Anthropic löscht Anfragen und
+Antworten innerhalb von 30 Tagen, mit den Ausnahmen aus §3.6.
 
 Die mit einer Produktsuche gefundenen Produkte bleiben höchstens 30 Tage auf Ihrem Gerät (§3.5).
 

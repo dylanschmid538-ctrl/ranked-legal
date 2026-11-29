@@ -7,7 +7,7 @@ permalink: /privacy/
 
 # Privacy Policy · Calisthenics Skills – Ranked
 
-**Last updated: 2026-11-26**
+**Last updated: 2026-11-29**
 
 This policy describes what Ranked collects, where it goes, and what you can do about it.
 
@@ -150,10 +150,14 @@ sends it a fixed list of events:
   kind of goal, your equipment level, training days per week, exercises per session, your main
   obstacle, whether you answered the comparison and strength questions, what you chose on the body
   check page (photo, later, no, or stopped while the photos were being analysed), how you set your
-  starting body-fat level (from the body check, by hand, or "I don't know"), whether you tapped
-  **Connect Apple Health** on its setup page, which first session you picked, whether you turned on
-  reminders, and whether you made the promise at the end of setup. Body measurements, your sex, the
-  body photos, the estimate, the body-fat level itself and free text are never part of this;
+  starting body-fat level (from the body check, by hand, or "I don't know"), the kind of body goal
+  you chose and which of the app's fixed target pictures you picked (only its name in the app, no
+  number and no body value), whether you started the strength test, how you answered when the app
+  said whether your goal is realistic in the time you chose, whether you changed the suggested
+  calorie and protein targets (only yes or no), whether you tapped **Connect Apple Health** on its
+  setup page, which first session you picked, whether you turned on reminders, and whether you made
+  the promise at the end of setup. Body measurements, your sex, the body photos, the estimate, the
+  body-fat level itself, calorie or protein numbers and free text are never part of this;
 - what the initial assessment produced: how many skill lines and stages you claimed, which skill
   you chose as your goal, your starting rank and the rank of each of your six body regions;
 - when the purchase screen was shown or dismissed, which version of it, which plans, prices,
@@ -173,13 +177,25 @@ sends it a fixed list of events:
 - which screens and features you open, and when a live workout starts, ends or is abandoned.
   These workout events include elapsed seconds, the number of logged sets, the number of distinct
   skills used, and whether this was your first completed live workout. They do not include
-  individual exercise names, repetitions, holds, added weights or notes.
+  individual exercise names, repetitions, holds, added weights or notes;
+- how you use the body check and the nutrition area, without any value: when a body check is
+  started (and from where, for example from the reminder), completed (with the number of photos and
+  how long it took), failed (only the kind of reason, such as no network) or deleted; when a meal is
+  logged and by which way (search, barcode, photo, by hand or from recent foods), when a lookup
+  found nothing (only the way and the kind of reason), and when you change your nutrition targets
+  or your goal (only where you changed it and the kind of goal);
+- when the app asks iOS for permission for notifications or Apple Health and whether you allowed
+  it, when you switch a reminder on or off, and when you change the app's language (from which to
+  which).
 
 The PostHog software inside the app also attaches standard technical information to each event —
 such as your device model, iOS version, app version, language and time zone. The app adds the
 language you chose in Ranked and whether it was installed from the App Store or a test version.
-Like any internet service, PostHog receives the IP address of the request; it may derive an
-approximate location (country or city) from it.
+
+**Approximate location:** Like any internet service, PostHog receives the IP address of each
+request. PostHog derives an approximate location from it — country, region and city, never your
+exact position — and stores it, together with the IP address, with the events. Ranked does not ask
+for your location and does not use the location services of your iPhone.
 
 **Where you found Ranked:** Your answer to "How did you find Ranked?" is kept on your device, so
 the question is asked only once. With your consent, it is sent with the event of that setup step,
@@ -189,7 +205,7 @@ a profile at PostHog. *Delete local training data* (§8) removes the stored answ
 
 **What is not in there:** no name, no contact details from the feedback form, no Apple Account
 identifier, no age, sex, height or bodyweight, no Apple Health data, no photos, no body-fat
-estimate, no strengths or focus areas from a body check, no meal descriptions, no nutrition
+estimate, no strengths, focus areas or notes from a body check, no meal descriptions, no nutrition
 entries and no individual workout entries.
 
 **How events are grouped:** After you choose to share usage data, PostHog generates a persistent
@@ -338,8 +354,10 @@ What happens with a meal photo or a meal description:
   technical logs of its platform, some of which contain the IP address, for example of incoming
   requests and of sign-ins. For our current plan, Supabase states a log retention of 1 day for its
   API and database; Supabase does not state whether the same period applies to its other logs,
-  such as those of sign-ins and server functions. How long Anthropic keeps a request is governed
-  by Anthropic's terms.
+  such as those of sign-ins and server functions. Anthropic states that it deletes the requests and
+  answers of its API within 30 days; longer only where needed to enforce its usage policy (then up
+  to 2 years) or where the law requires it. Under its terms, Anthropic may not use them to train
+  its models.
   [Anthropic's privacy policy](https://www.anthropic.com/legal/privacy) ·
   [Supabase's privacy policy](https://supabase.com/privacy).
 
@@ -396,14 +414,19 @@ What happens with the photos of a body check:
   receives the photos and this information, but not your user ID, your network address, your age,
   height or weight, or any other data from Ranked. The photos are not used to identify you.
 - Anthropic answers with an estimated body fat percentage and a range, two strengths and two focus
-  areas, or with the information that the photos do not show enough. Ranked shows you a range, a
-  body-fat level if you gave your sex, and the regions in words — never a score per region. During
-  setup you confirm the level or choose another one. If the answer does not name the regions
-  clearly, Ranked shows none.
+  areas and, for each region it could see, a short training note chosen from a fixed list (how
+  developed the region is compared with the rest of the same body, and the next training emphasis,
+  for example "rear shoulders"), or with the information that the photos do not show enough. The
+  server function passes on only answers that keep to this fixed list; the words you read are the
+  app's own. Ranked shows you a range, a body-fat level if you gave your sex, and the regions and
+  their notes in words — never a score, a grade or a number per region. During setup you confirm
+  the level or choose another one. If the answer does not name the regions or the notes clearly,
+  Ranked shows none.
 - The result is a rough estimate by an AI from one or two photos. It is not a measurement, not a
   medical assessment and not a diagnosis.
 - On your phone, Ranked saves the result of the check: the date, the estimated percentage and
-  range, the body-fat level, the strengths and focus areas, whether there was a photo from behind,
+  range, the body-fat level, the strengths and focus areas, the training notes per region, whether
+  there was a photo from behind,
   and your training rank and Power Level at that moment, so that the next check can be compared
   with it; plus a body check-in (§2). A check from setup is saved only when you complete setup.
   The photos are saved only if you choose **Keep photo**; they are then stored like your progress
@@ -419,7 +442,7 @@ What happens with the photos of a body check:
 - The server function does not save the photos, your sex or the answer and does not write them to
   its log. For each call, its log holds only the result status, the duration and the amount of AI
   processing used (tokens for input and output). It holds no photo, no sex, no estimate, no
-  regions and no user ID.
+  regions, no notes and no user ID.
 - For a daily limit per user and one over all users, Supabase stores your random user ID, the date
   and the number of body checks sent that day; a photo from the front and one from behind count as
   one check. How long these counters are kept is described in §7.
@@ -433,7 +456,7 @@ value (§4). If you share your body check card, it shows your training rank, how
 have taken part and your series of checks — never a photo, a range, a body-fat level or a region —
 and it leaves your phone only through the iOS share sheet, to where you choose.
 
-Body photos, your sex sent with them, the estimates and the strengths and focus areas are not sent
+Body photos, your sex sent with them, the estimates, the strengths and focus areas and the notes are not sent
 to PostHog or RevenueCat. If you share usage statistics, PostHog learns about the body check only
 what you chose on the setup page, how you set your body-fat level (§3.1) and, as for every part of
 the app, which of its screens you open.
@@ -495,9 +518,21 @@ the same core rights listed in §8 under Article 25 ff. revDSG.
   (EU); the database with the counters and the anonymous user IDs is also in Frankfurt.
 - **Cloudflare** is where every request to Supabase arrives first; it passes the request on to
   Supabase (§3.6, §3.7).
-- **Anthropic, PBC** is based in the United States and analyses meal photos and meal descriptions
-  (§3.6) and the photos of a body check with the sex sent with them (§3.7), which it receives from
-  Supabase's Frankfurt region.
+- **Anthropic** analyses meal photos and meal descriptions (§3.6) and the photos of a body check
+  with the sex sent with them (§3.7), which it receives from Supabase's Frankfurt region. Our
+  contract partner is Anthropic Ireland, Limited; the processing takes place at Anthropic, PBC in
+  the United States.
+- **Cloudflare, Inc.** (United States) runs the Worker that receives feedback messages (§3.3), and
+  **Apple** stores them in CloudKit.
+
+**Transfers to the United States.** The United States does not have a level of data protection
+recognised as adequate for every company. For RevenueCat, Supabase and Anthropic, the transfer is
+based on the European Commission's standard contractual clauses (Decision 2021/914), which are part
+of these providers' data processing terms that Ranked has accepted with their terms of service,
+together with the adaptations these terms provide for Switzerland and the United Kingdom. We do not
+rely on a certification under the EU-U.S. or Swiss-U.S. Data Privacy Framework. For the body check,
+the page before the photos also tells you that they go to the USA. You can ask us for a copy of the
+safeguards at the address above.
 
 ---
 
@@ -528,7 +563,7 @@ At Supabase, an automatic run once a day deletes:
 These periods assume that the daily run succeeds; if one fails, the next run deletes what is due.
 If you choose *Delete local training data*, Ranked tries to delete the anonymous user ID for meal
 photos and meal descriptions sooner (§8). Supabase's technical logs are kept as described in §3.6.
-How long Anthropic keeps a request is governed by Anthropic's terms.
+Anthropic deletes requests and answers within 30 days, with the exceptions described in §3.6.
 
 The products found with a product search are kept on your device for at most 30 days (§3.5).
 

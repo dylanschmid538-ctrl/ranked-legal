@@ -7,7 +7,7 @@ permalink: /privacy/hu/
 
 # Adatvédelmi tájékoztató · Calisthenics Skills – Ranked
 
-**Utolsó frissítés: 2026-11-26**
+**Utolsó frissítés: 2026-11-29**
 
 Ez a tájékoztató ismerteti, hogy a Ranked milyen adatokat gyűjt, azok hová kerülnek, és milyen lehetőségei vannak velük kapcsolatban.
 

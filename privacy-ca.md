@@ -7,7 +7,7 @@ permalink: /privacy/ca/
 
 # Política de privacitat · Calisthenics Skills – Ranked
 
-**Última actualització: 2026-11-26**
+**Última actualització: 2026-11-29**
 
 Aquesta política explica quines dades recull Ranked, on van i què podeu fer al respecte.
 
