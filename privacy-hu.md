@@ -7,43 +7,73 @@ permalink: /privacy/hu/
 
 # Adatvédelmi tájékoztató · Calisthenics Skills – Ranked
 
-**Utolsó frissítés: 2026-11-05**
+**Utolsó frissítés: 2026-11-29**
 
-Ez a tájékoztató ismerteti, milyen adatokat gyűjt a Ranked, hová kerülnek, és milyen lehetőségei vannak velük kapcsolatban.
+Ez a tájékoztató ismerteti, hogy a Ranked milyen adatokat gyűjt, azok hová kerülnek, és milyen lehetőségei vannak velük kapcsolatban.
 
-A Ranked üzemeltetője és az itt leírt adatkezelés adatkezelője **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Svájc**. Kapcsolat: **dylan.schmid538@gmail.com**.
+A Ranked üzemeltetője **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Svájc**,
+elérhetősége: **dylan.schmid538@gmail.com**. Monica Dede Schmid az itt leírt adatkezelés adatkezelője.
 
 ---
 
 ## 1. Röviden
 
-**Életkora, neme, magassága és testsúlya soha nem hagyja el az eszközét.** A rangot számító képlet a telefonon használja ezeket. Sem nekünk, sem az elemzőszolgáltatásnak nem küldi el őket.
+**Életkora, magassága és testsúlya soha nem hagyja el az eszközét.** A rangot számító képlet a telefonon használja fel ezeket. Sem nekünk, sem az elemzőszolgáltatásnak nem küldi el őket. A neme is az eszközén marad, kivéve, ha testfelmérést indít: ekkor annak fotóival együtt kerül elküldésre (§3.7). A testi ellenőrzései (check-in), a testfelméréseinek eredményei, a mentett fotói (profil-, kezdő- és haladási fotó, valamint a testfelmérések azon fotói, amelyeket megtart), a táplálkozási bejegyzései és minden, amit a Ranked az Apple Healthből beolvas (§2), szintén az eszközén maradnak.
 
-Négyféle adat hagyhatja el az eszközét:
+Hétféle adat hagyhatja el az eszközét:
 
-1. **Használati statisztikák**, amelyek alapján láthatjuk, hogyan használják az alkalmazást. Ezt az alkalmazásban bármikor kikapcsolhatja.
-2. **Vásárlási adatok**, hogy ellenőrizni lehessen az App Store-előfizetést. A fizetést az Apple kezeli; fizetési adatait mi soha nem látjuk.
-3. **Visszajelzések és támogatási üzenetek**, csak ha Ön elküldi őket. Válaszhoz külön hozzájárulással e-mail-címet vagy telefonszámot adhat meg.
-4. **YouTube (§3.4)**
+1. **Használati statisztikák**, csak ha Ön úgy dönt, hogy megosztja őket. A megosztás alapértelmezés szerint ki van kapcsolva, amíg Ön be nem kapcsolja, és döntését bármikor visszavonhatja (§3.1).
+2. **Vásárlási adatok**, hogy az App Store-előfizetés ellenőrizhető legyen, valamint az előfizetéssel kapcsolatos segítségnyújtásban hozott döntései, ha megnyitja azt. A fizetést az Apple kezeli; fizetési adatait mi soha nem látjuk (§3.2).
+3. **Visszajelzések és támogatási üzenetek**, csak ha Ön úgy dönt, hogy elküld egyet. Válaszhoz hozzájárulással e-mail-címet vagy telefonszámot is megadhat (§3.3).
+4. **Videókérés a YouTube felé**, csak ha Ön elindít egy oktatóvideót (§3.4).
+5. **Termék vonalkódja vagy termékkeresés**, csak ha Ön olyan vonalkódot olvas be vagy ír be, amelynek a terméke még nincs elmentve az eszközén, vagy ha termékeket keres (§3.5).
+6. **Étkezésfotó vagy étkezésleírás**, csak ha Ön fotóról rögzít étkezést, vagy szavakkal leírja azt, és csak azután, hogy az első fotó előtt ehhez hozzájárult (§3.6).
+7. **Testfotók** — egy elölről, és ha kívánja, egy hátulról —, az Ön neme is, ha megadta, csak ha Ön a beállítás során vagy az alkalmazásban testfelmérést indít, és elkészíti vagy kiválasztja a fotókat; az első felmérése előtt egy oldal ismerteti ezt (§3.7).
 
-A Ranked nem követi Önt más alkalmazásokban vagy webhelyeken, nem jelenít meg hirdetéseket, és nem olvas adatot az Apple Egészség alkalmazásból.
+A Ranked nem követi Önt más alkalmazásokban vagy webhelyeken, és nem jelenít meg hirdetést. Csak azután olvas adatot az Apple Healthből, hogy Ön erre kéri, és semmit nem ír az Egészség alkalmazásba (§2.1). A kamerát csak vonalkód beolvasásához, haladási fotó készítéséhez, étkezés lefényképezéséhez vagy egy testfelmérés fotóinak elkészítéséhez használja (§2.2).
 
 ---
 
 ## 2. Mi marad az eszközén
 
-Az alábbi adatok a telefonon, az alkalmazás saját adatbázisában tárolódnak, és soha nem kerülnek továbbításra:
+Az alkalmazás saját adatbázisában tárolódik a telefonon, és soha nem kerül továbbításra:
 
 - Minden rögzített edzés, sorozat, ismétlés, kitartás és hozzáadott súly
-- Edzésterv, ütemezés, emlékeztetők és beállítások
-- A megadott testadatok (életkor, nem, magasság, testsúly)
-- Edzésjegyzetek
+- Az edzésterve, az ütemezése, az emlékeztetői és a beállításai
+- A beállítás során adott válaszai, például a célja, a tapasztalata, a felszerelése és az edzésnapjai
+- A testadatai (életkor, nem, magasság, testsúly), akár Ön írta be őket, akár az Apple Healthből vették át (§2.1). Csak a neme küldhető el, egy testfelmérés fotóival együtt (§3.7).
+- A célja, beleértve az Ön által választott kezdeti és célzott testzsírszintet, valamint az aktivitási szintet. Ha a kezdeti szintet testfelmérésből vette át, a cél az Ön által megerősített szintet tartalmazza; magának a felmérésnek az eredményét az alább leírtak szerint őrizzük meg.
+- A testi ellenőrzései (check-in): dátum, testsúly és testzsírszint, valamint hogy ez a szint honnan származik (Ön választotta, testfelmérésből becsülték, vagy „Nem tudom"). A testzsírszint durva sáv, például „Kidolgozott", soha nem mért százalék.
+- A táplálkozása, ha bekapcsolja a táplálkozási területet: a rögzített étkezések és ételek, az étkezési tervek, az elmentett vagy beolvasott ételek (a beolvasás utánanézése a §3.5 szerint történik) és a követett étrend-kiegészítők. A kalória- és fehérjecélokat a telefon számítja ki az Ön profiljából és céljából.
+- Az edzésjegyzetei
 
-Az alkalmazás nem zárja ki ezt az adatbázist az eszköz biztonsági mentéséből. Ha iCloud biztonsági mentést vagy számítógépes mentést használ, edzésadatai annak részét képezik, és a visszaállítással visszakerülnek — az Apple feltételei szerint, nem a mieink alapján.
+Az alkalmazás nem zárja ki ezt az adatbázist az eszköz biztonsági mentéséből. Ha iCloud Backup (iCloud biztonsági mentés) vagy számítógépes mentés használ, edzés-, testi ellenőrzési és táplálkozási adatai annak részét képezik, és a visszaállításkor visszakerülnek — az Apple feltételei szerint, nem a mieink alapján.
 
-Az alkalmazás törlése ezeket az adatokat is törli az eszközről. Nem tudjuk visszaállítani őket, mert soha nem rendelkeztünk velük.
+A nevét, a profilképét, a kezdő (előtte) fotóját és a haladási fotóit, a testfelmérések azon fotóit, amelyeket megtart, valamint a testfelméréseinek eredményeit (§3.7: a becsült százalék és tartomány, a testzsírszint, az erősségek és a fejlesztendő területek, valamint az akkori edzési rangja és Power Level-je) ettől az adatbázistól elkülönítve, kizárólag ezen az eszközön tároljuk: az iOS legerősebb fájlvédelmével (csak az eszköz feloldott állapotában olvashatók), az iCloud- és a számítógépes mentésekből kizárva, soha nem szinkronizálva és nem feltöltve. Minden fotót mentéskor újrakódol az alkalmazás, így az eredeti helyadatai és egyéb metaadatai nem maradnak meg. Mivel ezek a fotók és eredmények nincsenek benne a mentésben, az eszköz visszaállításakor vagy új eszközre költözéskor nem kerülnek vissza.
 
-A név, a profilkép és a kezdőfotó ezen az eszközön marad.
+A kezdőképernyőn és a zárolt képernyőn lévő widgetek az alkalmazás néhány értékét mutatják, például a rangját, az edzéshetét vagy a mai kalóriát és fehérjét. Ezeket egy rövid összesítésből olvassák, amelyet az alkalmazás az eszközén tart. Ez az összesítés nem tartalmaz semmit az Apple Healthből, sem testsúlyt, sem testzsírszintet, sem fotót.
+
+Az alkalmazás törlése mindezt törli az eszközről. Nem tudjuk visszaállítani, mert soha nem rendelkeztünk vele.
+
+### 2.1 Apple Health (csak olvasás)
+
+A Ranked kétféle adatot olvashat az Apple Healthből. Előbb az iOS-től kér engedélyt, és semmit nem ír az Apple Healthbe.
+
+- **Az adatai, a beállítás során.** Ha az adatai képernyőjén az **Importálás az Egészség appból** (Import from Apple Health) lehetőségre koppint, a Ranked a születési dátumának, a magasságának és a testsúlyának olvasását kéri. Egyszer olvassa be őket, kiszámítja az életkorát egész években, és kitölti az adatait. Ezeket továbbra is módosíthatja. A megerősített adatok úgy kerülnek mentésre, mint az Ön által beírt adatok (§2). A születési dátum maga nem kerül mentésre.
+- **Alvási és pulzusértékek, a beállítás során vagy a Test (Body) oldalon.** Ha a beállítás erre szolgáló oldalán a **Connect Apple Health** (Apple Health csatlakoztatása) gombra koppint, a Test oldalon csatlakoztatja az Apple Healthet, vagy a Beállítások ▸ Apple Health alatt bekapcsolja az **Értékek olvasása az Apple Healthből** (Read values from Apple Health) kapcsolót, a Ranked az alvása (időtartam és időpontok), a nyugalmi pulzusa és a pulzusszám-variabilitása (HRV) olvasását kéri. Az utolsó körülbelül hat hét értékeit olvassa be, és megjeleníti őket egy regenerálódási becsléssel együtt, amelyet a telefon számít ki. Ezek az értékek csak az alkalmazás működés közbeni memóriájában vannak: a Ranked nem menti őket, és a widgetek nem jelenítik meg őket. Amíg a kapcsoló ki van kapcsolva, semmi nem kerül beolvasásra.
+
+A Ranked semmilyen Apple Health-adatot nem küld el nekünk, az elemzőszolgáltatásnak vagy bárki másnak, és nem tárolja őket az iCloudban. A hozzáférést bármikor visszavonhatja az Egészség (Health) alkalmazásban (Profil (Profile) ▸ Alkalmazások (Apps) ▸ Ranked), az olvasást pedig kikapcsolhatja a Beállítások ▸ Apple Health alatt.
+
+### 2.2 Kamera
+
+A Ranked csak akkor használja a kamerát, ha Ön maga indítja el, és az iOS az első alkalommal engedélyt kér:
+
+- **Élelmiszer-csomagolás vonalkódjának beolvasásához.** A kamerakép feldolgozása a telefonon történik a szám kiolvasásához. A képet nem mentjük és nem küldjük el; csak a számra lehet rákeresni a §3.5-ben leírtak szerint. A számot be is írhatja.
+- **Haladási fotó készítéséhez** a testi ellenőrzés (check-in) során. A fotó csak az eszközén tárolódik, a §2-ben leírtak szerint. A fotót a fotótárából is kiválaszthatja.
+- **Étkezés lefényképezéséhez**, ha a táplálkozási területen fotóról rögzít étkezést. A fotó elemzésre kerül elküldésre a §3.6-ban leírtak szerint, és nem kerül mentésre. A fotót a fotótárából is kiválaszthatja.
+- **Egy testfelmérés fotóinak elkészítéséhez**, a beállítás során vagy az alkalmazásban. A fotók a becsléshez kerülnek elküldésre a §3.7-ben leírtak szerint, és csak akkor kerülnek mentésre a telefonján, ha a **Keep photo** (Fotó megtartása) lehetőséget választja. Amíg egy fotót beállít, a kameraképet a telefonja ellenőrzi a testtartása és a fényviszonyok szempontjából; ebből az ellenőrzésből semmi nem kerül elküldésre. A fotókat a fotótárából is kiválaszthatja.
+
+A §3.7-ben szereplő testfelmérésen és annak a telefonján végzett testtartás-ellenőrzésén kívül a Ranked nem elemzi a testéről készült fotókat. A kamerahozzáférést bármikor visszavonhatja az iOS Beállításaiban.
 
 ---
 
@@ -51,91 +81,196 @@ A név, a profilkép és a kezdőfotó ezen az eszközön marad.
 
 ### 3.1 Használati statisztikák (PostHog)
 
-Az elemzés alapértelmezés szerint ki van kapcsolva. A Ranked csak akkor küld az EU-ban működő PostHognak eseményeket, ha a beállítás során vagy később a Beállításokban kifejezetten hozzájárul: a beállításról, kezdeti felmérésről, rang- és szintváltozásokról (a készséggel és szinttel), fizetési képernyőről, vásárlásokról és megnyitott képernyőkről. Az élő edzés eseményei tartalmazzák a kezdést, befejezést vagy megszakítást, az eltelt másodperceket, a rögzített sorozatok és különböző készségek számát, valamint hogy ez volt-e az első befejezett edzés. Nem tartalmaznak egyedi gyakorlatokat, ismétléseket, súlyokat vagy jegyzeteket. Az életkor, nem, magasság és testsúly nem kerül elküldésre. A PostHog szokásos technikai adatokat is kap az eszközről, iOS-ről, alkalmazásról és nyelvről, valamint az IP-címet, amelyből hozzávetőleges hely becsülhető. Véletlenszerű elemzési azonosító csak a hozzájárulás után jön létre. A hozzájárulás a Beállítások ▸ Adatok és adatvédelem alatt visszavonható; az új események leállnak, a korábban elküldött adatok nem törlődnek automatikusan.
+Az **Európai Unióban** üzemelő **PostHogot** használjuk annak megértésére, hogyan használják az alkalmazást. Az alkalmazás rögzített eseménylistát küld neki:
 
-Az alkalmazás az előfizetés szakaszát, az aktuális hozzáférést, a megújítás állapotát és az észlelt lemondást vagy számlázási problémát is jelentheti. Ezek a megfigyelések nem bizonyítanak terhelést, és csak bekapcsolt analitika mellett kerülnek elküldésre.
+- melyik beállítási lépésig jutott el, melyiket fejezte be vagy melyikből lépett vissza, és mennyi ideig tartott az egyes lépés;
+- egyes beállítási válaszok, csak rögzített lehetőségek vagy számok formájában: hol talált rá a Rankedre (a „How did you find Ranked?" kérdésre adható kilenc rögzített válasz egyike, például Instagram, az App Store vagy barátok vagy család), a cél fajtája, a felszereltségi szintje, a heti edzésnapok száma, a foglalkozásonkénti gyakorlatok száma, a fő akadálya, hogy válaszolt-e az összehasonlító és az erőnléti kérdésekre, mit választott a testfelmérés oldalán (fotó, később, nem, vagy a fotók elemzése közben leállt), hogyan állította be a kezdeti testzsírszintjét (a testfelmérésből, kézzel vagy „Nem tudom"), a választott testcél fajtája, és hogy az alkalmazás rögzített célképei közül melyiket választotta (csak annak neve az alkalmazásban, szám és testérték nélkül), hogy elindította-e az erőfelmérő tesztet, mit válaszolt, amikor az alkalmazás jelezte, hogy a célja reális-e a választott időn belül, hogy módosította-e a javasolt kalória- és fehérjecélokat (csak igen vagy nem), hogy rákoppintott-e a **Connect Apple Health** (Apple Health csatlakoztatása) gombra annak beállítási oldalán, melyik első edzést választotta, bekapcsolta-e az emlékeztetőket, és hogy megtette-e a beállítás végén az ígéretet. A testadatok, a neme, a testfotók, a becslés, maga a testzsírszint, a kalória- vagy fehérjeértékek és a szabad szöveg soha nem részei ennek;
+- mit eredményezett a kezdeti felmérés: hány készségvonalat és szintet igényelt, melyik készséget választotta célnak, a kezdő rangja és a hat testrégiója mindegyikének rangja;
+- mikor jelent meg vagy lett elutasítva a vásárlási képernyő, annak melyik változata, mely csomagokat, árakat, pénznemet és App Store-országot mutatta, valamint mikor indult, fejeződött be vagy lett visszaállítva egy vásárlás — az érintett termékkel és ajánlattal; amikor az alkalmazás később aktív próbaidőszakot vagy fizetett előfizetési időszakot észlel, hogy a hozzáférés aktív vagy lejárt-e, a megújítási döntés, valamint hogy észlelt-e lemondást vagy számlázási problémát, a termékkel és azzal, hogy sandbox-vásárlásról van-e szó (ez nem minden terhelés nyilvántartása, és nem kerül elküldésre, amíg az alkalmazás be van zárva). A vásárlásokra, az előfizetés állapotára és az előfizetéssel kapcsolatos segítségnyújtásra (§3.2) vonatkozó eseményeket csak akkor küldjük el, ha az előfizetéssel való összekapcsolás (lent) is be van kapcsolva;
+- mikor változott a rangja, és melyik készség váltotta ki;
+- mikor teljesített egy szintet — melyik készség, melyik szint, és hogy rögzített sorozatból, utólag pótolt edzésből vagy kézi igénylésből származott-e;
+- mikor választ edzéstervet (csak a heti edzésnapok és a gyakorlatok száma), és mikor nyit meg egy edzést (csak hogy folytatásról van-e szó, honnan nyitotta meg, és a tervezett gyakorlatok száma);
+- mely képernyőket és funkciókat nyitja meg, valamint mikor indul, ér véget vagy szakad meg egy élő edzés. Ezek az edzésesemények tartalmazzák az eltelt másodperceket, a rögzített sorozatok számát, a használt különböző készségek számát, és hogy ez volt-e az első befejezett élő edzése. Nem tartalmaznak egyes gyakorlatneveket, ismétléseket, kitartásokat, hozzáadott súlyokat vagy jegyzeteket;
+- hogyan használja a testfelmérést és a táplálkozási részt, bármilyen érték nélkül: mikor indul egy testfelmérés (és honnan, például az emlékeztetőből), mikor fejeződik be (a fotók számával és azzal, hogy mennyi ideig tartott), mikor hiúsul meg (csak az ok fajtája, például hálózat hiánya) vagy mikor törlik; mikor rögzítenek egy étkezést és milyen módon (keresés, vonalkód, fotó, kézzel vagy a legutóbbi élelmiszerekből), mikor nem talált semmit egy keresés (csak a mód és az ok fajtája), és mikor módosítja a táplálkozási céljait vagy a célját (csak az, hogy hol módosította, és a cél fajtája);
+- mikor kér az alkalmazás az iOS-től engedélyt az értesítésekhez vagy az Apple Health-hez, és hogy megadta-e, mikor kapcsol be vagy ki egy emlékeztetőt, és mikor módosítja az alkalmazás nyelvét (melyikről melyikre).
 
-Az Ön hozzájárulásával a használati események azt is rögzítik, mikor választ edzéstervet és mikor nyit meg egy edzést. A terv kiválasztása csak a heti edzésnapok és a gyakorlatok számát tartalmazza; az edzés megnyitása csak azt, hogy folytatásról van-e szó, a belépés forrását és az előírt gyakorlatok számát. A tervek teljes tartalma, az ütemezések, az egyes gyakorlatok és az edzésjegyzetek az eszközén maradnak.
+Az alkalmazásban lévő PostHog-szoftver minden eseményhez szokásos technikai adatokat is csatol — például az eszközmodellt, az iOS-verziót, az alkalmazás verzióját, a nyelvet és az időzónát. Az alkalmazás hozzáteszi a Rankedben választott nyelvet, valamint hogy az App Store-ból vagy tesztverzióból telepítették-e.
 
-Önkéntes hozzájárulás után a PostHog tartós, véletlenszerű azonosítót hoz létre a használati eseményekhez. Ha Ön a használat és az előfizetés összekapcsolásához is hozzájárul, a Ranked a RevenueCat véletlenszerű telepítési azonosítójából képzett stabil, kivonatolt értéket küld a PostHognak, hogy az alkalmazáshasználat összekapcsolható legyen a próbaidőszak és az előfizetés eredményével. Ez álnevesített, nem anonim adatkezelés. A Ranked nem küld a PostHognak nevet, e-mail-címet, Apple ID-t, vásárlási bizonylatot vagy edzésjegyzetet. A használati analitikához és az előfizetés összekapcsolásához adott hozzájárulás külön-külön visszavonható a Beállítások ▸ Adatok és adatvédelem menüpontban. A visszavonás megállítja az új összekapcsolásokat, de nem törli automatikusan a korábbi adatokat.
+**Hozzávetőleges hely:** Mint minden internetes szolgáltatás, a PostHog is megkapja minden kérés IP-címét. A PostHog ebből hozzávetőleges helyet származtat — országot, régiót és várost, soha nem az Ön pontos helyzetét —, és ezt az IP-címmel együtt, az eseményekkel tárolja. A Ranked nem kéri el az Ön helyadatait, és nem használja az iPhone helymeghatározási szolgáltatásait.
 
-> Választható: Oszd meg az alkalmazáshasználatot, a felmért készségeket, a rangot, az edzési tevékenységet a PostHoggal a Ranked fejlesztéséhez. Ezt a használatot egy véletlenszerű vásárlási hivatkozással a próbaidőszakodhoz és az előfizetésedhez is kapcsoljuk. Nevek és edzésjegyzetek nélkül. Bármikor módosíthatod a Beállításokban.
+**Hol talált rá a Rankedre:** A „How did you find Ranked?" kérdésre adott válaszát az eszközén tároljuk, így a kérdés csak egyszer jelenik meg. Az Ön hozzájárulásával a válasz az adott beállítási lépés eseményével együtt kerül elküldésre, és ettől kezdve az alkalmazás minden későbbi eseményhez hozzáadja (`acquisition_source`), hogy láthassuk, hogyan találnak rá az emberek a Rankedre. Kizárólag események részeként kerül elküldésre: a Ranked nem állítja be a PostHognál egy profil tulajdonságaként. A *Helyi edzésadatok törlése* (§8) eltávolítja a tárolt választ.
+
+**Ami nincs benne:** nincs név, nincsenek a visszajelzési űrlap kapcsolattartási adatai, nincs Apple-fiók-azonosító, nincs életkor, nem, magasság vagy testsúly, nincsenek Apple Health-adatok, nincsenek fotók, nincs testzsírbecslés, nincsenek testfelmérésből származó erősségek, fejlesztendő területek vagy jegyzetek, nincsenek étkezésleírások, nincsenek táplálkozási bejegyzések és nincsenek egyes edzésbejegyzések.
+
+**Hogyan csoportosítjuk az eseményeket:** Miután Ön úgy dönt, hogy megosztja a használati adatokat, a PostHog tartós, véletlenszerű azonosítót hoz létre az eszközén, és az események ez alá csoportosulnak. Ha Ön a használat és a próbaidőszak és előfizetés összekapcsolásához is hozzájárul, a Ranked a RevenueCat véletlenszerű telepítési azonosítójából képzett stabil, kivonatolt hivatkozást küld a PostHognak. Ez lehetővé teszi, hogy a termékhasználatot az előfizetési eredményekhez kapcsoljuk anélkül, hogy nevet, e-mail-címet, Apple-fiókot, vásárlási bizonylatot vagy edzésjegyzetet küldenénk. A hivatkozás álnevesített, nem anonim: a hozzá kapcsolódó események továbbra is ugyanarra a személyre vonatkozhatnak. A visszajelzésekből származó kapcsolattartási adatokat nem adjuk át a PostHognak.
+
+**Az Ön döntése:** Az elemzés alapértelmezés szerint ki van kapcsolva. Amikor először megnyitja az alkalmazást, és egyszer azoknak a meglévő sportolóknak is, akik még nem döntöttek, a Ranked egyszer rákérdez. Ez az egy döntés az alkalmazás-aktivitás megosztására és annak a próbaidőszakkal és előfizetéssel való összekapcsolására is vonatkozik, és a képernyő ezt kimondja. Később a használat megosztását és az előfizetéssel való összekapcsolást egymástól függetlenül módosíthatja a Beállítások ▸ Fiók és adatok (Account and data) alatt. A használat megosztásának kikapcsolása leállítja az új eseményeket és lezárja az elemzési kapcsolatot; csak az előfizetéssel való összekapcsolás kikapcsolása az új összekapcsolt eseményeket állítja le. A döntések az eszközén tárolódnak, és túlélik az alkalmazásfrissítéseket. A visszavonás nem törli automatikusan a már elküldött eseményeket.
 
 ### 3.2 Vásárlások (Apple és RevenueCat)
 
 Az előfizetéseket az **Apple** értékesíti és számlázza az App Store-on keresztül. Fizetési adatait, Apple-fiókját és nevét soha nem látjuk.
 
-Az aktív előfizetés ellenőrzésére az alkalmazás a **RevenueCat** szolgáltatást használja. A RevenueCat megkapja az előfizetés App Store-beli vásárlási rekordját — a megvásárolt terméket, a kezdés és a lejárat időpontját —, valamint szokásos műszaki adatokat, például az iOS és az alkalmazás verzióját. A telepítést saját maga által létrehozott, az eszközön tárolt véletlenszerű azonosítóval ismeri fel. Nem adjuk át a RevenueCatnek az Ön nevét, e-mail-címét vagy más közvetlen személyazonossági adatát. A Rankednek nincs alkalmazásbeli fiókja; a véletlenszerű telepítési azonosító az előfizetéshez kapcsolódik.
+Az aktuális ajánlat megjelenítésére és annak ellenőrzésére, hogy az előfizetése aktív-e, az alkalmazás a **RevenueCat** szolgáltatást használja. Az alkalmazás induláskor, bármely vásárlás előtt is felveszi a kapcsolatot a RevenueCattel. A RevenueCat megkapja az előfizetés App Store-beli vásárlási rekordját — a megvásárolt terméket, a kezdés és a lejárat időpontját —, valamint szokásos technikai adatokat, például az iOS-verziót és az alkalmazás verzióját. A telepítését saját maga által létrehozott, az eszközén tárolt véletlenszerű azonosítóval azonosítja. Nem adjuk át a RevenueCatnek az Ön nevét, e-mail-címét vagy bármilyen más személyazonosságát, és mivel a Rankednek nincsenek fiókjai, nincs is mit átadni.
 
-Ha a **Vásárlások visszaállítása** lehetőségre koppint, az alkalmazás lekéri az Apple-től az eszközön bejelentkezett Apple-fiókkal végzett vásárlásokat, és az eredményt ugyanígy továbbítja a RevenueCatnek.
+Ha a **Vásárlások visszaállítása** (Restore Purchases) lehetőségre koppint, az alkalmazás lekéri az Apple-től az eszközön bejelentkezett Apple-fiókkal végzett vásárlásokat, és az eredményt ugyanígy továbbítja a RevenueCatnek.
 
-### 3.3 Visszajelzések és támogatási üzenetek (Cloudflare és CloudKit)
+Az előfizetésekkel kapcsolatos segítségnyújtás a RevenueCat Customer Center szolgáltatáson keresztül történik. Amikor megnyitja, a RevenueCat az Ön által választott támogatási műveleteket és az esetleges, önkéntesen kiválasztott kérdőívválaszait a vásárlási hivatkozásával együtt kezeli a kérése feldolgozása érdekében. Ez elkülönül a §3.3-ban leírt visszajelzési űrlaptól; az azon megadott üzenetek és kapcsolattartási adatok nem kerülnek elküldésre a RevenueCatnek. A használati analitikához és az előfizetéssel való összekapcsoláshoz adott önkéntes hozzájárulásával a Ranked a támogatási műveletek rögzített kategóriáit küldi el a PostHognak, szabad szöveg és kapcsolattartási adatok nélkül. Ebben a verzióban a kérdőívválaszok nem kerülnek elküldésre a PostHognak. Az előfizetéskezelés megnyitása nem erősíti meg a lemondást, és egy visszatérítési kérelem befejezése nem erősíti meg a visszatérítés jóváhagyását.
 
-Ha visszajelzést vagy támogatási kérést küld, a Ranked az üzenetet, annak kategóriáját és forrását egy Cloudflare Workerhez továbbítja. A Worker ezeket az Apple CloudKit nyilvános adatbázisában tárolja, privát szerverkulccsal. Az üzenet elküldéséhez nem kell bejelentkeznie az iCloudba. A Cloudflare Worker a kérés hálózati címét technikai visszaélés-korlátozásra használja; sem az eredeti címet, sem annak kivonatát nem tárolja a CloudKit visszajelzési rekordjában. Külön hozzájárulhat e-mail-cím vagy telefonszám megadásához, hogy az alkalmazáson kívül válaszolhassunk. Az üzenet és a kapcsolattartási adatok nem kerülnek a PostHoghoz vagy a RevenueCathez, és nem kapcsolódnak alkalmazásbeli fiókhoz. Az üzenetet a kérése megválaszolásához, az opcionális kapcsolattartási adatokat pedig a hozzájárulása alapján kezeljük. Jelenleg nincs rögzített határidő az üzenetek vagy kapcsolattartási adatok automatikus törlésére. Hozzáférést vagy törlést a **dylan.schmid538@gmail.com** címen kérhet.
+### 3.3 Visszajelzések és támogatás (Cloudflare és CloudKit)
+
+Ha úgy dönt, hogy visszajelzést vagy támogatási kérést küld, a Ranked az üzenetet, annak kategóriáját és forrását egy Cloudflare Workerhez küldi. A Worker ezeket az Apple CloudKit nyilvános adatbázisában tárolja, privát szerverkulccsal. Az üzenet elküldéséhez nem kell bejelentkeznie az iCloudba. A Cloudflare Worker a kérés hálózati címét technikai visszaélés-korlátozásra használja; sem az eredeti címet, sem annak kivonatát nem tároljuk a CloudKit visszajelzési rekordjában. Külön hozzájárulhat e-mail-cím vagy telefonszám megadásához, hogy az alkalmazáson kívül válaszolhassunk. Az üzenetek és a kapcsolattartási adatok nem kerülnek a PostHoghoz vagy a RevenueCathez, és nem kapcsolódnak alkalmazásbeli fiókhoz. Az üzenetet a kérése megválaszolásához, az opcionális kapcsolattartási adatokat pedig az Ön hozzájárulása alapján kezeljük. Jelenleg nincs rögzített automatikus törlési határidő az üzenetekre vagy a kapcsolattartási adatokra. Hozzáférést vagy törlést a **dylan.schmid538@gmail.com** címre írva kérhet.
 
 ### 3.4 Oktatóvideók (YouTube)
 
-A gyakorlatok oldalain először egy helyben tárolt előnézeti kép jelenik meg. A Ranked csak akkor tölti be a beágyazott YouTube-lejátszót, ha megérinted a **Videó megtekintése** gombot. Ekkor a Google/YouTube megkapja a hálózati címedet, a böngésző és a lejátszó kérésének adatait, a videó azonosítóját, valamint a Ranked alkalmazásra utaló hivatkozást. A Ranked nem adja hozzá a nevedet, testméreteidet, edzésnaplódat, edzéstervedet, PostHog-azonosítódat vagy RevenueCat-azonosítódat. A gyakorlat a videó betöltése nélkül is használható. A külön **Megtekintés a YouTube-on** hivatkozás elhagyja a Ranked alkalmazást. A Google [adatvédelmi irányelvei](https://policies.google.com/privacy) ismertetik a saját adatkezelését és megőrzési szabályait; a Ranked nem tudja törölni a YouTube-nál tárolt adatokat.
+A gyakorlatok oldalain az alkalmazás által rajzolt videócsempe jelenik meg, a beállítás erőnléti kérdéseinél pedig a gyakorlat rajza egy lejátszásjellel és a „Video from YouTube" felirattal. Egy oldal megnyitásakor semmi nem töltődik be a YouTube-ról: a Ranked csak akkor tölti be a beágyazott YouTube-lejátszót, ha Ön a videó lejátszásához megérinti a csempét vagy a rajzot; a beállítás során a klip ezután némítva és ismétlődve játszódik le ugyanazon az oldalon. A lejátszó betöltése a Google/YouTube számára átadja az Ön hálózati címét, a böngésző- és lejátszókérés adatait, a rögzített videóazonosítót, valamint a Rankedet azonosító alkalmazás-hivatkozót (referer). A Ranked nem teszi hozzá az Ön nevét, testméreteit, edzésnaplóját, edzéstervét, PostHog-azonosítóját vagy RevenueCat-azonosítóját. A gyakorlat a videó betöltése nélkül is használható. A külön **Megtekintés a YouTube-on** (Watch on YouTube) hivatkozás elhagyja a Rankedet. [A Google adatvédelmi irányelvei](https://policies.google.com/privacy) ismertetik a saját adatkezelését és megőrzését; a Ranked nem tudja törölni a YouTube-nál tárolt adatokat.
+
+### 3.5 Vonalkód-keresés és termékkeresés (Open Food Facts)
+
+Amikor élelmiszer-csomagoláson lévő vonalkódot olvas be vagy ír be, a Ranked először az eszközén elmentett ételek között keres. Csak ha a termék nincs ott, küld az alkalmazás egy kérést az **Open Food Factsnek** (world.openfoodfacts.org), egy nyílt élelmiszer-adatbázisnak. A kérés tartalmazza a vonalkódszámot, az alkalmazás által igényelt termékmezőket (név, tápértékek, adagméret és mértékegység), valamint egy alkalmazáscímkét az alkalmazás nevével, verziójával és App Store-oldalának címével. Mint minden internetes kérés, ez is megadja az Open Food Factsnek az Ön hálózati címét. Nem tartalmaz azonosítót, testadatot és semmit a naplóiból. A beolvasáshoz használt kamerakép nem kerül elküldésre. Ha az így megtalált terméket rögzíti, az az eszközén kerül mentésre, így az újbóli beolvasáshoz nincs szükség kérésre.
+
+A táplálkozási területen a **Termékek keresése** lehetőséggel csomagolt termékekre is rákereshet az Open Food Factsben. A keresés csak akkor kerül elküldésre, ha Ön megerősíti (a gombbal vagy a Return billentyűvel), soha nem gépelés közben, és percenként legfeljebb tízszer. A kérés tartalmazza az Ön által beírt szavakat, az alkalmazás nyelvét, az alkalmazás által igényelt termékmezőket és ugyanazt az alkalmazáscímkét, és megadja az Open Food Factsnek az Ön hálózati címét; nem tartalmaz azonosítót, testadatot és semmit a naplóiból. A megtalált termékek legfeljebb 30 napig (legfeljebb 500 termék) egy gyorsítótárban maradnak az eszközén, amely nem része a mentéseinek, így ugyanaz a keresés ezen időn belül nem igényel új kérést. A *Helyi edzésadatok törlése* (§8) ezt a gyorsítótárat is eltávolítja.
+
+Az Open Food Facts szervereire az Open Food Facts saját adatvédelmi tájékoztatója vonatkozik.
+
+### 3.6 Étkezésfotó és étkezésleírás (Supabase és Anthropic)
+
+Ha a táplálkozási terület be van kapcsolva, fotóról (**Photo**, azaz Fotó) rögzíthet étkezést, vagy szavakkal leírhatja azt (**Text**, azaz Szöveg). Az első fotó előtt a Ranked ezt közli Önnel: „A fotódat vagy a leírásodat elküldjük az Anthropic MI-szolgáltatásának, a Claude-nak, hogy felismerje az ételt. A Ranked egyiket sem menti el. A hozzájárulást a Beállításokban vonhatod vissza." A fotó csak azután kerül elküldésre, hogy Ön a **Fotó küldése** gombra koppint. Ha a **Mégse** gombra koppint, semmi nem kerül elküldésre. A hozzájárulás visszavonásának módját a §8 ismerteti.
+
+E hozzájárulás nélkül a leírás soha nem hagyja el a telefonját: a Ranked az eszközén lévő saját étellistájával olvassa be. E hozzájárulással a leírás akkor kerül elküldésre, amikor Ön az **Elemzés** gombra koppint. A felismert ételek listájában a felismerést leíró mondatot ki is javíthatja, és leírásként újra elküldheti (**Újraelemzés**).
+
+Mi történik az étkezésfotóval vagy az étkezésleírással:
+
+- A Ranked a telefonján lekicsinyíti a fotót (a hosszabbik oldalon legfeljebb 1 024 pixelre), és helyadatok vagy egyéb metaadatok nélküli új képet készít belőle. A Ranked nem tárolja a fotót a telefonján. A leírásból a Ranked eltávolítja a vezérlőkaraktereket, és legfeljebb az első 500 karaktert küldi el.
+- Az alkalmazás a fotót vagy a leírást az alkalmazás nyelvével együtt (például „de-CH") a Ranked egy **Supabase**-en futó szerverfüggvényének (`food-scan`) küldi el. Ehhez az alkalmazás névtelenül jelentkezik be a Supabase-be, egy véletlenszerű, a Supabase által létrehozott felhasználói azonosítóval. Ez nem fiók: nem tartalmaz nevet, e-mail-címet és Apple-fiókot. A bejelentkezés az iPhone kulcskarikáján (keychain) marad, és az alkalmazás törlése után is ott maradhat.
+- A Supabase-nek szánt minden kérés először a **Cloudflare** hálózatába érkezik, onnan kerül továbbításra a Supabase-hez. Az alkalmazás a szerverfüggvényt a Supabase **németországi (EU), frankfurti** régiójához rögzíti; a Supabase szerint a régióhoz rögzített függvényt nem helyezik át másik régióba, még üzemzavar esetén sem. A Supabase adatbázisa, amely az alábbiakban leírt számlálókat és a névtelen felhasználói azonosítót tartalmazza, szintén Frankfurtban van.
+- Frankfurtból a szerverfüggvény továbbítja a fotót vagy a leírást és a nyelvet az **Anthropicnak** és MI-modelljének, a Claude-nak, rögzített utasítással, hogy sorolja fel az ételeket és italokat, és becsülje meg a súlyukat grammban és a tápértékeiket. Az Anthropic megkapja a fotót vagy a leírást és a nyelvet, de az Ön felhasználói azonosítóját, hálózati címét és a Rankedtől származó egyéb adatot nem.
+- Az Anthropic az ételek nevét az Ön nyelvén és angolul, becsült grammokat, megbízhatósági értéket, 100 grammra becsült tápértékeket, azt, hogy az étel fogás, egy fogás része vagy csomagolt termék-e, valamint egy, a felismert dolgot leíró mondatot ad vissza. A Ranked a telefonján minden ételt összeegyeztet a saját étellistáival, és megjeleníti az eredményt, Ön pedig kijavítja és megerősíti azt. Csak az Ön által megerősített bejegyzések kerülnek mentésre a telefonján — az alkalmazás étellistáiból származó értékekkel, vagy ha egyetlen étel sem egyezik, a becsült értékekkel, amelyeket az alkalmazás becsültként jelöl meg.
+- A szerverfüggvény nem menti el a fotót, a leírást, a nyelvet és a választ, és nem írja őket a naplójába. A naplója minden híváshoz csak az eredmény állapotát, az időtartamot, azt, hogy fotó vagy leírás került-e elküldésre, a felismert ételek számát vagy, ha egyet sem ismertek fel, az ok fajtáját, valamint a felhasznált MI-feldolgozás mennyiségét (a bemenet és a kimenet tokenjei, beleértve a rögzített utasítás azon tokenjeit is, amelyeket az Anthropic egy rövid élettartamú gyorsítótárból használ fel újra) tartalmazza. Nem tartalmaz fotót, leírást, MI-választ és felhasználói azonosítót.
+- A felhasználónkénti és az összes felhasználóra érvényes napi korlát érdekében a Supabase eltárolja az Ön véletlenszerű felhasználói azonosítóját, a dátumot és az aznap elküldött fotók és leírások számát. Azt, hogy ezeket a számlálókat mennyi ideig őrizzük meg, a §7 ismerteti.
+- Minden névtelen bejelentkezéskor a Supabase eltárolja a kérés IP-címét és user agentjét (az alkalmazás nevét és verzióját, valamint az iOS-rendszer azonosítóját). Ezeket legfeljebb ugyanolyan hosszan őrizzük meg, mint a névtelen felhasználói azonosítót (§7).
+- Mint minden internetes kérés, ez is megadja a Supabase-nek az Ön hálózati címét. A Supabase emellett a platformjáról technikai naplókat is vezet, amelyek egy része tartalmazza az IP-címet, például a beérkező kérésekről és a bejelentkezésekről. A jelenlegi csomagunkra a Supabase az API és az adatbázis naplóinak 1 napos megőrzését közli; a Supabase nem közli, hogy ugyanez az időtartam vonatkozik-e a többi naplójára, például a bejelentkezésekére és a szerverfüggvényekére. Az Anthropic közlése szerint az API-ja kéréseit és válaszait 30 napon belül törli; hosszabb ideig csak akkor, ha ez a felhasználási szabályzata betartatásához szükséges (ekkor legfeljebb 2 évig), vagy ha jogszabály írja elő. Feltételei szerint az Anthropic nem használhatja fel őket modelljei betanítására. [Az Anthropic adatvédelmi irányelvei](https://www.anthropic.com/legal/privacy) · [A Supabase adatvédelmi irányelvei](https://supabase.com/privacy).
+
+Az étkezésfotókat és az étkezésleírásokat nem küldjük el a PostHognak vagy a RevenueCatnek. Ételt az Anthropicnak elküldött fotó vagy leírás nélkül is bármikor rögzíthet: keressen rá, olvasson be egy vonalkódot, vagy írja le a fenti hozzájárulás nélkül.
+
+### 3.7 Testfelmérés: testzsírbecslés fotókból (Supabase és Anthropic)
+
+A testfelmérés egy, az Ön testéről elölről készült fotóból és, ha kívánja, egy második, hátulról készült fotóból megbecsüli a testzsírját, és hat testrégió (vállak, mellkas, hát, karok, has és lábak) közül megnevez két erősséget és két fejlesztendő területet. Elvégezheti a beállítás során, mielőtt kiválasztaná a kezdeti testzsírszintjét, és később az alkalmazásban is, ahol a Ranked négyhetente új felmérést javasol. Csak akkor kerül felajánlásra, ha a beállítás során megadott életkora 18 vagy több. Nem kötelező: a beállítás során koppinthat a **Később**, a **Nem** vagy a **Continue without a scan** (Továbblépés szkennelés nélkül) gombra, vagy maga is kiválaszthatja a szintet; az alkalmazásban helyette mindig rögzíthet fotók nélküli testi ellenőrzést (check-in) (**Log without a photo**).
+
+Mielőtt bármi elküldésre kerülne, egy oldal közli Önnel, hová kerülnek a fotók: „Your photos and your sex go to Anthropic’s AI service Claude in the USA." (A fotóid és a nemed az Anthropic MI-szolgáltatásához, a Claude-hoz kerülnek, az Egyesült Államokban.) — vagy, ha nem adta meg a nemét, „Your photos go to Anthropic’s AI service Claude in the USA." (A fotóid az Anthropic MI-szolgáltatásához, a Claude-hoz kerülnek, az Egyesült Államokban.) —, valamint azt, hogy a Ranked csak akkor tart meg egy fotót, ha Ön úgy dönt, hogy megtartja, és akkor is csak ezen az iPhone-on. A beállítás során ez az oldal a szkennelés előtt jelenik meg, és a kamera csak akkor nyílik meg, ha a **Fotó készítése** gombra koppint (kamera nélküli eszközön a gomb felirata **Fotó hozzáadása**, és a fotótárát kínálja fel). Az alkalmazásban az oldal az első felmérése előtt jelenik meg, kivéve, ha a beállítás során már végzett egyet, és Ön a **Tovább** gombbal egyezik bele; a Ranked ezt a telefonján rögzíti, és a későbbi felméréseket közvetlenül a kamerával nyitja meg. Az iOS a kamera első megnyitásakor kér engedélyt a kamerához; a fotókat a fotótárából is kiválaszthatja. A fotók csak azután kerülnek elküldésre, hogy Ön elkészítette vagy kiválasztotta őket, és válaszolt arra, hogy megtartja-e őket. Egy felmérés fotóinak elkészítése vagy kiválasztása az Ön hozzájárulása az adott felméréshez; enélkül semmi nem kerül elküldésre.
+
+Amíg egy fotót beállít, a Ranked a telefonján ellenőrzi a kameraképen a testtartását és a fényviszonyokat. Egy későbbi felmérésnél a legutóbb megtartott fotóit a kameraképen keresztül megjeleníti, hogy ugyanúgy tudjon beállni, és a telefonján összehasonlítja a testtartást. Ebből semmi nem kerül elküldésre.
+
+Mi történik egy testfelmérés fotóival:
+
+- A Ranked minden fotót helyadatok vagy egyéb metaadatok nélküli új képpé alakít, és a küldéshez a telefonján lekicsinyíti (a hosszabbik oldalon legfeljebb 1 200 pixelre).
+- Az alkalmazás az elölről készült fotót, a hátulról készült fotót, ha készített ilyet, valamint az Ön által a beállítás során megadott nemet („male" vagy „female", azaz férfi vagy nő), illetve nem nélkül, ha nem adott meg ilyet, egyetlen kérésben küldi el a Ranked egy **Supabase**-en futó szerverfüggvényének (`body-photo`). Ehhez az alkalmazás névtelenül jelentkezik be a Supabase-be, a saját, a Supabase által létrehozott véletlenszerű felhasználói azonosítóval, amely különbözik az étkezésfotókhoz használttól (§3.6). Ez nem fiók: nem tartalmaz nevet, e-mail-címet és Apple-fiókot. A bejelentkezés az iPhone kulcskarikáján (keychain) marad, és az alkalmazás törlése után is ott maradhat.
+- A kérés ugyanúgy halad, mint a §3.6-ban: először a **Cloudflare** hálózatába érkezik, az alkalmazás pedig a szerverfüggvényt a Supabase **németországi (EU), frankfurti** régiójához rögzíti, ahol az alábbiakban leírt számlálókat és a névtelen felhasználói azonosítót tartalmazó adatbázis is van.
+- Frankfurtból a szerverfüggvény továbbítja a fotókat és az Ön nemét az **Anthropicnak** és MI-modelljének, a Claude-nak, rögzített utasítással, hogy csak a látható testösszetételt ítélje meg, becsülje meg a testzsírszázalékot, és nevezze meg a két legfejlettebb régiót, valamint azt a két régiót, ahol az edzés a leginkább látható különbséget hozná, mindegyiket ugyanannak a testnek a többi részéhez viszonyítva, a külső megjelenés megítélése és más emberekkel való összehasonlítás nélkül. Hátulról készült fotó nélkül a hát nem kerül megítélésre. Ha nem adott meg nemet, a szerverfüggvény azt közli a Claude-dal, hogy „male", mert a becslést csak így tesztelték; ez az érték nem Öntől származik. Az Anthropic megkapja a fotókat és ezt az információt, de az Ön felhasználói azonosítóját, hálózati címét, életkorát, magasságát vagy testsúlyát, illetve a Rankedtől származó egyéb adatot nem. A fotókat nem használják az Ön azonosítására.
+- Az Anthropic becsült testzsírszázalékot és tartományt, két erősséget és két fejlesztendő területet, valamint minden általa látott régióhoz egy rögzített listából választott rövid edzési jegyzetet ad vissza (mennyire fejlett a régió ugyanazon test többi részéhez képest, és mi legyen a következő edzési hangsúly, például „hátsó vállak”), vagy azt az információt, hogy a fotók nem mutatnak eleget. A szerverfüggvény csak azokat a válaszokat továbbítja, amelyek ehhez a rögzített listához tartják magukat; az Ön által olvasott szavak az alkalmazás saját szavai. A Ranked egy tartományt, ha megadta a nemét, egy testzsírszintet, valamint a régiókat és azok jegyzeteit szavakban jeleníti meg Önnek — régiónkénti pontszámot, osztályzatot vagy számot soha. A beállítás során Ön megerősíti a szintet, vagy másikat választ. Ha a válasz nem nevezi meg egyértelműen a régiókat vagy a jegyzeteket, a Ranked egyet sem jelenít meg.
+- Az eredmény egy MI durva becslése egy vagy két fotóból. Nem mérés, nem orvosi értékelés és nem diagnózis.
+- A Ranked a telefonján elmenti a felmérés eredményét: a dátumot, a becsült százalékot és tartományt, a testzsírszintet, az erősségeket és a fejlesztendő területeket, a régiónkénti edzési jegyzeteket, azt, hogy volt-e hátulról készült fotó, valamint az Ön abban a pillanatban érvényes edzési rangját és Power Level-jét, hogy a következő felmérést össze lehessen vele hasonlítani; emellett egy testi ellenőrzést (check-in) is (§2). A beállítás során végzett felmérés csak akkor kerül mentésre, amikor befejezi a beállítást. A fotók csak akkor kerülnek mentésre, ha a **Keep photo** (Fotó megtartása) lehetőséget választja; ekkor a haladási fotóihoz hasonlóan tárolódnak (§2). Ha a **Don’t keep** (Nem tartom meg) lehetőséget választja, a fotók soha nem kerülnek a telefonja tárhelyére: a Ranked csak addig tartja őket az alkalmazás memóriájában, ameddig szüksége van rájuk (a válasz megérkezéséig, hogy hiba után újra elküldhetők legyenek, a beállítás során pedig annak befejezéséig), majd elveti őket.
+- Amikor a Ranked létrehozza az edzésterve következő heteit, a legutóbbi felmérése fejlesztendő területeit használja fel, a telefonján.
+- Ha a beállítás során a fotók elemzése közben a **Magam választom ki a szintet** gombra koppint, a Ranked nem várja tovább a választ. Azok a fotók, amelyek már elhagyták a telefonját, még elemzésre kerülhetnek, de a Ranked elveti a választ.
+- A szerverfüggvény nem menti el a fotókat, az Ön nemét és a választ, és nem írja őket a naplójába. A naplója minden híváshoz csak az eredmény állapotát, az időtartamot és a felhasznált MI-feldolgozás mennyiségét (a bemenet és a kimenet tokenjei) tartalmazza. Nem tartalmaz fotót, nemet, becslést, régiókat, jegyzeteket és felhasználói azonosítót.
+- A felhasználónkénti és az összes felhasználóra érvényes napi korlát érdekében a Supabase eltárolja az Ön véletlenszerű felhasználói azonosítóját, a dátumot és az aznap elküldött testfelmérések számát; egy elölről és egy hátulról készült fotó egy felmérésnek számít. Azt, hogy ezeket a számlálókat mennyi ideig őrizzük meg, a §7 ismerteti.
+- A névtelen bejelentkezésre, a Supabase technikai naplóira és arra az időre, ameddig az Anthropic megőriz egy kérést, ugyanaz vonatkozik, mint a §3.6-ban leírtak; a testfelméréshez tartozó névtelen felhasználói azonosítót a §7-ben leírtak szerint töröljük.
+
+A legutóbbi felmérése után négy héttel a Ranked helyi értesítéssel emlékeztetheti a következőre, de csak akkor, ha már engedélyezte az értesítéseket a Ranked számára; az értesítés szövege nem nevez meg testi értéket (§4). Ha megosztja a testfelmérés-kártyáját, az az edzési rangját, azt, hogy hány hónapja vesz részt, és a felméréseinek sorozatát mutatja — fotót, tartományt, testzsírszintet vagy régiót soha —, és csak az iOS megosztási lapján keresztül hagyja el a telefonját, oda, ahová Ön választja.
+
+A testfotókat, az azokkal együtt küldött nemét, a becsléseket, az erősségeket és a fejlesztendő területeket, valamint a jegyzeteket nem küldjük el a PostHognak vagy a RevenueCatnek. Ha megosztja a használati statisztikákat, a PostHog a testfelmérésről csak azt tudja meg, hogy mit választott a beállítási oldalon, hogyan állította be a testzsírszintjét, mikor indul el, fejeződik be vagy hiúsul meg egy testfelmérés, illetve mikor törlik (§3.1), valamint — ahogy az alkalmazás minden részénél — azt, hogy annak mely képernyőit nyitja meg.
 
 ---
 
 ## 4. Amit a Ranked nem tesz
 
-- **Nincsenek fiókok.** Nem kell bejelentkeznie. Semmilyen szerveren nincs Önről profil.
-- **Nincs Apple Egészség-hozzáférés.** A Ranked nem olvas és nem ír adatot az Egészség alkalmazásban.
-- **Nincs alkalmazások vagy webhelyek közötti követés**, hirdetési azonosító, alkalmazáson belüli reklám, valamint adatértékesítés vagy adatközvetítőknek történő adattovábbítás.
-- **Nincs pushértesítési szerver.** A Ranked emlékeztetőit a telefon helyben ütemezi; semmilyen kapcsolódó adat nem hagyja el az eszközt. Az első ütemezése előtt engedélyt kérünk, és az iOS beállításaiban bármikor kikapcsolhatja őket.
+- **Nincsenek alkalmazásbeli fiókok.** Soha nem hoz létre fiókot, és nem jelentkezik be. Ha hozzájárul, a PostHog álnevesített használati profilt tart nyilván; az étkezésfotókhoz és étkezésleírásokhoz, valamint ettől külön a testfelméréshez a Supabase egy névtelen, véletlenszerű felhasználói azonosítót tart nyilván (§3.6, §3.7). A Ranked nem vezet az Ön nevével vagy kapcsolattartási adataival fiókot.
+- **Nincs írás az Apple Healthbe.** A Ranked csak a §2.1-ben felsorolt adatokat olvassa, csak azután, hogy Ön kéri, és az alvási és pulzusértékek egyikét sem őrzi meg.
+- **Nincs a mentett fotói feltöltése.** A profil-, kezdő- és haladási fotói, valamint a testfelmérések Ön által megtartott fotói az eszközén maradnak (§2). Csak az Ön által elemzésre kiválasztott étkezésfotó (§3.6) vagy egy Ön által indított testfelmérés fotói (§3.7) kerülnek elküldésre, és a szerver egyiket sem őrzi meg.
+- **Nincs a mentett fotói MI-elemzése.** A profil-, kezdő- és haladási fotóit soha nem töltjük fel és nem elemezzük. Egy testfelmérés Ön által megtartott fotója egyszer került elküldésre, a saját felméréséhez (§3.7), és soha többé nem kerül elküldésre vagy elemzésre. Új testfelmérésnél a Ranked csak megjeleníti a legutóbb megtartott fotóit a kameraképen keresztül, és a telefonján összehasonlítja velük a testtartását; becsléshez csak az egy felméréshez Ön által készített vagy kiválasztott új fotók szolgálnak (§3.7).
+- **Nincs alkalmazások vagy webhelyek közötti követés**, nincs hirdetési azonosító, nincs alkalmazáson belüli reklám, és nincs adatértékesítés vagy adatközvetítőknek történő átadás.
+- **Nincs pushszerver.** A Ranked által küldhető emlékeztetőket, beleértve a következő testfelmérésre vonatkozó emlékeztetőt is (§3.7), a telefon helyben ütemezi; semmi nem hagyja el róluk az eszközt. Az első ütemezése előtt rákérdezünk, és az iOS Beállításaiban bármikor kikapcsolhatja őket.
 
 ---
 
 ## 5. Jogalap (GDPR és svájci revDSG)
 
-| Adatkezelés | Jogalap |
+| Mi | Jogalap |
 |---|---|
-| Vásárlások és előfizetés-ellenőrzés (§3.2) | Szerződés teljesítése |
-| Használati statisztikák (§3.1) | Az Ön hozzájárulása; bármikor visszavonható a Beállítások ▸ Adatok és adatvédelem alatt |
+| Vásárlások, előfizetés-ellenőrzés és előfizetéssel kapcsolatos segítségnyújtás (§3.2) | Szerződés teljesítése |
+| Használati statisztikák (§3.1) | Az Ön hozzájárulása, amelyet bármikor visszavonhat a Beállításokban, lásd §8 |
+| Vonalkód-keresés és termékkeresés (§3.5) | Szerződés teljesítése: az Ön által kért keresés |
+| Apple Health-adatok (§2.1) | Az Ön hozzájárulása, amelyet az iOS engedélykérésében ad meg, és ott bármikor visszavonhat. Az adatokat csak az Ön eszközén kezeljük. |
+| Kamera (§2.2) | Az Ön kérése: a kamerát Ön maga indítja el, és az iOS-ben engedélyezi. A vonalkódképet csak az Ön eszközén dolgozzuk fel. |
+| Étkezésfotó és étkezésleírás (§3.6) | Az Ön hozzájárulása, amelyet az első fotó előtt ad meg, és amelyet bármikor visszavonhat a Beállításokban, lásd §8 |
+| Testfelmérés: testzsírbecslés fotókból (§3.7) | Az Ön kifejezett hozzájárulása, amelyet az oldalon a fotók előtt ad meg: a beállítás során az ott készített vagy kiválasztott fotókkal; az alkalmazásban a **Tovább** gombbal az első felmérése előtt (kivéve, ha a beállítás során már végzett egyet), majd az egyes felmérések fotóinak elkészítésével vagy kiválasztásával. Mivel a fotók, a becslés, az erősségek és a fejlesztendő területek, valamint az edzési jegyzetek az Ön testére vonatkoznak, egészségügyi adatnak tekintjük őket: GDPR 9. cikk (2) bekezdés a) pont; a revDSG alatt különleges személyes adatnak (revDSG 6. cikk (7) bekezdés a) pont). |
 
-**Itt két jogszabályrendszer alkalmazandó, nem csak egy.** A Rankedet Svájcból üzemeltetik, ezért az adatkezelést a felülvizsgált svájci szövetségi adatvédelmi törvény (**revDSG**, 2023 szeptembere óta hatályos) szabályozza. A **GDPR** emellett akkor is alkalmazandó, ha az alkalmazást az Európai Unióból vagy az Egyesült Királyságból használják. Eltérés esetén a szigorúbb szabályt követjük. A svájci lakosokat a revDSG 25. és következő cikke alapján ugyanazok a §8-ban felsorolt alapvető jogok illetik meg.
+**Itt két jogszabály alkalmazandó, nem csak egy.** A Rankedet Svájcból üzemeltetik, ezért az adatkezelést a felülvizsgált svájci szövetségi adatvédelmi törvény (**revDSG**, 2023 szeptembere óta hatályos) szabályozza. A **GDPR** emellett akkor is alkalmazandó, ha az alkalmazást az Európai Unióból vagy az Egyesült Királyságból használják. Ahol a kettő eltér, a szigorúbbat követjük. A svájci lakosokat a revDSG 25. és következő cikke (Article 25 ff.) alapján ugyanazok a §8-ban felsorolt alapvető jogok illetik meg.
 
 ---
 
 ## 6. Hol történik az adatkezelés
 
 - A **PostHog** az Európai Unióban kezeli a használati statisztikákat.
-- A **RevenueCat, Inc.** székhelye az Egyesült Államokban van, és ott kezeli a §3.2-ban leírt vásárlási adatokat.
+- A **RevenueCat, Inc.** székhelye az Egyesült Államokban van, és ott kezeli a §3.2-ben leírt vásárlási adatokat és előfizetéssel kapcsolatos segítségnyújtást.
+- Az **Open Food Facts** a vonalkód-kereséseket és termékkereséseket (§3.5) a saját szervereken fogadja.
+- A **Supabase, Inc.** székhelye az Egyesült Államokban van. Az étkezésfotók és étkezésleírások (§3.6), valamint a testfelmérés (§3.7) szerverfüggvényeit frankfurti, németországi (EU) régiójában futtatja; a számlálókat és a névtelen felhasználói azonosítókat tartalmazó adatbázis szintén Frankfurtban van.
+- A **Cloudflare** az a hely, ahová a Supabase-nek szánt minden kérés először érkezik; a kérést továbbítja a Supabase-hez (§3.6, §3.7).
+- Az **Anthropic** elemzi az étkezésfotókat és étkezésleírásokat (§3.6), valamint egy testfelmérés fotóit az azokkal együtt küldött nemmel (§3.7), amelyeket a Supabase frankfurti régiójától kap. Szerződéses partnerünk az Anthropic Ireland, Limited; az adatkezelés az Anthropic, PBC-nél történik az Egyesült Államokban.
+- A **Cloudflare, Inc.** (Egyesült Államok) üzemelteti azt a Workert, amely a visszajelzési üzeneteket fogadja (§3.3), az **Apple** pedig a CloudKitben tárolja őket.
+
+**Továbbítás az Egyesült Államokba.** Az Egyesült Államokban nincs minden vállalatra nézve megfelelőként elismert adatvédelmi szint. A RevenueCat, a Supabase, az Anthropic és a Cloudflare esetében a továbbítás az Európai Bizottság általános adatvédelmi kikötésein (2021/914 határozat) alapul, amelyek e szolgáltatók adatfeldolgozási feltételeinek részét képezik, és amelyeket a Ranked a szolgáltatási feltételeikkel együtt elfogadott, azokkal a kiigazításokkal együtt, amelyeket e feltételek Svájcra és az Egyesült Királyságra nézve előírnak. Nem támaszkodunk az EU–USA vagy a Svájc–USA Data Privacy Framework szerinti tanúsításra. A testfelmérésnél a fotók előtti oldal is tájékoztatja Önt arról, hogy azok az USA-ba kerülnek. A garanciák másolatát a fenti címen kérheti tőlünk.
 
 ---
 
-## 7. Az adatok megőrzési ideje
+## 7. Mennyi ideig őrizzük meg
 
-A használati statisztikákat a PostHog-csomagunkra érvényes megőrzési időig tárolják. Nem ígérünk meghatározott számú hónapot, mert a PostHog nem engedi ezt beállítani; egy betarthatatlan szám feltüntetése rosszabb volna annál, mint ha nem szerepelne ilyen szám.
+A használati statisztikákat addig őrizzük meg, ameddig a PostHog megőrzési szabálya a csomagunkra érvényes. Nem ígérünk meghatározott számú hónapot, mert a PostHog nem engedi ezt beállítani — és egy olyan szám, amelyet senki nem tud betartani, rosszabb egy adatvédelmi tájékoztatóban, mint ha nem szerepelne.
 
-A RevenueCat addig őrzi meg a vásárlási rekordokat, amíg az előfizetés és annak előzményei léteznek, mert ez szükséges az előfizetés ellenőrzéséhez.
+A vásárlási rekordokat a RevenueCat addig őrzi meg, amíg az előfizetés és annak előzményei léteznek, mert ez szükséges az előfizetés ellenőrzéséhez.
 
-Az eszközén tárolt adatok az alkalmazás törléséig maradnak ott.
+Az Apple Healthből származó alvási és pulzusértékeket nem őrizzük meg: az alkalmazás bezárásakor eltűnnek.
+
+Az étkezésfotókat, az étkezésleírásokat, a testfotókat, az azokkal együtt küldött nemet és az MI válaszait a Ranked szerverfüggvényei nem őrzik meg. A telefonján a Ranked csak azt őrzi meg, amit a §2 és a §3.7 leír. A Supabase-nél egy naponta egyszer lefutó automatikus folyamat törli:
+
+- az étkezésfotók és étkezésleírások napi korlátjainak számlálóit, valamint a testfelmérések számlálóit, amint azok 30 napnál régebbiek;
+- az étkezésfotókhoz és étkezésleírásokhoz tartozó névtelen felhasználói azonosítót a bejelentkezéseivel (IP-cím és user agent) együtt legkésőbb 91 nappal az azzal küldött utolsó étkezésfotó vagy étkezésleírás után; az a névtelen felhasználói azonosító, amellyel soha nem küldtek ilyet, a létrehozása után 90–91 nappal törlődik;
+- a testfelméréshez tartozó névtelen felhasználói azonosítót a bejelentkezéseivel és a számlálóival együtt a létrehozása után 90–91 nappal. A következő testfelmérés ezután egy új azonosítóval jelentkezik be.
+
+Ezek az időtartamok feltételezik, hogy a napi futás sikeres; ha egy futás sikertelen, a következő futás törli, ami esedékes. Ha a *Helyi edzésadatok törlése* lehetőséget választja, a Ranked megpróbálja korábban törölni az étkezésfotókhoz és étkezésleírásokhoz tartozó névtelen felhasználói azonosítót (§8). A Supabase technikai naplóit a §3.6-ban leírtak szerint őrzik meg. Az Anthropic a kéréseket és a válaszokat 30 napon belül törli, a §3.6-ban leírt kivételekkel.
+
+A termékkeresés során talált termékek legfeljebb 30 napig maradnak az eszközén (§3.5).
+
+A testfelméréseinek eredményei az eszközén maradnak, amíg Ön az alkalmazásban nem törli a felmérést; a testfelmérések Ön által megtartott fotói addig maradnak meg, amíg nem törli a felmérést vagy csak annak fotóit. Az összes helyi adat vagy az alkalmazás törlése mindkettőt eltávolítja (§8).
+
+Minden más az eszközén marad, amíg Ön ki nem törli az alkalmazásban, vagy törli az alkalmazást.
 
 ---
 
 ## 8. Az Ön jogai
 
-Az elemzéshez adott hozzájárulást bármikor, indoklás nélkül visszavonhatja a Beállítások ▸ Adatok és adatvédelem alatt. Az új események azonnal leállnak, de a már elküldött adatok nem törlődnek automatikusan, és az App Store-előfizetés nem szűnik meg.
+Ön bármikor:
 
-A helyi edzésadatokat a Beállítások ▸ Adatok és adatvédelem ▸ *Helyi edzésadatok törlése* pontban vagy az alkalmazás törlésével távolíthatja el. Az előfizetést külön az Apple-fiókjában kezelheti és mondhatja le.
+- **Visszavonhatja az elemzéshez adott hozzájárulását** a Beállítások ▸ Fiók és adatok (Account and data) alatt. Ez indoklás megkövetelése nélkül azonnal leállítja az új elemzési eseményeket. Ehelyett csak a használat és az előfizetés összekapcsolását is kikapcsolhatja; ez leállítja az új összekapcsolt eseményeket, miközben a használat megosztása bekapcsolva marad. Egyik művelet sem mondja le az előfizetését, és egyik sem törli automatikusan a már elküldött eseményeket.
+- **Visszavonhatja az étkezésfotókhoz és étkezésleírásokhoz adott hozzájárulását** a Beállítások ▸ Fiók és adatok (Account and data) ▸ Adatvédelem alatt a **Fotók és leírások küldése a Claude-nak** kapcsolóval. Ha kikapcsolja, többé nem kerül elküldésre étkezésfotó és étkezésleírás: a leírásokat ekkor a telefonja olvassa be, és a Ranked a következő fotó előtt újra rákérdez. Az a fotó vagy leírás, amelyet éppen abban a pillanatban töltenek fel, még elküldésre kerül. A Supabase-nél lévő névtelen felhasználói azonosítója megmarad, és a §7-ben szereplő időtartamok elteltével törlődik.
+- **Minden testfelmérésnél külön dönthet.** Semmi nem kerül elküldésre, hacsak nem indít felmérést, és nem készíti el vagy választja ki annak fotóit; az alkalmazásban helyette mindig rögzíthet fotó nélküli testi ellenőrzést (check-in), a beállítás során pedig a **Később** vagy a **Nem** lehetőséget is választhatja. Az alkalmazásban az első felmérés előtt adott beleegyezését csak a telefonján rögzítjük; a *Helyi edzésadatok törlése* eltávolítja, és a Ranked ezután a következő felmérés előtt újra rákérdez. Az elküldött fotók nem hívhatók vissza, de a szerver semmit nem őriz meg belőlük (§3.7). Az alkalmazásban törölhet egy testfelmérést, ami annak eredményét és megtartott fotóit is törli, vagy csak a fotóit is eltávolíthatja.
+- **Leállíthatja az Apple Health-hozzáférést** a Beállítások ▸ Apple Health alatt vagy az Egészség alkalmazásban (§2.1), és **leállíthatja a kamerahozzáférést** az iOS Beállításaiban.
+- **Törölheti a helyi edzésadatokat** a Beállítások ▸ Fiók és adatok ▸ *Helyi edzésadatok törlése* pontban, vagy törölheti az alkalmazást. Ez eltávolítja az alkalmazás helyi rekordjait, beleértve a testadatait, a testi ellenőrzéseit (check-in), a testfelméréseinek eredményeit, a táplálkozási bejegyzéseit, a termékkeresések gyorsítótárát, a „How did you find Ranked?" kérdésre adott válaszát és a fotóit; nem mondja le az App Store-előfizetését. A *Helyi edzésadatok törlése* az étkezésfotókhoz és étkezésleírásokhoz adott hozzájárulását, a testfelméréshez adott beleegyezését, a függőben lévő testfelmérés-emlékeztetőt és mindkét névtelen Supabase-bejelentkezést (az étkezésekét és a testfelmérését) is eltávolítja az eszközről, és a Ranked megpróbálja azonnal törölni az étkezésekhez tartozó névtelen felhasználói azonosítót a Supabase-nél. Ha ez nem sikerül, például hálózati kapcsolat hiányában, a §7-ben szereplő időtartamok érvényesek. A testfelméréshez tartozó névtelen felhasználói azonosító nem törlődik azonnal; a §7-ben szereplő időtartam elteltével törlődik. Ha csak az alkalmazást törli, a Supabase-nél lévő mindkét névtelen felhasználói azonosító a §7-ben szereplő időtartamok elteltével törlődik.
+- **Kérdezhet minket a PostHognak már elküldött adatokról.** A Rankednek nincs alkalmazásbeli felhasználói fiókja, de az opcionális, stabil vásárlási hivatkozás ugyanahhoz az előfizetéshez kapcsolhatja az eseményeket. Hozzávetőleges dátum vagy eszközmodell önmagában nem feltétlenül elegendő a profilja megbízható azonosításához. Lépjen velünk kapcsolatba, és elmagyarázzuk, mit tudunk azonosítani, és feldolgozzuk a hitelesíthető hozzáférési, helyesbítési vagy törlési kérelmeket. Ne küldje el e-mailben az Apple-fiókja belépési adatait.
+- **Másolatot kérhet** a szolgáltatás által az Ön azonosítója alatt tárolt adatokról, kérheti azok **helyesbítését**, vagy kérheti az adatkezelés **korlátozását** a kérelem elbírálásának idejére.
+- **Panaszt tehet a felügyeleti hatóságnál** az országában — Svájcban ez a szövetségi adatvédelmi és információs biztos (FDPIC).
 
-A PostHognak már elküldött adatok ügyében írjon a **dylan.schmid538@gmail.com** címre. A Rankednek nincs alkalmazásbeli fiókja, de hozzájárulás esetén az elemzési azonosító álnevesítetten kapcsolódhat a próbaidőszak és az előfizetés eredményéhez. Hozzávetőleges dátum vagy eszközmodell önmagában nem feltétlenül elegendő a profil megbízható megtalálásához. Elmagyarázzuk, mit tudunk azonosítani, és a hitelesíthető hozzáférési, helyesbítési vagy törlési kérelmeket feldolgozzuk. Ne küldje el Apple-fiókja belépési adatait.
-
-Kérheti az adatkezelés korlátozását és panaszt tehet országa felügyeleti hatóságánál; Svájcban ez a szövetségi adatvédelmi és információs biztos (FDPIC).
+Ezek bármelyikéhez írjon a **dylan.schmid538@gmail.com** címre.
 
 ---
 
 ## 9. Gyermekek
 
-A Ranked **16 éves vagy idősebb** személyeknek szól. A beállítás során az alkalmazás azért kérdezi meg az életkorát, mert a rangképlet attól függ, és az alkalmazás nem fiatalabbaknak készült. Tudatosan nem gyűjtünk adatot 16 év alatti személyektől.
+A Ranked **16 éves vagy idősebb** személyeknek szól. Az alkalmazás a beállítás során azért kérdezi meg az életkorát, mert a rangképlet attól függ, és az alkalmazás nem fiatalabbaknak készült. Tudatosan nem gyűjtünk adatot 16 év alatti személyektől. A testfelmérés (§3.7) csak akkor kerül felajánlásra, a beállítás során és az alkalmazásban is, ha az Ön által megadott életkor 18 vagy több.
 
 ---
 
 ## 10. Módosítások
 
-Az ezen a címen közzétett változat az aktuális; a fenti dátum mutatja az utolsó módosítást. A korábbi változatok megtekinthetők az oldalak közzétételére használt adattár nyilvános előzményeiben, így láthatja, mi és mikor változott.
+Az ezen a címen közzétett változat az aktuális, a tetején lévő dátum pedig megmutatja, mikor módosult utoljára. A korábbi változatok megtekinthetők annak az adattárnak a nyilvános előzményeiben, amelyből ezeket az oldalakat közzétesszük, így láthatja, mi és mikor változott.
 
 ---

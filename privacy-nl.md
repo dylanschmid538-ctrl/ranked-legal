@@ -7,43 +7,132 @@ permalink: /privacy/nl/
 
 # Privacyverklaring · Calisthenics Skills – Ranked
 
-**Laatst bijgewerkt: 2026-11-05**
+**Laatst bijgewerkt: 2026-11-29**
 
 Deze verklaring beschrijft welke gegevens Ranked verzamelt, waar ze naartoe gaan en wat u eraan kunt doen.
 
-Ranked wordt beheerd door **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Zwitserland**, contact **dylan.schmid538@gmail.com**. Zij is verantwoordelijk voor de hier beschreven verwerking.
+Ranked wordt beheerd door **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Zwitserland**,
+contact **dylan.schmid538@gmail.com**. Monica Dede Schmid is de verwerkingsverantwoordelijke voor de hier beschreven verwerking.
 
 ---
 
 ## 1. In het kort
 
-**Uw leeftijd, geslacht, lengte en lichaamsgewicht verlaten uw apparaat nooit.** De rangformule gebruikt ze op uw telefoon. Ze worden niet naar ons of naar de analysedienst gestuurd.
+**Uw leeftijd, lengte en lichaamsgewicht verlaten uw apparaat nooit.** De rangformule gebruikt ze
+op uw telefoon. Ze worden niet naar ons gestuurd en ook niet naar de analysedienst. Uw geslacht blijft
+eveneens op uw apparaat, tenzij u een lichaamscheck start: dan wordt het samen met de foto's daarvan
+verzonden (§3.7). Uw lichaamscheck-ins, de resultaten van uw lichaamschecks, uw opgeslagen foto's
+(profielfoto, startfoto en voortgangsfoto's, en de foto's van lichaamschecks die u besluit te bewaren),
+uw voedingsregistraties en alles wat Ranked uit Apple Health leest (§2) blijven eveneens op uw apparaat.
 
-Vier soorten gegevens kunnen uw apparaat verlaten:
+Zeven soorten gegevens kunnen uw apparaat verlaten:
 
-1. **Gebruiksstatistieken**, zodat we kunnen zien hoe de app wordt gebruikt. U kunt deze op elk moment in de app uitschakelen.
-2. **Aankoopgegevens**, zodat het App Store-abonnement kan worden geverifieerd. Apple verwerkt de betaling; wij zien uw betaalgegevens nooit.
-3. **Feedback- en supportberichten**, alleen als u er zelf een verstuurt. Met uw toestemming kunt u een e-mailadres of telefoonnummer opgeven voor een antwoord.
-4. **YouTube (§3.4)**
+1. **Gebruiksstatistieken**, alleen als u ervoor kiest ze te delen. Delen staat uit, tenzij u het zelf
+   inschakelt, en u kunt uw keuze op elk moment intrekken (§3.1).
+2. **Aankoopgegevens**, zodat het App Store-abonnement kan worden geverifieerd, en de keuzes die u maakt
+   in de abonnementshulp als u die opent. Apple verwerkt de betaling; wij zien uw betaalgegevens nooit (§3.2).
+3. **Feedback- en supportberichten**, alleen wanneer u zelf besluit er een te versturen. U kunt ook met
+   toestemming een e-mailadres of telefoonnummer opgeven voor een antwoord (§3.3).
+4. **Een videoverzoek aan YouTube**, alleen wanneer u een instructievideo start (§3.4).
+5. **Een productbarcode of een productzoekopdracht**, alleen wanneer u een barcode scant of invoert
+   waarvan het product nog niet op uw apparaat is opgeslagen, of wanneer u naar producten zoekt (§3.5).
+6. **Een maaltijdfoto of een maaltijdbeschrijving**, alleen wanneer u een maaltijd vastlegt met een foto
+   of in woorden beschrijft, en alleen nadat u hiervoor vóór de eerste foto toestemming hebt gegeven (§3.6).
+7. **Lichaamsfoto's** — één van voren en, als u wilt, één van achteren — samen met uw geslacht als u
+   dat hebt opgegeven, alleen wanneer u tijdens de inrichting of in de app een lichaamscheck start en de
+   foto's neemt of kiest; een pagina legt dit uit vóór uw eerste check (§3.7).
 
-Ranked volgt u niet in andere apps of op websites, toont geen advertenties en leest niets uit Apple Health.
+Ranked volgt u niet in andere apps of op websites en toont geen advertenties. Het leest alleen gegevens uit
+Apple Health nadat u erom hebt gevraagd, en schrijft niets naar Health (§2.1). Het gebruikt de camera alleen
+wanneer u een barcode scant, een voortgangsfoto maakt, een maaltijd fotografeert of de foto's van een
+lichaamscheck maakt (§2.2).
 
 ---
 
 ## 2. Wat op uw apparaat blijft
 
-De volgende gegevens staan in de eigen database van de app op uw telefoon en worden nooit verzonden:
+Opgeslagen in de eigen database van de app op uw telefoon en nooit verzonden:
 
 - Elke training, set, herhaling, houdduur en extra gewicht die u registreert
 - Uw trainingsplan, schema, herinneringen en voorkeuren
-- De lichaamsmaten die u hebt ingevoerd (leeftijd, geslacht, lengte, lichaamsgewicht)
+- Uw antwoorden uit de inrichting, zoals uw doel, ervaring, uitrusting en trainingsdagen
+- Uw lichaamsmaten (leeftijd, geslacht, lengte, lichaamsgewicht), of u ze nu zelf hebt ingevoerd of
+  uit Apple Health hebt overgenomen (§2.1). Alleen uw geslacht kan worden verzonden, met de foto's van een
+  lichaamscheck (§3.7).
+- Uw doel, inclusief het begin- en streefniveau van het lichaamsvet en het activiteitsniveau dat u hebt gekozen.
+  Als u het beginniveau hebt overgenomen uit een lichaamscheck, bevat het doel het niveau dat u hebt
+  bevestigd; het resultaat van de check zelf wordt bewaard zoals hieronder beschreven.
+- Uw lichaamscheck-ins: datum, gewicht en lichaamsvetniveau, plus waar dat niveau vandaan komt (door u
+  gekozen, geschat op basis van een lichaamscheck, of "Weet ik niet"). Het lichaamsvetniveau is een grove
+  band zoals "Strak", nooit een gemeten percentage.
+- Uw voeding, als u het voedingsgedeelte inschakelt: maaltijden en voedingsmiddelen die u registreert,
+  maaltijdplannen, voedingsmiddelen die u opslaat of scant (een scan wordt opgezocht zoals in §3.5) en
+  supplementen die u bijhoudt. Calorie- en eiwitdoelen worden op uw telefoon berekend uit uw profiel en doel.
 - Uw trainingsnotities
 
-De app sluit deze database niet uit van de back-up van uw apparaat. Gebruikt u iCloud-reservekopie of een computerback-up, dan maken uw trainingsgegevens daar deel van uit en keren ze terug wanneer u de back-up herstelt — onder de voorwaarden van Apple, niet die van ons.
+De app sluit deze database niet uit van de back-up van uw apparaat. Gebruikt u iCloud Backup of een
+computerback-up, dan maken uw trainings-, lichaamscheck-in- en voedingsgegevens daar deel van uit en keren
+ze terug wanneer u de back-up herstelt — onder de voorwaarden van Apple, niet die van ons.
 
-Als u de app verwijdert, worden al deze gegevens van het apparaat gewist. Wij kunnen ze niet herstellen, omdat we ze nooit hebben gehad.
+Uw naam, profielfoto, startfoto (voor) en voortgangsfoto's, de foto's van lichaamschecks die u besluit te
+bewaren, en de resultaten van uw lichaamschecks (§3.7: het geschatte percentage en de bandbreedte, het
+lichaamsvetniveau, de sterke punten en focusgebieden, en uw trainingsrang en Power Level op dat moment)
+worden gescheiden van die database bewaard, alleen op dit apparaat: met de sterkste bestandsbescherming van
+iOS (alleen leesbaar terwijl het apparaat is ontgrendeld), uitgesloten van iCloud- en computerback-ups, en
+nooit gesynchroniseerd of geüpload. Elke foto wordt bij het opslaan opnieuw gecodeerd, zodat
+locatiegegevens en andere metagegevens van het origineel niet worden bewaard. Omdat ze niet in een back-up
+zitten, keren deze foto's en resultaten niet terug wanneer u de back-up herstelt of naar een nieuw apparaat
+overstapt.
 
-Je naam, profielfoto en voorfoto blijven op dit apparaat.
+Widgets op uw beginscherm en vergrendelscherm tonen enkele waarden uit de app, bijvoorbeeld uw rang, uw
+trainingsweek of de calorieën en eiwitten van vandaag. Ze lezen die uit een korte samenvatting die de app
+op uw apparaat bijhoudt. Deze samenvatting bevat niets uit Apple Health, geen gewicht, geen
+lichaamsvetniveau en geen foto.
+
+Als u de app verwijdert, worden al deze gegevens van het apparaat gewist. Wij kunnen ze niet herstellen,
+omdat we ze nooit hebben gehad.
+
+### 2.1 Apple Health (alleen lezen)
+
+Ranked kan twee soorten gegevens uit Apple Health lezen. Het vraagt eerst iOS om uw toestemming en
+schrijft niets naar Apple Health.
+
+- **Uw cijfers, tijdens de inrichting.** Als u op het scherm voor uw cijfers op **Importeren uit Apple Health** tikt,
+  vraagt Ranked om uw geboortedatum, lengte en gewicht te lezen. Het leest ze eenmaal, berekent uw leeftijd
+  in hele jaren en vult uw cijfers in. U kunt ze nog aanpassen. De cijfers die u bevestigt, worden
+  opgeslagen zoals cijfers die u zelf invoert (§2). Uw geboortedatum zelf wordt niet opgeslagen.
+- **Slaap- en hartwaarden, tijdens de inrichting of onder Lichaam (Body).** Als u op de inrichtingspagina
+  daarvoor op **Connect Apple Health** tikt, Apple Health koppelt onder Lichaam (Body), of **Waarden uit Apple
+  Health lezen (Read values from Apple Health)** inschakelt bij Instellingen ▸ Apple Health, vraagt Ranked om uw slaap (duur en tijden), uw
+  rusthartslag en uw hartslagvariabiliteit (HRV) te lezen. Het leest de waarden van ongeveer de afgelopen
+  zes weken en toont ze, samen met een herstelschatting die op uw telefoon wordt berekend.
+  Deze waarden worden alleen in het geheugen van de app bewaard zolang deze draait: Ranked slaat ze niet
+  op en widgets tonen ze niet. Zolang de schakelaar uit staat, wordt niets gelezen.
+
+Ranked stuurt geen gegevens uit Apple Health naar ons, naar de analysedienst of naar anderen, en slaat ze
+niet op in iCloud. U kunt de toegang op elk moment intrekken in de Gezondheid-app
+(Profiel ▸ Apps ▸ Ranked; Profile ▸ Apps ▸ Ranked), en u kunt het lezen uitschakelen bij Instellingen ▸ Apple Health.
+
+### 2.2 Camera
+
+Ranked gebruikt de camera alleen wanneer u die zelf start, en iOS vraagt de eerste keer om uw toestemming:
+
+- **Om een barcode te scannen** op voedselverpakkingen. Het camerabeeld wordt op uw telefoon verwerkt om
+  het nummer te lezen. Het beeld wordt niet opgeslagen en niet verzonden; alleen het nummer kan worden
+  opgezocht zoals beschreven in §3.5. U kunt het nummer ook intypen.
+- **Om een voortgangsfoto te maken** tijdens een lichaamscheck-in. De foto wordt alleen op uw apparaat
+  opgeslagen, zoals beschreven in §2. U kunt in plaats daarvan ook een foto uit uw bibliotheek kiezen.
+- **Om een maaltijd te fotograferen**, als u in het voedingsgedeelte een maaltijd met een foto vastlegt. De
+  foto wordt voor analyse verzonden zoals beschreven in §3.6 en wordt niet opgeslagen. U kunt in plaats
+  daarvan ook een foto uit uw bibliotheek kiezen.
+- **Om de foto's van een lichaamscheck te maken**, tijdens de inrichting of in de app. De foto's worden
+  voor de schatting verzonden zoals beschreven in §3.7 en worden alleen op uw telefoon opgeslagen als u
+  **Keep photo** kiest. Terwijl u een foto uitlijnt, wordt het camerabeeld op uw telefoon gecontroleerd op
+  uw houding en het licht; niets van die controle wordt verzonden. U kunt in plaats daarvan ook foto's uit
+  uw bibliotheek kiezen.
+
+Afgezien van de lichaamscheck in §3.7 en de bijbehorende houdingscontrole op uw telefoon analyseert Ranked
+geen foto's van uw lichaam. U kunt de cameratoegang op elk moment intrekken in de iOS-instellingen.
 
 ---
 
@@ -51,91 +140,516 @@ Je naam, profielfoto en voorfoto blijven op dit apparaat.
 
 ### 3.1 Gebruiksstatistieken (PostHog)
 
-Analyse staat standaard uit. Alleen als u tijdens de eerste inrichting of later in Instellingen uitdrukkelijk toestemming geeft, stuurt Ranked naar PostHog in de EU gebeurtenissen over inrichting, eerste beoordeling, rang- en fasewijzigingen (met vaardigheid en fase), betaalscherm, aankopen en geopende schermen. Gebeurtenissen van live trainingen bevatten begin, voltooiing of afbreken, verstreken seconden, aantal vastgelegde sets, aantal verschillende vaardigheden en of dit de eerste voltooide training was. Ze bevatten geen afzonderlijke oefeningen, herhalingen, gewichten of notities. Leeftijd, geslacht, lengte en lichaamsgewicht worden niet verzonden. PostHog ontvangt ook gebruikelijke technische gegevens over apparaat, iOS, app en taal en het IP-adres, waaruit een globale locatie kan worden afgeleid. Na uw toestemming wordt een willekeurige analyse-ID gemaakt. U kunt de toestemming in Instellingen ▸ Gegevens en privacy intrekken; nieuwe verzending stopt, eerder verzonden gegevens worden niet automatisch gewist.
+Wij gebruiken **PostHog**, gehost in de **Europese Unie**, om te begrijpen hoe de app wordt gebruikt. De
+app stuurt een vaste lijst gebeurtenissen:
 
-De app kan ook de abonnementsfase, huidige toegang, verlengingsstatus en de detectie van een opzegging of factureringsprobleem melden. Deze waarnemingen zijn geen bewijs van een afschrijving en worden alleen verzonden zolang analyse is ingeschakeld.
+- welke inrichtingsstap u hebt bereikt, voltooid of waarvan u terug bent gegaan, en hoe lang elke stap duurde;
+- enkele inrichtingsantwoorden, uitsluitend als vaste opties of aantallen: waar u Ranked hebt gevonden (een
+  van negen vaste antwoorden op "How did you find Ranked?", zoals Instagram, de App Store of vrienden of
+  familie), het soort doel, uw uitrustingsniveau, trainingsdagen per week, oefeningen per sessie, uw
+  grootste obstakel, of u de vergelijkings- en krachtvragen hebt beantwoord, wat u op de
+  lichaamscheckpagina hebt gekozen (foto, later, nee, of gestopt terwijl de foto's werden geanalyseerd), hoe
+  u uw beginniveau van het lichaamsvet hebt ingesteld (via de lichaamscheck, met de hand, of "Ik weet het
+  niet"), het soort lichaamsdoel dat u hebt gekozen en welk van de vaste streefbeelden van de app u hebt
+  gekozen (alleen de naam ervan in de app, geen getal en geen lichaamswaarde), of u de krachttest hebt
+  gestart, hoe u hebt geantwoord toen de app aangaf of uw doel realistisch is in de tijd die u hebt gekozen,
+  of u de voorgestelde doelen voor calorieën en eiwit hebt gewijzigd (alleen ja of nee), of u op de
+  bijbehorende inrichtingspagina op **Connect Apple Health** hebt getikt, welke eerste sessie u hebt
+  gekozen, of u herinneringen hebt ingeschakeld en of u de belofte aan het einde van de inrichting hebt
+  gedaan. Lichaamsmaten, uw geslacht, de lichaamsfoto's, de schatting, het lichaamsvetniveau zelf,
+  getallen voor calorieën of eiwit en vrije tekst maken hier nooit deel van uit;
+- wat de eerste beoordeling heeft opgeleverd: hoeveel vaardigheidslijnen en fasen u hebt opgeëist, welke
+  vaardigheid u als doel hebt gekozen, uw beginrang en de rang van elk van uw zes lichaamsregio's;
+- wanneer het aankoopscherm werd getoond of gesloten, welke versie ervan, welke abonnementen, prijzen,
+  valuta en App Store-land het toonde, en wanneer een aankoop werd gestart, voltooid of hersteld — met
+  het product en het aanbod waar het om ging; wanneer de app later een actieve proefperiode of betaalde
+  abonnementsperiode waarneemt, of de toegang actief of verlopen is, de verlengingskeuze, en of een
+  opzegging of factureringsprobleem is gedetecteerd, met het product en of het een sandbox-aankoop is
+  (dit is geen registratie van elke afschrijving en het wordt niet verzonden terwijl de app gesloten is).
+  Gebeurtenissen over aankopen, de abonnementsstatus en de abonnementshulp (§3.2) worden alleen verzonden
+  zolang ook de koppeling met uw abonnement (hieronder) is ingeschakeld;
+- wanneer uw rang veranderde en welke vaardigheid dat teweegbracht;
+- wanneer u een fase hebt afgerond — welke vaardigheid, welke fase, en of dat voortkwam uit een
+  geregistreerde set, een achteraf ingevoerde training of een handmatige claim;
+- wanneer u een trainingsplan selecteert (alleen het aantal trainingsdagen per week en oefeningen) en
+  wanneer u een trainingssessie opent (alleen of deze wordt hervat, waar vandaan u hem opende en het
+  aantal geplande oefeningen);
+- welke schermen en functies u opent, en wanneer een live training begint, eindigt of wordt afgebroken.
+  Deze trainingsgebeurtenissen bevatten de verstreken seconden, het aantal geregistreerde sets, het aantal
+  verschillende vaardigheden en of dit uw eerste voltooide live training was. Ze bevatten geen
+  afzonderlijke oefennamen, herhalingen, houdduren, extra gewichten of notities;
+- hoe u de lichaamscheck en het voedingsgedeelte gebruikt, zonder enige waarde: wanneer een lichaamscheck
+  wordt gestart (en van waaruit, bijvoorbeeld vanuit de herinnering), voltooid (met het aantal foto's en
+  hoe lang het duurde), mislukt (alleen het soort reden, zoals geen netwerk) of verwijderd; wanneer een
+  maaltijd wordt vastgelegd en op welke manier (zoeken, barcode, foto, met de hand of uit recente
+  voedingsmiddelen), wanneer een opzoeking niets heeft gevonden (alleen de manier en het soort reden), en
+  wanneer u uw voedingsdoelen of uw doel wijzigt (alleen waar u het hebt gewijzigd en het soort doel);
+- wanneer de app iOS om toestemming vraagt voor meldingen of Apple Health en of u die hebt gegeven, wanneer
+  u een herinnering in- of uitschakelt, en wanneer u de taal van de app wijzigt (van welke naar welke).
 
-Met uw toestemming registreren gebruiksgebeurtenissen ook wanneer u een trainingsplan selecteert en een trainingssessie opent. De selectie van een plan omvat alleen het aantal trainingsdagen per week en oefeningen; het openen van een sessie omvat alleen of deze wordt hervat, de bron van binnenkomst en het aantal voorgeschreven oefeningen. De volledige inhoud van plannen, schema’s, afzonderlijke oefeningen en trainingsnotities blijven op uw apparaat.
+De PostHog-software in de app voegt aan elke gebeurtenis ook gebruikelijke technische gegevens toe — zoals
+uw apparaatmodel, iOS-versie, appversie, taal en tijdzone. De app voegt de taal toe die u in Ranked hebt
+gekozen en of de app uit de App Store of uit een testversie is geïnstalleerd.
 
-Na uw vrijwillige toestemming maakt PostHog een blijvende, willekeurige code aan voor gebruiksgebeurtenissen. Als u ook toestemming geeft om gebruik en abonnement te koppelen, stuurt Ranked een stabiele hashwaarde, afgeleid van de willekeurige installatiecode van RevenueCat, naar PostHog. Zo kunnen appgebruik en de uitkomst van de proefperiode en het abonnement worden gekoppeld. Deze gegevens zijn pseudoniem, niet anoniem. Ranked stuurt geen namen, e-mailadressen, Apple ID, aankoopbewijzen of trainingsnotities naar PostHog. U kunt uw toestemming voor gebruiksanalyse en voor de koppeling met het abonnement afzonderlijk intrekken via Instellingen ▸ Gegevens en privacy. Intrekking stopt nieuwe koppelingen, maar wist eerdere gegevens niet automatisch.
+**Globale locatie:** Zoals elke internetdienst ontvangt PostHog het IP-adres van elk verzoek. PostHog
+leidt daaruit een globale locatie af — land, regio en stad, nooit uw exacte positie — en slaat die,
+samen met het IP-adres, op bij de gebeurtenissen. Ranked vraagt niet om uw locatie en gebruikt de
+locatievoorzieningen van uw iPhone niet.
 
-> Optioneel: Deel appgebruik, beoordeelde vaardigheden, rang, trainingsactiviteit met PostHog om Ranked te verbeteren. We koppelen dit gebruik ook aan je proefperiode en abonnement via een willekeurige aankoopreferentie. Geen namen of trainingsnotities. Je kunt dit altijd wijzigen in Instellingen.
+**Waar u Ranked hebt gevonden:** Uw antwoord op "How did you find Ranked?" wordt op uw apparaat bewaard,
+zodat de vraag maar één keer wordt gesteld. Met uw toestemming wordt het verzonden met de gebeurtenis van
+die inrichtingsstap, en vanaf dat moment voegt de app het toe aan elke latere gebeurtenis
+(`acquisition_source`), zodat wij kunnen zien hoe mensen Ranked vinden. Het wordt uitsluitend als onderdeel
+van gebeurtenissen verzonden: Ranked stelt het bij PostHog niet in als eigenschap van een profiel.
+*Lokale trainingsgegevens verwijderen* (§8) verwijdert het opgeslagen antwoord.
+
+**Wat er niet in zit:** geen naam, geen contactgegevens uit het feedbackformulier, geen Apple
+Account-ID, geen leeftijd, geslacht, lengte of lichaamsgewicht, geen Apple Health-gegevens, geen foto's,
+geen schatting van het lichaamsvet, geen sterke punten, focusgebieden of opmerkingen uit een
+lichaamscheck, geen maaltijdbeschrijvingen, geen voedingsregistraties en geen afzonderlijke trainingsregistraties.
+
+**Hoe gebeurtenissen worden gegroepeerd:** Nadat u ervoor hebt gekozen gebruiksgegevens te delen, genereert
+PostHog op uw apparaat een blijvende willekeurige code en groepeert het gebeurtenissen daaronder. Als u ook
+toestemt met het koppelen van het gebruik aan uw proefperiode en abonnement, stuurt Ranked PostHog een
+stabiele, gehashte verwijzing die is afgeleid van de willekeurige installatiecode van RevenueCat. Zo kunnen
+wij productgebruik in verband brengen met abonnementsresultaten zonder een naam, e-mailadres, Apple Account,
+aankoopbewijs of trainingsnotities te verzenden. De verwijzing is pseudoniem, niet anoniem: gebeurtenissen
+die eraan zijn gekoppeld, kunnen nog steeds op dezelfde persoon betrekking hebben. Contactgegevens uit
+feedback worden niet aan PostHog doorgegeven.
+
+**Uw keuze:** Analyse staat standaard uit. Wanneer u de app voor het eerst opent, en eenmalig voor bestaande
+atleten die nog niet hebben gekozen, vraagt Ranked het u eenmaal. Die ene keuze geldt voor zowel het delen
+van appactiviteit als het koppelen ervan aan uw proefperiode en abonnement, en het scherm zegt dat ook. U
+kunt het delen van gebruik en de koppeling met het abonnement later onafhankelijk van elkaar wijzigen bij
+Instellingen ▸ Account en gegevens (Settings ▸ Account and data). Het uitschakelen van het delen van gebruik stopt nieuwe gebeurtenissen en sluit de
+analyseverbinding; het uitschakelen van alleen de koppeling met het abonnement stopt nieuwe gekoppelde
+gebeurtenissen. De keuzes worden op uw apparaat opgeslagen en blijven behouden bij app-updates.
+Intrekking wist reeds verzonden gebeurtenissen niet automatisch.
 
 ### 3.2 Aankopen (Apple en RevenueCat)
 
-Abonnementen worden door **Apple** verkocht en gefactureerd via de App Store. Wij zien nooit uw betaalgegevens, Apple Account of naam.
+Abonnementen worden door **Apple** verkocht en gefactureerd via de App Store. Wij zien nooit uw
+betaalgegevens, uw Apple Account of uw naam.
 
-Om te controleren of uw abonnement actief is, gebruikt de app **RevenueCat**. RevenueCat ontvangt het App Store-aankoopbewijs voor uw abonnement — het gekochte product, wanneer het begon en wanneer het afloopt — samen met standaard technische informatie zoals uw iOS-versie en appversie. Het herkent uw installatie via een willekeurige code die het zelf aanmaakt en op uw apparaat opslaat. Wij verstrekken RevenueCat niet uw naam, e-mailadres of andere direct identificerende gegevens. Ranked heeft geen appaccounts; de willekeurige installatiecode is gekoppeld aan het abonnement.
+Om het huidige aanbod te tonen en te controleren of uw abonnement actief is, gebruikt de app
+**RevenueCat**. De app neemt bij het starten contact op met RevenueCat, ook vóór een aankoop. RevenueCat
+ontvangt het App Store-aankoopbewijs voor uw abonnement — het gekochte product, wanneer het begon en
+wanneer het afloopt — samen met standaard technische informatie zoals uw iOS-versie en de appversie. Het
+herkent uw installatie via een willekeurige code die het zelf aanmaakt en op uw apparaat opslaat. Wij
+verstrekken RevenueCat niet uw naam, uw e-mailadres of enige andere identiteit, en omdat Ranked geen
+accounts heeft, is er ook geen identiteit om te verstrekken.
 
-Als u op **Aankopen herstellen** tikt, vraagt de app Apple om de aankopen die zijn gedaan met het Apple Account dat op het apparaat is aangemeld en geeft het resultaat op dezelfde manier door aan RevenueCat.
+Wanneer u op **Aankopen herstellen** tikt, vraagt de app Apple om de aankopen die zijn gedaan met het
+Apple Account dat op het apparaat is aangemeld en geeft het resultaat op dezelfde manier door aan RevenueCat.
 
-### 3.3 Feedback- en supportberichten (Cloudflare en CloudKit)
+Hulp bij abonnementen wordt geboden via RevenueCat Customer Center. Wanneer u dit opent, verwerkt
+RevenueCat de supportacties die u kiest en eventuele vrijwillig gemaakte keuzes in een enquête, samen met
+uw aankoopreferentie, om uw verzoek af te handelen. Dit staat los van het feedbackformulier in §3.3; de
+berichten en contactgegevens uit dat formulier worden niet naar RevenueCat verzonden. Met uw vrijwillige
+toestemming voor gebruiksanalyse en voor de koppeling met het abonnement stuurt Ranked vaste categorieën
+van supportacties naar PostHog, zonder vrije tekst of contactgegevens. Antwoorden op enquêtes worden in
+deze versie niet naar PostHog verzonden. Het openen van abonnementsbeheer bevestigt geen opzegging, en het
+afronden van een terugbetalingsverzoek bevestigt niet dat een terugbetaling is goedgekeurd.
 
-Als u feedback of een hulpvraag verstuurt, stuurt Ranked het bericht, de categorie en de herkomst naar een Cloudflare Worker. Die bewaart de gegevens in de openbare database van Apple CloudKit met een privésleutel voor de server. U hoeft niet bij iCloud in te loggen om een bericht te versturen. De Cloudflare Worker gebruikt het netwerkadres van het verzoek voor een technische beperking tegen misbruik; het oorspronkelijke adres en een hash ervan worden niet opgeslagen in het CloudKit-feedbackrecord. U kunt afzonderlijk toestemming geven om een e-mailadres of telefoonnummer mee te sturen voor een antwoord buiten de app. Berichten en contactgegevens worden niet naar PostHog of RevenueCat verzonden en niet aan een appaccount gekoppeld. We verwerken het bericht om uw vraag te beantwoorden en de optionele contactgegevens met uw toestemming. Er geldt momenteel geen vaste termijn voor automatische verwijdering van berichten of contactgegevens. U kunt inzage of verwijdering aanvragen via **dylan.schmid538@gmail.com**.
+### 3.3 Feedback en support (Cloudflare en CloudKit)
+
+Als u ervoor kiest feedback of een supportverzoek te versturen, stuurt Ranked het bericht, de categorie en
+de herkomst naar een Cloudflare Worker. De Worker slaat ze op in de openbare database van Apple CloudKit met
+een privé-serversleutel. U hoeft niet bij iCloud aan te melden om een bericht te versturen. De Cloudflare
+Worker gebruikt het netwerkadres van het verzoek voor een technische begrenzing tegen misbruik; noch het
+onbewerkte adres, noch een hash ervan wordt opgeslagen in het CloudKit-feedbackrecord. U kunt afzonderlijk
+toestemming geven om een e-mailadres of telefoonnummer mee te sturen, zodat wij buiten de app kunnen
+antwoorden. Berichten en contactgegevens worden niet naar PostHog of RevenueCat verzonden en zijn niet
+gekoppeld aan een appaccount. Wij verwerken het bericht om uw verzoek te beantwoorden en de optionele
+contactgegevens met uw toestemming. Er wordt momenteel geen vaste termijn voor automatische verwijdering van
+berichten of contactgegevens toegepast. U kunt inzage of verwijdering verzoeken via
+**dylan.schmid538@gmail.com**.
 
 ### 3.4 Instructievideo's (YouTube)
 
-Op de oefenpagina's verschijnt eerst een voorbeeldafbeelding die op je apparaat is opgeslagen. Ranked laadt de ingesloten YouTube-speler pas wanneer je op **Video bekijken** tikt. Bij dat verzoek ontvangt Google/YouTube je netwerkadres, gegevens over het verzoek van de browser en de speler, de vaste video-ID en een verwijzing die Ranked als app aangeeft. Ranked voegt je naam, lichaamsmaten, trainingslogboek, trainingsplan, PostHog-ID of RevenueCat-ID niet toe. Je kunt de oefening gebruiken zonder de video te laden. De aparte link **Bekijken op YouTube** brengt je buiten Ranked. Het [privacybeleid van Google](https://policies.google.com/privacy) beschrijft hoe Google deze gegevens verwerkt en bewaart; Ranked kan gegevens die YouTube bewaart niet wissen.
+Oefenpagina's tonen een videotegel die door de app is getekend, en de krachtvragen in de inrichting tonen
+een tekening van de oefening met een afspeelteken en de regel "Video from YouTube". Er wordt niets van
+YouTube geladen wanneer een pagina opent: pas wanneer u op de tegel of de tekening tikt om de video af te
+spelen, laadt Ranked de ingesloten YouTube-speler; in de inrichting wordt de clip dan zonder geluid en in
+een lus op dezelfde pagina afgespeeld. Het laden van de speler geeft Google/YouTube uw netwerkadres en
+verzoekgegevens van browser en speler, de vaste video-ID en een app-referer die Ranked aanduidt. Ranked
+voegt uw naam, lichaamsmaten, trainingslogboek, trainingsplan, PostHog-ID of RevenueCat-ID niet toe. U
+kunt de oefening gebruiken zonder de video te laden. De afzonderlijke link **Bekijk op YouTube** brengt u
+buiten Ranked. [Het privacybeleid van Google](https://policies.google.com/privacy) beschrijft de verwerking
+en bewaring door Google; Ranked kan gegevens die YouTube bewaart niet wissen.
+
+### 3.5 Barcode opzoeken en producten zoeken (Open Food Facts)
+
+Wanneer u een barcode op een voedselverpakking scant of intypt, zoekt Ranked eerst tussen de
+voedingsmiddelen die op uw apparaat zijn opgeslagen. Alleen als het product daar niet bij zit, stuurt de app
+één verzoek naar **Open Food Facts** (world.openfoodfacts.org), een open voedingsdatabase. Het verzoek bevat
+het barcodenummer, de productvelden die de app nodig heeft (naam, voedingswaarden, portiegrootte en eenheid)
+en een applabel met de naam van de app, de versie ervan en het adres van de App Store-pagina. Zoals elk
+internetverzoek geeft het Open Food Facts ook uw
+netwerkadres. Het bevat geen identificatiecode, geen lichaamsgegevens en niets uit uw logboeken. Het
+camerabeeld dat voor het scannen is gebruikt, wordt niet verzonden. Wanneer u een op deze manier gevonden
+product registreert, wordt het op uw apparaat opgeslagen, zodat opnieuw scannen geen verzoek nodig heeft.
+
+In het voedingsgedeelte kunt u in Open Food Facts ook zoeken naar verpakte producten met **Producten
+zoeken**. De zoekopdracht wordt alleen verzonden wanneer u die bevestigt (met de knop of Return), nooit
+tijdens het typen, en hooguit tien keer per minuut. Het verzoek bevat de woorden die u hebt getypt, de taal
+van de app, de productvelden die de app nodig heeft en hetzelfde applabel, en het geeft Open Food Facts uw
+netwerkadres; het bevat geen identificatiecode, geen lichaamsgegevens en niets uit uw logboeken. De
+gevonden producten worden hooguit 30 dagen (hooguit 500 producten) bewaard in een cache op uw apparaat, die
+geen deel uitmaakt van uw back-ups, zodat dezelfde zoekopdracht binnen die tijd geen nieuw verzoek nodig
+heeft. *Lokale trainingsgegevens verwijderen* (§8) wist deze cache.
+
+Het eigen privacybeleid van Open Food Facts is van toepassing op zijn servers.
+
+### 3.6 Maaltijdfoto en maaltijdbeschrijving (Supabase en Anthropic)
+
+Als het voedingsgedeelte is ingeschakeld, kunt u een maaltijd vastleggen aan de hand van een foto
+(**Photo**, foto) of in woorden beschrijven (**Text**, tekst). Vóór de eerste foto laat Ranked u weten: "Je
+foto of beschrijving wordt naar Claude, de AI-dienst van Anthropic, gestuurd om het eten te herkennen.
+Ranked bewaart geen van beide. Je kunt je toestemming intrekken in Instellingen." Een foto wordt pas
+verzonden nadat u op **Foto versturen** hebt getikt. Als u op **Annuleren** tikt, wordt er niets verzonden.
+Hoe u deze toestemming intrekt, staat beschreven in §8.
+
+Zonder deze toestemming verlaat een beschrijving nooit uw telefoon: Ranked leest haar met zijn eigen
+voedingsmiddelenlijst op het apparaat. Met deze toestemming wordt een beschrijving verzonden wanneer u op
+**Analyseren** tikt. In de lijst met herkende voedingsmiddelen kunt u ook de zin corrigeren die beschrijft
+wat is herkend en die opnieuw als beschrijving verzenden (**Opnieuw analyseren**).
+
+Wat er met een maaltijdfoto of een maaltijdbeschrijving gebeurt:
+
+- Ranked verkleint een foto op uw telefoon (hooguit 1.024 pixels aan de lange zijde) en maakt er een nieuwe
+  afbeelding van zonder locatiegegevens of andere metagegevens. Ranked bewaart de foto niet op uw telefoon.
+  Van een beschrijving verwijdert Ranked stuurtekens en verzendt het hooguit de eerste 500 tekens.
+- De app stuurt de foto of de beschrijving, samen met de taal van de app (bijvoorbeeld "de-CH"), naar een
+  serverfunctie van Ranked bij **Supabase** (`food-scan`). Hiervoor meldt de app zich
+  anoniem aan bij Supabase, met een willekeurige gebruikers-ID die Supabase aanmaakt. Dit is geen account:
+  er staan geen naam, geen e-mailadres en geen Apple Account in. De aanmelding wordt bewaard in de
+  sleutelhanger van de iPhone en kan daar blijven staan nadat de app is verwijderd.
+- Elk verzoek aan Supabase komt eerst binnen in het netwerk van **Cloudflare** en wordt van daaruit
+  doorgegeven aan Supabase. De app legt de serverfunctie vast op de regio van Supabase in **Frankfurt,
+  Duitsland (EU)**; volgens Supabase wordt een functie die aan een regio is vastgelegd niet naar een andere
+  regio verplaatst, ook niet tijdens een storing. De database van Supabase, waarin de hieronder beschreven
+  tellers en de anonieme gebruikers-ID staan, bevindt zich ook in Frankfurt.
+- Vanuit Frankfurt geeft de serverfunctie de foto of de beschrijving en de taal door aan **Anthropic** en
+  zijn AI-model Claude, met een vaste opdracht om de voedingsmiddelen en dranken op te sommen en hun
+  gewicht in gram en hun voedingswaarden te schatten. Anthropic ontvangt de foto of de beschrijving en de
+  taal, maar niet uw gebruikers-ID, uw netwerkadres of andere gegevens van Ranked.
+- Anthropic antwoordt met de namen van de voedingsmiddelen in uw taal en in het Engels, geschatte grammen,
+  een betrouwbaarheidswaarde, geschatte voedingswaarden per 100 g, of een voedingsmiddel een gerecht, een
+  onderdeel van een gerecht of een verpakt product is, en één zin die beschrijft wat is herkend. Op uw
+  telefoon koppelt Ranked elk voedingsmiddel aan zijn eigen voedingsmiddelenlijsten en toont het
+  resultaat, en u corrigeert en bevestigt het. Alleen de registraties die u bevestigt, worden op uw
+  telefoon opgeslagen — met de waarden uit de voedingsmiddelenlijsten van de app of, waar geen
+  voedingsmiddel overeenkomt, de geschatte waarden, die de app als geschat markeert.
+- De serverfunctie bewaart de foto, de beschrijving, de taal en het antwoord niet en schrijft ze niet naar
+  haar logboek. Het logboek bevat per aanroep alleen de resultaatstatus, de duur, of een foto of een
+  beschrijving is verzonden, het aantal herkende voedingsmiddelen of, als er geen waren, de soort reden,
+  en de hoeveelheid AI-verwerking die is gebruikt (tokens voor invoer en uitvoer, inclusief die van de
+  vaste opdracht die Anthropic hergebruikt uit een kortstondige cache). Het bevat geen foto,
+  geen beschrijving, geen antwoord van de AI en geen gebruikers-ID.
+- Voor een daglimiet per gebruiker en een limiet over alle gebruikers samen slaat Supabase uw willekeurige
+  gebruikers-ID, de datum en het aantal die dag verzonden foto's en beschrijvingen op. Hoe lang deze tellers worden bewaard,
+  staat beschreven in §7.
+- Bij elke anonieme aanmelding slaat Supabase het IP-adres en de user agent van het verzoek op (de naam en
+  versie van de app en een aanduiding van het iOS-systeem). Deze worden hooguit zolang bewaard als de
+  anonieme gebruikers-ID (§7).
+- Zoals bij elk internetverzoek geeft het verzoek Supabase uw netwerkadres. Supabase bewaart daarnaast
+  technische logboeken van zijn platform, waarvan sommige het IP-adres bevatten, bijvoorbeeld van binnenkomende
+  verzoeken en van aanmeldingen. Voor ons huidige abonnement vermeldt Supabase een bewaartermijn van 1 dag
+  voor zijn API en database; Supabase vermeldt niet of dezelfde termijn geldt voor zijn andere logboeken,
+  zoals die van aanmeldingen en serverfuncties. Anthropic geeft aan dat het de verzoeken en antwoorden van
+  zijn API binnen 30 dagen verwijdert; langer alleen waar dat nodig is om zijn gebruiksbeleid te handhaven
+  (dan tot 2 jaar) of waar de wet het vereist. Volgens zijn voorwaarden mag Anthropic ze niet gebruiken om
+  zijn modellen te trainen.
+  [Het privacybeleid van Anthropic](https://www.anthropic.com/legal/privacy) ·
+  [Het privacybeleid van Supabase](https://supabase.com/privacy).
+
+Maaltijdfoto's en maaltijdbeschrijvingen worden niet naar PostHog of RevenueCat verzonden. U kunt op elk
+moment voeding vastleggen zonder dat een foto of beschrijving naar Anthropic wordt gestuurd: zoek het op,
+scan een barcode, of beschrijf het zonder de bovenstaande toestemming.
+
+### 3.7 Lichaamscheck: schatting van het lichaamsvet op basis van foto's (Supabase en Anthropic)
+
+De lichaamscheck schat uw lichaamsvet aan de hand van een foto van uw lichaam van voren en, als u wilt,
+een tweede foto van achteren, en noemt twee sterke punten en twee focusgebieden binnen zes lichaamsregio's
+(schouders, borst, rug, armen, buikspieren en benen). U kunt hem doen tijdens de inrichting, voordat u uw
+beginniveau van het lichaamsvet kiest, en later in de app, waar Ranked elke vier weken een nieuwe check
+voorstelt. Hij wordt alleen aangeboden als de leeftijd die u tijdens de inrichting hebt opgegeven 18 jaar
+of ouder is. Het is optioneel: tijdens de inrichting kunt u op **Later**, **Nee** of
+**Continue without a scan** tikken of het niveau zelf kiezen; in de app kunt u in plaats daarvan altijd
+een lichaamscheck-in zonder foto's vastleggen (**Log without a photo**).
+
+Voordat er iets wordt verzonden, vertelt een pagina u waar de foto's naartoe gaan: "Your photos and your
+sex go to Anthropic’s AI service Claude in the USA." — of, als u uw geslacht niet hebt opgegeven, "Your
+photos go to Anthropic’s AI service Claude in the USA." — en dat Ranked een foto alleen bewaart als u
+ervoor kiest die te bewaren, en alleen op deze iPhone. Tijdens de inrichting komt deze pagina vóór de
+scan, en de camera gaat alleen open wanneer u op **Foto maken** tikt (op een apparaat zonder camera
+heet de knop **Foto toevoegen** en biedt die uw fotobibliotheek aan). In de app
+komt de pagina vóór uw eerste check, tenzij u er tijdens de inrichting al een hebt gedaan, en u stemt in
+met **Doorgaan**; Ranked legt dit op uw telefoon vast en opent latere checks direct met de camera. iOS
+vraagt om cameratoegang wanneer de camera voor het eerst opengaat; u kunt ook foto's uit uw bibliotheek
+kiezen. De foto's worden pas verzonden nadat u ze hebt genomen of gekozen en hebt aangegeven of u ze wilt
+bewaren. Het nemen of kiezen van de foto's van een check is uw toestemming voor die check; zonder die
+toestemming wordt er niets verzonden.
+
+Terwijl u een foto uitlijnt, controleert Ranked op uw telefoon uw houding en het licht in het camerabeeld.
+Bij een latere check toont het uw laatst bewaarde foto's in het camerabeeld, zodat u op dezelfde manier
+kunt gaan staan, en vergelijkt het de houding op uw telefoon. Niets hiervan wordt verzonden.
+
+Wat er met de foto's van een lichaamscheck gebeurt:
+
+- Ranked maakt van elke foto een nieuwe afbeelding zonder locatiegegevens of andere metagegevens en
+  verkleint haar voor het verzenden op uw telefoon (hooguit 1.200 pixels aan de lange zijde).
+- De app stuurt de foto van voren, de foto van achteren als u die hebt gemaakt, en uw geslacht zoals u dat
+  tijdens de inrichting hebt opgegeven ("man" of "vrouw"), of geen geslacht als u er geen hebt opgegeven,
+  in één verzoek naar een serverfunctie van Ranked bij **Supabase** (`body-photo`). Hiervoor meldt de app
+  zich anoniem aan bij Supabase, met een eigen willekeurige gebruikers-ID die Supabase aanmaakt, los van
+  die voor maaltijdfoto's (§3.6). Dit is geen account: er staan geen naam, geen e-mailadres en geen Apple
+  Account in. De aanmelding wordt bewaard in de sleutelhanger van de iPhone en kan daar blijven staan
+  nadat de app is verwijderd.
+- Het verzoek verloopt op dezelfde manier als in §3.6: het komt eerst binnen in het netwerk van
+  **Cloudflare**, en de app legt de serverfunctie vast op de regio van Supabase in **Frankfurt, Duitsland
+  (EU)**, waar ook de database met de hieronder beschreven tellers en de anonieme gebruikers-ID staat.
+- Vanuit Frankfurt geeft de serverfunctie de foto's en uw geslacht door aan **Anthropic** en zijn AI-model
+  Claude, met een vaste opdracht om alleen de zichtbare lichaamssamenstelling te beoordelen, het
+  lichaamsvetpercentage te schatten, en de twee meest ontwikkelde regio's en de twee regio's te noemen
+  waar training het meest zichtbare verschil zou maken, telkens vergeleken met de rest van hetzelfde
+  lichaam, zonder het uiterlijk te beoordelen en zonder u met andere mensen te vergelijken. Zonder foto
+  van achteren wordt de rug niet beoordeeld. Als u geen geslacht hebt opgegeven, geeft de serverfunctie
+  Claude "male" door, omdat de schatting alleen zo is getest; deze waarde komt niet van u. Anthropic
+  ontvangt de foto's en deze informatie, maar niet uw gebruikers-ID, uw netwerkadres, uw leeftijd, lengte
+  of gewicht, of andere gegevens van Ranked. De foto's worden niet gebruikt om u te identificeren.
+- Anthropic antwoordt met een geschat lichaamsvetpercentage en een bandbreedte, twee sterke punten en twee
+  focusgebieden en, voor elke regio die het kon zien, een korte trainingsopmerking gekozen uit een vaste
+  lijst (hoe ontwikkeld de regio is vergeleken met de rest van hetzelfde lichaam, en het volgende
+  trainingsaccent, bijvoorbeeld "achterkant van de schouders"), of met de mededeling dat de foto's
+  onvoldoende laten zien. De serverfunctie geeft alleen antwoorden door die zich aan deze vaste lijst
+  houden; de woorden die u leest, zijn die van de app zelf. Ranked toont u een bandbreedte, een
+  lichaamsvetniveau als u uw geslacht hebt opgegeven, en de regio's en hun opmerkingen in woorden — nooit
+  een score, een cijfer of een getal per regio. Tijdens de inrichting bevestigt u het niveau of kiest u
+  een ander niveau. Als het antwoord de regio's of de opmerkingen niet duidelijk noemt, toont Ranked er
+  geen.
+- Het resultaat is een grove schatting door een AI op basis van een of twee foto's. Het is geen meting,
+  geen medische beoordeling en geen diagnose.
+- Op uw telefoon slaat Ranked het resultaat van de check op: de datum, het geschatte percentage en de
+  bandbreedte, het lichaamsvetniveau, de sterke punten en focusgebieden, de trainingsopmerkingen per
+  regio, of er een foto van achteren was,
+  en uw trainingsrang en Power Level op dat moment, zodat de volgende check ermee kan worden vergeleken;
+  daarnaast een lichaamscheck-in (§2). Een check uit de inrichting wordt pas opgeslagen wanneer u de
+  inrichting voltooit. De foto's worden alleen opgeslagen als u **Keep photo** kiest; ze worden dan
+  bewaard zoals uw voortgangsfoto's (§2). Als u **Don’t keep** kiest, worden de foto's nooit naar de
+  opslag van uw telefoon geschreven: Ranked bewaart ze alleen in het geheugen van de app zolang het ze
+  nodig heeft (totdat het antwoord binnenkomt, zodat ze na een fout opnieuw kunnen worden verzonden, en
+  tijdens de inrichting totdat u die voltooit) en gooit ze daarna weg.
+- Wanneer Ranked de volgende weken van uw trainingsplan opstelt, gebruikt het de focusgebieden van uw
+  meest recente check, op uw telefoon.
+- Als u tijdens de inrichting op **Zelf het niveau kiezen** tikt terwijl de foto's worden geanalyseerd,
+  wacht Ranked niet langer op het antwoord. Foto's die uw telefoon al hebben verlaten, kunnen nog worden
+  geanalyseerd, maar Ranked gooit het antwoord weg.
+- De serverfunctie bewaart de foto's, uw geslacht en het antwoord niet en schrijft ze niet naar haar
+  logboek. Het logboek bevat per aanroep alleen de resultaatstatus, de duur en de hoeveelheid
+  AI-verwerking die is gebruikt (tokens voor invoer en uitvoer). Het bevat geen foto, geen geslacht, geen
+  schatting, geen regio's, geen opmerkingen en geen gebruikers-ID.
+- Voor een daglimiet per gebruiker en een limiet over alle gebruikers samen slaat Supabase uw willekeurige
+  gebruikers-ID, de datum en het aantal die dag verzonden lichaamschecks op; een foto van voren en een van
+  achteren tellen als één check. Hoe lang deze tellers worden bewaard, staat beschreven in §7.
+- Voor de anonieme aanmelding, de technische logboeken van Supabase en de tijd dat Anthropic een verzoek
+  bewaart, geldt hetzelfde als beschreven in §3.6; de anonieme gebruikers-ID van de lichaamscheck wordt
+  verwijderd zoals beschreven in §7.
+
+Vier weken na uw meest recente check kan Ranked u met een lokale melding aan de volgende herinneren,
+alleen als u meldingen voor Ranked al hebt toegestaan; de tekst ervan noemt geen lichaamswaarde (§4). Als
+u uw lichaamscheckkaart deelt, toont die uw trainingsrang, hoeveel maanden u al meedoet en uw reeks
+checks — nooit een foto, een bandbreedte, een lichaamsvetniveau of een regio — en verlaat die uw telefoon
+alleen via het deelmenu van iOS, naar waar u kiest.
+
+Lichaamsfoto's, het geslacht dat ermee wordt verzonden, de schattingen, de sterke punten en
+focusgebieden en de opmerkingen worden niet naar PostHog of RevenueCat verzonden. Als u gebruiksstatistieken deelt, leert
+PostHog over de lichaamscheck alleen wat u op de inrichtingspagina hebt gekozen, hoe u uw
+lichaamsvetniveau hebt ingesteld, wanneer een check wordt gestart, voltooid, mislukt of verwijderd (§3.1) en, zoals voor elk onderdeel van de app, welke schermen ervan u
+opent.
 
 ---
 
 ## 4. Wat Ranked niet doet
 
-- **Geen accounts.** U meldt zich nooit aan. Er bestaat nergens op een server een profiel van u.
-- **Geen Apple Health.** Ranked leest niet uit en schrijft niet naar de Gezondheid-app.
-- **Geen tracking tussen apps of websites**, geen advertentie-ID, geen advertenties in de app en geen verkoop of verstrekking van gegevens aan datahandelaren.
-- **Geen pushserver.** Herinneringen worden lokaal op uw telefoon gepland; niets daarover verlaat het apparaat. U wordt om toestemming gevraagd voordat de eerste wordt ingepland en kunt ze altijd uitschakelen in de iOS-instellingen.
+- **Geen appaccounts.** U maakt nooit een account aan en meldt zich nooit aan. Als u ervoor kiest, houdt
+  PostHog een pseudoniem gebruiksprofiel bij; voor maaltijdfoto's en maaltijdbeschrijvingen, en afzonderlijk
+  voor de lichaamscheck, houdt Supabase een anonieme willekeurige gebruikers-ID bij (§3.6, §3.7). Ranked houdt geen account met uw naam of contactgegevens bij.
+- **Niets schrijven naar Apple Health.** Ranked leest alleen de gegevens die in §2.1 staan, alleen nadat u
+  erom hebt gevraagd, en bewaart niets van de slaap- en hartwaarden.
+- **Geen upload van uw opgeslagen foto's.** Uw profielfoto, startfoto en voortgangsfoto's en de foto's van
+  lichaamschecks die u bewaart, blijven op uw apparaat (§2). Alleen een maaltijdfoto die u laat analyseren
+  (§3.6) of de foto's van een lichaamscheck die u start (§3.7) worden verzonden, en de server bewaart er
+  geen van.
+- **Geen AI-analyse van uw opgeslagen foto's.** Uw profielfoto, startfoto en voortgangsfoto's worden nooit
+  geüpload of geanalyseerd. Een foto van een lichaamscheck die u bewaart, is één keer verzonden, voor zijn
+  eigen check (§3.7), en wordt nooit opnieuw verzonden of geanalyseerd. Voor een nieuwe lichaamscheck toont
+  Ranked alleen uw laatst bewaarde foto's in het camerabeeld en vergelijkt het uw houding daarmee op uw
+  telefoon; alleen de nieuwe foto's die u voor een check neemt of kiest, worden gebruikt voor een schatting
+  (§3.7).
+- **Geen tracking tussen apps of websites**, geen advertentie-ID, geen advertenties in de app, en geen
+  verkoop of verstrekking van gegevens aan datahandelaren.
+- **Geen pushserver.** De herinneringen die Ranked kan sturen, inclusief de herinnering aan de volgende
+  lichaamscheck (§3.7), worden lokaal op uw telefoon gepland; niets daarover verlaat het apparaat. U wordt om toestemming gevraagd voordat de eerste wordt ingepland, en u
+  kunt ze op elk moment uitschakelen in de iOS-instellingen.
 
 ---
 
-## 5. Rechtsgrond (AVG en herziene Zwitserse privacywet)
+## 5. Rechtsgrond (AVG en Zwitserse revDSG)
 
-| Verwerking | Rechtsgrond |
+| Wat | Rechtsgrond |
 |---|---|
-| Aankopen en verificatie van abonnementen (§3.2) | Uitvoering van een overeenkomst |
-| Gebruiksstatistieken (§3.1) | Uw toestemming; op elk moment in Instellingen ▸ Gegevens en privacy in te trekken |
+| Aankopen, verificatie van abonnementen en hulp bij abonnementen (§3.2) | Uitvoering van een overeenkomst |
+| Gebruiksstatistieken (§3.1) | Uw toestemming, die u op elk moment in Instellingen kunt intrekken, zie §8 |
+| Barcode opzoeken en producten zoeken (§3.5) | Uitvoering van een overeenkomst: het opzoeken of zoeken waarom u vraagt |
+| Apple Health-gegevens (§2.1) | Uw toestemming, die u geeft in de iOS-toestemmingsvraag en daar op elk moment kunt intrekken. De gegevens worden uitsluitend op uw apparaat verwerkt. |
+| Camera (§2.2) | Uw verzoek: u start de camera zelf en staat dit toe in iOS. Een barcodebeeld wordt uitsluitend op uw apparaat verwerkt. |
+| Maaltijdfoto en maaltijdbeschrijving (§3.6) | Uw toestemming, die u geeft vóór de eerste foto en op elk moment in Instellingen kunt intrekken, zie §8 |
+| Lichaamscheck: schatting van het lichaamsvet op basis van foto's (§3.7) | Uw uitdrukkelijke toestemming, die u geeft op de pagina vóór de foto's: tijdens de inrichting door daar de foto's te nemen of te kiezen; in de app met **Doorgaan** vóór uw eerste check (tenzij u er tijdens de inrichting al een hebt gedaan) en daarna door de foto's van elke check te nemen of te kiezen. Omdat de foto's, de schatting, de sterke punten en focusgebieden en de trainingsopmerkingen uw lichaam betreffen, behandelen wij ze als gezondheidsgegevens: artikel 9, lid 2, onder a, AVG; onder de revDSG als bijzondere persoonsgegevens (artikel 6, lid 7, onder a, revDSG). |
 
-**Hier gelden twee wetten, niet één.** Ranked wordt vanuit Zwitserland beheerd; daarom valt deze verwerking onder de herziene Zwitserse federale wet inzake gegevensbescherming (**revDSG**, van kracht sinds september 2023). De **AVG (GDPR)** geldt daarnaast wanneer de app vanuit de Europese Unie of het Verenigd Koninkrijk wordt gebruikt. Als ze verschillen, volgen we de strengere regel. Inwoners van Zwitserland hebben dezelfde kernrechten die in §8 staan, op grond van artikel 25 en volgende van de revDSG.
+**Hier gelden twee wetten, niet één.** Ranked wordt vanuit Zwitserland beheerd; daarom valt deze verwerking
+onder de herziene Zwitserse federale wet inzake gegevensbescherming (**revDSG**, van kracht sinds september
+2023). De **AVG (GDPR)** geldt daarnaast overal waar de app vanuit de Europese Unie of het Verenigd
+Koninkrijk wordt gebruikt. Als de twee verschillen, volgen we de strengere. Inwoners van Zwitserland hebben
+dezelfde kernrechten die in §8 staan, op grond van artikel 25 en volgende van de revDSG.
 
 ---
 
-## 6. Waar gegevens worden verwerkt
+## 6. Waar de gegevens worden verwerkt
 
-- **PostHog** verwerkt gebruiksstatistieken in de Europese Unie.
-- **RevenueCat, Inc.** is gevestigd in de Verenigde Staten en verwerkt daar de aankoopgegevens uit §3.2.
+- **PostHog** verwerkt de gebruiksstatistieken in de Europese Unie.
+- **RevenueCat, Inc.** is gevestigd in de Verenigde Staten en verwerkt daar de aankoopgegevens en de hulp
+  bij abonnementen uit §3.2.
+- **Open Food Facts** ontvangt barcodeverzoeken en productzoekopdrachten (§3.5) op zijn eigen servers.
+- **Supabase, Inc.** is gevestigd in de Verenigde Staten. Het draait de serverfuncties voor maaltijdfoto's
+  en maaltijdbeschrijvingen (§3.6) en voor de lichaamscheck (§3.7) in zijn regio in Frankfurt, Duitsland
+  (EU); de database met de tellers en de anonieme gebruikers-ID's bevindt zich ook in Frankfurt.
+- **Cloudflare** is waar elk verzoek aan Supabase het eerst binnenkomt; het geeft het verzoek door aan
+  Supabase (§3.6, §3.7).
+- **Anthropic** analyseert maaltijdfoto's en maaltijdbeschrijvingen (§3.6) en de foto's van een
+  lichaamscheck met het geslacht dat ermee wordt verzonden (§3.7), die het ontvangt van de regio van
+  Supabase in Frankfurt. Onze contractpartner is Anthropic Ireland, Limited; de verwerking vindt plaats
+  bij Anthropic, PBC in de Verenigde Staten.
+- **Cloudflare, Inc.** (Verenigde Staten) draait de Worker die feedbackberichten ontvangt (§3.3), en
+  **Apple** slaat ze op in CloudKit.
+
+**Doorgiften naar de Verenigde Staten.** De Verenigde Staten hebben geen beschermingsniveau voor
+gegevens dat voor elk bedrijf als passend is erkend. Voor RevenueCat, Supabase, Anthropic en Cloudflare is de
+doorgifte gebaseerd op de standaardcontractbepalingen van de Europese Commissie (Besluit 2021/914), die
+deel uitmaken van de verwerkersvoorwaarden van deze aanbieders die Ranked met hun servicevoorwaarden
+heeft aanvaard, samen met de aanpassingen die deze voorwaarden voor Zwitserland en het Verenigd
+Koninkrijk bevatten. Wij baseren ons niet op een certificering onder het EU-U.S. of Swiss-U.S. Data
+Privacy Framework. Voor de lichaamscheck vermeldt de pagina vóór de foto's ook dat ze naar de VS gaan.
+U kunt ons op het bovenstaande adres om een kopie van de waarborgen vragen.
 
 ---
 
 ## 7. Hoe lang we gegevens bewaren
 
-Gebruiksstatistieken worden bewaard zolang de bewaartermijn van ons PostHog-abonnement geldt. We beloven geen vast aantal maanden, omdat PostHog ons niet toestaat dat in te stellen; een niet na te komen termijn is in een privacyverklaring erger dan geen termijn.
+Gebruiksstatistieken worden bewaard zolang de bewaartermijn van PostHog voor ons abonnement geldt. We
+beloven geen vast aantal maanden, omdat PostHog ons niet toestaat er een in te stellen — en een termijn
+die niemand kan nakomen is in een privacyverklaring erger dan geen termijn.
 
-Aankoopbewijzen worden door RevenueCat bewaard zolang het abonnement en de bijbehorende geschiedenis bestaan, zoals nodig is om een abonnement te verifiëren.
+Aankoopbewijzen worden door RevenueCat bewaard zolang het abonnement en de bijbehorende geschiedenis
+bestaan, zoals nodig is om een abonnement te verifiëren.
 
-Alles op uw apparaat blijft daar totdat u de app verwijdert.
+Slaap- en hartwaarden uit Apple Health worden niet bewaard: ze zijn weg zodra de app wordt gesloten.
+
+Maaltijdfoto's, maaltijdbeschrijvingen, lichaamsfoto's, het geslacht dat ermee wordt verzonden en de
+antwoorden van de AI worden niet bewaard door de serverfuncties van Ranked. Op uw telefoon bewaart Ranked
+alleen wat in §2 en §3.7 staat beschreven. Bij Supabase verwijdert een automatische run die eenmaal per
+dag plaatsvindt:
+
+- de tellers voor de daglimieten van maaltijdfoto's en maaltijdbeschrijvingen, en die van lichaamschecks,
+  zodra ze ouder zijn dan 30 dagen;
+- de anonieme gebruikers-ID voor maaltijdfoto's en maaltijdbeschrijvingen, samen met zijn aanmeldingen
+  (IP-adres en user agent), uiterlijk 91 dagen na de laatste maaltijdfoto of maaltijdbeschrijving die
+  ermee is verzonden; een anonieme gebruikers-ID die er nooit een heeft verzonden, wordt 90 tot 91 dagen
+  nadat hij is aangemaakt verwijderd;
+- de anonieme gebruikers-ID voor de lichaamscheck, samen met zijn aanmeldingen en zijn tellers, 90 tot
+  91 dagen nadat hij is aangemaakt. De volgende lichaamscheck meldt zich dan aan met een nieuwe.
+
+Deze termijnen gaan ervan uit dat de dagelijkse run slaagt; mislukt er een, dan verwijdert de volgende run
+wat aan de beurt is. Als u *Lokale trainingsgegevens verwijderen* kiest, probeert Ranked de anonieme
+gebruikers-ID voor maaltijdfoto's en maaltijdbeschrijvingen eerder te verwijderen (§8). De technische
+logboeken van Supabase worden bewaard zoals beschreven in §3.6. Anthropic verwijdert verzoeken en
+antwoorden binnen 30 dagen, met de uitzonderingen die in §3.6 zijn beschreven.
+
+De producten die met een productzoekopdracht zijn gevonden, worden hooguit 30 dagen op uw apparaat bewaard
+(§3.5).
+
+De resultaten van uw lichaamschecks blijven op uw apparaat totdat u de check in de app verwijdert; de
+foto's van lichaamschecks die u bewaart, blijven totdat u de check of alleen de foto's ervan verwijdert.
+Als u alle lokale gegevens of de app verwijdert, worden beide verwijderd (§8).
+
+Al het andere op uw apparaat blijft daar totdat u het in de app verwijdert of de app verwijdert.
 
 ---
 
 ## 8. Uw rechten
 
-U kunt uw toestemming voor analyse op elk moment zonder reden intrekken in Instellingen ▸ Gegevens en privacy. Nieuwe gebeurtenissen stoppen direct; eerder verzonden gegevens worden niet automatisch gewist en uw App Store-abonnement wordt niet opgezegd.
+U kunt op elk moment:
 
-U kunt lokale trainingsgegevens wissen via Instellingen ▸ Gegevens en privacy ▸ *Lokale trainingsgegevens verwijderen* of door de app te verwijderen. Het abonnement beheert en beëindigt u apart via uw Apple Account.
+- **Uw toestemming voor analyse intrekken** bij Instellingen ▸ Account en gegevens (Settings ▸ Account and data). Dit stopt nieuwe
+  analysegebeurtenissen direct, zonder dat u een reden hoeft op te geven. U kunt in plaats daarvan alleen de
+  koppeling tussen gebruik en abonnement uitschakelen; dat stopt nieuwe gekoppelde gebeurtenissen terwijl het
+  delen van gebruik ingeschakeld blijft. Geen van beide handelingen zegt uw abonnement op of wist
+  automatisch reeds verzonden gebeurtenissen.
+- **Uw toestemming voor maaltijdfoto's en maaltijdbeschrijvingen intrekken** bij Instellingen ▸ Account en
+  gegevens ▸ Privacy met de schakelaar **Maaltijdfoto’s en beschrijvingen naar Claude sturen**. Wanneer u die
+  uitzet, wordt er geen maaltijdfoto of maaltijdbeschrijving meer verzonden: beschrijvingen worden dan op
+  uw telefoon gelezen, en Ranked vraagt het opnieuw vóór de volgende foto. Een foto of beschrijving die op
+  dat moment wordt geüpload, wordt nog wel verzonden. Uw anonieme gebruikers-ID bij Supabase blijft bestaan
+  en wordt verwijderd na de termijnen in §7.
+- **Per lichaamscheck beslissen.** Er wordt niets verzonden tenzij u een check start en de foto's ervan
+  neemt of kiest; in de app kunt u in plaats daarvan altijd een check-in zonder foto vastleggen, en tijdens
+  de inrichting kunt u **Later** of **Nee** kiezen. Uw instemming vóór de eerste check in de app wordt
+  alleen op uw telefoon vastgelegd; *Lokale trainingsgegevens verwijderen* verwijdert die, en Ranked vraagt
+  het dan opnieuw vóór de volgende check. Foto's die zijn verzonden, kunnen niet worden teruggehaald, maar
+  de server bewaart er niets van (§3.7). U kunt een lichaamscheck in de app verwijderen, waarmee ook het
+  resultaat en de bewaarde foto's ervan worden verwijderd, of alleen de foto's ervan verwijderen.
+- **De toegang tot Apple Health stopzetten** bij Instellingen ▸ Apple Health of in de Gezondheid-app (§2.1),
+  en **de cameratoegang stopzetten** in de iOS-instellingen.
+- **Lokale trainingsgegevens verwijderen** bij Instellingen ▸ Account en gegevens ▸ *Lokale trainingsgegevens verwijderen*,
+  of de app verwijderen. Dit verwijdert de lokale gegevens van de app, inclusief uw lichaamscijfers,
+  lichaamscheck-ins, de resultaten van uw lichaamschecks, voedingsregistraties, de cache van
+  productzoekopdrachten, uw antwoord op "How did you find Ranked?" en uw foto's; het zegt uw App
+  Store-abonnement niet op. *Lokale trainingsgegevens verwijderen* verwijdert ook uw toestemming voor
+  maaltijdfoto's en maaltijdbeschrijvingen, uw instemming met de lichaamscheck, de geplande herinnering aan
+  de lichaamscheck en beide anonieme Supabase-aanmeldingen (voor maaltijden en voor de lichaamscheck) van
+  het apparaat, en Ranked probeert de anonieme gebruikers-ID voor maaltijden bij Supabase meteen te
+  verwijderen. Lukt dat niet, bijvoorbeeld zonder netwerkverbinding, dan gelden de termijnen in §7. De
+  anonieme gebruikers-ID voor de lichaamscheck wordt niet meteen verwijderd; hij wordt
+  verwijderd na de termijn in §7. Als u alleen de app verwijdert, worden beide anonieme gebruikers-ID's bij
+  Supabase verwijderd na de termijnen in §7.
+- **Ons vragen naar gegevens die al naar PostHog zijn gestuurd.** Ranked heeft geen gebruikersaccount in de
+  app, maar de optionele stabiele aankoopreferentie kan gebeurtenissen aan hetzelfde abonnement koppelen.
+  Een geschatte datum of apparaatmodel alleen stelt ons mogelijk niet in staat uw profiel betrouwbaar te
+  identificeren. Neem contact met ons op en wij leggen uit wat wij kunnen identificeren en behandelen elk
+  verifieerbaar verzoek om inzage, correctie of verwijdering. Stuur geen inloggegevens van uw Apple Account.
+- **Een kopie vragen** van de gegevens die een dienst onder uw identificatiecode bewaart, ons vragen deze te
+  **corrigeren**, of ons vragen de verwerking ervan te **beperken** terwijl een verzoek wordt onderzocht.
+- **Een klacht indienen bij een toezichthoudende autoriteit** in uw land — in Zwitserland is dat de
+  federale commissaris voor gegevensbescherming en transparantie (FDPIC).
 
-Schrijf voor gegevens die al naar PostHog zijn gestuurd naar **dylan.schmid538@gmail.com**. Ranked heeft geen appaccount, maar met uw toestemming kan de analyse-ID pseudoniem worden gekoppeld aan de uitkomst van de proefperiode en het abonnement. Een geschatte datum of apparaatmodel is mogelijk onvoldoende om uw profiel betrouwbaar te vinden. Wij leggen uit wat identificeerbaar is en behandelen verifieerbare verzoeken om inzage, correctie of verwijdering. Stuur geen inloggegevens van uw Apple Account.
-
-U kunt beperking van de verwerking vragen en een klacht indienen bij de toezichthouder in uw land; in Zwitserland is dat de federale commissaris voor gegevensbescherming en transparantie (FDPIC).
+Schrijf voor een van deze punten naar **dylan.schmid538@gmail.com**.
 
 ---
 
 ## 9. Kinderen
 
-Ranked is bedoeld voor personen van **16 jaar en ouder**. De app vraagt tijdens het instellen naar uw leeftijd omdat de rangformule daarvan afhangt; zij is niet bedoeld voor jongere personen. Wij verzamelen niet bewust gegevens van personen onder 16 jaar.
+Ranked is bedoeld voor personen van **16 jaar en ouder**. De app vraagt tijdens de inrichting naar uw
+leeftijd omdat de rangformule daarvan afhangt; zij is niet bedoeld voor jongere personen. Wij verzamelen
+niet bewust gegevens van personen onder 16 jaar. De lichaamscheck (§3.7) wordt, tijdens de inrichting en
+in de app, alleen aangeboden als de leeftijd die u hebt opgegeven 18 jaar of ouder is.
 
 ---
 
 ## 10. Wijzigingen
 
-De op dit adres gepubliceerde versie is de actuele versie. De datum bovenaan geeft aan wanneer zij voor het laatst is gewijzigd. Eerdere versies blijven zichtbaar in de openbare geschiedenis van de repository vanwaar deze pagina's worden gepubliceerd, zodat u kunt zien wat wanneer veranderde.
+De op dit adres gepubliceerde versie is de actuele versie, en de datum bovenaan geeft aan wanneer zij voor
+het laatst is gewijzigd. Eerdere versies blijven zichtbaar in de openbare geschiedenis van de repository
+vanwaar deze pagina's worden gepubliceerd, zodat u kunt zien wat wanneer is veranderd.
 
 ---

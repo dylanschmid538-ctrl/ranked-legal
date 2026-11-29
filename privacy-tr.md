@@ -7,43 +7,72 @@ permalink: /privacy/tr/
 
 # Gizlilik Politikası · Calisthenics Skills – Ranked
 
-**Son güncelleme: 2026-11-05**
+**Son güncelleme: 2026-11-29**
 
 Bu politika, Ranked'in hangi verileri topladığını, bunların nereye gittiğini ve bu konuda neler yapabileceğinizi açıklar.
 
-Ranked'in işletmecisi **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, İsviçre**; iletişim adresi **dylan.schmid538@gmail.com**. Burada açıklanan işleme faaliyetlerinin veri sorumlusu kendisidir.
+Ranked'in işletmecisi **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, İsviçre**; iletişim adresi **dylan.schmid538@gmail.com**. Burada açıklanan işleme faaliyetlerinin veri sorumlusu Monica Dede Schmid'dir.
 
 ---
 
 ## 1. Kısa özet
 
-**Yaşınız, cinsiyetiniz, boyunuz ve vücut ağırlığınız cihazınızdan hiçbir zaman çıkmaz.** Derece formülü bunları telefonunuzda kullanır. Bize veya analiz hizmetine gönderilmezler.
+**Yaşınız, boyunuz ve vücut ağırlığınız cihazınızdan hiçbir zaman çıkmaz.** Derece formülü bunları telefonunuzda kullanır. Bize gönderilmezler, analiz hizmetine de gönderilmezler. Cinsiyetiniz de cihazınızda kalır; yalnızca bir vücut analizi başlatırsanız analizin fotoğraflarıyla birlikte gönderilir (§3.7). Vücut check-in'leriniz, vücut analizlerinizin sonuçları, kaydedilmiş fotoğraflarınız (profil, başlangıç ve ilerleme fotoğrafları ile saklamayı seçtiğiniz vücut analizi fotoğrafları), beslenme kayıtlarınız ve Ranked'in Apple Health'ten okuduğu her şey de cihazınızda kalır (§2).
 
-Dört tür veri cihazınızdan çıkabilir:
+Yedi tür veri cihazınızdan çıkabilir:
 
-1. Uygulamanın nasıl kullanıldığını anlamamız için **Kullanım istatistikleri**. Bunları uygulamada istediğiniz zaman kapatabilirsiniz.
-2. App Store aboneliğinin doğrulanması için **satın alma verileri**. Ödemeyi Apple işler; ödeme bilgileriniz bize hiçbir zaman görünmez.
-3. **Görüş ve destek mesajları**, yalnızca siz göndermeyi seçerseniz. Yanıt almak için ayrıca onay vererek e-posta veya telefon numarası paylaşabilirsiniz.
-4. **YouTube (§3.4)**
+1. **Kullanım istatistikleri**, yalnızca paylaşmayı seçerseniz. Siz seçmedikçe paylaşım kapalıdır ve seçiminizi istediğiniz zaman geri çekebilirsiniz (§3.1).
+2. **Satın alma verileri**, App Store aboneliğinin doğrulanabilmesi için ve açarsanız abonelik yardımında yaptığınız seçimler. Ödemeyi Apple işler; ödeme bilgileriniz bize hiçbir zaman görünmez (§3.2).
+3. **Görüş ve destek mesajları**, yalnızca siz göndermeyi seçerseniz. Yanıt almak için onay vererek e-posta adresi veya telefon numarası da paylaşabilirsiniz (§3.3).
+4. **YouTube'a bir video isteği**, yalnızca bir eğitim videosunu başlattığınızda (§3.4).
+5. **Bir ürün barkodu veya ürün araması**, yalnızca ürünü cihazınızda kayıtlı olmayan bir barkodu taradığınızda veya girdiğinizde ya da ürün aradığınızda (§3.5).
+6. **Bir yemek fotoğrafı veya bir yemek açıklaması**, yalnızca bir öğünü fotoğraftan kaydettiğinizde veya sözcüklerle tarif ettiğinizde ve yalnızca ilk fotoğraftan önce buna onay verdikten sonra (§3.6).
+7. **Vücut fotoğrafları** — biri önden ve isterseniz biri arkadan — varsa cinsiyetinizle birlikte, yalnızca kurulum sırasında veya uygulamada bir vücut analizi başlatıp fotoğrafları çektiğinizde veya seçtiğinizde; bunu ilk analizinizden önce bir sayfa açıklar (§3.7).
 
-Ranked sizi başka uygulamalar veya web siteleri arasında takip etmez, reklam göstermez ve Apple Health'ten veri okumaz.
+Ranked sizi başka uygulamalar veya web siteleri arasında takip etmez ve reklam göstermez. Apple Health'ten yalnızca siz istedikten sonra veri okur ve Health'e hiçbir şey yazmaz (§2.1). Kamerayı yalnızca bir barkod taradığınızda, bir ilerleme fotoğrafı çektiğinizde, bir yemeğin fotoğrafını çektiğinizde veya bir vücut analizinin fotoğraflarını çektiğinizde kullanır (§2.2).
 
 ---
 
 ## 2. Cihazınızda kalanlar
 
-Aşağıdakiler telefonunuzdaki uygulama veritabanında saklanır ve hiçbir zaman iletilmez:
+Aşağıdakiler telefonunuzdaki uygulamanın kendi veritabanında saklanır ve hiçbir zaman iletilmez:
 
 - Kaydettiğiniz her antrenman, set, tekrar, duruş ve ek ağırlık
 - Antrenman planınız, programınız, hatırlatıcılarınız ve tercihleriniz
-- Girdiğiniz vücut ölçüleri (yaş, cinsiyet, boy ve vücut ağırlığı)
+- Kurulumdaki yanıtlarınız; örneğin hedefiniz, deneyiminiz, ekipmanınız ve antrenman günleriniz
+- Vücut ölçüleriniz (yaş, cinsiyet, boy, vücut ağırlığı); kendiniz yazmış olsanız da Apple Health'ten almış olsanız da (§2.1). Yalnızca cinsiyetiniz, bir vücut analizinin fotoğraflarıyla birlikte gönderilebilir (§3.7).
+- Hedefiniz; seçtiğiniz başlangıç ve hedef vücut yağ düzeyi ile aktivite düzeyi dâhil. Başlangıç düzeyini bir vücut analizinden aldıysanız hedefte onayladığınız düzey yer alır; analizin sonucunun kendisi aşağıda açıklandığı gibi saklanır.
+- Vücut check-in'leriniz: tarih, ağırlık ve vücut yağ düzeyi; ayrıca bu düzeyin nereden geldiği (sizin seçtiğiniz, bir vücut analizinden tahmin edilen veya "Bilmiyorum"). Vücut yağ düzeyi, "Belirgin" gibi kaba bir aralıktır; hiçbir zaman ölçülmüş bir yüzde değildir.
+- Beslenmeniz, beslenme alanını açarsanız: kaydettiğiniz öğünler ve yiyecekler, beslenme planları, kaydettiğiniz veya taradığınız yiyecekler (bir tarama §3.5'teki gibi sorgulanır) ve takip ettiğiniz takviyeler. Kalori ve protein hedefleri, profilinizden ve hedefinizden telefonunuzda hesaplanır.
 - Antrenman notlarınız
 
-Uygulama bu veritabanını cihaz yedeğinden hariç tutmaz. iCloud Backup veya bilgisayar yedeği kullanıyorsanız antrenman verileriniz de yedeğe girer ve geri yüklemede döner; burada bizim değil, Apple'ın koşulları geçerlidir.
+Uygulama bu veritabanını cihaz yedeğinden hariç tutmaz. iCloud Backup veya bilgisayar yedeği kullanıyorsanız antrenman, vücut check-in ve beslenme verileriniz de yedeğe girer ve geri yüklemede döner; burada bizim değil, Apple'ın koşulları geçerlidir.
+
+Adınız, profil fotoğrafınız, başlangıç (önce) fotoğrafınız ve ilerleme fotoğraflarınız, saklamayı seçtiğiniz vücut analizi fotoğrafları ve vücut analizlerinizin sonuçları (§3.7: tahmini yüzde ve aralık, vücut yağ düzeyi, güçlü yönler ve odak alanları ile o andaki antrenman dereceniz ve Power Level değeriniz) bu veritabanından ayrı olarak yalnızca bu cihazda tutulur: iOS'un en güçlü dosya korumasıyla (yalnızca cihazın kilidi açıkken okunabilir), iCloud ve bilgisayar yedeklerinin dışında bırakılarak ve hiçbir zaman eşitlenmeden veya yüklenmeden. Her fotoğraf kaydedilirken yeniden kodlanır; bu nedenle orijinalin konum ve diğer üst verileri korunmaz. Bu fotoğraflar ve sonuçlar yedekte bulunmadığından, cihazı geri yüklediğinizde veya yeni bir cihaza geçtiğinizde geri gelmez.
+
+Ana Ekranınızdaki ve Kilit Ekranınızdaki widget'lar uygulamadan birkaç değeri gösterir; örneğin derecenizi, antrenman haftanızı veya bugünün kalori ve proteinini. Bunları, uygulamanın cihazınızda tuttuğu kısa bir özetten okurlar. Bu özet Apple Health'ten hiçbir şey, ağırlık, vücut yağ düzeyi veya fotoğraf içermez.
 
 Uygulamayı silmek, bunların tamamını cihazdan siler. Veriler hiçbir zaman elimizde olmadığı için onları geri getiremeyiz.
 
-Adın, profil fotoğrafın ve başlangıç fotoğrafın bu cihazda kalır.
+### 2.1 Apple Health (yalnızca okuma)
+
+Ranked, Apple Health'ten iki tür veri okuyabilir. Önce iOS'tan izninizi ister ve Apple Health'e hiçbir şey yazmaz.
+
+- **Sayılarınız, kurulum sırasında.** Sayılarınızın girildiği ekranda **Sağlık uygulamasından içe aktar** seçeneğine dokunursanız Ranked doğum tarihinizi, boyunuzu ve ağırlığınızı okumak için izin ister. Bunları bir kez okur, yaşınızı tam yıl olarak hesaplar ve sayılarınızı doldurur. Bunları yine değiştirebilirsiniz. Onayladığınız sayılar, kendiniz yazdığınız sayılar gibi kaydedilir (§2). Doğum tarihinizin kendisi kaydedilmez.
+- **Uyku ve kalp değerleri, kurulum sırasında veya Vücut (Body) bölümünde.** Bunun için olan kurulum sayfasında **Connect Apple Health** (Apple Health'i bağla) seçeneğine dokunursanız, Vücut bölümünde Apple Health'i bağlarsanız veya Ayarlar ▸ Apple Health içinde **Apple Health'ten değerleri oku (Read values from Apple Health)** seçeneğini açarsanız Ranked uykunuzu (süre ve saatler), dinlenme kalp atış hızınızı ve kalp atış hızı değişkenliğinizi (HRV) okumak için izin ister. Yaklaşık son altı haftanın değerlerini okur ve bunları, telefonunuzda hesaplanan bir toparlanma tahminiyle birlikte gösterir. Bu değerler yalnızca uygulama çalışırken uygulamanın belleğinde tutulur: Ranked bunları kaydetmez ve widget'lar bunları göstermez. Anahtar kapalıyken hiçbir şey okunmaz.
+
+Ranked, hiçbir Apple Health verisini bize, analiz hizmetine veya başkasına göndermez ve iCloud'da saklamaz. Erişimi Sağlık uygulamasında (Health) istediğiniz zaman geri çekebilirsiniz (Profil ▸ Uygulamalar ▸ Ranked (Profile ▸ Apps ▸ Ranked)); okumayı da Ayarlar ▸ Apple Health içinde kapatabilirsiniz.
+
+### 2.2 Kamera
+
+Ranked kamerayı yalnızca siz başlattığınızda kullanır ve iOS ilk seferde izninizi ister:
+
+- **Gıda ambalajındaki bir barkodu taramak için.** Kamera görüntüsü, numarayı okumak için telefonunuzda işlenir. Görüntü kaydedilmez ve gönderilmez; yalnızca numara, §3.5'te açıklandığı gibi sorgulanabilir. Numarayı elle de yazabilirsiniz.
+- **Vücut check-in'i sırasında bir ilerleme fotoğrafı çekmek için.** Fotoğraf, §2'de açıklandığı gibi yalnızca cihazınızda saklanır. Bunun yerine kitaplığınızdan bir fotoğraf da seçebilirsiniz.
+- **Bir yemeğin fotoğrafını çekmek için**, beslenme alanında bir öğünü fotoğraftan kaydederseniz. Fotoğraf, §3.6'da açıklandığı gibi analiz için gönderilir ve kaydedilmez. Bunun yerine kitaplığınızdan bir fotoğraf da seçebilirsiniz.
+- **Bir vücut analizinin fotoğraflarını çekmek için**, kurulum sırasında veya uygulamada. Fotoğraflar, §3.7'de açıklandığı gibi tahmin için gönderilir ve yalnızca **Keep photo** seçeneğini seçerseniz telefonunuza kaydedilir. Bir fotoğrafı hizalarken kamera görüntüsü pozunuz ve ışık açısından telefonunuzda kontrol edilir; bu kontrolden hiçbir şey gönderilmez. Bunun yerine kitaplığınızdan fotoğraflar da seçebilirsiniz.
+
+§3.7'deki vücut analizi ve onun telefonunuzdaki poz kontrolü dışında Ranked, vücudunuzun fotoğraflarını analiz etmez. Kamera erişimini iOS Ayarları'nda istediğiniz zaman geri çekebilirsiniz.
 
 ---
 
@@ -51,40 +80,114 @@ Adın, profil fotoğrafın ve başlangıç fotoğrafın bu cihazda kalır.
 
 ### 3.1 Kullanım istatistikleri (PostHog)
 
-Analiz varsayılan olarak kapalıdır. Yalnızca kurulum sırasında veya daha sonra Ayarlar'da açıkça onay verirseniz Ranked, AB'de barındırılan PostHog'a kurulum, ilk değerlendirme, rütbe ve aşama değişiklikleri (beceri ve aşama dâhil), satın alma ekranı, satın almalar ve açılan ekranlar hakkında olay gönderir. Canlı antrenman olayları başlangıcı, tamamlanmayı veya yarıda bırakmayı; geçen saniyeleri, kaydedilen set ve farklı beceri sayılarını ve bunun ilk tamamlanan antrenman olup olmadığını içerir. Tek tek egzersizleri, tekrarları, ağırlıkları veya notları içermez. Yaş, cinsiyet, boy ve vücut ağırlığı gönderilmez. PostHog ayrıca cihaz, iOS, uygulama ve dile ilişkin olağan teknik bilgileri ve yaklaşık konum çıkarılabilecek IP adresini alır. Rastgele analiz kimliği onayınızdan sonra oluşturulur. Onayı Ayarlar ▸ Veriler ve gizlilik'ten geri alabilirsiniz; yeni olaylar durur, önceden gönderilen veriler otomatik olarak silinmez.
+Uygulamanın nasıl kullanıldığını anlamak için **Avrupa Birliği**'nde barındırılan **PostHog**'u kullanıyoruz. Uygulama ona sabit bir olay listesi gönderir:
 
-Uygulama abonelik aşamasını, mevcut erişimi, yenileme durumunu ve iptal ya da faturalandırma sorunu tespit edilip edilmediğini de bildirebilir. Bu gözlemler bir ücret tahsilatının kanıtı değildir ve yalnızca analiz etkin olduğunda gönderilir.
+- hangi kurulum adımına ulaştığınız, hangisini tamamladığınız veya hangisinden geri döndüğünüz ve her birinin ne kadar sürdüğü;
+- bazı kurulum yanıtları, yalnızca sabit seçenekler veya sayılar olarak: Ranked'i nereden bulduğunuz ("How did you find Ranked?" sorusunun dokuz sabit yanıtından biri; örneğin Instagram, App Store veya arkadaşlar ya da aile), hedefin türü, ekipman düzeyiniz, haftalık antrenman günü sayısı, oturum başına egzersiz sayısı, ana engeliniz, karşılaştırma ve güç sorularını yanıtlayıp yanıtlamadığınız, vücut analizi sayfasında ne seçtiğiniz (fotoğraf, sonra, hayır veya fotoğraflar analiz edilirken vazgeçmek), başlangıç vücut yağ düzeyinizi nasıl belirlediğiniz (vücut analizinden, elle veya "Bilmiyorum"), seçtiğiniz vücut hedefinin türü ve uygulamanın sabit hedef görsellerinden hangisini seçtiğiniz (yalnızca uygulamadaki adı; sayı ve vücut değeri olmadan), güç testini başlatıp başlatmadığınız, uygulama hedefinizin seçtiğiniz sürede gerçekçi olup olmadığını söylediğinde nasıl yanıt verdiğiniz, önerilen kalori ve protein hedeflerini değiştirip değiştirmediğiniz (yalnızca evet veya hayır), kurulum sayfasında **Connect Apple Health** (Apple Health'i bağla) seçeneğine dokunup dokunmadığınız, hangi ilk oturumu seçtiğiniz, hatırlatıcıları açıp açmadığınız ve kurulumun sonunda sözü verip vermediğiniz. Vücut ölçüleri, cinsiyetiniz, vücut fotoğrafları, tahmin, vücut yağ düzeyinin kendisi, kalori veya protein sayıları ve serbest metin hiçbir zaman bunun parçası değildir;
+- ilk değerlendirmenin ne ürettiği: kaç beceri hattı ve aşamayı talep ettiğiniz, hedef olarak hangi beceriyi seçtiğiniz, başlangıç dereceniz ve altı vücut bölgenizin her birinin derecesi;
+- satın alma ekranının ne zaman gösterildiği veya kapatıldığı, hangi sürümünün, hangi planları, fiyatları, para birimini ve App Store ülkesini gösterdiği ve bir satın almanın ne zaman başlatıldığı, tamamlandığı veya geri yüklendiği — ilgili ürün ve teklifle birlikte; uygulama daha sonra etkin bir deneme veya ücretli abonelik dönemi gözlemlediğinde, erişimin etkin mi yoksa süresi dolmuş mu olduğu, yenileme tercihi ve bir iptalin veya faturalandırma sorununun tespit edilip edilmediği, ürünle ve bunun bir sandbox satın alması olup olmadığıyla birlikte (bu, her ücret tahsilatının kaydı değildir ve uygulama kapalıyken gönderilmez). Satın almalara, abonelik durumuna ve abonelik yardımına (§3.2) ilişkin olaylar yalnızca abonelikle bağlantı (aşağıda) da açıksa gönderilir;
+- derecenizin ne zaman değiştiği ve bunu hangi becerinin tetiklediği;
+- bir aşamayı ne zaman geçtiğiniz — hangi beceri, hangi aşama ve bunun kaydedilmiş bir setten mi, sonradan doldurulmuş bir antrenmandan mı yoksa elle yapılan bir talepten mi geldiği;
+- bir antrenman planı seçtiğinizde (yalnızca haftalık antrenman günü sayısı ve egzersizler) ve bir antrenman oturumu açtığınızda (yalnızca devam ettirilip ettirilmediği, nereden açtığınız ve planlanan egzersiz sayısı);
+- hangi ekranları ve özellikleri açtığınız ve bir canlı antrenmanın ne zaman başladığı, bittiği veya yarıda bırakıldığı. Bu antrenman olayları geçen saniyeleri, kaydedilen set sayısını, kullanılan farklı beceri sayısını ve bunun tamamladığınız ilk canlı antrenman olup olmadığını içerir. Tek tek egzersiz adlarını, tekrarları, duruşları, ek ağırlıkları veya notları içermez;
+- vücut analizini ve beslenme alanını nasıl kullandığınız, hiçbir değer olmadan: bir vücut analizinin ne zaman başlatıldığı (ve nereden, örneğin hatırlatıcıdan), tamamlandığı (fotoğraf sayısı ve ne kadar sürdüğüyle birlikte), başarısız olduğu (yalnızca nedenin türü, örneğin ağ olmaması) veya silindiği; bir öğünün ne zaman ve hangi yolla kaydedildiği (arama, barkod, fotoğraf, elle veya son yiyeceklerden), bir sorgunun ne zaman hiçbir şey bulamadığı (yalnızca yol ve nedenin türü) ve beslenme hedeflerinizi veya hedefinizi ne zaman değiştirdiğiniz (yalnızca nerede değiştirdiğiniz ve hedefin türü);
+- uygulamanın iOS'tan bildirimler veya Apple Health için ne zaman izin istediği ve buna izin verip vermediğiniz, bir hatırlatıcıyı ne zaman açıp kapattığınız ve uygulamanın dilini ne zaman değiştirdiğiniz (hangisinden hangisine).
 
-Onayınızla kullanım olayları, bir antrenman planı seçtiğinizde ve bir antrenman oturumu açtığınızda da kayıt tutar. Plan seçimi yalnızca haftalık antrenman günü sayısını ve egzersiz sayısını içerir; oturumun açılması yalnızca devam ettirilip ettirilmediğini, giriş kaynağını ve belirlenen egzersiz sayısını içerir. Planların tam içeriği, programlar, tek tek egzersizler ve antrenman notları cihazınızda kalır.
+Uygulamanın içindeki PostHog yazılımı her olaya ayrıca standart teknik bilgileri ekler — örneğin cihaz modeliniz, iOS sürümünüz, uygulama sürümü, dil ve saat dilimi. Uygulama, Ranked'te seçtiğiniz dili ve uygulamanın App Store'dan mı yoksa bir test sürümünden mi yüklendiğini ekler.
 
-> İsteğe bağlı: Ranked uygulamasını geliştirmek için uygulama kullanımını, değerlendirilen becerileri, sıralamayı, antrenman etkinliğini PostHog ile paylaş. Bu kullanımı rastgele bir satın alma referansı ile deneme süren ve aboneliğinle de ilişkilendiriyoruz. İsim veya antrenman notu içermez. Ayarlar’dan istediğin zaman değiştir.
+**Yaklaşık konum:** Her internet hizmeti gibi PostHog da her isteğin IP adresini alır. PostHog bundan yaklaşık bir konum türetir — ülke, bölge ve şehir; hiçbir zaman tam konumunuz değil — ve bunu IP adresiyle birlikte olaylarla saklar. Ranked konumunuzu sormaz ve iPhone'unuzun Konum Servislerini kullanmaz.
 
-Kullanım analizine gönüllü olarak onay verdikten sonra PostHog, kullanım olaylarını gruplamak için kalıcı ve rastgele bir tanımlayıcı oluşturur. Kullanımın abonelikle ilişkilendirilmesine de onay verirseniz Ranked, RevenueCat'in oluşturduğu rastgele kurulum tanımlayıcısından türetilmiş sabit bir karma değeri PostHog'a gönderir. Böylece uygulama kullanımı deneme süresinin veya aboneliğin sonucuyla ilişkilendirilebilir. Bu veriler anonim değil, takma adlıdır: olaylar yine aynı kişiyle ilgili olabilir. Adlar, e-posta adresleri, Apple Kimliği, makbuzlar veya antrenman notları gönderilmez. Kullanım analizi onayını ve abonelikle ilişkilendirme onayını Ayarlar ▸ Veriler ve gizlilik bölümünde birbirinden bağımsız olarak geri çekebilirsiniz. Geri çekme yeni ilişkilendirmeleri durdurur, ancak önceki verileri otomatik olarak silmez.
+**Ranked'i nereden bulduğunuz:** "How did you find Ranked?" sorusuna verdiğiniz yanıt cihazınızda tutulur; böylece soru yalnızca bir kez sorulur. Onayınızla, o kurulum adımının olayıyla birlikte gönderilir ve uygulama o andan itibaren bunu sonraki her olaya ekler (`acquisition_source`); böylece insanların Ranked'i nasıl bulduğunu görebiliriz. Yanıt yalnızca olayların parçası olarak gönderilir: Ranked bunu PostHog'da bir profilin özelliği olarak ayarlamaz. *Yerel antrenman verilerini sil* (§8) saklanan yanıtı kaldırır.
+
+**Bunların içinde olmayanlar:** ad yok, görüş formundaki iletişim bilgileri yok, Apple Hesabı tanımlayıcısı yok, yaş, cinsiyet, boy veya vücut ağırlığı yok, Apple Health verisi yok, fotoğraf yok, vücut yağı tahmini yok, bir vücut analizinden elde edilen güçlü yönler, odak alanları veya notlar yok, yemek açıklaması yok, beslenme kaydı yok ve tek tek antrenman kayıtları yok.
+
+**Olayların nasıl gruplandığı:** Kullanım verilerini paylaşmayı seçtikten sonra PostHog cihazınızda kalıcı, rastgele bir tanımlayıcı oluşturur ve olayları bunun altında gruplar. Kullanımı deneme süreniz ve aboneliğinizle ilişkilendirmeyi de kabul ederseniz Ranked, PostHog'a RevenueCat'in rastgele kurulum tanımlayıcısından türetilmiş, sabit ve karmalanmış bir referans gönderir. Bu, ad, e-posta adresi, Apple Hesabı, satın alma makbuzu veya antrenman notu göndermeden ürün kullanımını abonelik sonuçlarıyla ilişkilendirmemizi sağlar. Referans takma adlıdır, anonim değildir: onunla ilişkilendirilen olaylar yine de aynı kişiyle ilgili olabilir. Görüşlerden gelen iletişim bilgileri PostHog'a aktarılmaz.
+
+**Seçiminiz:** Analiz varsayılan olarak kapalıdır. Uygulamayı ilk açtığınızda ve henüz seçim yapmamış mevcut sporcular için bir kez, Ranked size bir kez sorar. Bu tek seçim hem uygulama etkinliğinin paylaşılmasını hem de bunun deneme süreniz ve aboneliğinizle ilişkilendirilmesini kapsar ve ekran bunu belirtir. Kullanım paylaşımını ve abonelik bağlantısını daha sonra Ayarlar ▸ Hesap ve veriler (Account and data) bölümünde birbirinden bağımsız olarak değiştirebilirsiniz. Kullanım paylaşımını kapatmak yeni olayları durdurur ve analiz bağlantısını kapatır; yalnızca abonelik bağlantısını kapatmak yeni ilişkilendirilmiş olayları durdurur. Seçimler cihazınızda saklanır ve uygulama güncellemelerinden etkilenmez. Geri çekme, önceden gönderilmiş olayları otomatik olarak silmez.
 
 ### 3.2 Satın almalar (Apple ve RevenueCat)
 
 Abonelikler App Store üzerinden **Apple** tarafından satılır ve ücretlendirilir. Ödeme bilgileriniz, Apple Hesabınız veya adınız bize hiçbir zaman görünmez.
 
-Aboneliğinizin etkin olup olmadığını kontrol etmek için uygulama **RevenueCat** kullanır. RevenueCat, satın alınan ürün ile aboneliğin başlangıç ve bitiş tarihini içeren App Store satın alma kaydını ve iOS ile uygulama sürümü gibi standart teknik bilgileri alır. Yüklemenizi, kendisinin oluşturup cihazınızda sakladığı rastgele bir tanımlayıcıyla tanır. RevenueCat'e adınızı, e-posta adresinizi veya başka bir kimlik bilgisi vermeyiz; Ranked'de hesap olmadığından verilecek böyle bir kimlik de yoktur.
+Güncel teklifi göstermek ve aboneliğinizin etkin olup olmadığını kontrol etmek için uygulama **RevenueCat** kullanır. Uygulama, herhangi bir satın almadan önce de olmak üzere, başladığında RevenueCat ile iletişime geçer. RevenueCat, aboneliğiniz için App Store satın alma kaydını — satın alınan ürünü, ne zaman başladığını ve ne zaman sona ereceğini — iOS sürümünüz ve uygulama sürümü gibi standart teknik bilgilerle birlikte alır. Yüklemenizi, kendisinin oluşturup cihazınızda sakladığı rastgele bir tanımlayıcıyla tanır. RevenueCat'e adınızı, e-posta adresinizi veya başka bir kimlik bilgisi vermeyiz; Ranked'de hesap olmadığından verilecek böyle bir kimlik de yoktur.
 
-**Satın Almaları Geri Yükle** seçeneğine dokunduğunuzda uygulama, cihazda oturum açılmış Apple Hesabı ile yapılan satın almaları Apple'dan ister ve sonucu aynı şekilde RevenueCat'e iletir.
+**Satın alımları geri yükle** seçeneğine dokunduğunuzda uygulama, cihazda oturum açılmış Apple Hesabı ile yapılan satın almaları Apple'dan ister ve sonucu aynı şekilde RevenueCat'e iletir.
+
+Abonelik desteği RevenueCat Customer Center aracılığıyla sağlanır. Bunu açtığınızda RevenueCat, talebinizi ele almak için seçtiğiniz destek işlemlerini ve yaptığınız isteğe bağlı anket seçimlerini satın alma referansınızla birlikte işler. Bu, §3.3'teki görüş formundan ayrıdır; o formdaki mesajlar ve iletişim bilgileri RevenueCat'e gönderilmez. Kullanım analizi ve abonelikle ilişkilendirme için isteğe bağlı olarak verdiğiniz onayla Ranked, serbest metin veya iletişim bilgileri olmadan sabit destek işlemi kategorilerini PostHog'a gönderir. Bu sürümde anket yanıtları PostHog'a gönderilmez. Abonelik yönetimini açmak iptali doğrulamaz ve bir geri ödeme talebini tamamlamak, geri ödemenin onaylandığını doğrulamaz.
 
 ### 3.3 Görüş ve destek mesajları (Cloudflare ve CloudKit)
 
-Görüş veya destek talebi gönderirseniz Ranked mesajı, kategorisini ve kaynağını bir Cloudflare Worker'a iletir. Worker, bunları özel bir sunucu anahtarı kullanarak Apple CloudKit'in ortak veritabanında saklar. Mesaj göndermek için iCloud'da oturum açmanız gerekmez. Cloudflare Worker, kötüye kullanımı teknik olarak sınırlamak için isteğin ağ adresini kullanır; asıl adres veya adresin karması CloudKit görüş kaydında saklanmaz. Uygulama dışında yanıt alabilmek için e-posta adresi veya telefon numarası vermeye ayrıca onay verebilirsiniz. Mesajlar ve iletişim bilgileri PostHog veya RevenueCat'e gönderilmez ve uygulama hesabına bağlanmaz. Mesajı talebinizi yanıtlamak, isteğe bağlı iletişim bilgilerini ise onayınız doğrultusunda işlemek için kullanırız. Mesajlar ve iletişim bilgileri için şu anda sabit bir otomatik silme süresi yoktur. Erişim veya silme talebinizi **dylan.schmid538@gmail.com** adresine gönderebilirsiniz.
+Görüş veya destek talebi göndermeyi seçerseniz Ranked mesajı, kategorisini ve kaynağını bir Cloudflare Worker'a iletir. Worker, bunları özel bir sunucu anahtarı kullanarak Apple CloudKit'in ortak veritabanında saklar. Mesaj göndermek için iCloud'da oturum açmanız gerekmez. Cloudflare Worker, kötüye kullanımı teknik olarak sınırlamak için isteğin ağ adresini kullanır; asıl adres veya adresin karması CloudKit görüş kaydında saklanmaz. Uygulama dışında yanıt verebilmemiz için e-posta adresi veya telefon numarası eklemeye ayrıca onay verebilirsiniz. Mesajlar ve iletişim bilgileri PostHog veya RevenueCat'e gönderilmez ve bir uygulama hesabına bağlanmaz. Mesajı talebinizi yanıtlamak, isteğe bağlı iletişim bilgilerini ise onayınız doğrultusunda işlemek için kullanırız. Mesajlar ve iletişim bilgileri için şu anda sabit bir otomatik silme süresi uygulanmamaktadır. Erişim veya silme talebinizi **dylan.schmid538@gmail.com** adresine e-posta göndererek iletebilirsiniz.
 
 ### 3.4 Eğitim videoları (YouTube)
 
-Egzersiz sayfalarında önce cihazda saklanan bir önizleme görseli gösterilir. Ranked, gömülü YouTube oynatıcısını yalnızca **Videoyu izle** seçeneğine dokunduğunuzda yükler. Bu istekle Google/YouTube ağ adresinizi, tarayıcı ve oynatıcı isteğine ait verileri, videonun sabit kimliğini ve Ranked uygulamasını tanımlayan yönlendirme bilgisini alır. Ranked adınızı, vücut ölçülerinizi, antrenman günlüğünüzü veya planınızı ya da PostHog veya RevenueCat tanımlayıcılarını isteğe eklemez. Videoyu yüklemeden de egzersizi kullanabilirsiniz. Ayrı **YouTube'da izle** bağlantısı sizi Ranked dışına çıkarır. [Google Gizlilik Politikası](https://policies.google.com/privacy), Google'ın verileri nasıl işlediğini ve sakladığını açıklar; Ranked, YouTube'un sakladığı verileri silemez.
+Egzersiz sayfalarında uygulamanın çizdiği bir video kutucuğu, kurulumdaki güç sorularında ise egzersizin oynatma işareti taşıyan bir çizimi ve "Video from YouTube" satırı gösterilir. Bir sayfa açıldığında YouTube'dan hiçbir şey yüklenmez: Ranked, gömülü YouTube oynatıcısını yalnızca videoyu oynatmak için kutucuğa veya çizime dokunduğunuzda yükler; kurulumda klip bu durumda aynı sayfada sessiz ve döngü hâlinde oynatılır. Oynatıcının yüklenmesiyle Google/YouTube ağ adresinizi, tarayıcı ve oynatıcı isteğine ait verileri, videonun sabit kimliğini ve Ranked'i tanımlayan bir uygulama yönlendirme bilgisini (referer) alır. Ranked adınızı, vücut ölçülerinizi, antrenman günlüğünüzü, antrenman planınızı, PostHog tanımlayıcınızı veya RevenueCat tanımlayıcınızı isteğe eklemez. Videoyu yüklemeden de egzersizi kullanabilirsiniz. Ayrı **YouTube'da izle** bağlantısı sizi Ranked dışına çıkarır. [Google Gizlilik Politikası](https://policies.google.com/privacy), Google'ın verileri nasıl işlediğini ve sakladığını açıklar; Ranked, YouTube'un sakladığı verileri silemez.
+
+### 3.5 Barkod sorgusu ve ürün araması (Open Food Facts)
+
+Gıda ambalajındaki bir barkodu taradığınızda veya elle girdiğinizde Ranked önce cihazınızda kayıtlı yiyeceklere bakar. Yalnızca ürün orada yoksa uygulama, açık bir gıda veritabanı olan **Open Food Facts**'e (world.openfoodfacts.org) bir istek gönderir. İstek barkod numarasını, uygulamanın ihtiyaç duyduğu ürün alanlarını (ad, besin değerleri, porsiyon boyutu ve birimi) ve uygulamanın adını, sürümünü ve App Store sayfasının adresini içeren bir uygulama etiketini içerir. Her internet isteği gibi, Open Food Facts'e ağ adresinizi de verir. Hiçbir tanımlayıcı, vücut verisi veya kayıtlarınızdan hiçbir şey içermez. Tarama için kullanılan kamera görüntüsü gönderilmez. Bu şekilde bulunan bir ürünü kaydettiğinizde cihazınıza kaydedilir; bu nedenle tekrar taramak için istek gerekmez.
+
+Beslenme alanında paketli ürünler için Open Food Facts'te **Ürün ara** ile arama da yapabilirsiniz. Arama yalnızca onayladığınızda (düğmeyle veya Return tuşuyla) gönderilir, siz yazarken hiçbir zaman gönderilmez ve dakikada en fazla on kez gönderilir. İstek, yazdığınız sözcükleri, uygulamanın dilini, uygulamanın ihtiyaç duyduğu ürün alanlarını ve aynı uygulama etiketini içerir ve Open Food Facts'e ağ adresinizi verir; hiçbir tanımlayıcı, vücut verisi veya kayıtlarınızdan hiçbir şey içermez. Bulunan ürünler cihazınızda en fazla 30 gün (en fazla 500 ürün) boyunca bir önbellekte tutulur; bu önbellek yedeklerinizin parçası değildir, bu nedenle bu süre içindeki aynı arama için yeni bir istek gerekmez. *Yerel antrenman verilerini sil* (§8) bu önbelleği kaldırır.
+
+Open Food Facts'in sunucuları için Open Food Facts'in kendi gizlilik politikası geçerlidir.
+
+### 3.6 Yemek fotoğrafı ve yemek açıklaması (Supabase ve Anthropic)
+
+Beslenme alanı açıksa bir öğünü fotoğraftan (**Photo**, Fotoğraf) kaydedebilir veya sözcüklerle tarif edebilirsiniz (**Text**, Metin). İlk fotoğraftan önce Ranked size şunu söyler: “Fotoğrafın veya açıklaman, yiyeceği tanımak için Anthropic’in yapay zekâ hizmeti Claude’a gönderilir. Ranked ikisini de kaydetmez. Onayı Ayarlar’dan geri çekebilirsin.” Bir fotoğraf yalnızca **Fotoğrafı gönder**'e dokunduktan sonra gönderilir. **İptal**'e dokunursanız hiçbir şey gönderilmez. Bu onayın nasıl geri çekileceği §8'de açıklanmıştır.
+
+Bu onay olmadan bir açıklama telefonunuzdan hiçbir zaman çıkmaz: Ranked onu cihazdaki kendi yiyecek listesiyle okur. Bu onayla birlikte, **Analiz et**'e dokunduğunuzda bir açıklama gönderilir. Tanınan yiyeceklerin listesinde, nelerin tanındığını anlatan cümleyi de düzeltip yeniden bir açıklama olarak gönderebilirsiniz (**Yeniden analiz et**).
+
+Bir yemek fotoğrafı veya yemek açıklamasıyla olanlar:
+
+- Ranked bir fotoğrafı telefonunuzda küçültür (uzun kenarda en fazla 1.024 piksel) ve konum veya başka üst veri içermeyen yeni bir görüntüye dönüştürür. Ranked fotoğrafı telefonunuzda saklamaz. Bir açıklamadan Ranked denetim karakterlerini kaldırır ve en fazla ilk 500 karakteri gönderir.
+- Uygulama fotoğrafı veya açıklamayı, uygulamanın diliyle (örneğin "de-CH") birlikte, **Supabase** üzerindeki Ranked'e ait bir sunucu işlevine (`food-scan`) gönderir. Bunun için uygulama, Supabase'in oluşturduğu rastgele bir kullanıcı kimliğiyle Supabase'e anonim olarak oturum açar. Bu bir hesap değildir: ad, e-posta adresi veya Apple Hesabı içermez. Oturum açma bilgisi iPhone'un Anahtar Zinciri'nde tutulur ve uygulama silindikten sonra da orada kalabilir.
+- Supabase'e gelen her istek önce **Cloudflare**'in ağına ulaşır ve oradan Supabase'e iletilir. Uygulama, sunucu işlevini Supabase'in **Frankfurt, Almanya (AB)** bölgesine sabitler; Supabase'e göre bir bölgeye sabitlenmiş bir işlev, kesinti sırasında bile başka bir bölgeye taşınmaz. Aşağıda açıklanan sayaçları ve anonim kullanıcı kimliğini tutan Supabase veritabanı da Frankfurt'tadır.
+- Sunucu işlevi, Frankfurt'tan fotoğrafı veya açıklamayı ve dili, yiyecekleri ve içecekleri sıralaması, ağırlıklarını gram olarak ve besin değerlerini tahmin etmesi yönünde sabit bir talimatla **Anthropic**'e ve yapay zekâ modeli Claude'a iletir. Anthropic fotoğrafı veya açıklamayı ve dili alır, ancak kullanıcı kimliğinizi, ağ adresinizi veya Ranked'ten başka hiçbir veriyi almaz.
+- Anthropic, yiyeceklerin adlarıyla (sizin dilinizde ve İngilizce), tahmini gram değerleriyle, bir güven değeriyle, 100 gram başına tahmini besin değerleriyle, bir yiyeceğin yemek mi, yemeğin bir parçası mı yoksa paketli bir ürün mü olduğuyla ve nelerin tanındığını anlatan bir cümleyle yanıt verir. Ranked, telefonunuzda her yiyeceği kendi yiyecek listeleriyle eşleştirir ve sonucu gösterir; siz bunu düzeltir ve onaylarsınız. Yalnızca onayladığınız kayıtlar telefonunuza kaydedilir — uygulamanın yiyecek listelerindeki değerlerle veya hiçbir yiyecek eşleşmediğinde, uygulamanın tahmini olarak işaretlediği tahmini değerlerle.
+- Sunucu işlevi fotoğrafı, açıklamayı, dili veya yanıtı kaydetmez ve günlüğüne yazmaz. Her çağrı için günlüğünde yalnızca sonuç durumu, süre, bir fotoğrafın mı yoksa bir açıklamanın mı gönderildiği, tanınan yiyecek sayısı veya hiçbiri tanınmadıysa nedenin türü ve kullanılan yapay zekâ işleme miktarı (girdi ve çıktı için token; Anthropic'in kısa ömürlü bir önbellekten yeniden kullandığı sabit talimata ait olanlar dâhil) bulunur. Günlükte fotoğraf, açıklama, yapay zekâdan gelen yanıt ve kullanıcı kimliği yoktur.
+- Kullanıcı başına bir günlük sınır ve tüm kullanıcılar için bir sınır uygulanabilmesi için Supabase rastgele kullanıcı kimliğinizi, tarihi ve o gün gönderilen fotoğraf ve açıklama sayısını saklar. Bu sayaçların ne kadar süre saklandığı §7'de açıklanmıştır.
+- Her anonim oturum açmada Supabase, isteğin IP adresini ve kullanıcı aracısını (user agent; uygulamanın adı ve sürümü ile iOS sisteminin bir tanımlayıcısı) saklar. Bunlar en fazla anonim kullanıcı kimliği (§7) kadar saklanır.
+- Her internet isteği gibi bu istek de Supabase'e ağ adresinizi verir. Supabase ayrıca platformunun, bir kısmı IP adresini içeren teknik günlüklerini de tutar; örneğin gelen isteklere ve oturum açmalara ilişkin olanları. Güncel planımız için Supabase, API ve veritabanı günlükleri için 1 gün saklama süresi belirtmektedir; Supabase, aynı sürenin oturum açmalara ve sunucu işlevlerine ilişkin günlükler gibi diğer günlükleri için de geçerli olup olmadığını belirtmemektedir. Anthropic, API'sinin isteklerini ve yanıtlarını 30 gün içinde sildiğini belirtmektedir; daha uzun süre yalnızca kullanım politikasını uygulamak için gerekli olduğunda (bu durumda 2 yıla kadar) veya yasanın gerektirdiği durumlarda. Koşulları uyarınca Anthropic bunları modellerini eğitmek için kullanamaz. [Anthropic gizlilik politikası](https://www.anthropic.com/legal/privacy) · [Supabase gizlilik politikası](https://supabase.com/privacy).
+
+Yemek fotoğrafları ve yemek açıklamaları PostHog'a veya RevenueCat'e gönderilmez. Yiyecekleri istediğiniz zaman Anthropic'e gönderilen bir fotoğraf veya açıklama olmadan da kaydedebilirsiniz: arayarak, bir barkod tarayarak veya yukarıdaki onay olmadan tarif ederek.
+
+### 3.7 Vücut analizi: fotoğraflardan vücut yağı tahmini (Supabase ve Anthropic)
+
+Vücut analizi, vücudunuzun önden çekilmiş bir fotoğrafından ve isterseniz arkadan çekilmiş ikinci bir fotoğraftan vücut yağınızı tahmin eder ve altı vücut bölgesi (omuzlar, göğüs, sırt, kollar, karın ve bacaklar) arasından iki güçlü yön ile iki odak alanı belirtir. Bunu kurulum sırasında, başlangıç vücut yağ düzeyinizi seçmeden önce ve daha sonra uygulamada yapabilirsiniz; uygulamada Ranked her dört haftada bir yeni bir analiz önerir. Analiz yalnızca kurulumda verdiğiniz yaş 18 veya daha büyükse sunulur. İsteğe bağlıdır: kurulum sırasında **Sonra**'ya veya **Hayır**'a dokunabilir, **Continue without a scan** ile devam edebilir ya da düzeyi kendiniz seçebilirsiniz; uygulamada bunun yerine her zaman fotoğrafsız bir vücut check-in'i kaydedebilirsiniz (**Log without a photo**).
+
+Herhangi bir şey gönderilmeden önce bir sayfa, fotoğrafların nereye gittiğini söyler: “Your photos and your sex go to Anthropic’s AI service Claude in the USA.” — veya cinsiyetinizi vermediyseniz “Your photos go to Anthropic’s AI service Claude in the USA.” — ve ayrıca Ranked'in bir fotoğrafı yalnızca siz saklamayı seçerseniz ve yalnızca bu iPhone'da sakladığını belirtir. Kurulum sırasında bu sayfa taramadan önce gelir ve kamera yalnızca **Fotoğraf çek**'e dokunduğunuzda açılır (kamerası olmayan bir cihazda düğmede **Fotoğraf ekle** yazar ve fotoğraf kitaplığınızı sunar). Uygulamada sayfa, kurulum sırasında zaten bir analiz yapmadıysanız ilk analizinizden önce gelir ve **Devam** ile kabul edersiniz; Ranked bunu telefonunuzda not eder ve sonraki analizleri doğrudan kamerayla açar. iOS, kamera ilk kez açıldığında kamera erişimi için izin ister; fotoğrafları kitaplığınızdan da seçebilirsiniz. Fotoğraflar yalnızca siz onları çektikten veya seçtikten ve saklanıp saklanmayacaklarını yanıtladıktan sonra gönderilir. Bir analizin fotoğraflarını çekmeniz veya seçmeniz, o analiz için onayınızdır; bu olmadan hiçbir şey gönderilmez.
+
+Bir fotoğrafı hizalarken Ranked, kamera görüntüsündeki pozunuzu ve ışığı telefonunuzda kontrol eder. Sonraki bir analizde, aynı şekilde durabilmeniz için son sakladığınız fotoğrafları kamera görüntüsünde gösterir ve pozu telefonunuzda karşılaştırır. Bunlardan hiçbir şey gönderilmez.
+
+Bir vücut analizinin fotoğraflarıyla olanlar:
+
+- Ranked her fotoğrafı konum veya başka üst veri içermeyen yeni bir görüntüye dönüştürür ve göndermek için telefonunuzda küçültür (uzun kenarda en fazla 1.200 piksel).
+- Uygulama önden çekilen fotoğrafı, çektiyseniz arkadan çekilen fotoğrafı ve kurulumda verdiğiniz cinsiyetinizi (“male” veya “female”) ya da hiç cinsiyet vermediyseniz cinsiyet olmadan, tek bir istekle **Supabase** üzerindeki Ranked'e ait bir sunucu işlevine (`body-photo`) gönderir. Bunun için uygulama, Supabase'in oluşturduğu ve yemek fotoğrafları için olandan (§3.6) ayrı, kendine ait rastgele bir kullanıcı kimliğiyle Supabase'e anonim olarak oturum açar. Bu bir hesap değildir: ad, e-posta adresi veya Apple Hesabı içermez. Oturum açma bilgisi iPhone'un Anahtar Zinciri'nde tutulur ve uygulama silindikten sonra da orada kalabilir.
+- İstek §3.6'daki gibi ilerler: önce **Cloudflare**'in ağına ulaşır ve uygulama sunucu işlevini Supabase'in **Frankfurt, Almanya (AB)** bölgesine sabitler; aşağıda açıklanan sayaçları ve anonim kullanıcı kimliğini tutan veritabanı da oradadır.
+- Sunucu işlevi, Frankfurt'tan fotoğrafları ve cinsiyetinizi, yalnızca görünen vücut bileşimini değerlendirmesi, vücut yağ yüzdesini tahmin etmesi ve en gelişmiş iki bölge ile antrenmanın en görünür farkı yaratacağı iki bölgeyi — her birini aynı vücudun geri kalanıyla karşılaştırarak, görünüşü değerlendirmeden ve sizi başka insanlarla karşılaştırmadan — belirtmesi yönündeki sabit bir talimatla **Anthropic**'e ve yapay zekâ modeli Claude'a iletir. Arkadan çekilmiş bir fotoğraf yoksa sırt değerlendirilmez. Cinsiyet vermediyseniz sunucu işlevi Claude'a “male” der, çünkü tahmin yalnızca bu şekilde test edilmiştir; bu değer sizden gelmez. Anthropic fotoğrafları ve bu bilgiyi alır, ancak kullanıcı kimliğinizi, ağ adresinizi, yaşınızı, boyunuzu veya kilonuzu ya da Ranked'ten başka hiçbir veriyi almaz. Fotoğraflar sizi tanımlamak için kullanılmaz.
+- Anthropic, tahmini bir vücut yağ yüzdesi ve bir aralıkla, iki güçlü yön ve iki odak alanıyla ve görebildiği her bölge için sabit bir listeden seçilmiş kısa bir antrenman notuyla (bölgenin aynı vücudun geri kalanına göre ne kadar gelişmiş olduğu ve bir sonraki antrenman vurgusu, örneğin "arka omuzlar") ya da fotoğrafların yeterince göstermediği bilgisiyle yanıt verir. Sunucu işlevi yalnızca bu sabit listeye uyan yanıtları iletir; okuduğunuz sözcükler uygulamanın kendi sözcükleridir. Ranked size bir aralık, cinsiyetinizi verdiyseniz bir vücut yağ düzeyi ve bölgeleri ile notlarını sözcüklerle gösterir — hiçbir zaman bölge başına bir puan, bir değerlendirme veya bir sayı göstermez. Kurulum sırasında düzeyi onaylarsınız veya başka bir düzey seçersiniz. Yanıt bölgeleri veya notları açıkça belirtmezse Ranked hiçbirini göstermez.
+- Sonuç, bir veya iki fotoğraftan yapay zekânın yaptığı kaba bir tahmindir. Bir ölçüm, tıbbi bir değerlendirme veya bir teşhis değildir.
+- Ranked analizin sonucunu telefonunuza kaydeder: tarih, tahmini yüzde ve aralık, vücut yağ düzeyi, güçlü yönler ve odak alanları, bölge başına antrenman notları, arkadan çekilmiş bir fotoğraf olup olmadığı ve sonraki analizin bununla karşılaştırılabilmesi için o andaki antrenman dereceniz ve Power Level değeriniz; ayrıca bir vücut check-in'i (§2). Kurulumdan gelen bir analiz yalnızca kurulumu tamamladığınızda kaydedilir. Fotoğraflar yalnızca **Keep photo** seçeneğini seçerseniz kaydedilir; bu durumda ilerleme fotoğraflarınız gibi saklanır (§2). **Don’t keep** seçeneğini seçerseniz fotoğraflar hiçbir zaman telefonunuzun depolama alanına yazılmaz: Ranked onları yalnızca ihtiyaç duyduğu sürece uygulamanın belleğinde tutar (bir hatadan sonra yeniden gönderilebilmeleri için yanıt gelene kadar, kurulum sırasında ise kurulumu tamamlayana kadar) ve ardından atar.
+- Ranked, antrenman planınızın sonraki haftalarını oluştururken en yeni analizinizin odak alanlarını telefonunuzda kullanır.
+- Kurulum sırasında fotoğraflar analiz edilirken **Aşamayı kendim seçeyim**'e dokunursanız Ranked yanıtı beklemeyi bırakır. Telefonunuzdan çıkmış fotoğraflar yine de analiz edilebilir, ancak Ranked yanıtı atar.
+- Sunucu işlevi fotoğrafları, cinsiyetinizi veya yanıtı kaydetmez ve günlüğüne yazmaz. Her çağrı için günlüğünde yalnızca sonuç durumu, süre ve kullanılan yapay zekâ işleme miktarı (girdi ve çıktı için token) bulunur. Günlükte fotoğraf, cinsiyet, tahmin, bölge, not ve kullanıcı kimliği yoktur.
+- Kullanıcı başına bir günlük sınır ve tüm kullanıcılar için bir sınır uygulanabilmesi için Supabase rastgele kullanıcı kimliğinizi, tarihi ve o gün gönderilen vücut analizi sayısını saklar; önden çekilmiş bir fotoğraf ile arkadan çekilmiş bir fotoğraf tek bir analiz sayılır. Bu sayaçların ne kadar süre saklandığı §7'de açıklanmıştır.
+- Anonim oturum açma, Supabase'in teknik günlükleri ve Anthropic'in bir isteği ne kadar süre sakladığı için §3.6'da açıklananlar geçerlidir; vücut analizinin anonim kullanıcı kimliği §7'de açıklandığı gibi silinir.
+
+En yeni analizinizden dört hafta sonra Ranked, yalnızca Ranked için bildirimlere zaten izin verdiyseniz, sonraki analizi size yerel bir bildirimle hatırlatabilir; bildirimin metni hiçbir vücut değerini belirtmez (§4). Vücut analizi kartınızı paylaşırsanız kart antrenman derecenizi, kaç aydır katıldığınızı ve analiz serinizi gösterir — hiçbir zaman fotoğraf, aralık, vücut yağ düzeyi veya bölge göstermez — ve telefonunuzdan yalnızca iOS paylaşım sayfası aracılığıyla, seçtiğiniz yere gider.
+
+Vücut fotoğrafları, bunlarla birlikte gönderilen cinsiyetiniz, tahminler, güçlü yönler ile odak alanları ve notlar PostHog'a veya RevenueCat'e gönderilmez. Kullanım istatistiklerini paylaşırsanız PostHog vücut analizi hakkında yalnızca kurulum sayfasında ne seçtiğinizi, vücut yağ düzeyinizi nasıl belirlediğinizi, bir vücut analizinin ne zaman başlatıldığını, tamamlandığını, başarısız olduğunu veya silindiğini (§3.1) ve uygulamanın her bölümünde olduğu gibi onun hangi ekranlarını açtığınızı öğrenir.
 
 ---
 
 ## 4. Ranked'in yapmadıkları
 
-- **Uygulama hesabı yok.** Ranked'e giriş yapmazsınız. Onayınızdan sonra PostHog kullanım olaylarını takma adlı bir tanımlayıcı altında gruplayabilir (§3.1).
-- **Apple Health yok.** Ranked, Sağlık uygulamasından veri okumaz veya oraya yazmaz.
-- **Uygulamalar veya web siteleri arasında takip**, reklam tanımlayıcısı, uygulama içi reklam, veri aracılarına veri satışı veya aktarımı yok.
-- **Anlık bildirim sunucusu yok.** Hatırlatıcılar telefonunuzda yerel olarak planlanır; bunlarla ilgili hiçbir şey cihazdan çıkmaz. İlki planlanmadan önce izniniz istenir ve bunları iOS Ayarları'ndan istediğiniz zaman kapatabilirsiniz.
+- **Uygulama hesabı yok.** Hiçbir zaman hesap oluşturmaz veya oturum açmazsınız. Onay verirseniz PostHog takma adlı bir kullanım profili tutar; yemek fotoğrafları ve yemek açıklamaları için, ayrıca ayrı olarak vücut analizi için Supabase anonim, rastgele bir kullanıcı kimliği tutar (§3.6, §3.7). Ranked, adınızı veya iletişim bilgilerinizi içeren bir hesap tutmaz.
+- **Apple Health'e yazma yok.** Ranked yalnızca §2.1'de listelenen verileri, yalnızca siz istedikten sonra okur ve uyku ile kalp değerlerinin hiçbirini saklamaz.
+- **Kaydedilmiş fotoğraflarınızın yüklenmesi yok.** Profil, başlangıç ve ilerleme fotoğraflarınız ile sakladığınız vücut analizi fotoğrafları cihazınızda kalır (§2). Yalnızca analiz etmeyi seçtiğiniz bir yemek fotoğrafı (§3.6) veya başlattığınız bir vücut analizinin fotoğrafları (§3.7) gönderilir ve sunucu bunların hiçbirini saklamaz.
+- **Kaydedilmiş fotoğraflarınızın yapay zekâ ile analizi yok.** Profil, başlangıç ve ilerleme fotoğraflarınız hiçbir zaman yüklenmez veya analiz edilmez. Sakladığınız bir vücut analizi fotoğrafı bir kez, kendi analizi için gönderilmiştir (§3.7) ve hiçbir zaman yeniden gönderilmez veya analiz edilmez. Yeni bir vücut analizi için Ranked son sakladığınız fotoğrafları yalnızca kamera görüntüsünde gösterir ve pozunuzu telefonunuzda onlarla karşılaştırır; yalnızca bir vücut analizi için çektiğiniz veya seçtiğiniz yeni fotoğraflar bir tahmin için kullanılır (§3.7).
+- **Uygulamalar veya web siteleri arasında takip yok**, reklam tanımlayıcısı yok, uygulama içi reklam yok, veri aracılarına veri satışı veya aktarımı yok.
+- **Anlık bildirim sunucusu yok.** Ranked'in gönderebildiği hatırlatıcılar, sonraki vücut analizinin hatırlatıcısı (§3.7) dâhil, telefonunuzda yerel olarak planlanır; bunlarla ilgili hiçbir şey cihazdan çıkmaz. İlki planlanmadan önce izniniz istenir ve bunları iOS Ayarları'ndan istediğiniz zaman kapatabilirsiniz.
 
 ---
 
@@ -92,8 +195,13 @@ Egzersiz sayfalarında önce cihazda saklanan bir önizleme görseli gösterilir
 
 | İşleme | Dayanak |
 |---|---|
-| Satın almalar ve abonelik doğrulaması (§3.2) | Sözleşmenin ifası |
-| Kullanım istatistikleri (§3.1) | Onayınız; Ayarlar ▸ Veriler ve gizlilik'ten her zaman geri çekilebilir |
+| Satın almalar, abonelik doğrulaması ve abonelik yardımı (§3.2) | Sözleşmenin ifası |
+| Kullanım istatistikleri (§3.1) | Onayınız; Ayarlar'dan her zaman geri çekilebilir, bkz. §8 |
+| Barkod sorgusu ve ürün araması (§3.5) | Sözleşmenin ifası: talep ettiğiniz sorgu veya arama |
+| Apple Health verileri (§2.1) | Onayınız; iOS izninde verirsiniz ve orada her zaman geri çekebilirsiniz. Veriler yalnızca cihazınızda işlenir. |
+| Kamera (§2.2) | Talebiniz: kamerayı kendiniz başlatır ve iOS'ta izin verirsiniz. Bir barkod görüntüsü yalnızca cihazınızda işlenir. |
+| Yemek fotoğrafı ve yemek açıklaması (§3.6) | Onayınız; ilk fotoğraftan önce verirsiniz ve Ayarlar'dan her zaman geri çekebilirsiniz, bkz. §8 |
+| Vücut analizi: fotoğraflardan vücut yağı tahmini (§3.7) | Açık onayınız; fotoğraflardan önce sayfada verirsiniz: kurulum sırasında oradaki fotoğrafları çekerek veya seçerek; uygulamada ilk vücut analizinizden önce **Devam** ile (kurulum sırasında zaten bir vücut analizi yapmadıysanız) ve ardından her vücut analizinin fotoğraflarını çekerek veya seçerek. Fotoğraflar, tahmin, güçlü yönler ile odak alanları ve antrenman notları vücudunuza ilişkin olduğundan bunları sağlık verisi olarak ele alırız: GDPR Madde 9(2)(a); revDSG kapsamında hassas kişisel veri olarak (revDSG Madde 6(7)(a)). |
 
 **Burada tek değil, iki yasa geçerlidir.** Ranked İsviçre'den işletildiğinden, Eylül 2023'ten beri yürürlükte olan gözden geçirilmiş İsviçre Federal Veri Koruma Yasası (**revDSG**) bu işlemeyi düzenler. Uygulama Avrupa Birliği veya Birleşik Krallık'tan kullanıldığında **GDPR** ayrıca uygulanır. İkisi farklıysa daha sıkı olanı izleriz. İsviçre'de yaşayanlar revDSG Madde 25 ve devamı uyarınca §8'deki aynı temel haklara sahiptir.
 
@@ -102,7 +210,14 @@ Egzersiz sayfalarında önce cihazda saklanan bir önizleme görseli gösterilir
 ## 6. Verilerin işlendiği yerler
 
 - **PostHog**, kullanım istatistiklerini Avrupa Birliği'nde işler.
-- **RevenueCat, Inc.**, Amerika Birleşik Devletleri'nde yerleşiktir ve §3.2'teki satın alma verilerini orada işler.
+- **RevenueCat, Inc.**, Amerika Birleşik Devletleri'nde yerleşiktir ve §3.2'de açıklanan satın alma verilerini ve abonelik yardımını orada işler.
+- **Open Food Facts**, barkod sorgularını ve ürün aramalarını (§3.5) kendi sunucularında alır.
+- **Supabase, Inc.**, Amerika Birleşik Devletleri'nde yerleşiktir. Yemek fotoğrafları ve yemek açıklamaları (§3.6) ile vücut analizi (§3.7) için sunucu işlevlerini Frankfurt, Almanya (AB) bölgesinde çalıştırır; sayaçları ve anonim kullanıcı kimliklerini tutan veritabanı da Frankfurt'tadır.
+- **Cloudflare**, Supabase'e gelen her isteğin ilk ulaştığı yerdir; isteği Supabase'e iletir (§3.6, §3.7).
+- **Anthropic**, yemek fotoğraflarını ve yemek açıklamalarını (§3.6) ile bir vücut analizinin fotoğraflarını ve bunlarla birlikte gönderilen cinsiyeti (§3.7) analiz eder; bunları Supabase'in Frankfurt bölgesinden alır. Sözleşme ortağımız Anthropic Ireland, Limited'dir; işleme, Amerika Birleşik Devletleri'nde Anthropic, PBC'de gerçekleşir.
+- **Cloudflare, Inc.** (Amerika Birleşik Devletleri), görüş mesajlarını alan Worker'ı çalıştırır (§3.3); **Apple** ise bunları CloudKit'te saklar.
+
+**Amerika Birleşik Devletleri'ne aktarımlar.** Amerika Birleşik Devletleri'nin her şirket için yeterli kabul edilen bir veri koruma düzeyi yoktur. RevenueCat, Supabase, Anthropic ve Cloudflare için aktarım, Avrupa Komisyonu'nun standart sözleşme maddelerine (Karar 2021/914) dayanır; bu maddeler, Ranked'in bu sağlayıcıların hizmet koşullarıyla birlikte kabul ettiği veri işleme koşullarının bir parçasıdır ve bu koşulların İsviçre ve Birleşik Krallık için öngördüğü uyarlamaları da içerir. EU-U.S. veya Swiss-U.S. Data Privacy Framework kapsamındaki bir sertifikaya dayanmıyoruz. Vücut analizi için fotoğraflardan önceki sayfa da size fotoğrafların ABD'ye gittiğini söyler. Güvencelerin bir kopyasını yukarıdaki adresten bizden isteyebilirsiniz.
 
 ---
 
@@ -110,27 +225,46 @@ Egzersiz sayfalarında önce cihazda saklanan bir önizleme görseli gösterilir
 
 Kullanım istatistikleri, planımıza uygulanan PostHog saklama süresi boyunca tutulur. PostHog bize sabit bir ay sayısı belirleme olanağı vermediği için böyle bir süre vaat etmiyoruz; tutulamayacak bir süre yazmak, gizlilik politikasında hiç süre yazmamaktan daha kötüdür.
 
-RevenueCat, abonelik doğrulaması için gerekli olan abonelik ve geçmişi var olduğu sürece satın alma kayıtlarını saklar.
+Satın alma kayıtları, RevenueCat tarafından, abonelik ve geçmişi var olduğu sürece saklanır; bir aboneliği doğrulamak bunu gerektirir.
 
-Cihazınızdaki her şey, uygulamayı silene kadar orada kalır.
+Apple Health'ten gelen uyku ve kalp değerleri saklanmaz: uygulama kapatıldığında silinmiş olurlar.
+
+Yemek fotoğrafları, yemek açıklamaları, vücut fotoğrafları, bunlarla birlikte gönderilen cinsiyet ve yapay zekânın yanıtları Ranked'in sunucu işlevleri tarafından saklanmaz. Ranked telefonunuzda yalnızca §2 ve §3.7'de açıklananları saklar. Supabase'de günde bir kez otomatik bir çalışma şunları siler:
+
+- yemek fotoğraflarının ve yemek açıklamalarının günlük sınırlarına ait sayaçları ve vücut analizlerine ait sayaçları, 30 günden eski olduklarında;
+- yemek fotoğrafları ve yemek açıklamaları için anonim kullanıcı kimliğini, oturum açmalarıyla (IP adresi ve kullanıcı aracısı) birlikte, onunla gönderilen son yemek fotoğrafından veya yemek açıklamasından en geç 91 gün sonra; hiç fotoğraf veya açıklama göndermemiş bir anonim kullanıcı kimliği ise oluşturulmasından 90 ila 91 gün sonra silinir;
+- vücut analizi için anonim kullanıcı kimliğini, oturum açmalarıyla ve sayaçlarıyla birlikte, oluşturulmasından 90 ila 91 gün sonra. Sonraki vücut analizi bu durumda yeni bir kimlikle oturum açar.
+
+Bu süreler, günlük çalışmanın başarılı olduğunu varsayar; biri başarısız olursa bir sonraki çalışma, süresi dolanları siler. *Yerel antrenman verilerini sil* seçeneğini seçerseniz Ranked, yemek fotoğrafları ve yemek açıklamaları için anonim kullanıcı kimliğini daha erken silmeye çalışır (§8). Supabase'in teknik günlükleri §3.6'da açıklandığı gibi saklanır. Anthropic, istekleri ve yanıtları §3.6'da açıklanan istisnalar dışında 30 gün içinde siler.
+
+Bir ürün aramasıyla bulunan ürünler cihazınızda en fazla 30 gün tutulur (§3.5).
+
+Vücut analizlerinizin sonuçları, analizi uygulamada silene kadar cihazınızda kalır; sakladığınız vücut analizi fotoğrafları ise analizi veya yalnızca fotoğraflarını silene kadar kalır. Tüm yerel verileri veya uygulamayı silmek ikisini de kaldırır (§8).
+
+Cihazınızdaki diğer her şey, uygulamada silene veya uygulamayı silene kadar orada kalır.
 
 ---
 
 ## 8. Haklarınız
 
-Analiz onayınızı Ayarlar ▸ Veriler ve gizlilik'ten gerekçe göstermeden istediğiniz zaman geri çekebilirsiniz. Yeni olaylar hemen durur; ancak önceden gönderilen veriler otomatik silinmez ve App Store aboneliğiniz iptal edilmez.
+İstediğiniz zaman şunları yapabilirsiniz:
 
-Yerel antrenman verilerini Ayarlar ▸ Veriler ve gizlilik ▸ *Yerel antrenman verilerini sil* bölümünden veya uygulamayı silerek kaldırabilirsiniz. Aboneliği Apple Hesabınızda ayrıca yönetip iptal edersiniz.
+- **Analiz onayını geri çekin**: Ayarlar ▸ Hesap ve veriler (Account and data). Bu, gerekçe göstermenizi gerektirmeden yeni analiz olaylarını hemen durdurur. Bunun yerine yalnızca kullanım-abonelik bağlantısını kapatabilirsiniz; bu, kullanım paylaşımı açık kalırken yeni ilişkilendirilmiş olayları durdurur. Bu eylemlerden hiçbiri aboneliğinizi iptal etmez veya önceden gönderilmiş olayları otomatik olarak silmez.
+- **Yemek fotoğraflarına ve yemek açıklamalarına verdiğiniz onayı geri çekin**: Ayarlar ▸ Hesap ve veriler (Account and data) ▸ Gizlilik bölümünde **Fotoğrafları ve açıklamaları Claude’a gönder** anahtarıyla. Bunu kapattığınızda hiçbir yemek fotoğrafı veya yemek açıklaması artık gönderilmez: açıklamalar bu durumda telefonunuzda okunur ve Ranked bir sonraki fotoğraftan önce yeniden sorar. O sırada yüklenmekte olan bir fotoğraf veya açıklama yine de gönderilir. Supabase'deki anonim kullanıcı kimliğiniz kalır ve §7'deki sürelerin ardından silinir.
+- **Her vücut analizine kendiniz karar verin.** Bir vücut analizi başlatıp fotoğraflarını çekmedikçe veya seçmedikçe hiçbir şey gönderilmez; uygulamada bunun yerine her zaman fotoğrafsız bir check-in kaydedebilir, kurulum sırasında ise **Sonra**'yı veya **Hayır**'ı seçebilirsiniz. Uygulamadaki ilk vücut analizinden önce verdiğiniz kabul yalnızca telefonunuzda not edilir; *Yerel antrenman verilerini sil* bunu kaldırır ve Ranked bu durumda sonraki vücut analizinden önce yeniden sorar. Gönderilmiş fotoğraflar geri çağrılamaz, ancak sunucu onlardan hiçbir şey saklamaz (§3.7). Bir vücut analizini uygulamada silebilirsiniz; bu, analizin sonucunu ve saklanan fotoğraflarını da siler. Dilerseniz yalnızca fotoğraflarını da kaldırabilirsiniz.
+- **Apple Health erişimini durdurun**: Ayarlar ▸ Apple Health içinde veya Sağlık uygulamasında (§2.1); **kamera erişimini durdurun**: iOS Ayarları'nda.
+- **Yerel antrenman verilerini silin**: Ayarlar ▸ Hesap ve veriler ▸ *Yerel antrenman verilerini sil* bölümünden veya uygulamayı silerek. Bu, vücut ölçüleriniz, vücut check-in'leriniz, vücut analizlerinizin sonuçları, beslenme kayıtlarınız, ürün aramalarının önbelleği, "How did you find Ranked?" sorusuna verdiğiniz yanıt ve fotoğraflarınız dâhil uygulamanın yerel kayıtlarını kaldırır; App Store aboneliğinizi iptal etmez. *Yerel antrenman verilerini sil* ayrıca yemek fotoğraflarına ve yemek açıklamalarına verdiğiniz onayı, vücut analizine verdiğiniz kabulü, bekleyen vücut analizi hatırlatıcısını ve her iki anonim Supabase oturum açma bilgisini (yemekler için ve vücut analizi için) cihazdan kaldırır; Ranked ayrıca yemekler için Supabase'deki anonim kullanıcı kimliğini hemen silmeye çalışır. Bu başarılı olmazsa, örneğin ağ bağlantısı yoksa, §7'deki süreler geçerlidir. Vücut analizi için anonim kullanıcı kimliği hemen silinmez; §7'deki sürenin ardından silinir. Yalnızca uygulamayı silerseniz Supabase'deki her iki anonim kullanıcı kimliği §7'deki sürelerin ardından silinir.
+- **PostHog'a önceden gönderilmiş veriler hakkında bize sorun.** Ranked'te uygulama içi kullanıcı hesabı yoktur, ancak isteğe bağlı sabit satın alma referansı olayları aynı abonelikle ilişkilendirebilir. Yaklaşık bir tarih veya cihaz modeli tek başına profilinizi güvenilir biçimde belirlememize yetmeyebilir. Bizimle iletişime geçin; neleri belirleyebildiğimizi açıklayacak ve doğrulanabilir erişim, düzeltme veya silme taleplerini işleyeceğiz. Apple Hesabınızın giriş bilgilerini e-postayla göndermeyin.
+- **Bir hizmetin tanımlayıcınız altında tuttuğu verilerin bir kopyasını isteyin**, bunları **düzeltmemizi** isteyin veya bir talep incelenirken işlenmelerinin **kısıtlanmasını** isteyin.
+- **Ülkenizdeki bir denetim makamına şikâyette bulunun** — İsviçre'de bu makam Federal Veri Koruma ve Bilgi Komiseridir (FDPIC).
 
-PostHog'a önceden gönderilmiş veriler için **dylan.schmid538@gmail.com** adresine yazın. Ranked, rastgele analiz kimliğini bir hesaba bağlamaz. Yaklaşık tarih veya cihaz modeli profili güvenilir biçimde bulmaya yetmeyebilir. Neleri belirleyebildiğimizi açıklayacak ve doğrulanabilir erişim, düzeltme veya silme taleplerini işleyeceğiz. Apple Hesabınızın giriş bilgilerini göndermeyin.
-
-İşlemenin kısıtlanmasını talep edebilir ve ülkenizdeki denetim makamına şikâyette bulunabilirsiniz; İsviçre'de bu makam Federal Veri Koruma ve Bilgi Komiseridir (FDPIC).
+Bunların herhangi biri için **dylan.schmid538@gmail.com** adresine yazın.
 
 ---
 
 ## 9. Çocuklar
 
-Ranked, **16 yaş ve üzerindeki** kişiler içindir. Derece formülü yaşa bağlı olduğundan kurulumda yaşınızı sorar ve daha küçük kişilere yönelik değildir. 16 yaşından küçük kişilerden bilerek veri toplamayız.
+Ranked, **16 yaş ve üzerindeki** kişiler içindir. Derece formülü yaşa bağlı olduğundan kurulumda yaşınızı sorar ve daha küçük kişilere yönelik değildir. 16 yaşından küçük kişilerden bilerek veri toplamayız. Vücut analizi (§3.7) kurulum sırasında ve uygulamada yalnızca verdiğiniz yaş 18 veya daha büyükse sunulur.
 
 ---
 

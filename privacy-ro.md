@@ -7,43 +7,132 @@ permalink: /privacy/ro/
 
 # Politica de confidențialitate · Calisthenics Skills – Ranked
 
-**Ultima actualizare: 2026-11-05**
+**Ultima actualizare: 2026-11-29**
 
 Această politică descrie ce date colectează Ranked, unde ajung și ce puteți face în privința lor.
 
-Ranked este operată de **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Elveția**, contact **dylan.schmid538@gmail.com**. Ea este operatorul prelucrărilor descrise aici.
+Ranked este operată de **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Elveția**,
+contact **dylan.schmid538@gmail.com**. Monica Dede Schmid este operatorul prelucrărilor
+descrise aici.
 
 ---
 
 ## 1. Pe scurt
 
-**Vârsta, sexul, înălțimea și greutatea dvs. nu părăsesc niciodată dispozitivul.** Formula de calcul al rangului le folosește pe telefon. Nu sunt trimise nici nouă, nici serviciului de analiză.
+**Vârsta, înălțimea și greutatea dvs. nu părăsesc niciodată dispozitivul.** Formula de calcul al rangului le folosește
+pe telefon. Nu sunt trimise nouă și nu sunt trimise serviciului de analiză. Nici sexul dvs. nu părăsește dispozitivul,
+cu excepția cazului în care porniți un bilanț corporal: atunci este trimis împreună cu fotografiile acestuia (§3.7).
+Evaluările dvs. corporale periodice, rezultatele bilanțurilor dvs. corporale, fotografiile dvs. salvate (de profil, de început și de
+progres, precum și fotografiile din bilanțurile corporale pe care alegeți să le păstrați), înregistrările de nutriție și tot ce citește
+Ranked din Apple Health (§2) rămân, de asemenea, pe dispozitivul dvs.
 
-Patru tipuri de date pot părăsi dispozitivul:
+Șapte tipuri de date pot părăsi dispozitivul:
 
-1. **Statistici de utilizare**, pentru a înțelege cum este folosită aplicația. Le puteți dezactiva oricând în aplicație.
-2. **Date despre cumpărături**, pentru verificarea abonamentului App Store. Apple procesează plata; noi nu vedem niciodată detaliile dvs. de plată.
-3. **Mesaje de feedback și asistență**, doar dacă alegeți să le trimiteți. Cu acord separat puteți oferi e-mailul sau telefonul pentru răspuns.
-4. **YouTube (§3.4)**
+1. **Statistici de utilizare**, numai dacă alegeți să le partajați. Partajarea este dezactivată, cu excepția cazului în care o alegeți,
+   iar alegerea o puteți retrage oricând (§3.1).
+2. **Date despre cumpărături**, pentru ca abonamentul App Store să poată fi verificat, și alegerile pe care le faceți în
+   asistența pentru abonamente, dacă o deschideți. Apple procesează plata; noi nu vedem niciodată detaliile dvs. de plată (§3.2).
+3. **Mesaje de feedback și asistență**, numai atunci când alegeți să trimiteți unul. Puteți furniza, de asemenea, o
+   adresă de e-mail sau un număr de telefon, cu consimțământ, pentru un răspuns (§3.3).
+4. **O solicitare de videoclip către YouTube**, numai atunci când porniți un videoclip de instruire (§3.4).
+5. **Un cod de bare al unui produs sau o căutare de produse**, numai atunci când scanați sau introduceți un cod de bare al cărui produs nu este deja
+   salvat pe dispozitivul dvs., sau când căutați produse (§3.5).
+6. **O fotografie a unei mese sau o descriere a unei mese**, numai atunci când înregistrați o masă dintr-o fotografie sau o descrieți în cuvinte și
+   numai după ce v-ați dat acordul în acest sens înainte de prima fotografie (§3.6).
+7. **Fotografii corporale** — una din față și, dacă doriți, una din spate — împreună cu sexul dvs., dacă l-ați indicat, numai
+   atunci când porniți un bilanț corporal în timpul configurării sau în aplicație și faceți sau alegeți fotografiile; o pagină
+   explică acest lucru înaintea primului dvs. bilanț (§3.7).
 
-Ranked nu vă urmărește între alte aplicații sau site-uri, nu afișează reclame și nu citește date din Apple Health.
+Ranked nu vă urmărește între alte aplicații sau site-uri și nu afișează reclame. Citește date
+din Apple Health numai după ce îi cereți acest lucru și nu scrie nimic în Health (§2.1). Folosește
+camera numai când scanați un cod de bare, faceți o fotografie de progres, fotografiați o masă sau faceți fotografiile
+unui bilanț corporal (§2.2).
 
 ---
 
 ## 2. Ce rămâne pe dispozitiv
 
-Următoarele sunt stocate în baza de date a aplicației, pe telefon, și nu sunt transmise:
+Stocate în baza de date proprie a aplicației, pe telefon, și niciodată transmise:
 
-- Fiecare antrenament, serie, repetare, menținere și greutate suplimentară înregistrată
-- Planul și programul de antrenament, mementourile și preferințele
-- Măsurile corporale introduse de dvs. (vârsta, sexul, înălțimea, greutatea)
-- Notele de antrenament
+- Fiecare antrenament, serie, repetare, menținere și greutate suplimentară pe care le înregistrați
+- Planul de antrenament, programul, mementourile și preferințele dvs.
+- Răspunsurile dvs. din configurare, cum ar fi obiectivul, experiența, echipamentul și zilele de antrenament
+- Măsurile dvs. corporale (vârsta, sexul, înălțimea, greutatea), indiferent dacă le-ați introdus sau le-ați preluat
+  din Apple Health (§2.1). Numai sexul dvs. poate fi trimis, împreună cu fotografiile unui bilanț corporal (§3.7).
+- Obiectivul dvs., inclusiv nivelul de grăsime corporală de pornire și cel țintă, precum și nivelul de activitate pe care l-ați ales. Dacă
+  ați preluat nivelul de pornire dintr-un bilanț corporal, obiectivul conține nivelul pe care l-ați confirmat; rezultatul
+  bilanțului în sine este păstrat așa cum este descris mai jos.
+- Evaluările dvs. corporale periodice: data, greutatea și nivelul de grăsime corporală, plus sursa acestui nivel (ales
+  de dvs., estimat dintr-un bilanț corporal sau „Nu știu”). Nivelul de grăsime corporală este un interval aproximativ, cum ar fi „Definit”, niciodată un
+  procent măsurat.
+- Nutriția dvs., dacă activați zona de nutriție: mesele și alimentele pe care le înregistrați, planurile de masă, alimentele
+  pe care le salvați sau le scanați (o scanare este căutată ca la §3.5) și suplimentele pe care le urmăriți. Țintele de calorii și de
+  proteine sunt calculate pe telefon, pe baza profilului și a obiectivului dvs.
+- Notele dvs. de antrenament
 
-Aplicația nu exclude această bază de date din copia de rezervă a dispozitivului. Dacă folosiți iCloud Backup sau o copie de rezervă pe computer, datele de antrenament sunt incluse și revin la restaurare, în condițiile Apple, nu ale noastre.
+Aplicația nu exclude această bază de date din copia de rezervă a dispozitivului. Dacă folosiți iCloud Backup sau o
+copie de rezervă pe computer, datele dvs. de antrenament, de evaluare corporală și de nutriție fac parte din acea copie și
+revin atunci când o restaurați — în condițiile Apple, nu ale noastre.
 
-Ștergerea aplicației șterge toate acestea de pe dispozitiv. Nu le putem recupera, deoarece nu le-am avut niciodată.
+Numele, fotografia de profil, fotografia de început („înainte”) și fotografiile de progres, fotografiile din bilanțurile corporale pe
+care alegeți să le păstrați și rezultatele bilanțurilor dvs. corporale (§3.7: procentul și intervalul estimate, nivelul de grăsime
+corporală, punctele forte și zonele prioritare, precum și rangul de antrenament și Power Level-ul dvs. din acel moment) sunt păstrate
+separat de această bază de date, numai pe acest dispozitiv: cu cea mai puternică protecție a fișierelor din iOS (pot fi citite numai cât timp
+dispozitivul este deblocat), excluse din copiile de rezervă iCloud și de pe computer și niciodată sincronizate sau încărcate.
+Fiecare fotografie este recodificată la salvare, astfel încât locația și celelalte metadate ale originalului nu
+sunt păstrate. Deoarece nu se află într-o copie de rezervă, aceste fotografii și rezultate nu revin atunci când restaurați sau treceți
+pe un dispozitiv nou.
 
-Numele, fotografia de profil și fotografia „înainte” rămân pe acest dispozitiv.
+Widgeturile de pe ecranul principal și de pe ecranul de blocare afișează câteva valori din aplicație, de exemplu rangul dvs.,
+săptămâna de antrenament sau caloriile și proteinele de azi. Le citesc dintr-un scurt rezumat
+pe care aplicația îl păstrează pe dispozitivul dvs. Acest rezumat nu conține nimic din Apple Health, nicio greutate,
+niciun nivel de grăsime corporală și nicio fotografie.
+
+Ștergerea aplicației șterge toate acestea de pe dispozitiv. Nu le putem recupera, deoarece nu le-am avut
+niciodată.
+
+### 2.1 Apple Health (numai citire)
+
+Ranked poate citi două tipuri de date din Apple Health. Mai întâi cere permisiunea dvs. prin iOS și
+nu scrie nimic în Apple Health.
+
+- **Numerele dvs., în timpul configurării.** Dacă atingeți **Importă din Apple Health** pe ecranul pentru numerele dvs.,
+  Ranked cere să citească data nașterii, înălțimea și greutatea dvs. Le citește o singură dată, calculează
+  vârsta dvs. în ani împliniți și completează numerele dvs. Le puteți modifica în continuare. Numerele pe care
+  le confirmați sunt salvate ca numerele pe care le introduceți singur (§2). Data nașterii în sine nu este salvată.
+- **Valorile de somn și de puls, în timpul configurării sau la pagina Corp.** Dacă atingeți **Connect Apple Health** (Conectează Apple Health)
+  pe pagina de configurare corespunzătoare, conectați Apple Health la pagina Corp sau activați **Citește valorile din Apple Health** în
+  Setări ▸ Apple Health, Ranked cere să citească somnul dvs. (durată și ore), pulsul de repaus și
+  variabilitatea ritmului cardiac (HRV). Citește valorile din aproximativ ultimele șase săptămâni și le afișează,
+  împreună cu o estimare a recuperării care este calculată pe telefon.
+  Aceste valori sunt păstrate numai în memoria aplicației cât timp rulează: Ranked nu le salvează, iar
+  widgeturile nu le afișează. Cât timp comutatorul este dezactivat, nu se citește nimic.
+
+Ranked nu trimite date din Apple Health nouă, serviciului de analiză sau altcuiva
+și nu le stochează în iCloud. Puteți retrage accesul oricând în aplicația Health
+(Profile ▸ Apps ▸ Ranked) și puteți dezactiva citirea în Setări ▸ Apple Health.
+
+### 2.2 Camera
+
+Ranked folosește camera numai când o porniți dvs. înșivă, iar iOS vă cere permisiunea
+prima dată:
+
+- **Pentru a scana un cod de bare** de pe ambalajul unui aliment. Imaginea camerei este prelucrată pe telefon pentru a citi
+  numărul. Imaginea nu este salvată și nu este trimisă; numai numărul poate fi căutat, așa cum este descris
+  la §3.5. Puteți, de asemenea, să tastați numărul.
+- **Pentru a face o fotografie de progres** în timpul unei evaluări corporale periodice. Fotografia este stocată numai pe dispozitivul dvs., așa cum este
+  descris la §2. Puteți, de asemenea, să alegeți în schimb o fotografie din bibliotecă.
+- **Pentru a fotografia o masă**, dacă înregistrați o masă dintr-o fotografie în zona de nutriție. Fotografia este
+  trimisă spre analiză, așa cum este descris la §3.6, și nu este salvată. Puteți, de asemenea, să alegeți în schimb o fotografie din
+  bibliotecă.
+- **Pentru a face fotografiile unui bilanț corporal**, în timpul configurării sau în aplicație. Fotografiile sunt trimise pentru
+  estimare, așa cum este descris la §3.7, și sunt salvate pe telefonul dvs. numai dacă alegeți **Keep photo** (Păstrează fotografia).
+  Cât timp vă poziționați pentru o fotografie, imaginea camerei este verificată pe telefonul dvs. în privința posturii și a luminii;
+  nimic din această verificare nu este trimis. Puteți, de asemenea, să alegeți în schimb fotografii din bibliotecă.
+
+În afară de bilanțul corporal de la §3.7 și de verificarea posturii aferente, efectuată pe telefonul dvs., Ranked nu analizează
+fotografii ale corpului dvs. Puteți retrage
+accesul la cameră în orice moment în Setări iOS.
 
 ---
 
@@ -51,40 +140,326 @@ Numele, fotografia de profil și fotografia „înainte” rămân pe acest disp
 
 ### 3.1 Statistici de utilizare (PostHog)
 
-Analiza este dezactivată implicit. Numai dacă vă dați acordul explicit la configurare sau ulterior în Setări, Ranked trimite către PostHog în UE evenimente privind configurarea, evaluarea inițială, schimbările de rang și etapă (cu abilitatea și etapa), ecranul de cumpărare, achizițiile și ecranele deschise. Evenimentele antrenamentelor în timp real includ începutul, finalizarea sau abandonarea, secundele scurse, numărul de seturi înregistrate, numărul de abilități diferite și dacă a fost primul antrenament finalizat. Nu includ exerciții individuale, repetări, greutăți sau note. Vârsta, sexul, înălțimea și greutatea corporală nu sunt transmise. PostHog primește și informații tehnice obișnuite despre dispozitiv, iOS, aplicație și limbă, precum și adresa IP, din care se poate deduce o locație aproximativă. Un identificator aleatoriu este creat după consimțământ. Îl puteți retrage în Setări ▸ Date și confidențialitate; noile evenimente se opresc, dar datele deja trimise nu sunt șterse automat.
+Folosim **PostHog**, găzduit în **Uniunea Europeană**, pentru a înțelege cum este folosită aplicația. Aplicația
+îi trimite o listă fixă de evenimente:
 
-Aplicația poate raporta și faza abonamentului, accesul curent, starea reînnoirii și dacă a fost detectată o anulare sau o problemă de facturare. Aceste observații nu constituie dovada unei debitări și sunt trimise doar cât timp analiza este activată.
+- la ce pas al configurării ați ajuns, pe care l-ați finalizat sau de la care v-ați întors și cât a durat fiecare;
+- unele răspunsuri din configurare, numai ca opțiuni fixe sau numere: unde ați aflat de Ranked (unul dintre cele nouă răspunsuri
+  fixe la „How did you find Ranked?”, cum ar fi Instagram, App Store sau prieteni ori familie), tipul de obiectiv, nivelul
+  echipamentului dvs., zilele de antrenament pe săptămână, exercițiile pe sesiune, obstacolul dvs. principal, dacă ați răspuns la
+  întrebările de comparație și de forță, ce ați ales pe pagina bilanțului corporal (fotografie, mai târziu, nu sau oprit în timp ce
+  fotografiile erau analizate), cum ați stabilit nivelul de grăsime corporală de pornire (din bilanțul corporal, manual sau
+  „Nu știu”), tipul de obiectiv corporal pe care l-ați ales și ce imagine-țintă fixă a aplicației ați selectat (numai numele ei
+  în aplicație, fără niciun număr și nicio valoare corporală), dacă ați început testul de forță, ce ați răspuns când aplicația
+  v-a spus dacă obiectivul dvs. este realist în intervalul de timp ales, dacă ați modificat țintele de calorii și de proteine
+  propuse (numai da sau nu), dacă ați atins **Connect Apple Health** (Conectează Apple Health) pe pagina sa de configurare, ce primă
+  sesiune ați ales, dacă ați activat mementourile și dacă ați făcut promisiunea de la sfârșitul configurării. Măsurile corporale,
+  sexul dvs., fotografiile corporale, estimarea, nivelul de grăsime corporală în sine, valorile de calorii sau de proteine și textul
+  liber nu fac niciodată parte din aceasta;
+- ce a rezultat din evaluarea inițială: câte linii de abilități și etape ați revendicat, ce abilitate
+  ați ales ca obiectiv, rangul dvs. de pornire și rangul fiecăreia dintre cele șase regiuni ale corpului dvs.;
+- când a fost afișat ecranul de cumpărare sau a fost închis, ce versiune a lui, ce planuri, prețuri,
+  monedă și țară App Store a afișat și când a fost începută, finalizată sau
+  restaurată o cumpărare — cu produsul și oferta în cauză; când aplicația observă ulterior o perioadă de probă activă
+  sau o perioadă de abonament plătit, dacă accesul este activ sau expirat, opțiunea de reînnoire și
+  dacă a fost detectată o anulare sau o problemă de facturare, cu produsul și dacă este o cumpărare
+  în sandbox (aceasta nu este o evidență a fiecărei debitări și nu este trimisă cât timp aplicația este
+  închisă). Evenimentele despre cumpărături, starea abonamentului și asistența pentru abonamente (§3.2) sunt trimise numai cât timp este activată și legătura cu
+  abonamentul dvs. (mai jos);
+- când s-a schimbat rangul dvs. și ce abilitate l-a declanșat;
+- când ați trecut o etapă — ce abilitate, ce etapă și dacă provine dintr-o serie înregistrată, un antrenament
+  completat retroactiv sau o revendicare manuală;
+- când selectați un plan de antrenament (numai numărul de zile de antrenament pe săptămână și de exerciții) și
+  când deschideți o sesiune de antrenament (numai dacă este reluată, de unde ați deschis-o și
+  numărul de exerciții planificate);
+- ce ecrane și funcții deschideți și când un antrenament în timp real începe, se încheie sau este abandonat.
+  Aceste evenimente de antrenament includ secundele scurse, numărul de serii înregistrate, numărul de abilități
+  diferite folosite și dacă a fost primul dvs. antrenament în timp real finalizat. Nu includ
+  numele exercițiilor individuale, repetările, menținerile, greutățile suplimentare sau notele;
+- cum folosiți bilanțul corporal și zona de nutriție, fără nicio valoare: când un bilanț corporal este început (și de unde, de
+  exemplu din memento), finalizat (cu numărul de fotografii și cât a durat), eșuat (numai tipul motivului, cum ar fi lipsa
+  rețelei) sau șters; când este înregistrată o masă și în ce mod (căutare, cod de bare, fotografie, manual sau din alimentele
+  recente), când o căutare nu a găsit nimic (numai modul și tipul motivului) și când vă modificați țintele de nutriție sau
+  obiectivul (numai unde l-ați modificat și tipul de obiectiv);
+- când aplicația cere iOS permisiunea pentru notificări sau pentru Apple Health și dacă ați acordat-o, când activați sau
+  dezactivați un memento și când schimbați limba aplicației (din care în care).
 
-Cu consimțământul dumneavoastră, evenimentele de utilizare înregistrează și când selectați un plan de antrenament și când deschideți o sesiune de antrenament. Selectarea planului include doar numărul de zile de antrenament pe săptămână și de exerciții; deschiderea sesiunii include doar dacă este reluată, sursa de acces și numărul de exerciții prescrise. Conținutul complet al planurilor, programele, exercițiile individuale și notițele de antrenament rămân pe dispozitivul dumneavoastră.
+Software-ul PostHog din aplicație atașează, de asemenea, informații tehnice standard fiecărui eveniment —
+cum ar fi modelul dispozitivului, versiunea iOS, versiunea aplicației, limba și fusul orar. Aplicația adaugă
+limba pe care ați ales-o în Ranked și dacă a fost instalată din App Store sau dintr-o versiune de test.
 
-> Opțional: Partajează utilizarea aplicației, abilitățile evaluate, rangul, activitatea de antrenament cu PostHog pentru a îmbunătăți Ranked. Asociem această utilizare și cu perioada ta de probă și abonamentul tău printr-o referință de achiziție aleatorie. Fără nume sau notițe de antrenament. Poți schimba oricând în Configurări.
+**Locație aproximativă:** Ca orice serviciu de internet, PostHog primește adresa IP a fiecărei solicitări. PostHog deduce din
+aceasta o locație aproximativă — țara, regiunea și orașul, niciodată poziția dvs. exactă — și o stochează, împreună cu adresa IP,
+odată cu evenimentele. Ranked nu vă cere locația și nu folosește serviciile de localizare ale iPhone-ului dvs.
 
-După consimțământul dvs. voluntar pentru analiză, PostHog creează un identificator aleatoriu persistent pentru a grupa evenimentele de utilizare. Dacă sunteți de acord și cu asocierea utilizării cu abonamentul, Ranked trimite către PostHog o valoare stabilă, obținută prin funcția hash din identificatorul aleatoriu al instalării generat de RevenueCat, pentru a corela folosirea aplicației cu rezultatul perioadei de probă sau al abonamentului. Datele sunt pseudonime, nu anonime: evenimentele pot fi asociate în continuare aceleiași persoane. Nu sunt transmise nume, adrese de e-mail, ID-uri Apple, chitanțe sau notițe de antrenament. Puteți retrage separat consimțământul pentru analiza utilizării și pe cel pentru asocierea cu abonamentul în Setări ▸ Date și confidențialitate. Retragerea oprește asocierile noi, dar nu șterge automat datele anterioare.
+**Unde ați aflat de Ranked:** Răspunsul dvs. la „How did you find Ranked?” este păstrat pe dispozitivul dvs., astfel încât întrebarea
+este pusă o singură dată. Cu consimțământul dvs., este trimis împreună cu evenimentul pasului de configurare respectiv, iar de atunci
+aplicația îl adaugă la fiecare eveniment ulterior (`acquisition_source`), pentru ca noi să putem vedea cum află oamenii de Ranked.
+Este trimis numai ca parte a evenimentelor: Ranked nu îl setează ca proprietate a unui profil la PostHog. *Șterge datele locale de
+antrenament* (§8) elimină răspunsul stocat.
+
+**Ce nu se găsește acolo:** niciun nume, nicio dată de contact din formularul de feedback, niciun identificator al Contului Apple,
+nicio vârstă, niciun sex, nicio înălțime sau greutate, nicio dată din Apple Health, nicio fotografie, nicio estimare a grăsimii
+corporale, niciun punct forte, nicio zonă prioritară sau nicio notă dintr-un bilanț corporal, nicio descriere de masă, nicio înregistrare de
+nutriție și nicio înregistrare individuală de antrenament.
+
+**Cum sunt grupate evenimentele:** După ce alegeți să partajați datele de utilizare, PostHog generează pe dispozitivul dvs. un
+identificator aleatoriu persistent și grupează evenimentele sub acesta. Dacă sunteți de acord și cu asocierea utilizării
+cu perioada de probă și abonamentul dvs., Ranked trimite către PostHog o referință stabilă, cu hash, derivată din
+identificatorul aleatoriu de instalare al RevenueCat. Aceasta ne permite să punem în legătură utilizarea produsului cu rezultatele
+abonamentului, fără a trimite un nume, o adresă de e-mail, un Cont Apple, o chitanță de cumpărare sau notele de antrenament.
+Referința este pseudonimă, nu anonimă: evenimentele asociate cu ea pot în continuare privi
+aceeași persoană. Datele de contact din feedback nu sunt transmise către PostHog.
+
+**Alegerea dvs.:** Analiza este dezactivată implicit. Când deschideți aplicația prima dată și o singură dată pentru sportivii existenți
+care nu au ales încă, Ranked vă întreabă o singură dată. Această alegere acoperă atât partajarea activității în aplicație, cât și
+asocierea ei cu perioada de probă și abonamentul dvs., iar ecranul spune acest lucru. Ulterior puteți
+modifica independent partajarea utilizării și asocierea cu abonamentul în Setări ▸ Cont și date.
+Dezactivarea partajării utilizării oprește evenimentele noi și închide conexiunea de analiză; dezactivarea numai a
+asocierii cu abonamentul oprește noile evenimente asociate. Alegerile sunt stocate pe dispozitivul dvs. și se păstrează la
+actualizările aplicației. Retragerea nu șterge automat evenimentele deja trimise.
 
 ### 3.2 Cumpărături (Apple și RevenueCat)
 
-Abonamentele sunt vândute și facturate de **Apple** prin App Store. Nu vedem niciodată detaliile dvs. de plată, contul Apple sau numele dvs.
+Abonamentele sunt vândute și facturate de **Apple** prin App Store. Nu vedem niciodată detaliile dvs. de plată,
+Contul dvs. Apple sau numele dvs.
 
-Pentru a verifica dacă abonamentul este activ, aplicația folosește **RevenueCat**. RevenueCat primește înregistrarea cumpărării din App Store — produsul cumpărat, data începerii și data expirării — împreună cu informații tehnice standard, precum versiunea iOS și a aplicației. Identifică instalarea printr-un identificator aleatoriu generat de RevenueCat și stocat pe dispozitiv. Nu îi transmitem numele, adresa de e-mail sau altă identitate; Ranked nu are conturi, deci nu există o asemenea identitate de transmis.
+Pentru a afișa oferta curentă și a verifica dacă abonamentul dvs. este activ, aplicația folosește
+**RevenueCat**. Aplicația contactează RevenueCat la pornire, inclusiv înainte de orice cumpărare. RevenueCat
+primește înregistrarea cumpărării din App Store pentru abonamentul dvs. — produsul cumpărat, data începerii
+și data expirării — împreună cu informații tehnice standard, precum versiunea iOS și
+versiunea aplicației. Identifică instalarea dvs. printr-un identificator aleatoriu pe care îl generează singur și
+îl stochează pe dispozitivul dvs. Nu transmitem către RevenueCat numele dvs., adresa de e-mail sau vreo altă
+identitate și, deoarece Ranked nu are conturi, nu există nicio identitate de transmis.
 
-Când apăsați **Restaurare cumpărături**, aplicația cere de la Apple cumpărăturile făcute cu contul Apple conectat pe dispozitiv și transmite rezultatul către RevenueCat în același mod.
+Când atingeți **Restaurează cumpărăturile**, aplicația cere de la Apple cumpărăturile făcute cu Contul
+Apple conectat pe dispozitiv și transmite rezultatul către RevenueCat în același mod.
 
-### 3.3 Mesaje de feedback și asistență (Cloudflare și CloudKit)
+Asistența pentru abonamente este oferită prin RevenueCat Customer Center. Când îl deschideți, RevenueCat
+prelucrează acțiunile de asistență pe care le alegeți și orice selecție opțională din sondaj, împreună cu referința dvs.
+de achiziție, pentru a vă soluționa cererea. Acest serviciu este separat de formularul de feedback din §3.3; mesajele
+și datele de contact din acel formular nu sunt trimise către RevenueCat. Cu consimțământul dvs. voluntar pentru analiza
+utilizării și pentru asocierea cu abonamentul, Ranked trimite către PostHog categorii fixe de acțiuni de asistență, fără
+text liber sau date de contact. Răspunsurile la sondaje nu sunt trimise către PostHog în această versiune. Deschiderea
+gestionării abonamentului nu confirmă anularea, iar finalizarea unei cereri de rambursare nu confirmă aprobarea unei
+rambursări.
 
-Dacă trimiteți feedback sau o cerere de asistență, Ranked transmite mesajul, categoria și sursa către un Cloudflare Worker. Acesta le stochează în baza de date publică Apple CloudKit folosind o cheie privată de server. Nu trebuie să vă conectați la iCloud pentru a trimite un mesaj. Cloudflare Worker folosește adresa de rețea a cererii pentru o limită tehnică împotriva abuzurilor; nici adresa inițială, nici o amprentă a ei nu sunt stocate în înregistrarea de feedback din CloudKit. Puteți consimți separat să furnizați o adresă de e-mail sau un număr de telefon pentru a primi un răspuns în afara aplicației. Mesajele și datele de contact nu sunt trimise către PostHog sau RevenueCat și nu sunt asociate unui cont din aplicație. Prelucrăm mesajul pentru a răspunde cererii dumneavoastră și datele de contact opționale pe baza consimțământului dumneavoastră. În prezent nu este aplicată o perioadă fixă de ștergere automată pentru mesaje sau datele de contact. Puteți solicita accesul sau ștergerea la **dylan.schmid538@gmail.com**.
+### 3.3 Feedback și asistență (Cloudflare și CloudKit)
+
+Dacă alegeți să trimiteți feedback sau o cerere de asistență, Ranked trimite mesajul, categoria și
+sursa către un Cloudflare Worker. Worker le stochează în baza de date publică CloudKit a Apple, folosind o
+cheie privată de server. Nu trebuie să vă conectați la iCloud pentru a trimite un mesaj. Cloudflare Worker
+folosește adresa de rețea a solicitării pentru o limită tehnică împotriva abuzurilor; nici adresa brută, nici o
+valoare hash a ei nu este stocată în înregistrarea de feedback din CloudKit. Puteți fi de acord, separat, să includeți o
+adresă de e-mail sau un număr de telefon, astfel încât să vă putem răspunde în afara aplicației. Mesajele și datele de contact nu
+sunt trimise către PostHog sau RevenueCat și nu sunt legate de un cont din aplicație. Prelucrăm mesajul pentru a
+răspunde cererii dvs., iar datele de contact opționale, cu consimțământul dvs. În prezent nu se aplică nicio perioadă fixă
+de ștergere automată pentru mesaje sau date de contact. Puteți solicita accesul sau ștergerea
+scriind la **dylan.schmid538@gmail.com**.
 
 ### 3.4 Videoclipuri de instruire (YouTube)
 
-Paginile exercițiilor afișează mai întâi o imagine de previzualizare stocată local. Numai când atingeți **Vezi video**, Ranked încarcă playerul YouTube încorporat. La această solicitare, Google/YouTube primește adresa dvs. de rețea, datele solicitării din browser și player, ID-ul fix al videoclipului și o referință care identifică aplicația Ranked. Ranked nu adaugă numele, măsurătorile corporale, jurnalul sau planul de antrenament și nici identificatorii PostHog sau RevenueCat. Puteți folosi exercițiul fără a încărca videoclipul. Linkul separat **Vezi pe YouTube** vă scoate din Ranked. [Politica de confidențialitate Google](https://policies.google.com/privacy) descrie prelucrarea și păstrarea datelor de către Google; Ranked nu poate șterge datele deținute de YouTube.
+Paginile exercițiilor afișează o casetă video desenată de aplicație, iar întrebările de forță din configurare afișează un desen al
+exercițiului cu un simbol de redare și textul „Video from YouTube”. Nu se încarcă nimic de pe YouTube când se deschide o pagină:
+numai când atingeți caseta sau desenul pentru a reda videoclipul, Ranked încarcă playerul YouTube încorporat; în configurare, clipul
+este apoi redat fără sunet și în buclă, pe aceeași pagină. Încărcarea playerului furnizează către Google/YouTube adresa dvs. de rețea și
+datele solicitării de browser/player, ID-ul fix al videoclipului și un referer al aplicației care identifică Ranked. Ranked
+nu adaugă numele dvs., măsurile corporale, jurnalul de antrenament, planul de antrenament, identificatorul PostHog sau
+identificatorul RevenueCat. Puteți folosi exercițiul fără a încărca videoclipul. Linkul separat
+**Vezi pe YouTube** vă scoate din Ranked. [Politica de confidențialitate Google](https://policies.google.com/privacy)
+descrie prelucrarea și păstrarea datelor de către Google; Ranked nu poate șterge datele deținute de YouTube.
+
+### 3.5 Căutarea codului de bare și căutarea de produse (Open Food Facts)
+
+Când scanați un cod de bare de pe ambalajul unui aliment sau îl tastați, Ranked caută mai întâi printre alimentele salvate
+pe dispozitivul dvs. Numai dacă produsul nu se află acolo, aplicația trimite o singură solicitare către **Open Food
+Facts** (world.openfoodfacts.org), o bază de date deschisă despre alimente. Solicitarea conține numărul codului de bare,
+câmpurile de produs de care are nevoie aplicația (denumire, valori nutriționale, dimensiunea și unitatea porției) și o etichetă
+a aplicației, cu numele aplicației, versiunea ei și adresa paginii sale din App Store. Ca orice solicitare de internet, furnizează și către Open Food Facts adresa dvs. de rețea.
+Nu conține niciun identificator, nicio dată corporală și nimic din jurnalele dvs. Imaginea camerei
+folosită pentru scanare nu este trimisă. Când înregistrați un produs găsit astfel, acesta este salvat pe dispozitivul dvs.,
+astfel încât o nouă scanare nu necesită nicio solicitare.
+
+În zona de nutriție puteți, de asemenea, să căutați în Open Food Facts produse ambalate cu **Caută produse**. Căutarea este trimisă
+numai când o confirmați (cu butonul sau cu Return), niciodată în timp ce tastați, și de cel mult zece ori pe minut. Solicitarea
+conține cuvintele pe care le-ați tastat, limba aplicației, câmpurile de produs de care are nevoie aplicația și aceeași etichetă a
+aplicației și furnizează către Open Food Facts adresa dvs. de rețea; nu conține niciun identificator, nicio dată corporală și nimic
+din jurnalele dvs. Produsele găsite sunt păstrate într-un cache pe dispozitivul dvs. cel mult 30 de zile (cel mult 500 de produse),
+care nu face parte din copiile dvs. de rezervă, astfel încât aceeași căutare în acest interval nu necesită o nouă solicitare.
+*Șterge datele locale de antrenament* (§8) elimină acest cache.
+
+Politica de confidențialitate proprie a Open Food Facts se aplică serverelor sale.
+
+### 3.6 Fotografia unei mese și descrierea unei mese (Supabase și Anthropic)
+
+Dacă zona de nutriție este activată, puteți înregistra o masă dintr-o fotografie (**Photo**, adică fotografie) sau o puteți descrie în cuvinte
+(**Text**). Înainte de prima fotografie, Ranked vă spune: „Fotografia sau descrierea ta este trimisă către Claude, serviciul AI al Anthropic, pentru a recunoaște alimentul. Ranked nu salvează nici una, nici alta. Poți retrage consimțământul în Setări.” O fotografie este trimisă numai după ce atingeți **Trimite fotografia**. Dacă atingeți
+**Anulează**, nu se trimite nimic. Cum puteți retrage acest consimțământ este descris la §8.
+
+Fără acest consimțământ, o descriere nu părăsește niciodată telefonul dvs.: Ranked o citește cu propria sa listă de alimente de pe
+dispozitiv. Cu acest consimțământ, o descriere este trimisă când atingeți **Analizează**. În lista alimentelor recunoscute puteți,
+de asemenea, să corectați propoziția care descrie ce a fost recunoscut și să o trimiteți din nou ca descriere (**Analizează din nou**).
+
+Ce se întâmplă cu fotografia unei mese sau cu descrierea unei mese:
+
+- Ranked micșorează o fotografie pe telefonul dvs. (cel mult 1.024 de pixeli pe latura lungă) și o transformă
+  într-o imagine nouă, fără locație sau alte metadate. Ranked nu stochează fotografia pe
+  telefonul dvs. Dintr-o descriere, Ranked elimină caracterele de control și trimite cel mult primele 500 de caractere.
+- Aplicația trimite fotografia sau descrierea, împreună cu limba aplicației (de exemplu „de-CH”), către o funcție de server a Ranked la
+  **Supabase** (`food-scan`). Pentru aceasta, aplicația se
+  conectează anonim la Supabase, cu un ID de utilizator aleatoriu creat de Supabase. Acesta nu este un cont:
+  nu conține niciun nume, nicio adresă de e-mail și niciun Cont Apple. Autentificarea este păstrată în keychain-ul iPhone-ului
+  și poate rămâne acolo după ștergerea aplicației.
+- Fiecare solicitare către Supabase ajunge mai întâi în rețeaua **Cloudflare** și este transmisă de acolo
+  către Supabase. Aplicația fixează funcția de server în regiunea Supabase din **Frankfurt,
+  Germania (UE)**; potrivit Supabase, o funcție fixată într-o regiune nu este mutată în altă
+  regiune, nici măcar în timpul unei întreruperi. Baza de date a Supabase, care conține contoarele și
+  ID-ul de utilizator anonim descris mai jos, se află, de asemenea, în Frankfurt.
+- Din Frankfurt, funcția de server transmite fotografia sau descrierea și limba către **Anthropic** și modelul său AI Claude,
+  cu o instrucțiune fixă de a enumera alimentele și băuturile și de a estima greutatea lor în grame și valorile lor nutriționale.
+  Anthropic primește fotografia sau descrierea și limba, dar nu ID-ul dvs. de utilizator, adresa dvs. de rețea sau alte date de la
+  Ranked.
+- Anthropic răspunde cu denumirile alimentelor în limba dvs. și în engleză, grame estimate, o valoare de încredere,
+  valori nutriționale estimate la 100 g, indicația dacă un aliment este un preparat, o parte dintr-un preparat sau un produs
+  ambalat și o propoziție care descrie ce a fost recunoscut. Pe telefonul dvs., Ranked asociază fiecare aliment cu propriile liste
+  de alimente și afișează rezultatul, iar dvs. îl corectați și îl confirmați. Numai intrările pe care le confirmați sunt
+  salvate pe telefonul dvs. — cu valorile din listele de alimente ale aplicației sau, acolo unde niciun aliment nu corespunde,
+  cu valorile estimate, pe care aplicația le marchează ca estimate.
+- Funcția de server nu salvează fotografia, descrierea, limba sau răspunsul și nu le scrie în jurnalul său.
+  Pentru fiecare apel, jurnalul său conține numai starea rezultatului, durata, dacă a fost trimisă o fotografie sau o descriere,
+  numărul de alimente recunoscute sau, dacă nu a fost recunoscut niciunul, tipul de motiv, și volumul de procesare AI utilizat
+  (tokeni de intrare și de ieșire, inclusiv cei ai instrucțiunii fixe pe care Anthropic îi reutilizează dintr-un cache de scurtă
+  durată). Nu conține nicio fotografie, nicio descriere, niciun răspuns al AI și niciun ID de utilizator.
+- Pentru o limită zilnică per utilizator și una pentru toți utilizatorii, Supabase stochează ID-ul dvs. de utilizator aleatoriu, data
+  și numărul de fotografii și de descrieri trimise în ziua respectivă. Cât timp sunt păstrate aceste contoare este descris
+  la §7.
+- La fiecare conectare anonimă, Supabase stochează adresa IP și user agent-ul solicitării
+  (numele și versiunea aplicației și un identificator al sistemului iOS). Acestea sunt păstrate cel mult cât
+  ID-ul de utilizator anonim (§7).
+- Ca orice solicitare de internet, solicitarea furnizează către Supabase adresa dvs. de rețea. Supabase păstrează, de asemenea,
+  jurnale tehnice ale platformei sale, dintre care unele conțin adresa IP, de exemplu cele ale solicitărilor primite
+  și ale conectărilor. Pentru planul nostru actual, Supabase indică o perioadă de păstrare a jurnalelor de 1 zi pentru API-ul și
+  baza sa de date; Supabase nu indică dacă aceeași perioadă se aplică și celorlalte jurnale ale sale,
+  precum cele ale conectărilor și ale funcțiilor de server. Anthropic declară că șterge solicitările și răspunsurile API-ului său
+  în termen de 30 de zile; mai mult timp numai atunci când este necesar pentru aplicarea politicii sale de utilizare (atunci până
+  la 2 ani) sau când legea o impune. Potrivit termenilor săi, Anthropic nu le poate folosi pentru a-și antrena modelele.
+  [Politica de confidențialitate a Anthropic](https://www.anthropic.com/legal/privacy) ·
+  [Politica de confidențialitate a Supabase](https://supabase.com/privacy).
+
+Fotografiile meselor și descrierile meselor nu sunt trimise către PostHog sau RevenueCat. Puteți înregistra alimente fără o fotografie
+sau o descriere trimisă către Anthropic în orice moment: căutați-le, scanați un cod de bare sau descrieți-le fără consimțământul de mai sus.
+
+### 3.7 Bilanțul corporal: estimarea grăsimii corporale din fotografii (Supabase și Anthropic)
+
+Bilanțul corporal vă estimează grăsimea corporală dintr-o fotografie a corpului dvs. din față și, dacă doriți, dintr-o a doua
+fotografie din spate și numește două puncte forte și două zone prioritare dintre șase regiuni ale corpului (umeri, piept, spate,
+brațe, abdomen și picioare). Îl puteți face în timpul configurării, înainte de a alege nivelul de grăsime corporală de pornire, și mai
+târziu în aplicație, unde Ranked vă sugerează un nou bilanț la fiecare patru săptămâni. Este oferit numai dacă vârsta pe care ați
+indicat-o în configurare este de 18 ani sau mai mult. Este opțional: în timpul configurării puteți atinge **Mai târziu**, **Nu** sau
+**Continue without a scan** (Continuă fără scanare) ori puteți alege singur nivelul; în aplicație puteți oricând să
+înregistrați în schimb o evaluare corporală periodică fără fotografii (**Log without a photo**).
+
+Înainte de a fi trimis ceva, o pagină vă spune unde ajung fotografiile: „Your photos and your sex go to Anthropic’s AI service Claude
+in the USA.” (Fotografiile tale și sexul tău ajung la serviciul AI Claude al Anthropic, în SUA.) — sau, dacă nu v-ați indicat sexul,
+„Your photos go to Anthropic’s AI service Claude in the USA.” (Fotografiile tale ajung la serviciul AI Claude al Anthropic, în SUA.) —
+și că Ranked păstrează o fotografie numai dacă alegeți să o păstrați, numai pe acest iPhone. În timpul configurării, această pagină
+apare înainte de scanare, iar camera se deschide numai când atingeți **Fă o fotografie** (pe un dispozitiv fără cameră,
+butonul se numește **Adaugă o fotografie** și vă oferă biblioteca foto). În aplicație,
+pagina apare înaintea primului dvs. bilanț, cu excepția cazului în care ați făcut deja unul în timpul configurării, iar dvs. vă dați
+acordul cu **Continuă**; Ranked notează acest lucru pe telefonul dvs. și deschide bilanțurile ulterioare direct cu camera. iOS cere
+accesul la cameră prima dată când se deschide camera; puteți, de asemenea, să alegeți fotografii din bibliotecă. Fotografiile sunt
+trimise numai după ce le-ați făcut sau ales și ați răspuns dacă doriți să le păstrați. Faptul că faceți sau alegeți fotografiile unui
+bilanț reprezintă consimțământul dvs. pentru acel bilanț; fără acesta, nu se trimite nimic.
+
+Cât timp vă poziționați pentru o fotografie, Ranked verifică postura și lumina în imaginea camerei, pe telefonul dvs. Pentru un
+bilanț ulterior, vă arată prin cameră ultimele fotografii păstrate, astfel încât să puteți sta în aceeași poziție, și compară postura
+pe telefonul dvs. Nimic din toate acestea nu este trimis.
+
+Ce se întâmplă cu fotografiile unui bilanț corporal:
+
+- Ranked transformă fiecare fotografie într-o imagine nouă, fără locație sau alte metadate, și, pentru trimitere, o micșorează pe
+  telefonul dvs. (cel mult 1.200 de pixeli pe latura lungă).
+- Aplicația trimite fotografia din față, fotografia din spate, dacă ați făcut una, și sexul dvs. așa cum l-ați indicat în
+  configurare („male” sau „female”, adică masculin sau feminin) sau niciun sex dacă nu ați indicat niciunul, într-o singură
+  solicitare către o funcție de server a Ranked la **Supabase** (`body-photo`). Pentru aceasta, aplicația se conectează anonim la
+  Supabase, cu propriul ID de utilizator aleatoriu creat de Supabase, separat de cel pentru fotografiile meselor (§3.6). Acesta nu
+  este un cont: nu conține niciun nume, nicio adresă de e-mail și niciun Cont Apple. Autentificarea este păstrată în keychain-ul
+  iPhone-ului și poate rămâne acolo după ștergerea aplicației.
+- Solicitarea ia același drum ca la §3.6: ajunge mai întâi în rețeaua **Cloudflare**, iar aplicația fixează funcția de server în
+  regiunea Supabase din **Frankfurt, Germania (UE)**, unde se află și baza de date cu contoarele și ID-ul de utilizator anonim
+  descris mai jos.
+- Din Frankfurt, funcția de server transmite fotografiile și sexul dvs. către **Anthropic** și modelul său AI Claude, cu o
+  instrucțiune fixă de a aprecia numai compoziția corporală vizibilă, de a estima procentul de grăsime corporală și de a numi cele
+  două regiuni cele mai dezvoltate și cele două regiuni în care antrenamentul ar face cea mai vizibilă diferență, fiecare comparată
+  cu restul aceluiași corp, fără a judeca aspectul și fără a vă compara cu alte persoane. Fără o fotografie din spate, spatele nu
+  este apreciat. Dacă nu ați indicat sexul, funcția de server îi transmite lui Claude „male”, deoarece estimarea a fost testată
+  numai astfel; această valoare nu provine de la dvs. Anthropic primește fotografiile și această informație, dar nu ID-ul dvs. de
+  utilizator, adresa dvs. de rețea, vârsta, înălțimea sau greutatea dvs. ori alte date de la Ranked. Fotografiile nu sunt folosite
+  pentru a vă identifica.
+- Anthropic răspunde cu un procent estimat de grăsime corporală și un interval, două puncte forte și două zone prioritare și,
+  pentru fiecare regiune pe care a putut-o vedea, o scurtă notă de antrenament aleasă dintr-o listă fixă (cât de dezvoltată este
+  regiunea în comparație cu restul aceluiași corp și următorul accent al antrenamentului, de exemplu „umerii posteriori”), sau cu
+  informația că fotografiile nu arată suficient. Funcția de server transmite mai departe numai răspunsurile care respectă această
+  listă fixă; cuvintele pe care le citiți sunt ale aplicației. Ranked vă arată un interval, un nivel de grăsime corporală, dacă ați
+  indicat sexul, și regiunile și notele lor în cuvinte — niciodată un scor, o notă sau un număr pe regiune. În timpul configurării
+  confirmați nivelul sau alegeți altul. Dacă răspunsul nu numește clar regiunile sau notele, Ranked nu afișează niciuna.
+- Rezultatul este o estimare aproximativă făcută de o AI din una sau două fotografii. Nu este o măsurătoare, nu este o evaluare
+  medicală și nu este un diagnostic.
+- Pe telefonul dvs., Ranked salvează rezultatul bilanțului: data, procentul și intervalul estimate, nivelul de grăsime corporală,
+  punctele forte și zonele prioritare, notele de antrenament pe regiune, dacă a existat o fotografie din spate, precum și rangul de antrenament și Power Level-ul dvs.
+  din acel moment, astfel încât următorul bilanț să poată fi comparat cu acesta; în plus, o evaluare corporală periodică (§2). Un
+  bilanț din configurare este salvat numai când finalizați configurarea. Fotografiile sunt salvate numai dacă alegeți **Keep photo**
+  (Păstrează fotografia); ele sunt atunci stocate ca fotografiile dvs. de progres (§2). Dacă alegeți **Don’t keep** (Nu păstra),
+  fotografiile nu sunt scrise niciodată în memoria de stocare a telefonului: Ranked le păstrează numai în memoria aplicației cât timp
+  are nevoie de ele (până sosește răspunsul, astfel încât să poată fi trimise din nou după o eroare, și, în timpul configurării,
+  până când o finalizați) și apoi renunță la ele.
+- Când Ranked creează următoarele săptămâni ale planului dvs. de antrenament, folosește zonele prioritare ale celui mai recent
+  bilanț al dvs., pe telefonul dvs.
+- Dacă atingeți **Aleg eu etapa** în timp ce fotografiile sunt analizate în timpul configurării, Ranked nu mai așteaptă răspunsul.
+  Fotografiile care au părăsit deja telefonul dvs. pot fi totuși analizate, dar Ranked renunță la răspuns.
+- Funcția de server nu salvează fotografiile, sexul dvs. sau răspunsul și nu le scrie în jurnalul său. Pentru fiecare apel, jurnalul
+  său conține numai starea rezultatului, durata și volumul de procesare AI utilizat (tokeni de intrare și de ieșire). Nu conține
+  nicio fotografie, niciun sex, nicio estimare, nicio regiune, nicio notă și niciun ID de utilizator.
+- Pentru o limită zilnică per utilizator și una pentru toți utilizatorii, Supabase stochează ID-ul dvs. de utilizator aleatoriu, data
+  și numărul de bilanțuri corporale trimise în ziua respectivă; o fotografie din față și una din spate contează ca un singur bilanț.
+  Cât timp sunt păstrate aceste contoare este descris la §7.
+- Pentru conectarea anonimă, jurnalele tehnice ale Supabase și perioada cât păstrează Anthropic o solicitare se aplică același lucru
+  ca la §3.6; ID-ul de utilizator anonim al bilanțului corporal este șters așa cum este descris la §7.
+
+La patru săptămâni după cel mai recent bilanț, Ranked vă poate aminti de următorul printr-o notificare locală, numai dacă ați permis
+deja notificările pentru Ranked; textul acesteia nu numește nicio valoare corporală (§4). Dacă partajați cardul bilanțului corporal,
+acesta arată rangul dvs. de antrenament, de câte luni participați și seria bilanțurilor dvs. — niciodată o fotografie, un interval,
+un nivel de grăsime corporală sau o regiune — și părăsește telefonul dvs. numai prin foaia de partajare iOS, către destinația pe care
+o alegeți.
+
+Fotografiile corporale, sexul dvs. trimis împreună cu ele, estimările, punctele forte și zonele prioritare, precum și notele nu sunt
+trimise către PostHog sau RevenueCat. Dacă partajați statisticile de utilizare, PostHog află despre bilanțul corporal numai ce ați ales pe
+pagina de configurare, cum ați stabilit nivelul de grăsime corporală, când un bilanț corporal este început, finalizat, eșuat sau șters (§3.1) și, ca pentru orice parte a aplicației, ce ecrane ale
+acestuia deschideți.
 
 ---
 
 ## 4. Ce nu face Ranked
 
-- **Fără conturi în aplicație.** Nu vă conectați la Ranked. După consimțământul dvs., PostHog poate grupa evenimentele de utilizare sub un identificator pseudonim (§3.1).
-- **Fără Apple Health.** Ranked nu citește și nu scrie în aplicația Health.
-- **Fără urmărire între aplicații sau site-uri**, identificator publicitar, reclame în aplicație ori date vândute sau transmise brokerilor de date.
-- **Fără server de notificări push.** Mementourile sunt programate local pe telefon; nimic despre ele nu părăsește dispozitivul. Vi se cere permisiunea înainte de primul memento și le puteți dezactiva oricând în configurările iOS.
+- **Fără conturi în aplicație.** Nu creați niciodată un cont și nu vă conectați. Dacă vă dați acordul, PostHog păstrează un profil
+  de utilizare pseudonim; pentru fotografiile meselor și descrierile meselor, și separat pentru bilanțul corporal, Supabase păstrează
+  un ID de utilizator aleatoriu anonim (§3.6, §3.7). Ranked nu deține un cont cu numele sau datele dvs. de contact.
+- **Fără scriere în Apple Health.** Ranked citește numai datele enumerate la §2.1, numai după ce le cereți,
+  și nu păstrează nicio valoare de somn sau de puls.
+- **Fără încărcarea fotografiilor dvs. salvate.** Fotografiile dvs. de profil, de început și de progres și fotografiile din
+  bilanțurile corporale pe care le păstrați rămân pe dispozitivul dvs. (§2). Numai o fotografie a unei mese pe care alegeți să o
+  analizați (§3.6) sau fotografiile unui bilanț corporal pe care îl porniți (§3.7) sunt trimise, iar serverul nu păstrează niciuna
+  dintre ele.
+- **Fără analiza AI a fotografiilor dvs. salvate.** Fotografiile dvs. de profil, de început și de progres nu sunt niciodată
+  încărcate sau analizate. O fotografie dintr-un bilanț corporal pe care o păstrați a fost trimisă o singură dată, pentru
+  propriul bilanț (§3.7), și nu mai este niciodată trimisă sau analizată din nou. Pentru un nou bilanț corporal, Ranked doar vă
+  arată prin cameră ultimele fotografii păstrate și vă compară postura cu ele pe telefonul dvs.; numai fotografiile noi pe care le
+  faceți sau le alegeți pentru un bilanț sunt folosite pentru o estimare (§3.7).
+- **Fără urmărire între aplicații sau site-uri**, fără identificator publicitar, fără reclame în
+  aplicație, fără date vândute sau transmise brokerilor de date.
+- **Fără server de notificări push.** Mementourile pe care le poate trimite Ranked, inclusiv mementoul pentru următorul bilanț
+  corporal (§3.7), sunt programate local pe telefonul dvs.; nimic despre ele nu părăsește dispozitivul. Vi se cere permisiunea
+  înainte de programarea primului memento și le puteți dezactiva oricând în Setări iOS.
 
 ---
 
@@ -92,50 +467,146 @@ Paginile exercițiilor afișează mai întâi o imagine de previzualizare stocat
 
 | Prelucrare | Temei |
 |---|---|
-| Cumpărături și verificarea abonamentului (§3.2) | Executarea unui contract |
-| Statistici de utilizare (§3.1) | Consimțământul dvs.; poate fi retras oricând în Setări ▸ Date și confidențialitate |
+| Cumpărături, verificarea abonamentului și asistența pentru abonamente (§3.2) | Executarea unui contract |
+| Statistici de utilizare (§3.1) | Consimțământul dvs., pe care îl puteți retrage oricând în Setări, a se vedea §8 |
+| Căutarea codului de bare și căutarea de produse (§3.5) | Executarea unui contract: căutarea pe care o solicitați |
+| Date din Apple Health (§2.1) | Consimțământul dvs., pe care îl dați în permisiunea iOS și pe care îl puteți retrage acolo oricând. Datele sunt prelucrate numai pe dispozitivul dvs. |
+| Camera (§2.2) | Solicitarea dvs.: porniți camera dvs. înșivă și o permiteți în iOS. Imaginea unui cod de bare este prelucrată numai pe dispozitivul dvs. |
+| Fotografia unei mese și descrierea unei mese (§3.6) | Consimțământul dvs., pe care îl dați înainte de prima fotografie și pe care îl puteți retrage oricând în Setări, a se vedea §8 |
+| Bilanțul corporal: estimarea grăsimii corporale din fotografii (§3.7) | Consimțământul dvs. explicit, pe care îl dați pe pagina dinaintea fotografiilor: în timpul configurării, prin faptul că faceți sau alegeți acolo fotografiile; în aplicație, cu **Continuă** înaintea primului dvs. bilanț (cu excepția cazului în care ați făcut deja unul în timpul configurării) și apoi prin faptul că faceți sau alegeți fotografiile fiecărui bilanț. Deoarece fotografiile, estimarea, punctele forte și zonele prioritare, precum și notele de antrenament privesc corpul dvs., le tratăm ca date privind sănătatea: art. 9 alin. (2) lit. (a) GDPR; potrivit revDSG, ca date personale sensibile (art. 6 alin. 7 lit. a revDSG). |
 
-**Se aplică două legi, nu una.** Ranked este operată din Elveția, deci prelucrarea este guvernată de Legea federală elvețiană revizuită privind protecția datelor (**revDSG**, în vigoare din septembrie 2023). **GDPR** se aplică suplimentar oriunde aplicația este utilizată din Uniunea Europeană sau Regatul Unit. Dacă diferă, urmăm regula mai strictă. Rezidenții elvețieni au aceleași drepturi de bază enumerate la §8 potrivit art. 25 și următoarele din revDSG.
+**Se aplică două legi, nu una.** Ranked este operată din Elveția, deci Legea federală elvețiană
+revizuită privind protecția datelor (**revDSG**, în vigoare din septembrie 2023) guvernează această
+prelucrare. **GDPR** se aplică suplimentar oriunde aplicația este utilizată din Uniunea Europeană
+sau din Regatul Unit. Dacă cele două diferă, urmăm regula mai strictă. Rezidenții elvețieni au
+aceleași drepturi de bază enumerate la §8 potrivit art. 25 și următoarele din revDSG.
 
 ---
 
 ## 6. Unde sunt prelucrate datele
 
 - **PostHog** prelucrează statisticile de utilizare în Uniunea Europeană.
-- **RevenueCat, Inc.** are sediul în Statele Unite și prelucrează acolo datele despre cumpărături descrise la §3.2.
+- **RevenueCat, Inc.** are sediul în Statele Unite și prelucrează acolo datele despre cumpărături și
+  asistența pentru abonamente descrise la §3.2.
+- **Open Food Facts** primește căutările de coduri de bare și căutările de produse (§3.5) pe propriile servere.
+- **Supabase, Inc.** are sediul în Statele Unite. Rulează funcțiile de server pentru fotografiile meselor
+  și descrierile meselor (§3.6) și pentru bilanțul corporal (§3.7) în regiunea sa din Frankfurt, Germania (UE); baza de date cu
+  contoarele și ID-urile de utilizator anonime se află, de asemenea, în Frankfurt.
+- **Cloudflare** este locul în care ajunge mai întâi fiecare solicitare către Supabase; transmite solicitarea
+  către Supabase (§3.6, §3.7).
+- **Anthropic** analizează fotografiile meselor și descrierile meselor (§3.6) și fotografiile unui bilanț corporal împreună cu
+  sexul trimis odată cu ele (§3.7), pe care le primește din regiunea Frankfurt a Supabase. Partenerul nostru contractual este
+  Anthropic Ireland, Limited; prelucrarea are loc la Anthropic, PBC în Statele Unite.
+- **Cloudflare, Inc.** (Statele Unite) operează Worker-ul care primește mesajele de feedback (§3.3), iar **Apple** le stochează
+  în CloudKit.
+
+**Transferuri către Statele Unite.** Statele Unite nu au un nivel de protecție a datelor recunoscut ca adecvat pentru fiecare
+companie. Pentru RevenueCat, Supabase, Anthropic și Cloudflare, transferul se bazează pe clauzele contractuale standard ale Comisiei Europene
+(Decizia 2021/914), care fac parte din condițiile de prelucrare a datelor ale acestor furnizori, acceptate de Ranked odată cu
+condițiile lor de utilizare a serviciului, împreună cu adaptările pe care aceste condiții le prevăd pentru Elveția și Regatul Unit.
+Nu ne bazăm pe o certificare în temeiul Data Privacy Framework UE-SUA sau Elveția-SUA. Pentru bilanțul corporal, pagina dinaintea
+fotografiilor vă spune, de asemenea, că acestea ajung în SUA. Ne puteți cere o copie a garanțiilor la adresa de mai sus.
 
 ---
 
 ## 7. Cât timp păstrăm datele
 
-Statisticile de utilizare sunt păstrate cât timp se aplică perioada de retenție PostHog pentru planul nostru. Nu promitem un număr fix de luni, deoarece PostHog nu ne permite să îl stabilim, iar o durată pe care nimeni nu o poate respecta este mai rea într-o politică de confidențialitate decât lipsa uneia.
+Statisticile de utilizare sunt păstrate cât timp se aplică perioada de retenție PostHog pentru planul nostru. Nu
+promitem un număr fix de luni, deoarece PostHog nu ne permite să îl stabilim — iar un număr pe care nimeni nu
+îl poate respecta este mai rău într-o politică de confidențialitate decât lipsa unuia.
 
-RevenueCat păstrează înregistrările cumpărăturilor cât timp există abonamentul și istoricul său, așa cum este necesar pentru verificarea abonamentului.
+RevenueCat păstrează înregistrările cumpărăturilor cât timp există abonamentul și istoricul său,
+ceea ce este necesar pentru verificarea unui abonament.
 
-Tot ce este pe dispozitiv rămâne acolo până ștergeți aplicația.
+Valorile de somn și de puls din Apple Health nu sunt păstrate: dispar când aplicația este închisă.
+
+Fotografiile meselor, descrierile meselor, fotografiile corporale, sexul trimis cu ele și răspunsurile AI nu sunt păstrate de
+funcțiile de server ale Ranked. Pe telefonul dvs., Ranked păstrează numai ceea ce descriu §2 și §3.7. La Supabase, o rulare
+automată o dată pe zi șterge:
+
+- contoarele pentru limitele zilnice ale fotografiilor și descrierilor meselor, precum și cele ale bilanțurilor corporale,
+  după ce depășesc 30 de zile;
+- ID-ul de utilizator anonim pentru fotografiile și descrierile meselor, împreună cu conectările sale (adresa IP și user
+  agent-ul), cel târziu la 91 de zile după ultima fotografie sau descriere a unei mese trimisă cu acesta; un ID de utilizator
+  anonim care nu a trimis niciodată una este șters la 90 până la 91 de zile după crearea sa;
+- ID-ul de utilizator anonim pentru bilanțul corporal, împreună cu conectările și contoarele sale, la 90 până la 91
+  de zile după crearea sa. Următorul bilanț corporal se conectează apoi cu unul nou.
+
+Aceste perioade presupun că rularea zilnică reușește; dacă una eșuează, următoarea rulare șterge ce este scadent.
+Dacă alegeți *Șterge datele locale de antrenament*, Ranked încearcă să șteargă mai devreme ID-ul de utilizator anonim
+pentru fotografiile și descrierile meselor (§8). Jurnalele tehnice ale Supabase sunt păstrate așa cum este descris la §3.6.
+Anthropic șterge solicitările și răspunsurile în termen de 30 de zile, cu excepțiile descrise la §3.6.
+
+Produsele găsite printr-o căutare de produse sunt păstrate pe dispozitivul dvs. cel mult 30 de zile (§3.5).
+
+Rezultatele bilanțurilor dvs. corporale rămân pe dispozitivul dvs. până când ștergeți bilanțul în aplicație; fotografiile din
+bilanțurile corporale pe care le păstrați rămân până când ștergeți bilanțul sau numai fotografiile acestuia. Ștergerea tuturor
+datelor locale sau a aplicației le elimină pe amândouă (§8).
+
+Tot restul de pe dispozitivul dvs. rămâne acolo până când îl ștergeți în aplicație sau ștergeți aplicația.
 
 ---
 
 ## 8. Drepturile dvs.
 
-Puteți retrage oricând, fără motiv, consimțământul pentru analiză în Setări ▸ Date și confidențialitate. Noile evenimente încetează imediat, dar datele deja trimise nu sunt șterse automat și abonamentul App Store nu este anulat.
+Puteți, oricând:
 
-Puteți șterge datele locale de antrenament în Setări ▸ Date și confidențialitate ▸ *Șterge datele locale de antrenament* sau prin ștergerea aplicației. Abonamentul se gestionează și se anulează separat în Contul Apple.
+- **Să retrageți consimțământul pentru analiză** în Setări ▸ Cont și date. Aceasta oprește imediat evenimentele
+  noi de analiză, fără a fi necesar un motiv. Puteți în schimb să dezactivați numai asocierea
+  dintre utilizare și abonament; aceasta oprește noile evenimente asociate, în timp ce partajarea utilizării rămâne activată. Niciuna dintre acțiuni nu anulează
+  abonamentul dvs. și nu șterge automat evenimentele deja trimise.
+- **Să retrageți consimțământul pentru fotografiile și descrierile meselor** în Setări ▸ Cont și date ▸ Confidențialitate cu
+  comutatorul **Trimite fotografii și descrieri către Claude**. Când îl dezactivați, nicio fotografie sau descriere a unei mese nu mai
+  este trimisă: descrierile sunt atunci citite pe telefonul dvs., iar Ranked întreabă din nou înainte de următoarea fotografie.
+  O fotografie sau o descriere care este încărcată în acel moment este totuși trimisă. ID-ul dvs. de utilizator anonim de la
+  Supabase rămâne și este șters după perioadele de la §7.
+- **Să decideți pentru fiecare bilanț corporal.** Nu se trimite nimic decât dacă porniți un bilanț și faceți sau alegeți
+  fotografiile acestuia; în aplicație puteți oricând să înregistrați în schimb o evaluare corporală periodică fără fotografie, iar în
+  timpul configurării puteți alege **Mai târziu** sau **Nu**. Acordul dvs. dinaintea primului bilanț din aplicație este notat numai
+  pe telefonul dvs.; *Șterge datele locale de antrenament* îl elimină, iar Ranked vă întreabă apoi din nou înaintea următorului
+  bilanț. Fotografiile care au fost trimise nu mai pot fi retrase, dar serverul nu păstrează nimic din ele (§3.7). Puteți șterge un
+  bilanț corporal în aplicație, ceea ce șterge și rezultatul și fotografiile păstrate ale acestuia, sau puteți elimina numai
+  fotografiile sale.
+- **Să opriți accesul la Apple Health** în Setări ▸ Apple Health sau în aplicația Health (§2.1) și
+  **să opriți accesul la cameră** în Setări iOS.
+- **Să ștergeți datele locale de antrenament** în Setări ▸ Cont și date ▸ *Șterge datele locale de antrenament*,
+  sau să ștergeți aplicația. Aceasta elimină înregistrările locale ale aplicației, inclusiv numerele dvs. corporale, evaluările
+  corporale periodice, rezultatele bilanțurilor dvs. corporale, înregistrările de nutriție, cache-ul căutărilor de produse, răspunsul
+  dvs. la „How did you find Ranked?” și fotografiile dvs.; nu anulează abonamentul dvs. App Store. *Șterge datele locale de
+  antrenament* elimină, de asemenea, consimțământul dvs. pentru fotografiile și descrierile meselor, acordul dvs. pentru bilanțul
+  corporal, mementoul în așteptare pentru bilanțul corporal și ambele conectări anonime la Supabase (pentru mese și pentru bilanțul
+  corporal) de pe dispozitiv, iar Ranked încearcă să
+  șteargă imediat ID-ul de utilizator anonim pentru mese de la Supabase.
+  Dacă aceasta nu reușește, de exemplu fără conexiune la rețea, se aplică perioadele de la §7. ID-ul de utilizator anonim
+  pentru bilanțul corporal nu este șters imediat; este șters după perioada de la §7. Dacă
+  ștergeți doar aplicația, ambele ID-uri de utilizator anonime de la Supabase sunt șterse după perioadele de la §7.
+- **Să ne întrebați despre datele deja trimise către PostHog.** Ranked nu are un cont de utilizator în aplicație, dar
+  referința stabilă opțională de cumpărare poate lega evenimentele de același abonament. O dată
+  aproximativă sau modelul dispozitivului singure pot să nu ne permită să identificăm profilul dvs. în mod sigur. Contactați-ne și
+  vă vom explica ce putem identifica și vom procesa orice cerere verificabilă de acces, rectificare sau ștergere.
+  Nu trimiteți prin e-mail datele de acces ale Contului dvs. Apple.
+- **Să solicitați o copie** a datelor pe care un serviciu le deține sub identificatorul dvs., să ne cereți să le **rectificăm**
+  sau să ne cereți să **restricționăm** prelucrarea lor cât timp o cerere este analizată.
+- **Să depuneți o plângere la o autoritate de supraveghere** din țara dvs. — în Elveția, Comisarul federal pentru
+  protecția datelor și transparență (FDPIC).
 
-Pentru datele deja trimise către PostHog, scrieți la **dylan.schmid538@gmail.com**. Ranked nu leagă identificatorul aleatoriu de un cont. O dată aproximativă sau modelul dispozitivului pot să nu fie suficiente pentru identificarea sigură a profilului. Vom explica ce putem identifica și vom procesa cererile verificabile de acces, rectificare sau ștergere. Nu trimiteți datele de acces ale Contului Apple.
-
-Puteți solicita restricționarea prelucrării și depune plângere la autoritatea de supraveghere din țara dvs.; în Elveția este Comisarul federal pentru protecția datelor și transparență (FDPIC).
+Scrieți la **dylan.schmid538@gmail.com** pentru oricare dintre acestea.
 
 ---
 
 ## 9. Copiii
 
-Ranked este destinată persoanelor de **16 ani și peste**. Aplicația vă cere vârsta în timpul configurării deoarece formula rangului depinde de ea și nu se adresează celor mai tineri. Nu colectăm cu bună știință date de la persoane sub 16 ani.
+Ranked este destinată persoanelor de **16 ani și peste**. Aplicația vă cere vârsta în timpul configurării deoarece formula
+rangului depinde de ea și nu se adresează celor mai tineri. Nu colectăm cu bună știință date
+de la persoane sub 16 ani. Bilanțul corporal (§3.7) este oferit, în timpul configurării și în aplicație, numai dacă vârsta
+pe care ați indicat-o este de 18 ani sau mai mult.
 
 ---
 
 ## 10. Modificări
 
-Versiunea publicată la această adresă este cea actuală, iar data de sus arată când a fost modificată ultima dată. Versiunile anterioare rămân vizibile în istoricul public al depozitului din care sunt publicate aceste pagini, astfel încât puteți vedea ce s-a schimbat și când.
+Versiunea publicată la această adresă este cea actuală, iar data de sus arată când a fost modificată ultima dată.
+Versiunile anterioare rămân vizibile în istoricul public al depozitului din care sunt publicate aceste
+pagini, astfel încât puteți vedea ce s-a schimbat și când.
 
 ---

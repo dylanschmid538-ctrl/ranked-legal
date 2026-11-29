@@ -7,31 +7,47 @@ permalink: /privacy/
 
 # Privacy Policy · Calisthenics Skills – Ranked
 
-**Last updated: 2026-11-05**
+**Last updated: 2026-11-29**
 
 This policy describes what Ranked collects, where it goes, and what you can do about it.
 
 Ranked is operated by **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Switzerland**,
-contact **dylan.schmid538@gmail.com**. She is the controller for the processing described here.
+contact **dylan.schmid538@gmail.com**. Monica Dede Schmid is the controller for the processing
+described here.
 
 ---
 
 ## 1. The short version
 
-**Your age, sex, height and bodyweight never leave your device.** The rank formula uses them on
-your phone. They are not sent to us, and they are not sent to the analytics service.
+**Your age, height and bodyweight never leave your device.** The rank formula uses them on your
+phone. They are not sent to us, and they are not sent to the analytics service. Your sex stays on
+your device too, unless you start a body check: then it is sent together with its photos (§3.7).
+Your body check-ins, the results of your body checks, your saved photos (profile, start and
+progress photos, and the body check photos you choose to keep), your nutrition entries and
+everything Ranked reads from Apple Health (§2) also stay on your device.
 
-Four kinds of data can leave your device:
+Seven kinds of data can leave your device:
 
-1. **Usage statistics**, only if you choose to share them during setup or later in Settings.
-   Sharing is off unless you choose it, and you can withdraw your choice at any time.
-2. **Purchase data**, so the App Store subscription can be verified. Apple handles the payment;
-   we never see your payment details.
-3. **Feedback and support messages**, only when you choose to send one. You may also give an email address or phone number with consent for a reply.
-4. **YouTube (§3.4)**
+1. **Usage statistics**, only if you choose to share them. Sharing is off unless you choose it,
+   and you can withdraw your choice at any time (§3.1).
+2. **Purchase data**, so the App Store subscription can be verified, and the choices you make in
+   the subscription help if you open it. Apple handles the payment; we never see your payment
+   details (§3.2).
+3. **Feedback and support messages**, only when you choose to send one. You may also give an
+   email address or phone number with consent for a reply (§3.3).
+4. **A video request to YouTube**, only when you start a tutorial video (§3.4).
+5. **A product barcode or product search**, only when you scan or enter a barcode whose product is
+   not already saved on your device, or when you search for products (§3.5).
+6. **A meal photo or a meal description**, only when you log a meal from a photo or describe it in
+   words, and only after you have agreed to this before the first photo (§3.6).
+7. **Body photos** — one from the front, and one from behind if you like — together with your sex
+   if you gave it, only when you start a body check during setup or in the app and take or choose
+   the photos; a page explains this before your first check (§3.7).
 
-Ranked does not track you across other apps or websites, shows no advertising, and reads nothing
-from Apple Health.
+Ranked does not track you across other apps or websites and shows no advertising. It reads data
+from Apple Health only after you ask it to, and it writes nothing to Health (§2.1). It uses the
+camera only when you scan a barcode, take a progress photo, photograph a meal or take the photos
+of a body check (§2.2).
 
 ---
 
@@ -41,17 +57,83 @@ Stored in the app's own database on your phone and never transmitted:
 
 - Every workout, set, repetition, hold and added weight you log
 - Your training plan, schedule, reminders and preferences
-- Your body measurements as you entered them (age, sex, height, bodyweight)
+- Your answers from setup, such as your goal, experience, equipment and training days
+- Your body measurements (age, sex, height, bodyweight), whether you typed them or took them
+  from Apple Health (§2.1). Only your sex can be sent, with the photos of a body check (§3.7).
+- Your goal, including the starting and target body-fat level and activity level you chose. If
+  you took the starting level from a body check, the goal holds the level you confirmed; the
+  result of the check itself is kept as described below.
+- Your body check-ins: date, weight and body-fat level, plus where that level came from (picked
+  by you, estimated from a body check, or "I don't know"). The body-fat level is a coarse band
+  such as "Lean", never a measured percentage.
+- Your nutrition, if you turn the nutrition area on: meals and foods you log, meal plans, foods
+  you save or scan (a scan is looked up as in §3.5), and supplements you track. Calorie and
+  protein targets are calculated on your phone from your profile and goal.
 - Your training notes
 
 The app does not exclude this database from your device backup. If you use iCloud Backup or a
-computer backup, your training data is part of that backup and comes back when you restore it — on
-Apple's terms, not ours.
+computer backup, your training, body check-in and nutrition data are part of that backup and come
+back when you restore it — on Apple's terms, not ours.
+
+Your name, profile photo, start (before) photo and progress photos, the body check photos you choose
+to keep, and the results of your body checks (§3.7: the estimated percentage and range, the body-fat
+level, the strengths and focus areas, and your training rank and Power Level at the time) are kept
+apart from that database, only on this device: with iOS's strongest file protection (readable only
+while the device is unlocked), excluded from iCloud and computer backups, and never synced or
+uploaded. Every photo is re-encoded when saved, so location and other metadata of the original are
+not kept. Because they are not in a backup, these photos and results do not come back when you
+restore or move to a new device.
+
+Widgets on your Home Screen and Lock Screen show a few values from the app, for example your
+rank, your training week or today's calories and protein. They read them from a short summary
+that the app keeps on your device. This summary contains nothing from Apple Health, no weight,
+no body-fat level and no photo.
 
 Deleting the app deletes all of this from the device. We cannot recover it, because we never had
 it.
 
-Name, profile photo and before photo stay on this device.
+### 2.1 Apple Health (read only)
+
+Ranked can read two kinds of data from Apple Health. It asks iOS for your permission first, and
+it writes nothing to Apple Health.
+
+- **Your numbers, during setup.** If you tap **Import from Apple Health** on the screen for your
+  numbers, Ranked asks to read your date of birth, height and weight. It reads them once, works
+  out your age in whole years, and fills in your numbers. You can still change them. The numbers
+  you confirm are saved like numbers you type yourself (§2). Your date of birth itself is not
+  saved.
+- **Sleep and heart values, during setup or under Body.** If you tap **Connect Apple Health** on
+  the setup page for it, connect Apple Health under Body, or switch on **Read values from Apple
+  Health** in Settings ▸ Apple Health, Ranked asks to read your sleep (duration and times), your
+  resting heart rate and your heart rate variability (HRV). It reads the values of about the last
+  six weeks and shows them, together with a recovery estimate that is calculated on your phone.
+  These values are kept only in the app's memory while it runs: Ranked does not save them, and
+  widgets do not show them. While the switch is off, nothing is read.
+
+Ranked does not send any Apple Health data to us, to the analytics service or to anyone else,
+and does not store it in iCloud. You can withdraw access at any time in the Health app
+(Profile ▸ Apps ▸ Ranked), and you can switch off reading in Settings ▸ Apple Health.
+
+### 2.2 Camera
+
+Ranked uses the camera only when you start it yourself, and iOS asks for your permission the
+first time:
+
+- **To scan a barcode** on food packaging. The camera picture is processed on your phone to read
+  the number. The picture is not saved and not sent; only the number can be looked up as described
+  in §3.5. You can also type the number instead.
+- **To take a progress photo** during a body check-in. The photo is stored only on your device, as
+  described in §2. You can also choose a photo from your library instead.
+- **To photograph a meal**, if you log a meal from a photo in the nutrition area. The photo is
+  sent for analysis as described in §3.6 and is not saved. You can also choose a photo from your
+  library instead.
+- **To take the photos of a body check**, during setup or in the app. The photos are sent for the
+  estimate as described in §3.7 and are saved on your phone only if you choose **Keep photo**.
+  While you line up a photo, the camera picture is checked on your phone for your pose and the
+  light; nothing of that check is sent. You can also choose photos from your library instead.
+
+Apart from the body check in §3.7 and its pose check on your phone, Ranked does not analyse
+photos of your body. You can withdraw camera access at any time in iOS Settings.
 
 ---
 
@@ -63,27 +145,68 @@ We use **PostHog**, hosted in the **European Union**, to understand how the app 
 sends it a fixed list of events:
 
 - which setup step you reached, completed or went back from, and how long each took;
+- some setup answers, only as fixed options or counts: where you found Ranked (one of nine fixed
+  answers to "How did you find Ranked?", such as Instagram, the App Store or friends or family), the
+  kind of goal, your equipment level, training days per week, exercises per session, your main
+  obstacle, whether you answered the comparison and strength questions, what you chose on the body
+  check page (photo, later, no, or stopped while the photos were being analysed), how you set your
+  starting body-fat level (from the body check, by hand, or "I don't know"), the kind of body goal
+  you chose and which of the app's fixed target pictures you picked (only its name in the app, no
+  number and no body value), whether you started the strength test, how you answered when the app
+  said whether your goal is realistic in the time you chose, whether you changed the suggested
+  calorie and protein targets (only yes or no), whether you tapped **Connect Apple Health** on its
+  setup page, which first session you picked, whether you turned on reminders, and whether you made
+  the promise at the end of setup. Body measurements, your sex, the body photos, the estimate, the
+  body-fat level itself, calorie or protein numbers and free text are never part of this;
 - what the initial assessment produced: how many skill lines and stages you claimed, which skill
   you chose as your goal, your starting rank and the rank of each of your six body regions;
-- when the purchase screen was shown or dismissed, and when a purchase was started, completed or
+- when the purchase screen was shown or dismissed, which version of it, which plans, prices,
+  currency and App Store country it showed, and when a purchase was started, completed or
   restored — with the product and offer it concerned; when the app later observes an active trial
   or paid subscription period, whether access is active or expired, the renewal choice, and
   whether a cancellation or billing issue was detected, with the product and whether it is a
-  sandbox purchase (this is not a record of every charge, and it is not sent while the app is closed);
+  sandbox purchase (this is not a record of every charge, and it is not sent while the app is
+  closed). Events about purchases, the subscription state and the subscription help (§3.2) are
+  only sent while the link with your subscription (below) is also on;
 - when your rank changed, and which skill triggered it;
 - when you cleared a stage — which skill, which stage, and whether it came from a logged set, a
   back-filled workout or a manual claim;
-- which screens you open, and when a live workout starts, ends or is abandoned. These workout
-  events include elapsed seconds, the number of logged sets, the number of distinct skills used,
-  and whether this was your first completed live workout. They do not include individual exercise
-  names, repetitions, holds, added weights or notes.
+- when you select a training plan (only the number of training days per week and exercises) and
+  when you open a workout session (only whether it is resumed, where you opened it from and the
+  number of planned exercises);
+- which screens and features you open, and when a live workout starts, ends or is abandoned.
+  These workout events include elapsed seconds, the number of logged sets, the number of distinct
+  skills used, and whether this was your first completed live workout. They do not include
+  individual exercise names, repetitions, holds, added weights or notes;
+- how you use the body check and the nutrition area, without any value: when a body check is
+  started (and from where, for example from the reminder), completed (with the number of photos and
+  how long it took), failed (only the kind of reason, such as no network) or deleted; when a meal is
+  logged and by which way (search, barcode, photo, by hand or from recent foods), when a lookup
+  found nothing (only the way and the kind of reason), and when you change your nutrition targets
+  or your goal (only where you changed it and the kind of goal);
+- when the app asks iOS for permission for notifications or Apple Health and whether you allowed
+  it, when you switch a reminder on or off, and when you change the app's language (from which to
+  which).
 
 The PostHog software inside the app also attaches standard technical information to each event —
-such as your device model, iOS version, app version, language and time zone. Like any internet service, PostHog receives the IP
-address of the request; it may derive an approximate location (country or city) from it.
+such as your device model, iOS version, app version, language and time zone. The app adds the
+language you chose in Ranked and whether it was installed from the App Store or a test version.
+
+**Approximate location:** Like any internet service, PostHog receives the IP address of each
+request. PostHog derives an approximate location from it — country, region and city, never your
+exact position — and stores it, together with the IP address, with the events. Ranked does not ask
+for your location and does not use the location services of your iPhone.
+
+**Where you found Ranked:** Your answer to "How did you find Ranked?" is kept on your device, so
+the question is asked only once. With your consent, it is sent with the event of that setup step,
+and from then on the app adds it to every later event (`acquisition_source`), so that we can see
+how people find Ranked. It is sent only as part of events: Ranked does not set it as a property of
+a profile at PostHog. *Delete local training data* (§8) removes the stored answer.
 
 **What is not in there:** no name, no contact details from the feedback form, no Apple Account
-identifier, no age, sex, height or bodyweight, and no individual workout entries.
+identifier, no age, sex, height or bodyweight, no Apple Health data, no photos, no body-fat
+estimate, no strengths, focus areas or notes from a body check, no meal descriptions, no nutrition
+entries and no individual workout entries.
 
 **How events are grouped:** After you choose to share usage data, PostHog generates a persistent
 random identifier on your device and groups events under it. If you also agree to link usage
@@ -93,52 +216,275 @@ outcomes without sending a name, email address, Apple Account, purchase receipt 
 The reference is pseudonymous, not anonymous: events associated with it can still concern the
 same person. Contact details from feedback are not passed to PostHog.
 
-**Your choice:** Analytics is off by default. During setup, and once for existing athletes who
-have not yet chosen, you can accept or decline sharing app activity and linking it to subscription
-outcomes. You can later change usage sharing and the subscription link independently in
-Settings ▸ Data & privacy. Turning off usage sharing stops new events and closes the analytics
-connection; turning off only the subscription link stops new linked events. The choices are stored
-on your device and survive app updates. Withdrawal does not automatically erase events already sent.
-
-The app may also report the subscription phase, current access, renewal status and whether a cancellation or billing issue was detected. These observations are not proof of a charge and are only sent while analytics is enabled.
-
-With your consent, usage events also record when you select a training plan and when you open a workout session. Plan selection includes only the number of training days per week and exercises; session opening includes only whether it is resumed, the entry source and the number of prescribed exercises. Full plan contents, schedules, individual exercises and workout notes stay on your device.
+**Your choice:** Analytics is off by default. When you first open the app, and once for existing
+athletes who have not yet chosen, Ranked asks you once. That one choice covers both sharing app
+activity and linking it to your trial and subscription, and the screen says so. You can later
+change usage sharing and the subscription link independently in Settings ▸ Account and data.
+Turning off usage sharing stops new events and closes the analytics connection; turning off only
+the subscription link stops new linked events. The choices are stored on your device and survive
+app updates. Withdrawal does not automatically erase events already sent.
 
 ### 3.2 Purchases (Apple and RevenueCat)
 
 Subscriptions are sold and billed by **Apple** through the App Store. We never see your payment
 details, your Apple Account or your name.
 
-To check whether your subscription is active, the app uses **RevenueCat**. RevenueCat receives the
-App Store purchase record for your subscription — the product bought, when it started and when it
-expires — together with standard technical information such as your iOS version and the app
-version. It identifies your installation by a random identifier it generates itself and stores on
-your device. We do not give RevenueCat your name, your email address or any other identity, and
-because Ranked has no accounts, there is none to give.
+To show the current offer and to check whether your subscription is active, the app uses
+**RevenueCat**. The app contacts RevenueCat when it starts, also before any purchase. RevenueCat
+receives the App Store purchase record for your subscription — the product bought, when it started
+and when it expires — together with standard technical information such as your iOS version and
+the app version. It identifies your installation by a random identifier it generates itself and
+stores on your device. We do not give RevenueCat your name, your email address or any other
+identity, and because Ranked has no accounts, there is none to give.
 
 When you tap **Restore Purchases**, the app asks Apple for the purchases made with the Apple
 Account signed in on the device and passes the result to RevenueCat in the same way.
 
+Subscription help is provided through RevenueCat Customer Center. When you open it, RevenueCat
+processes the support actions you choose and any optional survey selection together with your
+purchase reference to handle your request. This is separate from the feedback form in §3.3; that
+form's messages and contact details are not sent to RevenueCat. With your optional usage and
+subscription-link consent, Ranked sends PostHog fixed categories of support actions, without free
+text or contact details. Survey answers are not sent to PostHog in this version. Opening
+subscription management does not confirm cancellation, and completing a refund request does not
+confirm approval of a refund.
+
 ### 3.3 Feedback and support (Cloudflare and CloudKit)
 
-If you choose to send feedback or a support request, Ranked sends the message, its category and source to a Cloudflare Worker. The Worker stores them in Apple's CloudKit public database using a private server key. You do not need to sign in to iCloud to send a message. The Cloudflare Worker uses the request's network address for a technical abuse limit; neither the raw address nor a hash of it is stored in the CloudKit feedback record. You may separately agree to include an email address or phone number so we can reply outside the app. Messages and contact details are not sent to PostHog or RevenueCat and are not tied to an app account. We process the message to answer your request and optional contact details with your consent. No fixed automatic deletion period is currently enforced for messages or contact details. You can request access or deletion by emailing **dylan.schmid538@gmail.com**.
+If you choose to send feedback or a support request, Ranked sends the message, its category and
+source to a Cloudflare Worker. The Worker stores them in Apple's CloudKit public database using a
+private server key. You do not need to sign in to iCloud to send a message. The Cloudflare Worker
+uses the request's network address for a technical abuse limit; neither the raw address nor a
+hash of it is stored in the CloudKit feedback record. You may separately agree to include an
+email address or phone number so we can reply outside the app. Messages and contact details are
+not sent to PostHog or RevenueCat and are not tied to an app account. We process the message to
+answer your request and optional contact details with your consent. No fixed automatic deletion
+period is currently enforced for messages or contact details. You can request access or deletion
+by emailing **dylan.schmid538@gmail.com**.
 
 ### 3.4 Tutorial videos (YouTube)
 
-Exercise pages show a local preview image. Only when you tap **Watch video** does Ranked load the embedded YouTube player. That request gives Google/YouTube your network address and browser/player request data, the fixed video ID, and an app referer identifying Ranked. Ranked does not add your name, body measurements, workout log, training plan, PostHog identifier or RevenueCat identifier. You can use the exercise without loading the video. The separate **Watch on YouTube** link leaves Ranked. [Google's privacy policy](https://policies.google.com/privacy) describes its processing and retention; Ranked cannot erase data held by YouTube.
+Exercise pages show a video tile drawn by the app, and the strength questions in setup show a
+drawing of the exercise with a play mark and the line "Video from YouTube". Nothing is loaded from
+YouTube when a page opens: only when you tap the tile or the drawing to play the video does Ranked
+load the embedded YouTube player; in setup, the clip then plays muted and in a loop on the same
+page. Loading the player gives Google/YouTube your network address and browser/player request data,
+the fixed video ID, and an app referer identifying Ranked. Ranked does not add your name, body
+measurements, workout log, training plan, PostHog identifier or RevenueCat identifier. You can use
+the exercise without loading the video. The separate **Watch on YouTube** link leaves Ranked.
+[Google's privacy policy](https://policies.google.com/privacy) describes its processing and
+retention; Ranked cannot erase data held by YouTube.
+
+### 3.5 Barcode lookup and product search (Open Food Facts)
+
+When you scan a barcode on food packaging or type one in, Ranked first looks among the foods saved
+on your device. Only if the product is not there does the app send one request to **Open Food
+Facts** (world.openfoodfacts.org), an open food database. The request contains the barcode number,
+the product fields the app needs (name, nutrition values, serving size and unit) and an app label
+with the app's name, its version and the address of its App Store page. Like any internet request,
+it also gives Open Food Facts your network address. It contains no identifier, no body data and
+nothing from your logs. The camera picture used for scanning is not sent. When you log a product
+found this way, it is saved on your device, so scanning it again needs no request.
+
+In the nutrition area you can also search Open Food Facts for packaged products with **Search
+products**. The search is sent only when you confirm it (with the button or Return), never while
+you type, and at most ten times a minute. The request contains the words you typed, the language
+of the app, the product fields the app needs and the same app label, and it gives Open Food Facts
+your network address; it contains no identifier, no body data and nothing from your logs. The
+products found are kept in a cache on your device for at most 30 days (at most 500 products),
+which is not part of your backups, so the same search within that time needs no new request.
+*Delete local training data* (§8) removes this cache.
+
+Open Food Facts' own privacy policy applies to its servers.
+
+### 3.6 Meal photo and meal description (Supabase and Anthropic)
+
+If the nutrition area is on, you can log a meal from a photo (**Photo**) or describe it in words
+(**Text**). Before the first photo, Ranked tells you: "Your photo or description is sent to
+Anthropic’s AI service Claude to recognize the food. Ranked does not save either. You can withdraw
+consent in Settings." A photo is only sent after you tap **Send photo**. If you tap **Cancel**,
+nothing is sent. How to withdraw this consent is described in §8.
+
+Without this consent, a description never leaves your phone: Ranked reads it with its own food
+list on the device. With this consent, a description is sent when you tap **Analyze**. In the list
+of recognised foods you can also correct the sentence that describes what was recognised and send
+it again as a description (**Analyze again**).
+
+What happens with a meal photo or a meal description:
+
+- Ranked makes a photo smaller on your phone (at most 1,024 pixels on the long side) and turns it
+  into a new image without location or other metadata. Ranked does not store the photo on your
+  phone. From a description, Ranked removes control characters and sends at most the first 500
+  characters.
+- The app sends the photo or the description, together with the language of the app (for example
+  "de-CH"), to a server function of Ranked at **Supabase** (`food-scan`). For this, the app signs
+  in to Supabase anonymously, with a random user ID that Supabase creates. This is not an account:
+  it holds no name, no email address and no Apple Account. The sign-in is kept in the iPhone's
+  keychain and can remain there after the app is deleted.
+- Every request to Supabase first arrives in the network of **Cloudflare** and is passed on from
+  there to Supabase. The app fixes the server function to Supabase's region in **Frankfurt,
+  Germany (EU)**; according to Supabase, a function fixed to a region is not moved to another
+  region, not even during an outage. Supabase's database, which holds the counters and the
+  anonymous user ID described below, is also in Frankfurt.
+- From Frankfurt, the server function passes the photo or the description and the language to
+  **Anthropic** and its AI model Claude, with a fixed instruction to list the foods and drinks and
+  estimate their weight in grams and their nutrition values. Anthropic receives the photo or the
+  description and the language, but not your user ID, your network address or any other data from
+  Ranked.
+- Anthropic answers with the names of the foods in your language and in English, estimated grams,
+  a confidence value, estimated nutrition values per 100 g, whether a food is a dish, a part of a
+  dish or a packaged product, and one sentence describing what was recognised. On your phone,
+  Ranked matches each food with its own food lists and shows the result, and you correct and
+  confirm it. Only the entries you confirm are saved on your phone — with the values from the
+  app's food lists or, where no food matches, the estimated values, which the app marks as
+  estimated.
+- The server function does not save the photo, the description, the language or the answer and
+  does not write them to its log. For each call, its log holds only the result status, the
+  duration, whether a photo or a description was sent, the number of foods recognised or, if none
+  were, the kind of reason, and the amount of AI processing used (tokens for input and output,
+  including those of the fixed instruction that Anthropic reuses from a short-lived cache). It
+  holds no photo, no description, no answer from the AI and no user ID.
+- For a daily limit per user and one over all users, Supabase stores your random user ID, the date
+  and the number of photos and descriptions sent that day. How long these counters are kept is
+  described in §7.
+- With each anonymous sign-in, Supabase stores the IP address and the user agent of the request
+  (the app's name and version and an identifier of the iOS system). These are kept at most as long
+  as the anonymous user ID (§7).
+- Like any internet request, the request gives Supabase your network address. Supabase also keeps
+  technical logs of its platform, some of which contain the IP address, for example of incoming
+  requests and of sign-ins. For our current plan, Supabase states a log retention of 1 day for its
+  API and database; Supabase does not state whether the same period applies to its other logs,
+  such as those of sign-ins and server functions. Anthropic states that it deletes the requests and
+  answers of its API within 30 days; longer only where needed to enforce its usage policy (then up
+  to 2 years) or where the law requires it. Under its terms, Anthropic may not use them to train
+  its models.
+  [Anthropic's privacy policy](https://www.anthropic.com/legal/privacy) ·
+  [Supabase's privacy policy](https://supabase.com/privacy).
+
+Meal photos and meal descriptions are not sent to PostHog or RevenueCat. You can log food without
+a photo or a description sent to Anthropic at any time: search for it, scan a barcode, or describe
+it without the consent above.
+
+### 3.7 Body check: body fat estimate from photos (Supabase and Anthropic)
+
+The body check estimates your body fat from a photo of your body from the front and, if you like,
+a second one from behind, and names two strengths and two focus areas among six body regions
+(shoulders, chest, back, arms, abs and legs). You can do it during setup, before you choose your
+starting body-fat level, and later in the app, where Ranked suggests a new check every four
+weeks. It is only offered if the age you gave in setup is 18 or over. It is optional: during setup
+you can tap **Later** or **No**, **Continue without a scan** or choose the level yourself; in the app
+you can always log a body check-in without photos instead (**Log without a photo**).
+
+Before anything is sent, a page tells you where the photos go: "Your photos and your sex go to
+Anthropic’s AI service Claude in the USA." — or, if you did not give your sex, "Your photos go to
+Anthropic’s AI service Claude in the USA." — and that Ranked keeps a photo only if you choose to
+keep it, only on this iPhone. During setup this page comes before the scan, and the camera opens
+only when you tap **Take photo** (on a device without a camera, the button says **Add photo** and
+offers your photo library). In the app, the page comes before your first
+check, unless you already did one during setup, and you agree with **Continue**; Ranked notes this
+on your phone and opens later checks directly with the camera. iOS asks for camera access the first
+time the camera opens; you can also choose photos from your library. The photos are sent only after
+you have taken or chosen them and answered whether to keep them. Taking or choosing the photos of a
+check is your consent for that check; without it, nothing is sent.
+
+While you line up a photo, Ranked checks your pose and the light in the camera picture on your
+phone. For a later check it shows your last kept photos through the camera, so that you can stand
+the same way, and compares the pose on your phone. Nothing of this is sent.
+
+What happens with the photos of a body check:
+
+- Ranked turns each photo into a new image without location or other metadata and, for sending,
+  makes it smaller on your phone (at most 1,200 pixels on the long side).
+- The app sends the front photo, the photo from behind if you took one, and your sex as you gave
+  it in setup ("male" or "female"), or no sex if you gave none, in one request to a server function
+  of Ranked at **Supabase** (`body-photo`). For this, the app signs in to Supabase anonymously,
+  with its own random user ID that Supabase creates, separate from the one for meal photos (§3.6).
+  This is not an account: it holds no name, no email address and no Apple Account. The sign-in is
+  kept in the iPhone's keychain and can remain there after the app is deleted.
+- The request takes the same route as in §3.6: it arrives first in the network of **Cloudflare**,
+  and the app fixes the server function to Supabase's region in **Frankfurt, Germany (EU)**, where
+  the database with the counters and the anonymous user ID described below is also located.
+- From Frankfurt, the server function passes the photos and your sex to **Anthropic** and its AI
+  model Claude, with a fixed instruction to judge only the visible body composition, to estimate
+  the body fat percentage, and to name the two most developed regions and the two regions where
+  training would make the most visible difference, each compared with the rest of the same body,
+  without judging appearance and without comparing you with other people. Without a photo from
+  behind, the back is not judged. If you gave no sex, the server function tells Claude "male",
+  because the estimate was only tested that way; this value does not come from you. Anthropic
+  receives the photos and this information, but not your user ID, your network address, your age,
+  height or weight, or any other data from Ranked. The photos are not used to identify you.
+- Anthropic answers with an estimated body fat percentage and a range, two strengths and two focus
+  areas and, for each region it could see, a short training note chosen from a fixed list (how
+  developed the region is compared with the rest of the same body, and the next training emphasis,
+  for example "rear shoulders"), or with the information that the photos do not show enough. The
+  server function passes on only answers that keep to this fixed list; the words you read are the
+  app's own. Ranked shows you a range, a body-fat level if you gave your sex, and the regions and
+  their notes in words — never a score, a grade or a number per region. During setup you confirm
+  the level or choose another one. If the answer does not name the regions or the notes clearly,
+  Ranked shows none.
+- The result is a rough estimate by an AI from one or two photos. It is not a measurement, not a
+  medical assessment and not a diagnosis.
+- On your phone, Ranked saves the result of the check: the date, the estimated percentage and
+  range, the body-fat level, the strengths and focus areas, the training notes per region, whether
+  there was a photo from behind,
+  and your training rank and Power Level at that moment, so that the next check can be compared
+  with it; plus a body check-in (§2). A check from setup is saved only when you complete setup.
+  The photos are saved only if you choose **Keep photo**; they are then stored like your progress
+  photos (§2). If you choose **Don’t keep**, the photos are never written to your phone's storage:
+  Ranked holds them only in the app's memory while it needs them (until the answer arrives, so
+  that they can be sent again after an error, and during setup until you complete it) and then
+  discards them.
+- When Ranked creates the next weeks of your training plan, it uses the focus areas of your newest
+  check, on your phone.
+- If you tap **Choose the stage myself** while the photos are being analysed during setup, Ranked
+  stops waiting for the answer. Photos that have already left your phone may still be analysed,
+  but Ranked discards the answer.
+- The server function does not save the photos, your sex or the answer and does not write them to
+  its log. For each call, its log holds only the result status, the duration and the amount of AI
+  processing used (tokens for input and output). It holds no photo, no sex, no estimate, no
+  regions, no notes and no user ID.
+- For a daily limit per user and one over all users, Supabase stores your random user ID, the date
+  and the number of body checks sent that day; a photo from the front and one from behind count as
+  one check. How long these counters are kept is described in §7.
+- For the anonymous sign-in, Supabase's technical logs and the time Anthropic keeps a request, the
+  same applies as described in §3.6; the anonymous user ID of the body check is deleted as
+  described in §7.
+
+Four weeks after your newest check, Ranked can remind you of the next one with a local
+notification, only if you have already allowed notifications for Ranked; its text names no body
+value (§4). If you share your body check card, it shows your training rank, how many months you
+have taken part and your series of checks — never a photo, a range, a body-fat level or a region —
+and it leaves your phone only through the iOS share sheet, to where you choose.
+
+Body photos, your sex sent with them, the estimates, the strengths and focus areas and the notes are not sent
+to PostHog or RevenueCat. If you share usage statistics, PostHog learns about the body check only
+what you chose on the setup page, how you set your body-fat level, when a check is started,
+completed, failed or deleted (§3.1) and, as for every part of the app, which of its screens you
+open.
 
 ---
 
 ## 4. What Ranked does not do
 
-- **No app accounts.** You never sign in. If you opt in, PostHog holds a pseudonymous
-  usage profile; Ranked does not hold an account with your name or contact details.
-- **No Apple Health.** Ranked neither reads from nor writes to the Health app.
+- **No app accounts.** You never create an account or sign in. If you opt in, PostHog holds a
+  pseudonymous usage profile; for meal photos and meal descriptions, and separately for the body
+  check, Supabase holds an anonymous random user ID (§3.6, §3.7). Ranked does not hold an account
+  with your name or contact details.
+- **No writing to Apple Health.** Ranked only reads the data listed in §2.1, only after you ask
+  for it, and keeps none of the sleep and heart values.
+- **No upload of your saved photos.** Your profile, start and progress photos and the body check
+  photos you keep stay on your device (§2). Only a meal photo you choose to analyse (§3.6) or the
+  photos of a body check you start (§3.7) are sent, and the server keeps none of them.
+- **No AI analysis of your saved photos.** Your profile, start and progress photos are never
+  uploaded or analysed. A body check photo you keep was sent once, for its own check (§3.7), and is
+  never sent or analysed again. For a new body check, Ranked only shows your last kept photos
+  through the camera and compares your pose with them on your phone; only the new photos you take or
+  choose for a check are used for an estimate (§3.7).
 - **No tracking across apps or websites**, no advertising identifier, no advertising inside the
   app, no data sold or given to data brokers.
-- **No push server.** The reminders Ranked can send are scheduled locally on your phone; nothing
-  about them leaves the device. You are asked before the first one is scheduled, and you can turn
-  them off in iOS Settings at any time.
+- **No push server.** The reminders Ranked can send, including the reminder of the next body
+  check (§3.7), are scheduled locally on your phone; nothing about them leaves the device. You are
+  asked before the first one is scheduled, and you can turn them off in iOS Settings at any time.
 
 ---
 
@@ -146,8 +492,13 @@ Exercise pages show a local preview image. Only when you tap **Watch video** doe
 
 | What | Basis |
 |---|---|
-| Purchases and subscription verification (§3.2) | Performance of a contract |
+| Purchases, subscription verification and subscription help (§3.2) | Performance of a contract |
 | Usage statistics (§3.1) | Your consent, which you can withdraw at any time in Settings, see §8 |
+| Barcode lookup and product search (§3.5) | Performance of a contract: the lookup or search you ask for |
+| Apple Health data (§2.1) | Your consent, which you give in the iOS permission and can withdraw there at any time. The data is processed only on your device. |
+| Camera (§2.2) | Your request: you start the camera yourself and allow it in iOS. A barcode picture is processed only on your device. |
+| Meal photo and meal description (§3.6) | Your consent, which you give before the first photo and can withdraw at any time in Settings, see §8 |
+| Body check: body fat estimate from photos (§3.7) | Your explicit consent, which you give on the page before the photos: during setup by taking or choosing the photos there; in the app with **Continue** before your first check (unless you already did one during setup) and then by taking or choosing the photos of each check. Because the photos, the estimate, the strengths and focus areas and the training notes concern your body, we treat them as data concerning health: GDPR Art. 9(2)(a); under the revDSG as sensitive personal data (Art. 6(7)(a) revDSG). |
 
 **Two laws apply here, not one.** Ranked is operated from Switzerland, so the revised Swiss
 Federal Act on Data Protection (**revDSG**, in force since September 2023) governs this
@@ -160,8 +511,29 @@ the same core rights listed in §8 under Article 25 ff. revDSG.
 ## 6. Where the data is processed
 
 - **PostHog** processes the usage statistics in the European Union.
-- **RevenueCat, Inc.** is based in the United States and processes the purchase data described in
-  §3.2 there.
+- **RevenueCat, Inc.** is based in the United States and processes the purchase data and the
+  subscription help described in §3.2 there.
+- **Open Food Facts** receives barcode lookups and product searches (§3.5) on its own servers.
+- **Supabase, Inc.** is based in the United States. It runs the server functions for meal photos
+  and meal descriptions (§3.6) and for the body check (§3.7) in its region in Frankfurt, Germany
+  (EU); the database with the counters and the anonymous user IDs is also in Frankfurt.
+- **Cloudflare** is where every request to Supabase arrives first; it passes the request on to
+  Supabase (§3.6, §3.7).
+- **Anthropic** analyses meal photos and meal descriptions (§3.6) and the photos of a body check
+  with the sex sent with them (§3.7), which it receives from Supabase's Frankfurt region. Our
+  contract partner is Anthropic Ireland, Limited; the processing takes place at Anthropic, PBC in
+  the United States.
+- **Cloudflare, Inc.** (United States) runs the Worker that receives feedback messages (§3.3), and
+  **Apple** stores them in CloudKit.
+
+**Transfers to the United States.** The United States does not have a level of data protection
+recognised as adequate for every company. For RevenueCat, Supabase, Anthropic and Cloudflare, the transfer is
+based on the European Commission's standard contractual clauses (Decision 2021/914), which are part
+of these providers' data processing terms that Ranked has accepted with their terms of service,
+together with the adaptations these terms provide for Switzerland and the United Kingdom. We do not
+rely on a certification under the EU-U.S. or Swiss-U.S. Data Privacy Framework. For the body check,
+the page before the photos also tells you that they go to the USA. You can ask us for a copy of the
+safeguards at the address above.
 
 ---
 
@@ -174,7 +546,33 @@ can keep is worse in a privacy policy than none.
 Purchase records are kept by RevenueCat for as long as the subscription and its history exist,
 which is what verifying a subscription requires.
 
-Everything on your device stays there until you delete the app.
+Sleep and heart values from Apple Health are not kept: they are gone when the app is closed.
+
+Meal photos, meal descriptions, body photos, the sex sent with them and the answers of the AI are
+not kept by Ranked's server functions. On your phone, Ranked keeps only what §2 and §3.7 describe.
+At Supabase, an automatic run once a day deletes:
+
+- the counters for the daily limits of meal photos and meal descriptions, and those of body
+  checks, once they are older than 30 days;
+- the anonymous user ID for meal photos and meal descriptions, together with its sign-ins (IP
+  address and user agent), at the latest 91 days after the last meal photo or meal description
+  sent with it; an anonymous user ID that never sent one is deleted 90 to 91 days after it was
+  created;
+- the anonymous user ID for the body check, together with its sign-ins and its counters, 90 to 91
+  days after it was created. The next body check then signs in with a new one.
+
+These periods assume that the daily run succeeds; if one fails, the next run deletes what is due.
+If you choose *Delete local training data*, Ranked tries to delete the anonymous user ID for meal
+photos and meal descriptions sooner (§8). Supabase's technical logs are kept as described in §3.6.
+Anthropic deletes requests and answers within 30 days, with the exceptions described in §3.6.
+
+The products found with a product search are kept on your device for at most 30 days (§3.5).
+
+The results of your body checks stay on your device until you delete the check in the app; the
+body check photos you keep stay until you delete the check or only its photos. Deleting all local
+data or the app removes both (§8).
+
+Everything else on your device stays there until you delete it in the app or delete the app.
 
 ---
 
@@ -182,17 +580,40 @@ Everything on your device stays there until you delete the app.
 
 You can, at any time:
 
-- **Withdraw analytics consent** in Settings ▸ Data & privacy. This stops new analytics events immediately
-  without requiring a reason. You can instead turn off only the usage-to-subscription link; that
-  stops new linked events while usage sharing remains on. Neither action cancels your subscription
-  or automatically erases events already sent.
-- **Delete local training data** in Settings ▸ Data & privacy ▸ *Delete local training data*, or delete the
-  app. This removes the app's local records; it does not cancel your App Store subscription.
+- **Withdraw analytics consent** in Settings ▸ Account and data. This stops new analytics events
+  immediately without requiring a reason. You can instead turn off only the usage-to-subscription
+  link; that stops new linked events while usage sharing remains on. Neither action cancels your
+  subscription or automatically erases events already sent.
+- **Withdraw your consent to meal photos and meal descriptions** in Settings ▸ Account and data ▸
+  Privacy with the switch **Send photos and descriptions to Claude**. When you turn it off, no meal
+  photo or meal description is sent any more: descriptions are then read on your phone, and Ranked
+  asks again before the next photo. A photo or description that is being uploaded at that moment
+  is still sent. Your anonymous user ID at Supabase remains and is deleted after the periods in §7.
+- **Decide on each body check.** Nothing is sent unless you start a check and take or choose its
+  photos; in the app you can always log a check-in without a photo instead, and during setup you
+  can choose **Later** or **No**. Your agreement before the first check in the app is noted only on
+  your phone; *Delete local training data* removes it, and Ranked then asks again before the next
+  check. Photos that have been sent cannot be called back, but the server keeps nothing of them
+  (§3.7). You can delete a body check in the app, which also deletes its result and its kept
+  photos, or remove only its photos.
+- **Stop Apple Health access** in Settings ▸ Apple Health or in the Health app (§2.1), and
+  **stop camera access** in iOS Settings.
+- **Delete local training data** in Settings ▸ Account and data ▸ *Delete local training data*, or
+  delete the app. This removes the app's local records, including your body numbers, body check-ins,
+  the results of your body checks, nutrition entries, the cache of product searches, your answer to
+  "How did you find Ranked?" and your photos; it does not cancel your App Store subscription.
+  *Delete local training data* also removes your consent to meal photos and meal descriptions, your
+  agreement to the body check, the pending body check reminder and both anonymous Supabase sign-ins
+  (for meals and for the body check) from the device, and Ranked tries to delete the anonymous user
+  ID for meals at Supabase right away. If that does not succeed, for example without a network
+  connection, the periods in §7 apply. The anonymous user ID for the body check is not deleted right
+  away; it is deleted after the period in §7. If you only delete the app, both anonymous user IDs at
+  Supabase are deleted after the periods in §7.
 - **Ask us about data already sent to PostHog.** Ranked has no in-app user account, but the
   optional stable purchase reference can connect events to the same subscription. An approximate
-  date or device model alone may not let us identify
-  your profile reliably. Contact us and we will explain what we can identify and process any
-  verifiable access, correction or deletion request. Do not email your Apple Account credentials.
+  date or device model alone may not let us identify your profile reliably. Contact us and we
+  will explain what we can identify and process any verifiable access, correction or deletion
+  request. Do not email your Apple Account credentials.
 - **Request a copy** of the data a service holds under your identifier, ask us to **correct** it,
   or ask us to **restrict** its processing while a request is being looked at.
 - **Complain to a supervisory authority** in your country — in Switzerland the Federal Data
@@ -206,7 +627,8 @@ Write to **dylan.schmid538@gmail.com** for any of these.
 
 Ranked is for people aged **16 and over**. The app asks for your age during setup because the rank
 formula depends on it, and it is not directed at anyone younger. We do not knowingly collect data
-from anyone under 16.
+from anyone under 16. The body check (§3.7) is only offered, during setup and in the app, if the
+age you gave is 18 or over.
 
 ---
 
