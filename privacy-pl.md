@@ -492,7 +492,7 @@ udostępniania iOS, tam, gdzie wybierzesz.
 Zdjęcia ciała, wysyłana z nimi płeć, oszacowania, mocne strony i obszary priorytetowe oraz uwagi nie są
 wysyłane do PostHog ani RevenueCat. Jeśli udostępniasz statystyki użycia, PostHog dowiaduje się o
 analizie sylwetki tylko, co wybrałeś(-aś) na stronie konfiguracji, jak ustawiłeś(-aś) swój poziom
-tkanki tłuszczowej (§3.1) oraz, jak w przypadku każdej części aplikacji, które z jej ekranów
+tkanki tłuszczowej, kiedy analiza zostaje rozpoczęta, ukończona, kończy się niepowodzeniem lub zostaje usunięta (§3.1) oraz, jak w przypadku każdej części aplikacji, które z jej ekranów
 otwierasz.
 
 ---
@@ -535,7 +535,7 @@ otwierasz.
 | Dane z Apple Health (§2.1) | Twoja zgoda, której udzielasz w zezwoleniu iOS i którą możesz tam w każdej chwili wycofać. Dane są przetwarzane wyłącznie na Twoim urządzeniu. |
 | Aparat (§2.2) | Twoja prośba: sam uruchamiasz aparat i zezwalasz na niego w iOS. Obraz kodu kreskowego jest przetwarzany wyłącznie na Twoim urządzeniu. |
 | Zdjęcie posiłku i opis posiłku (§3.6) | Twoja zgoda, której udzielasz przed pierwszym zdjęciem i którą możesz w każdej chwili wycofać w Ustawieniach, zob. §8 |
-| Analiza sylwetki: oszacowanie tkanki tłuszczowej na podstawie zdjęć (§3.7) | Twoja wyraźna zgoda, której udzielasz na stronie przed zdjęciami: podczas konfiguracji, robiąc lub wybierając tam zdjęcia; w aplikacji przyciskiem **Dalej** przed Twoją pierwszą analizą (chyba że wykonałeś(-aś) już jedną podczas konfiguracji), a następnie robiąc lub wybierając zdjęcia do każdej analizy. Ponieważ zdjęcia, oszacowanie oraz mocne strony i obszary priorytetowe dotyczą Twojego ciała, traktujemy je jako dane dotyczące zdrowia: art. 9 ust. 2 lit. a RODO; według revDSG jako wrażliwe dane osobowe (art. 6 ust. 7 lit. a revDSG). |
+| Analiza sylwetki: oszacowanie tkanki tłuszczowej na podstawie zdjęć (§3.7) | Twoja wyraźna zgoda, której udzielasz na stronie przed zdjęciami: podczas konfiguracji, robiąc lub wybierając tam zdjęcia; w aplikacji przyciskiem **Dalej** przed Twoją pierwszą analizą (chyba że wykonałeś(-aś) już jedną podczas konfiguracji), a następnie robiąc lub wybierając zdjęcia do każdej analizy. Ponieważ zdjęcia, oszacowanie, mocne strony i obszary priorytetowe oraz uwagi treningowe dotyczą Twojego ciała, traktujemy je jako dane dotyczące zdrowia: art. 9 ust. 2 lit. a RODO; według revDSG jako wrażliwe dane osobowe (art. 6 ust. 7 lit. a revDSG). |
 
 **Obowiązują tu dwa porządki prawne, nie jeden.** Ranked jest prowadzony ze Szwajcarii, więc to
 zrewidowana szwajcarska federalna ustawa o ochronie danych (**revDSG**, obowiązująca od września
@@ -567,7 +567,7 @@ mocy art. 25 i nast. revDSG.
   (§3.3), a **Apple** przechowuje je w CloudKit.
 
 **Przekazywanie danych do Stanów Zjednoczonych.** Stany Zjednoczone nie mają poziomu ochrony danych
-uznanego za odpowiedni dla każdej firmy. W przypadku RevenueCat, Supabase i Anthropic przekazywanie
+uznanego za odpowiedni dla każdej firmy. W przypadku RevenueCat, Supabase, Anthropic i Cloudflare przekazywanie
 opiera się na standardowych klauzulach umownych Komisji Europejskiej (decyzja 2021/914), które są
 częścią warunków przetwarzania danych tych dostawców, zaakceptowanych przez Ranked wraz z ich
 warunkami korzystania z usług, łącznie z dostosowaniami, które te warunki przewidują dla Szwajcarii

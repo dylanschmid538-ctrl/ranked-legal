@@ -449,7 +449,7 @@ kartu itu meninggalkan ponsel Anda hanya melalui lembar berbagi iOS, ke tujuan y
 
 Foto tubuh, jenis kelamin Anda yang dikirim bersamanya, perkiraannya, keunggulan dan area fokus, serta catatannya
 tidak dikirim ke PostHog atau RevenueCat. Jika Anda membagikan statistik penggunaan, tentang cek bentuk tubuh PostHog hanya
-mengetahui apa yang Anda pilih di halaman penyiapan, bagaimana Anda menetapkan tingkat lemak tubuh Anda (§3.1), dan,
+mengetahui apa yang Anda pilih di halaman penyiapan, bagaimana Anda menetapkan tingkat lemak tubuh Anda, saat cek dimulai, selesai, gagal, atau dihapus (§3.1), dan,
 seperti untuk setiap bagian aplikasi, layar mana darinya yang Anda buka.
 
 ---
@@ -489,7 +489,7 @@ seperti untuk setiap bagian aplikasi, layar mana darinya yang Anda buka.
 | Data Apple Health (§2.1) | Persetujuan Anda, yang Anda berikan pada izin iOS dan dapat Anda tarik di sana kapan saja. Data hanya diproses di perangkat Anda. |
 | Kamera (§2.2) | Permintaan Anda: Anda sendiri memulai kamera dan mengizinkannya di iOS. Gambar barcode hanya diproses di perangkat Anda. |
 | Foto makanan dan deskripsi makanan (§3.6) | Persetujuan Anda, yang Anda berikan sebelum foto pertama dan dapat Anda tarik kapan saja di Pengaturan, lihat §8 |
-| Cek bentuk tubuh: perkiraan lemak tubuh dari foto (§3.7) | Persetujuan eksplisit Anda, yang Anda berikan di halaman sebelum foto-foto: saat penyiapan dengan mengambil atau memilih foto-foto di sana; di aplikasi dengan **Lanjut** sebelum cek pertama Anda (kecuali Anda sudah melakukannya saat penyiapan) dan kemudian dengan mengambil atau memilih foto-foto setiap cek. Karena foto-foto, perkiraannya, serta keunggulan dan area fokus menyangkut tubuh Anda, kami memperlakukannya sebagai data terkait kesehatan: Pasal 9 ayat (2) huruf a GDPR; menurut revDSG sebagai data pribadi yang sensitif (Pasal 6 ayat 7 huruf a revDSG). |
+| Cek bentuk tubuh: perkiraan lemak tubuh dari foto (§3.7) | Persetujuan eksplisit Anda, yang Anda berikan di halaman sebelum foto-foto: saat penyiapan dengan mengambil atau memilih foto-foto di sana; di aplikasi dengan **Lanjut** sebelum cek pertama Anda (kecuali Anda sudah melakukannya saat penyiapan) dan kemudian dengan mengambil atau memilih foto-foto setiap cek. Karena foto-foto, perkiraannya, keunggulan dan area fokus, serta catatan latihan menyangkut tubuh Anda, kami memperlakukannya sebagai data terkait kesehatan: Pasal 9 ayat (2) huruf a GDPR; menurut revDSG sebagai data pribadi yang sensitif (Pasal 6 ayat 7 huruf a revDSG). |
 
 **Dua hukum berlaku di sini, bukan satu.** Ranked dioperasikan dari Swiss, sehingga Undang-Undang
 Federal Swiss tentang Perlindungan Data yang direvisi (**revDSG**, berlaku sejak September 2023) mengatur
@@ -517,7 +517,7 @@ hak-hak pokok yang sama sebagaimana tercantum pada §8 berdasarkan Pasal 25 dan 
   menyimpannya di CloudKit.
 
 **Transfer ke Amerika Serikat.** Amerika Serikat tidak memiliki tingkat perlindungan data yang diakui memadai untuk
-setiap perusahaan. Untuk RevenueCat, Supabase, dan Anthropic, transfer didasarkan pada klausul kontrak standar
+setiap perusahaan. Untuk RevenueCat, Supabase, Anthropic, dan Cloudflare, transfer didasarkan pada klausul kontrak standar
 Komisi Eropa (Keputusan 2021/914), yang merupakan bagian dari ketentuan pemrosesan data penyedia-penyedia ini yang
 telah diterima Ranked bersama ketentuan layanan mereka, beserta penyesuaian yang diatur oleh ketentuan tersebut untuk
 Swiss dan Inggris Raya. Kami tidak mengandalkan sertifikasi berdasarkan EU-U.S. atau Swiss-U.S. Data Privacy

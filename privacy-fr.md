@@ -531,8 +531,9 @@ quitte votre téléphone que par la feuille de partage d’iOS, vers la destinat
 Les photos de corps, votre sexe envoyé avec elles, les estimations, les points forts et les zones
 prioritaires ainsi que les notes ne sont envoyés ni à PostHog ni à RevenueCat. Si vous partagez des statistiques
 d’utilisation, PostHog n’apprend au sujet du Body check que ce que vous avez choisi sur la page de
-configuration, la manière dont vous avez fixé votre niveau de masse grasse (§3.1) et, comme pour
-toute partie de l’application, ceux de ses écrans que vous ouvrez.
+configuration, la manière dont vous avez fixé votre niveau de masse grasse, quand un Body check est
+lancé, terminé, en échec ou supprimé (§3.1) et, comme pour toute partie de l’application, ceux de ses
+écrans que vous ouvrez.
 
 ---
 
@@ -576,7 +577,7 @@ toute partie de l’application, ceux de ses écrans que vous ouvrez.
 | Données d’Apple Santé (§2.1) | Votre consentement, que vous donnez dans l’autorisation iOS et pouvez y retirer à tout moment. Les données ne sont traitées que sur votre appareil. |
 | Appareil photo (§2.2) | Votre demande : vous lancez vous-même l’appareil photo et l’autorisez dans iOS. Une image de code-barres n’est traitée que sur votre appareil. |
 | Photo de repas et description de repas (§3.6) | Votre consentement, que vous donnez avant la première photo et pouvez retirer à tout moment dans Réglages, voir §8 |
-| Body check : estimation de la masse grasse à partir de photos (§3.7) | Votre consentement explicite, que vous donnez sur la page avant les photos : pendant la configuration, en y prenant ou en y choisissant les photos ; dans l’application, avec **Continuer** avant votre premier Body check (sauf si vous en avez déjà fait un pendant la configuration), puis en prenant ou en choisissant les photos de chaque Body check. Comme les photos, l’estimation ainsi que les points forts et les zones prioritaires concernent votre corps, nous les traitons comme des données concernant la santé : art. 9, par. 2, let. a RGPD ; au regard de la nLPD, comme des données personnelles sensibles (art. 6 al. 7 let. a nLPD). |
+| Body check : estimation de la masse grasse à partir de photos (§3.7) | Votre consentement explicite, que vous donnez sur la page avant les photos : pendant la configuration, en y prenant ou en y choisissant les photos ; dans l’application, avec **Continuer** avant votre premier Body check (sauf si vous en avez déjà fait un pendant la configuration), puis en prenant ou en choisissant les photos de chaque Body check. Comme les photos, l’estimation, les points forts et les zones prioritaires ainsi que les notes d’entraînement concernent votre corps, nous les traitons comme des données concernant la santé : art. 9, par. 2, let. a RGPD ; au regard de la nLPD, comme des données personnelles sensibles (art. 6 al. 7 let. a nLPD). |
 
 **Deux droits s’appliquent ici, pas un.** Ranked est exploitée depuis la Suisse, de sorte que la loi
 fédérale révisée sur la protection des données (**nLPD**, en vigueur depuis septembre 2023) régit ce
@@ -608,7 +609,7 @@ art. 25 ss nLPD.
   (§3.3), et **Apple** les stocke dans CloudKit.
 
 **Transferts vers les États-Unis.** Les États-Unis ne disposent pas d’un niveau de protection des
-données reconnu comme adéquat pour toutes les entreprises. Pour RevenueCat, Supabase et Anthropic,
+données reconnu comme adéquat pour toutes les entreprises. Pour RevenueCat, Supabase, Anthropic et Cloudflare,
 le transfert repose sur les clauses contractuelles types de la Commission européenne (décision
 2021/914), qui font partie des conditions de traitement des données de ces prestataires que Ranked a
 acceptées avec leurs conditions d’utilisation, ainsi que sur les adaptations que ces conditions

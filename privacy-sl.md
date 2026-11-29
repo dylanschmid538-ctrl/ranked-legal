@@ -477,7 +477,7 @@ izberete.
 
 Fotografije telesa, vaš spol, poslan z njimi, ocene, močne točke in področja za napredek ter opombe se ne
 pošiljajo družbama PostHog ali RevenueCat. Če delite statistiko uporabe, PostHog o analizi telesa izve
-samo, kaj ste izbrali na strani nastavitve, kako ste določili svojo raven telesne maščobe (§3.1)
+samo, kaj ste izbrali na strani nastavitve, kako ste določili svojo raven telesne maščobe, kdaj se analiza začne, zaključi, ne uspe ali izbriše (§3.1)
 in, tako kot za vsak del aplikacije, katere njene zaslone odprete.
 
 ---
@@ -519,7 +519,7 @@ in, tako kot za vsak del aplikacije, katere njene zaslone odprete.
 | Podatki iz aplikacije Apple Health (§2.1) | Vaša privolitev, ki jo date v dovoljenju sistema iOS in jo tam lahko kadar koli umaknete. Podatki se obdelujejo samo v vaši napravi. |
 | Kamera (§2.2) | Vaša zahteva: kamero zaženete sami in jo dovolite v sistemu iOS. Slika črtne kode se obdela samo v vaši napravi. |
 | Fotografija obroka in opis obroka (§3.6) | Vaša privolitev, ki jo date pred prvo fotografijo in jo lahko kadar koli umaknete v Nastavitvah, glejte §8 |
-| Analiza telesa: ocena telesne maščobe iz fotografij (§3.7) | Vaša izrecna privolitev, ki jo date na strani pred fotografijami: med nastavitvijo tako, da tam posnamete ali izberete fotografije; v aplikaciji s **Continue** (Nadaljuj) pred vašo prvo analizo (razen če ste eno že opravili med nastavitvijo) in nato tako, da posnamete ali izberete fotografije vsake analize. Ker se fotografije, ocena ter močne točke in področja za napredek nanašajo na vaše telo, jih obravnavamo kot podatke o zdravju: člen 9(2)(a) GDPR; po revDSG kot občutljive osebne podatke (člen 6(7)(a) revDSG). |
+| Analiza telesa: ocena telesne maščobe iz fotografij (§3.7) | Vaša izrecna privolitev, ki jo date na strani pred fotografijami: med nastavitvijo tako, da tam posnamete ali izberete fotografije; v aplikaciji s **Continue** (Nadaljuj) pred vašo prvo analizo (razen če ste eno že opravili med nastavitvijo) in nato tako, da posnamete ali izberete fotografije vsake analize. Ker se fotografije, ocena, močne točke in področja za napredek ter vadbene opombe nanašajo na vaše telo, jih obravnavamo kot podatke o zdravju: člen 9(2)(a) GDPR; po revDSG kot občutljive osebne podatke (člen 6(7)(a) revDSG). |
 
 **Tu veljata dva pravna reda, ne eden.** Ranked se upravlja iz Švice, zato to obdelavo ureja
 prenovljeni švicarski zvezni zakon o varstvu podatkov (**revDSG**, v veljavi od septembra 2023).
@@ -548,7 +548,7 @@ temeljne pravice, naštete v §8, na podlagi 25. in naslednjih členov revDSG.
   informacijami (§3.3), **Apple** pa jih shranjuje v CloudKitu.
 
 **Prenosi v Združene države.** Združene države nimajo ravni varstva podatkov, ki bi bila priznana
-kot ustrezna za vsako podjetje. Za RevenueCat, Supabase in Anthropic prenos temelji na standardnih
+kot ustrezna za vsako podjetje. Za RevenueCat, Supabase, Anthropic in Cloudflare prenos temelji na standardnih
 pogodbenih klavzulah Evropske komisije (Sklep 2021/914), ki so del pogojev obdelave podatkov teh
 ponudnikov, ki jih je Ranked sprejel skupaj z njihovimi pogoji storitve, skupaj s prilagoditvami,
 ki jih ti pogoji predvidevajo za Švico in Združeno kraljestvo. Ne opiramo se na certifikacijo po

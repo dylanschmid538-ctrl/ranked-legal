@@ -504,7 +504,7 @@ partilha do iOS, para onde escolher.
 As fotografias do corpo, o seu sexo enviado com elas, as estimativas, os pontos fortes e as áreas
 prioritárias e as notas não são enviados ao PostHog nem à RevenueCat. Se partilhar estatísticas de utilização,
 o PostHog só fica a saber, sobre o Body check, o que escolheu na página da configuração, como definiu
-o seu nível de gordura corporal (§3.1) e, como para qualquer parte da aplicação, quais dos seus ecrãs
+o seu nível de gordura corporal, quando um Body check é iniciado, concluído, falha ou é eliminado (§3.1) e, como para qualquer parte da aplicação, quais dos seus ecrãs
 abre.
 
 ---
@@ -546,7 +546,7 @@ abre.
 | Dados do Apple Health (§2.1) | O seu consentimento, que dá na autorização do iOS e pode retirar aí a qualquer momento. Os dados são tratados apenas no seu dispositivo. |
 | Câmara (§2.2) | O seu pedido: inicia a câmara você mesmo e permite-a no iOS. A imagem de um código de barras é processada apenas no seu dispositivo. |
 | Fotografia de refeição e descrição de refeição (§3.6) | O seu consentimento, que dá antes da primeira fotografia e pode retirar a qualquer momento nas Definições, ver §8 |
-| Body check: estimativa de gordura corporal a partir de fotografias (§3.7) | O seu consentimento explícito, que dá na página antes das fotografias: durante a configuração, ao tirar ou escolher aí as fotografias; na aplicação, com **Continuar** antes do seu primeiro Body check (a não ser que já tenha feito um durante a configuração) e depois ao tirar ou escolher as fotografias de cada Body check. Como as fotografias, a estimativa e os pontos fortes e as áreas prioritárias dizem respeito ao seu corpo, tratamo-los como dados relativos à saúde: artigo 9.º, n.º 2, alínea a), do RGPD; ao abrigo da LPD revista, como dados pessoais sensíveis (artigo 6.º, n.º 7, alínea a), da LPD revista). |
+| Body check: estimativa de gordura corporal a partir de fotografias (§3.7) | O seu consentimento explícito, que dá na página antes das fotografias: durante a configuração, ao tirar ou escolher aí as fotografias; na aplicação, com **Continuar** antes do seu primeiro Body check (a não ser que já tenha feito um durante a configuração) e depois ao tirar ou escolher as fotografias de cada Body check. Como as fotografias, a estimativa, os pontos fortes e as áreas prioritárias e as notas de treino dizem respeito ao seu corpo, tratamo-los como dados relativos à saúde: artigo 9.º, n.º 2, alínea a), do RGPD; ao abrigo da LPD revista, como dados pessoais sensíveis (artigo 6.º, n.º 7, alínea a), da LPD revista). |
 
 **Aplicam-se duas leis, não apenas uma.** O Ranked é operado a partir da Suíça, pelo que este
 tratamento é regido pela Lei Federal Suíça de Proteção de Dados revista (**LPD revista**, em vigor
@@ -578,7 +578,7 @@ LPD revista.
   e a **Apple** guarda-as no CloudKit.
 
 **Transferências para os Estados Unidos.** Os Estados Unidos não têm um nível de proteção de dados
-reconhecido como adequado para todas as empresas. Para a RevenueCat, a Supabase e a Anthropic, a
+reconhecido como adequado para todas as empresas. Para a RevenueCat, a Supabase, a Anthropic e a Cloudflare, a
 transferência baseia-se nas cláusulas contratuais-tipo da Comissão Europeia (Decisão 2021/914), que
 fazem parte das condições de tratamento de dados destes fornecedores que o Ranked aceitou com os
 seus termos de serviço, juntamente com as adaptações que estas condições preveem para a Suíça e o

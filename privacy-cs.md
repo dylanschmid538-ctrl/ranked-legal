@@ -438,7 +438,8 @@ opouští pouze přes nabídku sdílení iOS, tam, kam zvolíte.
 Fotografie těla, vaše pohlaví odeslané s nimi, odhady, silné stránky a prioritní oblasti a poznámky se
 neodesílají PostHogu ani RevenueCat. Pokud sdílíte statistiky používání, PostHog se o analýze
 postavy dozví pouze to, co jste zvolili na stránce nastavení, jak jste nastavili svou úroveň tělesného
-tuku (§3.1) a, stejně jako u každé části aplikace, které její obrazovky otevíráte.
+tuku, kdy je analýza postavy zahájena, dokončena, selže nebo je smazána (§3.1) a, stejně jako u každé
+části aplikace, které její obrazovky otevíráte.
 
 ---
 
@@ -479,7 +480,7 @@ tuku (§3.1) a, stejně jako u každé části aplikace, které její obrazovky 
 | Data z Apple Health (§2.1) | Váš souhlas, který udělujete v oprávnění iOS a můžete jej tam kdykoli odvolat. Data se zpracovávají pouze ve vašem zařízení. |
 | Fotoaparát (§2.2) | Váš požadavek: fotoaparát spouštíte sami a povolujete jej v iOS. Obraz čárového kódu se zpracovává pouze ve vašem zařízení. |
 | Fotografie jídla a popis jídla (§3.6) | Váš souhlas, který udělujete před první fotografií a můžete jej kdykoli odvolat v Nastavení, viz §8 |
-| Analýza postavy: odhad tělesného tuku z fotografií (§3.7) | Váš výslovný souhlas, který udělujete na stránce před fotografiemi: během nastavení tím, že tam fotografie pořídíte nebo vyberete; v aplikaci tlačítkem **Pokračovat** před vaší první analýzou (pokud jste již jednu neprovedli během nastavení) a poté tím, že pořídíte nebo vyberete fotografie každé analýzy. Protože fotografie, odhad a silné stránky a prioritní oblasti se týkají vašeho těla, považujeme je za údaje o zdravotním stavu: čl. 9 odst. 2 písm. a) GDPR; podle revDSG za citlivé osobní údaje (čl. 6 odst. 7 písm. a) revDSG). |
+| Analýza postavy: odhad tělesného tuku z fotografií (§3.7) | Váš výslovný souhlas, který udělujete na stránce před fotografiemi: během nastavení tím, že tam fotografie pořídíte nebo vyberete; v aplikaci tlačítkem **Pokračovat** před vaší první analýzou (pokud jste již jednu neprovedli během nastavení) a poté tím, že pořídíte nebo vyberete fotografie každé analýzy. Protože fotografie, odhad, silné stránky a prioritní oblasti a tréninkové poznámky se týkají vašeho těla, považujeme je za údaje o zdravotním stavu: čl. 9 odst. 2 písm. a) GDPR; podle revDSG za citlivé osobní údaje (čl. 6 odst. 7 písm. a) revDSG). |
 
 **Zde se uplatňují dva právní předpisy, nikoli jeden.** Ranked se provozuje ze Švýcarska, takže se toto
 zpracování řídí revidovaným švýcarským federálním zákonem o ochraně osobních údajů
@@ -508,7 +509,7 @@ stejná základní práva uvedená v §8 podle článku 25 a násl. revDSG.
   a **Apple** je ukládá v CloudKitu.
 
 **Předávání do Spojených států.** Spojené státy nemají úroveň ochrany údajů uznanou jako
-odpovídající pro každou společnost. U RevenueCat, Supabase a Anthropic se předávání zakládá na
+odpovídající pro každou společnost. U RevenueCat, Supabase, Anthropic a Cloudflare se předávání zakládá na
 standardních smluvních doložkách Evropské komise (rozhodnutí 2021/914), které jsou součástí
 podmínek zpracování údajů těchto poskytovatelů, jež Ranked přijal spolu s jejich podmínkami služby,
 spolu s úpravami, které tyto podmínky stanoví pro Švýcarsko a Spojené království. Nespoléháme na

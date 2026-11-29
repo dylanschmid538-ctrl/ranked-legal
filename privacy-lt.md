@@ -496,7 +496,7 @@ ar sritis — ir ji palieka Jūsų telefoną tik per „iOS“ bendrinimo langą
 Kūno nuotraukos, kartu su jomis siunčiama Jūsų lytis, įvertinimai, stipriosios pusės ir dėmesio
 sritys bei pastabos nesiunčiami „PostHog“ ar „RevenueCat“. Jei dalijatės naudojimo statistika, „PostHog“ apie
 kūno analizę sužino tik tai, ką pasirinkote sąrankos puslapyje, kaip nustatėte savo kūno riebalų
-lygį (§3.1) ir, kaip ir apie bet kurią programėlės dalį, kuriuos jos ekranus atidarote.
+lygį, kada kūno analizė pradėta, baigta, nepavyko ar ištrinta (§3.1) ir, kaip ir apie bet kurią programėlės dalį, kuriuos jos ekranus atidarote.
 
 ---
 
@@ -537,7 +537,7 @@ lygį (§3.1) ir, kaip ir apie bet kurią programėlės dalį, kuriuos jos ekran
 | „Apple Health“ duomenys (§2.1) | Jūsų sutikimas, kurį duodate „iOS“ leidime ir kurį ten galite bet kada atšaukti. Duomenys tvarkomi tik Jūsų įrenginyje. |
 | Kamera (§2.2) | Jūsų prašymas: kamerą paleidžiate patys ir leidžiate ją „iOS“. Brūkšninio kodo vaizdas apdorojamas tik Jūsų įrenginyje. |
 | Maisto nuotrauka ir valgio aprašymas (§3.6) | Jūsų sutikimas, kurį duodate prieš pirmąją nuotrauką ir kurį galite bet kada atšaukti Nustatymuose, žr. §8 |
-| Kūno analizė: kūno riebalų įvertinimas pagal nuotraukas (§3.7) | Jūsų aiškus sutikimas, kurį duodate puslapyje prieš nuotraukas: sąrankos metu — ten nufotografuodami ar pasirinkdami nuotraukas; programėlėje — bakstelėdami **Continue** (Tęsti) prieš pirmąją analizę (nebent ją jau atlikote sąrankos metu) ir vėliau nufotografuodami ar pasirinkdami kiekvienos analizės nuotraukas. Kadangi nuotraukos, įvertinimas, stipriosios pusės ir dėmesio sritys susiję su Jūsų kūnu, juos traktuojame kaip duomenis apie sveikatą: BDAR 9 straipsnio 2 dalies a punktas; pagal revDSG — kaip neskelbtinus asmens duomenis (revDSG 6 straipsnio 7 dalies a punktas). |
+| Kūno analizė: kūno riebalų įvertinimas pagal nuotraukas (§3.7) | Jūsų aiškus sutikimas, kurį duodate puslapyje prieš nuotraukas: sąrankos metu — ten nufotografuodami ar pasirinkdami nuotraukas; programėlėje — bakstelėdami **Continue** (Tęsti) prieš pirmąją analizę (nebent ją jau atlikote sąrankos metu) ir vėliau nufotografuodami ar pasirinkdami kiekvienos analizės nuotraukas. Kadangi nuotraukos, įvertinimas, stipriosios pusės ir dėmesio sritys bei treniruočių pastabos susiję su Jūsų kūnu, juos traktuojame kaip duomenis apie sveikatą: BDAR 9 straipsnio 2 dalies a punktas; pagal revDSG — kaip neskelbtinus asmens duomenis (revDSG 6 straipsnio 7 dalies a punktas). |
 
 **Čia taikomos dvi teisės sistemos, ne viena.** „Ranked“ valdoma iš Šveicarijos, todėl šį tvarkymą
 reglamentuoja peržiūrėtas Šveicarijos federalinis duomenų apsaugos įstatymas (**revDSG**, galiojantis
@@ -568,7 +568,7 @@ asmenys turi tas pačias pagrindines teises, išvardytas §8, pagal revDSG 25 ir
   (§3.3), o **„Apple“** jas saugo „CloudKit“.
 
 **Duomenų perdavimas į Jungtines Valstijas.** Jungtinėse Valstijose nėra duomenų apsaugos lygio,
-pripažinto tinkamu kiekvienai įmonei. „RevenueCat“, „Supabase“ ir „Anthropic“ atveju duomenų
+pripažinto tinkamu kiekvienai įmonei. „RevenueCat“, „Supabase“, „Anthropic“ ir „Cloudflare“ atveju duomenų
 perdavimas grindžiamas Europos Komisijos standartinėmis sutarčių sąlygomis (Sprendimas 2021/914),
 kurios yra šių paslaugų teikėjų duomenų tvarkymo sąlygų dalis, kurias „Ranked“ priėmė su jų
 paslaugų teikimo sąlygomis, kartu su pritaikymais, kuriuos šios sąlygos numato Šveicarijai ir

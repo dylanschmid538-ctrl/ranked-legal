@@ -178,7 +178,7 @@ Hva som skjer med bildene fra en kroppssjekk:
 
 Fire uker etter den nyeste sjekken din kan Ranked minne deg på den neste med et lokalt varsel, bare hvis du allerede har tillatt varsler for Ranked; teksten i varselet nevner ingen kroppsverdi (§4). Hvis du deler kroppssjekk-kortet ditt, viser det treningsrangen din, hvor mange måneder du har vært med, og rekken av sjekkene dine — aldri et bilde, et intervall, et kroppsfettnivå eller en region — og det forlater telefonen din bare gjennom delingsarket i iOS, dit du velger.
 
-Kroppsbilder, kjønnet ditt som sendes med dem, estimatene, styrkene og fokusområdene og merknadene sendes ikke til PostHog eller RevenueCat. Hvis du deler bruksstatistikk, får PostHog om kroppssjekken bare vite hva du valgte på oppsettssiden, hvordan du satte kroppsfettnivået ditt (§3.1) og, som for alle deler av appen, hvilke av skjermene der du åpner.
+Kroppsbilder, kjønnet ditt som sendes med dem, estimatene, styrkene og fokusområdene og merknadene sendes ikke til PostHog eller RevenueCat. Hvis du deler bruksstatistikk, får PostHog om kroppssjekken bare vite hva du valgte på oppsettssiden, hvordan du satte kroppsfettnivået ditt, når en sjekk startes, fullføres, mislykkes eller slettes (§3.1) og, som for alle deler av appen, hvilke av skjermene der du åpner.
 
 ---
 
@@ -203,7 +203,7 @@ Kroppsbilder, kjønnet ditt som sendes med dem, estimatene, styrkene og fokusomr
 | Data fra Apple Health (§2.1) | Ditt samtykke, som du gir i iOS-tillatelsen og når som helst kan trekke tilbake der. Dataene behandles bare på enheten din. |
 | Kamera (§2.2) | Din forespørsel: du starter kameraet selv og tillater det i iOS. Et strekkodebilde behandles bare på enheten din. |
 | Måltidsbilde og måltidsbeskrivelse (§3.6) | Ditt samtykke, som du gir før det første bildet og når som helst kan trekke tilbake i Innstillinger, se §8 |
-| Kroppssjekk: kroppsfettestimat fra bilder (§3.7) | Ditt uttrykkelige samtykke, som du gir på siden før bildene: under oppsettet ved å ta eller velge bildene der; i appen med **Fortsett** før den første sjekken din (med mindre du allerede har tatt en under oppsettet) og deretter ved å ta eller velge bildene til hver sjekk. Fordi bildene, estimatet og styrkene og fokusområdene gjelder kroppen din, behandler vi dem som helseopplysninger: art. 9 nr. 2 bokstav a GDPR; etter revDSG som sensitive personopplysninger (art. 6 nr. 7 bokstav a revDSG). |
+| Kroppssjekk: kroppsfettestimat fra bilder (§3.7) | Ditt uttrykkelige samtykke, som du gir på siden før bildene: under oppsettet ved å ta eller velge bildene der; i appen med **Fortsett** før den første sjekken din (med mindre du allerede har tatt en under oppsettet) og deretter ved å ta eller velge bildene til hver sjekk. Fordi bildene, estimatet, styrkene og fokusområdene og treningsmerknadene gjelder kroppen din, behandler vi dem som helseopplysninger: art. 9 nr. 2 bokstav a GDPR; etter revDSG som sensitive personopplysninger (art. 6 nr. 7 bokstav a revDSG). |
 
 **To lovverk gjelder her, ikke bare ett.** Ranked drives fra Sveits, og behandlingen reguleres derfor av den reviderte sveitsiske føderale personvernloven (**revDSG**, i kraft siden september 2023). **GDPR** gjelder i tillegg når appen brukes fra Den europeiske union eller Storbritannia. Der regelverkene er forskjellige, følger vi det strengeste. Bosatte i Sveits har de samme grunnleggende rettighetene som er oppført i §8 etter artikkel 25 flg. i revDSG.
 
@@ -219,7 +219,7 @@ Kroppsbilder, kjønnet ditt som sendes med dem, estimatene, styrkene og fokusomr
 - **Anthropic** analyserer måltidsbilder og måltidsbeskrivelser (§3.6) og bildene fra en kroppssjekk med kjønnet som sendes med dem (§3.7), som selskapet mottar fra Supabases region i Frankfurt. Vår avtalepart er Anthropic Ireland, Limited; behandlingen skjer hos Anthropic, PBC i USA.
 - **Cloudflare, Inc.** (USA) driver Workeren som mottar tilbakemeldinger (§3.3), og **Apple** lagrer dem i CloudKit.
 
-**Overføringer til USA.** USA har ikke et nivå for personvern som er anerkjent som tilstrekkelig for alle selskaper. For RevenueCat, Supabase og Anthropic bygger overføringen på Europakommisjonens standardavtalevilkår (beslutning 2021/914), som er en del av disse leverandørenes vilkår for databehandling som Ranked har godtatt sammen med tjenestevilkårene deres, sammen med tilpasningene disse vilkårene har for Sveits og Storbritannia. Vi baserer oss ikke på en sertifisering under EU-U.S. eller Swiss-U.S. Data Privacy Framework. For kroppssjekken forteller siden før bildene deg også at de går til USA. Du kan be oss om en kopi av garantiene på adressen ovenfor.
+**Overføringer til USA.** USA har ikke et nivå for personvern som er anerkjent som tilstrekkelig for alle selskaper. For RevenueCat, Supabase, Anthropic og Cloudflare bygger overføringen på Europakommisjonens standardavtalevilkår (beslutning 2021/914), som er en del av disse leverandørenes vilkår for databehandling som Ranked har godtatt sammen med tjenestevilkårene deres, sammen med tilpasningene disse vilkårene har for Sveits og Storbritannia. Vi baserer oss ikke på en sertifisering under EU-U.S. eller Swiss-U.S. Data Privacy Framework. For kroppssjekken forteller siden før bildene deg også at de går til USA. Du kan be oss om en kopi av garantiene på adressen ovenfor.
 
 ---
 

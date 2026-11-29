@@ -487,7 +487,7 @@ reģionu —, un tā atstāj Jūsu tālruni tikai caur iOS kopīgošanas lapu, u
 Ķermeņa fotoattēli, kopā ar tiem nosūtītais Jūsu dzimums, aplēses, kā arī stiprās puses un fokusa
 jomas un piezīmes netiek sūtīti PostHog vai RevenueCat. Ja kopīgojat lietojuma statistiku, PostHog par
 ķermeņa pārbaudi uzzina tikai to, ko izvēlējāties iestatīšanas lapā, kā iestatījāt savu ķermeņa
-tauku līmeni (§3.1) un, tāpat kā par jebkuru lietotnes daļu, kurus tās ekrānus atverat.
+tauku līmeni, kad ķermeņa pārbaude tiek sākta, pabeigta, neizdodas vai tiek dzēsta (§3.1) un, tāpat kā par jebkuru lietotnes daļu, kurus tās ekrānus atverat.
 
 ---
 
@@ -527,7 +527,7 @@ tauku līmeni (§3.1) un, tāpat kā par jebkuru lietotnes daļu, kurus tās ekr
 | Apple Health dati (§2.1) | Jūsu piekrišana, ko sniedzat iOS atļaujā un ko tur varat jebkurā brīdī atsaukt. Dati tiek apstrādāti tikai Jūsu ierīcē. |
 | Kamera (§2.2) | Jūsu pieprasījums: kameru palaižat paši un atļaujat iOS. Svītrkoda attēls tiek apstrādāts tikai Jūsu ierīcē. |
 | Ēdienreizes fotoattēls un ēdienreizes apraksts (§3.6) | Jūsu piekrišana, ko sniedzat pirms pirmā fotoattēla un ko varat jebkurā brīdī atsaukt Iestatījumos, skatīt §8 |
-| Ķermeņa pārbaude: ķermeņa tauku aplēse no fotoattēliem (§3.7) | Jūsu nepārprotama piekrišana, ko sniedzat lapā pirms fotoattēliem: iestatīšanas laikā, tur uzņemot vai izvēloties fotoattēlus; lietotnē ar **Continue** (Turpināt) pirms Jūsu pirmās pārbaudes (ja vien jau neesat veikuši pārbaudi iestatīšanas laikā) un pēc tam, uzņemot vai izvēloties katras pārbaudes fotoattēlus. Tā kā fotoattēli, aplēse un stiprās puses un fokusa jomas attiecas uz Jūsu ķermeni, mēs tos uzskatām par datiem par veselību: VDAR 9. panta 2. punkta a) apakšpunkts; saskaņā ar revDSG kā sensitīvus personas datus (revDSG 6. panta 7. punkta a) apakšpunkts). |
+| Ķermeņa pārbaude: ķermeņa tauku aplēse no fotoattēliem (§3.7) | Jūsu nepārprotama piekrišana, ko sniedzat lapā pirms fotoattēliem: iestatīšanas laikā, tur uzņemot vai izvēloties fotoattēlus; lietotnē ar **Continue** (Turpināt) pirms Jūsu pirmās pārbaudes (ja vien jau neesat veikuši pārbaudi iestatīšanas laikā) un pēc tam, uzņemot vai izvēloties katras pārbaudes fotoattēlus. Tā kā fotoattēli, aplēse, stiprās puses un fokusa jomas un treniņa piezīmes attiecas uz Jūsu ķermeni, mēs tos uzskatām par datiem par veselību: VDAR 9. panta 2. punkta a) apakšpunkts; saskaņā ar revDSG kā sensitīvus personas datus (revDSG 6. panta 7. punkta a) apakšpunkts). |
 
 **Šeit piemēro divas tiesību sistēmas, ne vienu.** Ranked tiek pārvaldīta no Šveices, tāpēc šo
 apstrādi regulē pārskatītais Šveices federālais datu aizsardzības likums (**revDSG**, spēkā kopš
@@ -560,7 +560,7 @@ pantiem.
 
 **Datu nosūtīšana uz Amerikas Savienotajām Valstīm.** Amerikas Savienotajās Valstīs nav datu
 aizsardzības līmeņa, kas būtu atzīts par pietiekamu attiecībā uz katru uzņēmumu. Attiecībā uz
-RevenueCat, Supabase un Anthropic nosūtīšanas pamatā ir Eiropas Komisijas standarta līguma
+RevenueCat, Supabase, Anthropic un Cloudflare nosūtīšanas pamatā ir Eiropas Komisijas standarta līguma
 klauzulas (Lēmums 2021/914), kas ir daļa no šo pakalpojumu sniedzēju datu apstrādes noteikumiem,
 kurus Ranked ir pieņēmis kopā ar to pakalpojumu sniegšanas noteikumiem, kā arī pielāgojumi, ko šie
 noteikumi paredz Šveicei un Apvienotajai Karalistei. Mēs nepaļaujamies uz sertifikāciju saskaņā

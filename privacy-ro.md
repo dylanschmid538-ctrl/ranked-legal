@@ -434,7 +434,7 @@ o alegeți.
 
 Fotografiile corporale, sexul dvs. trimis împreună cu ele, estimările, punctele forte și zonele prioritare, precum și notele nu sunt
 trimise către PostHog sau RevenueCat. Dacă partajați statisticile de utilizare, PostHog află despre bilanțul corporal numai ce ați ales pe
-pagina de configurare, cum ați stabilit nivelul de grăsime corporală (§3.1) și, ca pentru orice parte a aplicației, ce ecrane ale
+pagina de configurare, cum ați stabilit nivelul de grăsime corporală, când un bilanț corporal este început, finalizat, eșuat sau șters (§3.1) și, ca pentru orice parte a aplicației, ce ecrane ale
 acestuia deschideți.
 
 ---
@@ -473,7 +473,7 @@ acestuia deschideți.
 | Date din Apple Health (§2.1) | Consimțământul dvs., pe care îl dați în permisiunea iOS și pe care îl puteți retrage acolo oricând. Datele sunt prelucrate numai pe dispozitivul dvs. |
 | Camera (§2.2) | Solicitarea dvs.: porniți camera dvs. înșivă și o permiteți în iOS. Imaginea unui cod de bare este prelucrată numai pe dispozitivul dvs. |
 | Fotografia unei mese și descrierea unei mese (§3.6) | Consimțământul dvs., pe care îl dați înainte de prima fotografie și pe care îl puteți retrage oricând în Setări, a se vedea §8 |
-| Bilanțul corporal: estimarea grăsimii corporale din fotografii (§3.7) | Consimțământul dvs. explicit, pe care îl dați pe pagina dinaintea fotografiilor: în timpul configurării, prin faptul că faceți sau alegeți acolo fotografiile; în aplicație, cu **Continuă** înaintea primului dvs. bilanț (cu excepția cazului în care ați făcut deja unul în timpul configurării) și apoi prin faptul că faceți sau alegeți fotografiile fiecărui bilanț. Deoarece fotografiile, estimarea, precum și punctele forte și zonele prioritare privesc corpul dvs., le tratăm ca date privind sănătatea: art. 9 alin. (2) lit. (a) GDPR; potrivit revDSG, ca date personale sensibile (art. 6 alin. 7 lit. a revDSG). |
+| Bilanțul corporal: estimarea grăsimii corporale din fotografii (§3.7) | Consimțământul dvs. explicit, pe care îl dați pe pagina dinaintea fotografiilor: în timpul configurării, prin faptul că faceți sau alegeți acolo fotografiile; în aplicație, cu **Continuă** înaintea primului dvs. bilanț (cu excepția cazului în care ați făcut deja unul în timpul configurării) și apoi prin faptul că faceți sau alegeți fotografiile fiecărui bilanț. Deoarece fotografiile, estimarea, punctele forte și zonele prioritare, precum și notele de antrenament privesc corpul dvs., le tratăm ca date privind sănătatea: art. 9 alin. (2) lit. (a) GDPR; potrivit revDSG, ca date personale sensibile (art. 6 alin. 7 lit. a revDSG). |
 
 **Se aplică două legi, nu una.** Ranked este operată din Elveția, deci Legea federală elvețiană
 revizuită privind protecția datelor (**revDSG**, în vigoare din septembrie 2023) guvernează această
@@ -501,7 +501,7 @@ aceleași drepturi de bază enumerate la §8 potrivit art. 25 și următoarele d
   în CloudKit.
 
 **Transferuri către Statele Unite.** Statele Unite nu au un nivel de protecție a datelor recunoscut ca adecvat pentru fiecare
-companie. Pentru RevenueCat, Supabase și Anthropic, transferul se bazează pe clauzele contractuale standard ale Comisiei Europene
+companie. Pentru RevenueCat, Supabase, Anthropic și Cloudflare, transferul se bazează pe clauzele contractuale standard ale Comisiei Europene
 (Decizia 2021/914), care fac parte din condițiile de prelucrare a datelor ale acestor furnizori, acceptate de Ranked odată cu
 condițiile lor de utilizare a serviciului, împreună cu adaptările pe care aceste condiții le prevăd pentru Elveția și Regatul Unit.
 Nu ne bazăm pe o certificare în temeiul Data Privacy Framework UE-SUA sau Elveția-SUA. Pentru bilanțul corporal, pagina dinaintea

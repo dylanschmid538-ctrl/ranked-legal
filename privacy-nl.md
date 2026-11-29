@@ -466,7 +466,7 @@ alleen via het deelmenu van iOS, naar waar u kiest.
 Lichaamsfoto's, het geslacht dat ermee wordt verzonden, de schattingen, de sterke punten en
 focusgebieden en de opmerkingen worden niet naar PostHog of RevenueCat verzonden. Als u gebruiksstatistieken deelt, leert
 PostHog over de lichaamscheck alleen wat u op de inrichtingspagina hebt gekozen, hoe u uw
-lichaamsvetniveau hebt ingesteld (§3.1) en, zoals voor elk onderdeel van de app, welke schermen ervan u
+lichaamsvetniveau hebt ingesteld, wanneer een check wordt gestart, voltooid, mislukt of verwijderd (§3.1) en, zoals voor elk onderdeel van de app, welke schermen ervan u
 opent.
 
 ---
@@ -506,7 +506,7 @@ opent.
 | Apple Health-gegevens (§2.1) | Uw toestemming, die u geeft in de iOS-toestemmingsvraag en daar op elk moment kunt intrekken. De gegevens worden uitsluitend op uw apparaat verwerkt. |
 | Camera (§2.2) | Uw verzoek: u start de camera zelf en staat dit toe in iOS. Een barcodebeeld wordt uitsluitend op uw apparaat verwerkt. |
 | Maaltijdfoto en maaltijdbeschrijving (§3.6) | Uw toestemming, die u geeft vóór de eerste foto en op elk moment in Instellingen kunt intrekken, zie §8 |
-| Lichaamscheck: schatting van het lichaamsvet op basis van foto's (§3.7) | Uw uitdrukkelijke toestemming, die u geeft op de pagina vóór de foto's: tijdens de inrichting door daar de foto's te nemen of te kiezen; in de app met **Doorgaan** vóór uw eerste check (tenzij u er tijdens de inrichting al een hebt gedaan) en daarna door de foto's van elke check te nemen of te kiezen. Omdat de foto's, de schatting en de sterke punten en focusgebieden uw lichaam betreffen, behandelen wij ze als gezondheidsgegevens: artikel 9, lid 2, onder a, AVG; onder de revDSG als bijzondere persoonsgegevens (artikel 6, lid 7, onder a, revDSG). |
+| Lichaamscheck: schatting van het lichaamsvet op basis van foto's (§3.7) | Uw uitdrukkelijke toestemming, die u geeft op de pagina vóór de foto's: tijdens de inrichting door daar de foto's te nemen of te kiezen; in de app met **Doorgaan** vóór uw eerste check (tenzij u er tijdens de inrichting al een hebt gedaan) en daarna door de foto's van elke check te nemen of te kiezen. Omdat de foto's, de schatting, de sterke punten en focusgebieden en de trainingsopmerkingen uw lichaam betreffen, behandelen wij ze als gezondheidsgegevens: artikel 9, lid 2, onder a, AVG; onder de revDSG als bijzondere persoonsgegevens (artikel 6, lid 7, onder a, revDSG). |
 
 **Hier gelden twee wetten, niet één.** Ranked wordt vanuit Zwitserland beheerd; daarom valt deze verwerking
 onder de herziene Zwitserse federale wet inzake gegevensbescherming (**revDSG**, van kracht sinds september
@@ -535,7 +535,7 @@ dezelfde kernrechten die in §8 staan, op grond van artikel 25 en volgende van d
   **Apple** slaat ze op in CloudKit.
 
 **Doorgiften naar de Verenigde Staten.** De Verenigde Staten hebben geen beschermingsniveau voor
-gegevens dat voor elk bedrijf als passend is erkend. Voor RevenueCat, Supabase en Anthropic is de
+gegevens dat voor elk bedrijf als passend is erkend. Voor RevenueCat, Supabase, Anthropic en Cloudflare is de
 doorgifte gebaseerd op de standaardcontractbepalingen van de Europese Commissie (Besluit 2021/914), die
 deel uitmaken van de verwerkersvoorwaarden van deze aanbieders die Ranked met hun servicevoorwaarden
 heeft aanvaard, samen met de aanpassingen die deze voorwaarden voor Zwitserland en het Verenigd

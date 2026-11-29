@@ -480,7 +480,7 @@ condivisione di iOS, verso la destinazione che scegli.
 Le foto del corpo, il tuo sesso inviato con esse, le stime, i punti di forza e le aree prioritarie e
 le note non vengono inviati a PostHog né a RevenueCat. Se condividi le statistiche d'uso, PostHog viene a
 sapere sul Body check solo cosa hai scelto nella pagina della configurazione, come hai impostato il
-tuo livello di grasso corporeo (§3.1) e, come per ogni parte dell'app, quali delle sue schermate apri.
+tuo livello di grasso corporeo, quando un Body check viene avviato, completato, non riesce o viene eliminato (§3.1) e, come per ogni parte dell'app, quali delle sue schermate apri.
 
 ---
 
@@ -521,7 +521,7 @@ tuo livello di grasso corporeo (§3.1) e, come per ogni parte dell'app, quali de
 | Dati di Apple Health (§2.1) | Il tuo consenso, che dai nell'autorizzazione di iOS e che puoi revocare lì in qualsiasi momento. I dati sono trattati solo sul tuo dispositivo. |
 | Fotocamera (§2.2) | La tua richiesta: avvii tu stesso la fotocamera e la autorizzi in iOS. L'immagine di un codice a barre è trattata solo sul tuo dispositivo. |
 | Foto di un pasto e descrizione di un pasto (§3.6) | Il tuo consenso, che dai prima della prima foto e che puoi revocare in qualsiasi momento in Impostazioni, vedi §8 |
-| Body check: stima del grasso corporeo da foto (§3.7) | Il tuo consenso esplicito, che dai nella pagina prima delle foto: durante la configurazione, scattando o scegliendo lì le foto; nell'app, con **Continua** prima del tuo primo Body check (a meno che tu non ne abbia già fatto uno durante la configurazione) e poi scattando o scegliendo le foto di ogni Body check. Poiché le foto, la stima e i punti di forza e le aree prioritarie riguardano il tuo corpo, li trattiamo come dati relativi alla salute: art. 9, par. 2, lett. a) GDPR; ai sensi della revDSG come dati personali degni di particolare protezione (art. 6 cpv. 7 lett. a revDSG). |
+| Body check: stima del grasso corporeo da foto (§3.7) | Il tuo consenso esplicito, che dai nella pagina prima delle foto: durante la configurazione, scattando o scegliendo lì le foto; nell'app, con **Continua** prima del tuo primo Body check (a meno che tu non ne abbia già fatto uno durante la configurazione) e poi scattando o scegliendo le foto di ogni Body check. Poiché le foto, la stima, i punti di forza e le aree prioritarie e le note di allenamento riguardano il tuo corpo, li trattiamo come dati relativi alla salute: art. 9, par. 2, lett. a) GDPR; ai sensi della revDSG come dati personali degni di particolare protezione (art. 6 cpv. 7 lett. a revDSG). |
 
 **Si applicano due leggi, non una sola.** Ranked è gestita dalla Svizzera, quindi la legge federale svizzera
 riveduta sulla protezione dei dati (**revDSG**, in vigore da settembre 2023) disciplina questo
@@ -550,7 +550,7 @@ gli stessi diritti fondamentali elencati al §8 ai sensi dell'articolo 25 e segu
   **Apple** li memorizza in CloudKit.
 
 **Trasferimenti verso gli Stati Uniti.** Gli Stati Uniti non hanno un livello di protezione dei dati
-riconosciuto come adeguato per ogni azienda. Per RevenueCat, Supabase e Anthropic, il trasferimento
+riconosciuto come adeguato per ogni azienda. Per RevenueCat, Supabase, Anthropic e Cloudflare, il trasferimento
 si basa sulle clausole contrattuali tipo della Commissione europea (Decisione 2021/914), che fanno
 parte delle condizioni sul trattamento dei dati di questi fornitori che Ranked ha accettato con le
 loro condizioni di servizio, insieme agli adattamenti che tali condizioni prevedono per la Svizzera e
