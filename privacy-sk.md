@@ -154,9 +154,13 @@ používa. Aplikácia mu odosiela pevný zoznam udalostí:
   tréning, vaša hlavná prekážka, či ste odpovedali na otázky o porovnaní a sile, čo ste zvolili na
   stránke analýzy postavy (fotka, neskôr, nie alebo zastavenie počas analýzy fotiek), ako ste
   nastavili svoju východiskovú úroveň telesného tuku (podľa analýzy postavy, ručne alebo „Neviem“),
-  či ste na príslušnej stránke nastavenia klepli na **Connect Apple Health** (Pripojiť Apple
-  Health), ktorý prvý tréning ste zvolili, či ste zapli pripomienky a či ste na konci nastavenia
-  dali sľub. Telesné miery, vaše pohlavie, fotky tela, odhad, samotná úroveň telesného tuku a voľný
+  druh telesného cieľa, ktorý ste zvolili, a ktorý z pevných cieľových obrázkov aplikácie ste
+  vybrali (len jeho názov v aplikácii, žiadne číslo a žiadna telesná hodnota), či ste začali test
+  sily, ako ste odpovedali, keď vám aplikácia povedala, či je váš cieľ v zvolenom čase reálny, či
+  ste zmenili navrhované ciele pre kalórie a bielkoviny (len áno alebo nie), či ste na príslušnej
+  stránke nastavenia klepli na **Connect Apple Health** (Pripojiť Apple Health), ktorý prvý tréning
+  ste zvolili, či ste zapli pripomienky a či ste na konci nastavenia dali sľub. Telesné miery, vaše
+  pohlavie, fotky tela, odhad, samotná úroveň telesného tuku, čísla kalórií či bielkovín a voľný
   text nikdy nie sú súčasťou týchto údajov;
 - čo prinieslo úvodné hodnotenie: koľko línií zručností a stupňov ste si nárokovali, ktorú
   zručnosť ste zvolili ako svoj cieľ, vašu východiskovú hodnosť a hodnosť každej zo šiestich
@@ -178,13 +182,24 @@ používa. Aplikácia mu odosiela pevný zoznam udalostí:
 - ktoré obrazovky a funkcie otvoríte a kedy sa živý tréning začne, skončí alebo preruší. Tieto
   udalosti tréningu zahŕňajú uplynulé sekundy, počet zaznamenaných sérií, počet rôznych použitých
   zručností a údaj, či ide o váš prvý dokončený živý tréning. Neobsahujú názvy jednotlivých
-  cvikov, opakovania, výdrže, prídavné záťaže ani poznámky.
+  cvikov, opakovania, výdrže, prídavné záťaže ani poznámky;
+- ako používate analýzu postavy a oblasť výživy, bez akejkoľvek hodnoty: kedy sa analýza postavy
+  začne (a odkiaľ, napríklad z pripomienky), dokončí (s počtom fotiek a s tým, ako dlho trvala),
+  zlyhá (len druh dôvodu, napríklad chýbajúca sieť) alebo sa vymaže; kedy sa zaznamená jedlo a akým
+  spôsobom (vyhľadávanie, čiarový kód, fotka, ručne alebo z nedávnych potravín), kedy vyhľadanie nič
+  nenašlo (len spôsob a druh dôvodu) a kedy zmeníte svoje výživové ciele alebo svoj cieľ (len kde
+  ste ich zmenili a druh cieľa);
+- kedy aplikácia požiada iOS o povolenie pre upozornenia alebo Apple Health a či ste ho udelili,
+  kedy zapnete alebo vypnete pripomienku a kedy zmeníte jazyk aplikácie (z ktorého na ktorý).
 
 Softvér PostHog vo vnútri aplikácie k každej udalosti pripája aj bežné technické údaje — napríklad
 model vášho zariadenia, verziu iOS, verziu aplikácie, jazyk a časové pásmo. Aplikácia pridáva jazyk,
 ktorý ste zvolili v Ranked, a údaj, či bola nainštalovaná z App Store alebo ako testovacia verzia.
-Ako každá internetová služba aj PostHog dostáva IP adresu požiadavky; môže z nej odvodiť približnú
-polohu (krajinu alebo mesto).
+
+**Približná poloha:** Ako každá internetová služba aj PostHog dostáva IP adresu každej požiadavky.
+PostHog z nej odvodí približnú polohu — krajinu, región a mesto, nikdy nie vašu presnú polohu —
+a uloží ju spolu s IP adresou pri udalostiach. Ranked sa vás na polohu nepýta a nepoužíva
+polohové služby vášho iPhonu.
 
 **Kde ste Ranked našli:** Vaša odpoveď na otázku „How did you find Ranked?“ sa uchováva vo vašom
 zariadení, takže otázka zaznie len raz. S vaším súhlasom sa odošle s udalosťou tohto kroku
@@ -195,7 +210,7 @@ odstráni.
 
 **Čo tam nie je:** žiadne meno, žiadne kontaktné údaje z formulára spätnej väzby, žiadny
 identifikátor účtu Apple, žiadny vek, pohlavie, výška ani telesná hmotnosť, žiadne údaje z Apple
-Health, žiadne fotky, žiadny odhad telesného tuku, žiadne silné stránky ani prioritné oblasti
+Health, žiadne fotky, žiadny odhad telesného tuku, žiadne silné stránky, prioritné oblasti ani poznámky
 z analýzy postavy, žiadne popisy jedál, žiadne záznamy o výžive a žiadne jednotlivé záznamy
 tréningov.
 
@@ -349,8 +364,10 @@ ako popis (**Analyzovať znova**).
   tiež uchováva technické protokoly svojej platformy, z ktorých niektoré obsahujú IP adresu,
   napríklad prichádzajúcich požiadaviek a prihlásení. Pre náš aktuálny plán Supabase uvádza lehotu
   uchovávania protokolov 1 deň pre svoje API a databázu; Supabase neuvádza, či rovnaká lehota platí
-  aj pre jej ostatné protokoly, napríklad protokoly prihlásení a serverových funkcií. Ako dlho
-  Anthropic uchováva požiadavku, upravujú podmienky Anthropic.
+  aj pre jej ostatné protokoly, napríklad protokoly prihlásení a serverových funkcií. Anthropic
+  uvádza, že požiadavky a odpovede svojho API vymaže do 30 dní; dlhšie len tam, kde je to potrebné
+  na presadzovanie jeho zásad používania (potom až 2 roky), alebo tam, kde to vyžaduje zákon. Podľa
+  svojich podmienok ich Anthropic nesmie používať na trénovanie svojich modelov.
   [Zásady ochrany súkromia spoločnosti Anthropic](https://www.anthropic.com/legal/privacy) ·
   [Zásady ochrany súkromia spoločnosti Supabase](https://supabase.com/privacy).
 
@@ -409,15 +426,19 @@ postaviť rovnako, a porovná postoj vo vašom telefóne. Nič z toho sa neodosi
   adresu, váš vek, výšku ani hmotnosť, ani žiadne iné údaje z Ranked. Fotky sa nepoužívajú na vašu
   identifikáciu.
 - Anthropic odpovie odhadovaným percentom telesného tuku a rozsahom, dvoma silnými stránkami a dvoma
-  prioritnými oblasťami, alebo informáciou, že fotky neukazujú dosť. Ranked vám zobrazí rozsah,
-  úroveň telesného tuku, ak ste uviedli pohlavie, a oblasti slovami — nikdy skóre pre jednotlivú
-  oblasť. Počas nastavenia úroveň potvrdíte alebo zvolíte inú. Ak odpoveď oblasti jednoznačne
-  neurčí, Ranked nezobrazí žiadnu.
+  prioritnými oblasťami a pre každú oblasť, ktorú mohol vidieť, krátkou tréningovou poznámkou
+  zvolenou z pevného zoznamu (ako je oblasť rozvinutá v porovnaní so zvyškom toho istého tela
+  a ďalší tréningový dôraz, napríklad „zadné plecia“), alebo informáciou, že fotky neukazujú dosť.
+  Serverová funkcia odovzdá ďalej len odpovede, ktoré sa držia tohto pevného zoznamu; slová, ktoré
+  čítate, sú vlastné slová aplikácie. Ranked vám zobrazí rozsah, úroveň telesného tuku, ak ste
+  uviedli pohlavie, a oblasti a ich poznámky slovami — nikdy skóre, známku ani číslo pre jednotlivú
+  oblasť. Počas nastavenia úroveň potvrdíte alebo zvolíte inú. Ak odpoveď oblasti alebo poznámky
+  jednoznačne neurčí, Ranked nezobrazí žiadnu.
 - Výsledkom je hrubý odhad od AI z jednej alebo dvoch fotiek. Nie je to meranie, lekárske posúdenie
   ani diagnóza.
 - Vo vašom telefóne Ranked uloží výsledok analýzy: dátum, odhadnuté percento a rozsah, úroveň
-  telesného tuku, silné stránky a prioritné oblasti, údaj, či bola urobená fotka zozadu, a vašu
-  tréningovú hodnosť a Power Level v danom okamihu, aby sa s ním dala porovnať ďalšia analýza; okrem
+  telesného tuku, silné stránky a prioritné oblasti, tréningové poznámky pre jednotlivé oblasti,
+  údaj, či bola urobená fotka zozadu, a vašu tréningovú hodnosť a Power Level v danom okamihu, aby sa s ním dala porovnať ďalšia analýza; okrem
   toho telesnú kontrolu (§2). Analýza z nastavenia sa uloží, až keď nastavenie dokončíte. Fotky sa
   uložia, len ak zvolíte **Keep photo**; potom sa uchovávajú ako vaše fotky pokroku (§2). Ak
   zvolíte **Don’t keep**, fotky sa nikdy nezapíšu do úložiska vášho telefónu: Ranked ich drží len
@@ -431,7 +452,7 @@ postaviť rovnako, a porovná postoj vo vašom telefóne. Nič z toho sa neodosi
 - Serverová funkcia fotky, vaše pohlavie ani odpoveď neukladá a nezapisuje ich do svojho protokolu.
   Pri každom volaní obsahuje jej protokol len stav výsledku, trvanie a množstvo použitého
   spracovania AI (tokeny na vstupe a na výstupe). Neobsahuje žiadnu fotku, žiadne pohlavie, žiadny
-  odhad, žiadne oblasti ani žiadne ID používateľa.
+  odhad, žiadne oblasti, žiadne poznámky ani žiadne ID používateľa.
 - Na dennú kvótu pre každého používateľa a jednu pre všetkých používateľov uchováva Supabase vaše
   náhodné ID používateľa, dátum a počet analýz postavy odoslaných v daný deň; fotka spredu a fotka
   zozadu sa počítajú ako jedna analýza. Ako dlho sa tieto počítadlá uchovávajú, je opísané v §7.
@@ -445,7 +466,7 @@ svoju kartu analýzy postavy, zobrazuje vašu tréningovú hodnosť, koľko mesi
 vašu sériu analýz — nikdy fotku, rozsah, úroveň telesného tuku ani oblasť — a váš telefón opúšťa
 len cez ponuku zdieľania systému iOS, tam, kam zvolíte.
 
-Fotky tela, vaše pohlavie odoslané s nimi, odhady a silné stránky a prioritné oblasti sa
+Fotky tela, vaše pohlavie odoslané s nimi, odhady, silné stránky a prioritné oblasti a poznámky sa
 neodosielajú PostHogu ani RevenueCatu. Ak zdieľate štatistiky používania, PostHog sa o analýze
 postavy dozvie len to, čo ste zvolili na stránke nastavenia, ako ste nastavili svoju úroveň
 telesného tuku (§3.1) a, rovnako ako pri každej časti aplikácie, ktoré jej obrazovky otvárate.
@@ -511,9 +532,21 @@ majú tie isté základné práva uvedené v §8 podľa čl. 25 a nasl. revDSG.
   databáza s počítadlami a anonymnými ID používateľa je tiež vo Frankfurte.
 - **Cloudflare** je miesto, kam každá požiadavka na Supabase prichádza ako prvé; odovzdáva ju ďalej
   Supabase (§3.6, §3.7).
-- **Anthropic, PBC** sídli v Spojených štátoch a analyzuje fotky jedla a popisy jedla (§3.6) a
-  fotky analýzy postavy s pohlavím odoslaným spolu s nimi (§3.7), ktoré dostáva z regiónu Supabase
-  vo Frankfurte.
+- **Anthropic** analyzuje fotky jedla a popisy jedla (§3.6) a fotky analýzy postavy s pohlavím
+  odoslaným spolu s nimi (§3.7), ktoré dostáva z regiónu Supabase vo Frankfurte. Naším zmluvným
+  partnerom je Anthropic Ireland, Limited; spracúvanie prebieha v spoločnosti Anthropic, PBC
+  v Spojených štátoch.
+- **Cloudflare, Inc.** (Spojené štáty) prevádzkuje Worker, ktorý prijíma správy spätnej väzby
+  (§3.3), a **Apple** ich ukladá v CloudKite.
+
+**Prenosy do Spojených štátov.** Spojené štáty nemajú úroveň ochrany údajov uznanú za primeranú
+pre každú spoločnosť. Pri RevenueCat, Supabase a Anthropic sa prenos zakladá na štandardných
+zmluvných doložkách Európskej komisie (rozhodnutie 2021/914), ktoré sú súčasťou podmienok
+spracúvania údajov týchto poskytovateľov, ktoré Ranked prijal spolu s ich podmienkami služby,
+spolu s úpravami, ktoré tieto podmienky stanovujú pre Švajčiarsko a Spojené kráľovstvo.
+Nespoliehame sa na certifikáciu podľa rámca EU-U.S. ani Swiss-U.S. Data Privacy Framework. Pri
+analýze postavy vám aj stránka pred fotkami povie, že idú do USA. O kópiu záruk nás môžete
+požiadať na vyššie uvedenej adrese.
 
 ---
 
@@ -544,7 +577,7 @@ V Supabase automatický denný beh maže:
 Tieto lehoty predpokladajú, že denný beh prebehne úspešne; ak jeden zlyhá, nasledujúci beh vymaže, čo
 je na rade. Ak zvolíte *Odstrániť miestne tréningové údaje*, Ranked sa pokúsi anonymné ID používateľa
 pre fotky jedla a popisy jedla vymazať skôr (§8). Technické protokoly Supabase sa uchovávajú tak,
-ako je opísané v §3.6. Ako dlho Anthropic uchováva požiadavku, upravujú podmienky Anthropic.
+ako je opísané v §3.6. Anthropic vymaže požiadavky a odpovede do 30 dní, s výnimkami opísanými v §3.6.
 
 Produkty nájdené vyhľadávaním produktov sa uchovávajú vo vašom zariadení najviac 30 dní (§3.5).
 

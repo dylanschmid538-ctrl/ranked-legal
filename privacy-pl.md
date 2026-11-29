@@ -162,11 +162,15 @@ używana. Aplikacja wysyła do niego ustaloną listę zdarzeń:
   wyposażenia, dni treningowe w tygodniu, liczba ćwiczeń na sesję, główna przeszkoda, to, czy
   odpowiedziałeś(-aś) na pytania porównawcze i o siłę, co wybrałeś(-aś) na stronie analizy sylwetki
   (zdjęcie, później, nie albo przerwanie w trakcie analizy zdjęć), jak ustawiłeś(-aś) swój
-  początkowy poziom tkanki tłuszczowej (z analizy sylwetki, ręcznie albo „Nie wiem”), czy
-  dotknąłeś(-ęłaś) **Connect Apple Health** na odpowiedniej stronie konfiguracji, którą pierwszą
+  początkowy poziom tkanki tłuszczowej (z analizy sylwetki, ręcznie albo „Nie wiem”), rodzaj celu
+  sylwetkowego, który wybrałeś(-aś), i który z ustalonych obrazów docelowych aplikacji wybrałeś(-aś)
+  (tylko jego nazwa w aplikacji, bez liczby i bez wartości dotyczącej ciała), czy rozpocząłeś(-ęłaś)
+  test siły, jak odpowiedziałeś(-aś), gdy aplikacja powiedziała, czy Twój cel jest realny w
+  wybranym czasie, czy zmieniłeś(-aś) proponowane cele kaloryczne i białkowe (tylko tak lub nie),
+  czy dotknąłeś(-ęłaś) **Connect Apple Health** na odpowiedniej stronie konfiguracji, którą pierwszą
   sesję wybrałeś(-aś), czy włączyłeś(-aś) przypomnienia oraz czy złożyłeś(-aś) obietnicę na końcu
   konfiguracji. Wymiary ciała, Twoja płeć, zdjęcia ciała, oszacowanie, sam poziom tkanki
-  tłuszczowej i dowolny tekst nigdy nie są jego częścią;
+  tłuszczowej, liczby kalorii lub białka i dowolny tekst nigdy nie są jego częścią;
 - wynik oceny początkowej: ile linii umiejętności i etapów zaliczyłeś(-aś), którą umiejętność
   wybrałeś(-aś) jako cel, Twoja ranga początkowa oraz ranga każdego z sześciu regionów ciała;
 - kiedy pokazano lub zamknięto ekran zakupu, w jakiej wersji, jakie plany, ceny, walutę i kraj
@@ -186,13 +190,27 @@ używana. Aplikacja wysyła do niego ustaloną listę zdarzeń:
 - które ekrany i funkcje otwierasz oraz kiedy trening na żywo się zaczyna, kończy lub zostaje
   przerwany. Te zdarzenia treningu zawierają upłynione sekundy, liczbę zapisanych serii, liczbę
   różnych użytych umiejętności oraz to, czy był to Twój pierwszy ukończony trening na żywo. Nie
-  zawierają nazw poszczególnych ćwiczeń, powtórzeń, zwisów, obciążeń dodatkowych ani notatek.
+  zawierają nazw poszczególnych ćwiczeń, powtórzeń, zwisów, obciążeń dodatkowych ani notatek;
+- jak korzystasz z analizy sylwetki i obszaru żywienia, bez żadnych wartości: kiedy analiza
+  sylwetki zostaje rozpoczęta (i skąd, na przykład z przypomnienia), ukończona (z liczbą zdjęć i
+  czasem jej trwania), kończy się niepowodzeniem (tylko rodzaj przyczyny, na przykład brak sieci)
+  lub zostaje usunięta; kiedy zapisywany jest posiłek i w jaki sposób (wyszukiwanie, kod kreskowy,
+  zdjęcie, ręcznie lub z ostatnio używanych produktów), kiedy wyszukiwanie niczego nie znalazło
+  (tylko sposób i rodzaj przyczyny) oraz kiedy zmieniasz swoje cele żywieniowe lub swój cel (tylko
+  miejsce, w którym je zmieniłeś(-aś), i rodzaj celu);
+- kiedy aplikacja prosi iOS o pozwolenie na powiadomienia lub Apple Health i czy na nie
+  zezwoliłeś(-aś), kiedy włączasz lub wyłączasz przypomnienie oraz kiedy zmieniasz język aplikacji
+  (z którego na który).
 
 Oprogramowanie PostHog wewnątrz aplikacji dołącza też do każdego zdarzenia standardowe informacje
 techniczne — takie jak model urządzenia, wersja iOS, wersja aplikacji, język i strefa czasowa.
 Aplikacja dodaje język wybrany w Ranked oraz informację, czy została zainstalowana z App Store, czy
-jest wersją testową. Jak każda usługa internetowa, PostHog otrzymuje adres IP żądania; może na jego
-podstawie wywnioskować przybliżoną lokalizację (kraj lub miasto).
+jest wersją testową.
+
+**Przybliżona lokalizacja:** Jak każda usługa internetowa, PostHog otrzymuje adres IP każdego
+żądania. PostHog wywodzi z niego przybliżoną lokalizację — kraj, region i miasto, nigdy Twoje
+dokładne położenie — i przechowuje ją wraz z adresem IP przy zdarzeniach. Ranked nie pyta o Twoją
+lokalizację i nie korzysta z usług lokalizacyjnych Twojego iPhone’a.
 
 **Skąd dowiedziałeś(-aś) się o Ranked:** Twoja odpowiedź na pytanie „How did you find Ranked?” jest
 przechowywana na Twoim urządzeniu, więc pytanie pada tylko raz. Za Twoją zgodą jest wysyłana ze
@@ -203,8 +221,8 @@ treningowe* (§8) usuwa zapisaną odpowiedź.
 
 **Czego tam nie ma:** żadnego imienia i nazwiska, żadnych danych kontaktowych z formularza opinii,
 żadnego identyfikatora konta Apple, żadnego wieku, płci, wzrostu ani masy ciała, żadnych danych z
-Apple Health, żadnych zdjęć, żadnego oszacowania tkanki tłuszczowej, żadnych mocnych stron ani
-obszarów priorytetowych z analizy sylwetki, żadnych opisów posiłków, żadnych wpisów o żywieniu i
+Apple Health, żadnych zdjęć, żadnego oszacowania tkanki tłuszczowej, żadnych mocnych stron,
+obszarów priorytetowych ani uwag z analizy sylwetki, żadnych opisów posiłków, żadnych wpisów o żywieniu i
 żadnych pojedynczych wpisów treningowych.
 
 **Jak zdarzenia są grupowane:** Po tym, jak zdecydujesz się udostępniać dane o użyciu, PostHog
@@ -363,7 +381,11 @@ Co dzieje się ze zdjęciem posiłku lub opisem posiłku:
   na przykład przychodzących żądań i logowań. Dla naszego obecnego planu Supabase podaje okres
   przechowywania dzienników wynoszący 1 dzień dla swojego API i bazy danych; Supabase nie podaje,
   czy ten sam okres dotyczy jego pozostałych dzienników, takich jak dzienniki logowań i funkcji
-  serwerowych. To, jak długo Anthropic przechowuje żądanie, reguluje regulamin Anthropic. [Polityka prywatności Anthropic](https://www.anthropic.com/legal/privacy) ·
+  serwerowych. Anthropic podaje, że usuwa żądania i odpowiedzi swojego API w ciągu 30 dni; dłużej
+  tylko wtedy, gdy jest to potrzebne do egzekwowania jego zasad użytkowania (wtedy do 2 lat), lub
+  gdy wymaga tego prawo. Zgodnie ze swoim regulaminem Anthropic nie może wykorzystywać ich do
+  trenowania swoich modeli.
+  [Polityka prywatności Anthropic](https://www.anthropic.com/legal/privacy) ·
   [Polityka prywatności Supabase](https://supabase.com/privacy).
 
 Zdjęcia posiłków i opisy posiłków nie są wysyłane do PostHog ani RevenueCat. Możesz w każdej chwili
@@ -422,15 +444,20 @@ Co dzieje się ze zdjęciami z analizy sylwetki:
   sieciowy, Twój wiek, wzrost ani wagę, ani żadne inne dane z Ranked. Zdjęcia nie służą do
   identyfikacji Twojej osoby.
 - Anthropic odpowiada szacowanym procentem tkanki tłuszczowej i zakresem, dwiema mocnymi stronami i
-  dwoma obszarami priorytetowymi albo informacją, że zdjęcia nie pokazują wystarczająco dużo. Ranked
-  pokazuje Ci zakres, poziom tkanki tłuszczowej, jeśli podałeś(-aś) płeć, oraz regiony opisane
-  słowami — nigdy wynik punktowy dla regionu. Podczas konfiguracji potwierdzasz poziom albo
-  wybierasz inny. Jeśli odpowiedź nie wskazuje regionów jednoznacznie, Ranked nie pokazuje żadnego.
+  dwoma obszarami priorytetowymi oraz, dla każdego regionu, który mógł zobaczyć, krótką uwagą
+  treningową wybraną z ustalonej listy (jak rozwinięty jest dany region w porównaniu z resztą tego
+  samego ciała i jaki jest następny akcent treningowy, na przykład „tylne barki”), albo informacją,
+  że zdjęcia nie pokazują wystarczająco dużo. Funkcja serwerowa przekazuje dalej tylko odpowiedzi,
+  które trzymają się tej ustalonej listy; słowa, które czytasz, pochodzą od samej aplikacji. Ranked
+  pokazuje Ci zakres, poziom tkanki tłuszczowej, jeśli podałeś(-aś) płeć, oraz regiony i ich uwagi
+  opisane słowami — nigdy wynik punktowy, ocenę ani liczbę dla regionu. Podczas konfiguracji
+  potwierdzasz poziom albo wybierasz inny. Jeśli odpowiedź nie wskazuje regionów lub uwag
+  jednoznacznie, Ranked nie pokazuje żadnego.
 - Wynik jest zgrubnym oszacowaniem wykonanym przez AI na podstawie jednego lub dwóch zdjęć. Nie jest
   pomiarem, oceną medyczną ani diagnozą.
 - W Twoim telefonie Ranked zapisuje wynik analizy: datę, oszacowany procent i zakres, poziom tkanki
-  tłuszczowej, mocne strony i obszary priorytetowe, informację, czy było zdjęcie z tyłu, oraz Twoją
-  rangę treningową i Power Level w tym momencie, aby można było porównać z nim następną analizę; a
+  tłuszczowej, mocne strony i obszary priorytetowe, uwagi treningowe dla poszczególnych regionów,
+  informację, czy było zdjęcie z tyłu, oraz Twoją rangę treningową i Power Level w tym momencie, aby można było porównać z nim następną analizę; a
   także kontrolę sylwetki (§2). Analiza z konfiguracji jest zapisywana dopiero wtedy, gdy ukończysz
   konfigurację. Zdjęcia są zapisywane tylko wtedy, gdy wybierzesz **Keep photo**; są wtedy
   przechowywane tak jak Twoje zdjęcia postępów (§2). Jeśli wybierzesz **Don’t keep**, zdjęcia nigdy
@@ -445,7 +472,8 @@ Co dzieje się ze zdjęciami z analizy sylwetki:
 - Funkcja serwerowa nie zapisuje zdjęć, Twojej płci ani odpowiedzi i nie zapisuje ich w swoim
   dzienniku. Jej dziennik zawiera dla każdego wywołania tylko status wyniku, czas trwania oraz
   ilość zużytego przetwarzania AI (tokeny wejściowe i wyjściowe). Nie zawiera żadnego zdjęcia,
-  żadnej płci, żadnego oszacowania, żadnych regionów ani żadnego identyfikatora użytkownika.
+  żadnej płci, żadnego oszacowania, żadnych regionów, żadnych uwag ani żadnego identyfikatora
+  użytkownika.
 - Na potrzeby dziennego limitu na użytkownika i jednego łącznego dla wszystkich użytkowników
   Supabase przechowuje Twój losowy identyfikator użytkownika, datę i liczbę analiz sylwetki
   wysłanych w danym dniu; zdjęcie z przodu i zdjęcie z tyłu liczą się jako jedna analiza. Jak długo
@@ -461,7 +489,7 @@ Twoją rangę treningową, od ilu miesięcy bierzesz udział i Twoją serię ana
 zakresu, poziomu tkanki tłuszczowej ani regionu — i opuszcza Twój telefon wyłącznie przez arkusz
 udostępniania iOS, tam, gdzie wybierzesz.
 
-Zdjęcia ciała, wysyłana z nimi płeć, oszacowania oraz mocne strony i obszary priorytetowe nie są
+Zdjęcia ciała, wysyłana z nimi płeć, oszacowania, mocne strony i obszary priorytetowe oraz uwagi nie są
 wysyłane do PostHog ani RevenueCat. Jeśli udostępniasz statystyki użycia, PostHog dowiaduje się o
 analizie sylwetki tylko, co wybrałeś(-aś) na stronie konfiguracji, jak ustawiłeś(-aś) swój poziom
 tkanki tłuszczowej (§3.1) oraz, jak w przypadku każdej części aplikacji, które z jej ekranów
@@ -531,9 +559,21 @@ mocy art. 25 i nast. revDSG.
   znajduje się we Frankfurcie.
 - **Cloudflare** to miejsce, do którego każde żądanie do Supabase trafia najpierw; przekazuje je
   dalej do Supabase (§3.6, §3.7).
-- **Anthropic, PBC** ma siedzibę w Stanach Zjednoczonych i analizuje zdjęcia posiłków i opisy
-  posiłków (§3.6) oraz zdjęcia z analizy sylwetki wraz z wysyłaną z nimi płcią (§3.7), które
-  otrzymuje z regionu Supabase we Frankfurcie.
+- **Anthropic** analizuje zdjęcia posiłków i opisy posiłków (§3.6) oraz zdjęcia z analizy sylwetki
+  wraz z wysyłaną z nimi płcią (§3.7), które otrzymuje z regionu Supabase we Frankfurcie. Naszym
+  partnerem umownym jest Anthropic Ireland, Limited; przetwarzanie odbywa się w Anthropic, PBC w
+  Stanach Zjednoczonych.
+- **Cloudflare, Inc.** (Stany Zjednoczone) obsługuje Worker, który odbiera wiadomości z opinią
+  (§3.3), a **Apple** przechowuje je w CloudKit.
+
+**Przekazywanie danych do Stanów Zjednoczonych.** Stany Zjednoczone nie mają poziomu ochrony danych
+uznanego za odpowiedni dla każdej firmy. W przypadku RevenueCat, Supabase i Anthropic przekazywanie
+opiera się na standardowych klauzulach umownych Komisji Europejskiej (decyzja 2021/914), które są
+częścią warunków przetwarzania danych tych dostawców, zaakceptowanych przez Ranked wraz z ich
+warunkami korzystania z usług, łącznie z dostosowaniami, które te warunki przewidują dla Szwajcarii
+i Zjednoczonego Królestwa. Nie opieramy się na certyfikacji w ramach EU-U.S. ani Swiss-U.S. Data
+Privacy Framework. W przypadku analizy sylwetki strona przed zdjęciami również informuje Cię, że
+trafiają one do USA. Możesz poprosić nas o kopię zabezpieczeń pod podanym powyżej adresem.
 
 ---
 
@@ -564,8 +604,8 @@ przechowują funkcje serwerowe Ranked. W Twoim telefonie Ranked przechowuje tylk
 Okresy te zakładają, że codzienne uruchomienie się powiedzie; jeśli któreś się nie powiedzie,
 następne usuwa to, co jest do usunięcia. Jeśli wybierzesz *Usuń lokalne dane treningowe*, Ranked
 próbuje usunąć anonimowy identyfikator użytkownika dla zdjęć posiłków i opisów posiłków wcześniej
-(§8). Dzienniki techniczne Supabase są przechowywane w sposób opisany w §3.6. To, jak długo
-Anthropic przechowuje żądanie, reguluje regulamin Anthropic.
+(§8). Dzienniki techniczne Supabase są przechowywane w sposób opisany w §3.6. Anthropic usuwa
+żądania i odpowiedzi w ciągu 30 dni, z wyjątkami opisanymi w §3.6.
 
 Produkty znalezione za pomocą wyszukiwania produktów są przechowywane na Twoim urządzeniu przez
 najwyżej 30 dni (§3.5).

@@ -149,9 +149,13 @@ Folosim **PostHog**, găzduit în **Uniunea Europeană**, pentru a înțelege cu
   echipamentului dvs., zilele de antrenament pe săptămână, exercițiile pe sesiune, obstacolul dvs. principal, dacă ați răspuns la
   întrebările de comparație și de forță, ce ați ales pe pagina bilanțului corporal (fotografie, mai târziu, nu sau oprit în timp ce
   fotografiile erau analizate), cum ați stabilit nivelul de grăsime corporală de pornire (din bilanțul corporal, manual sau
-  „Nu știu”), dacă ați atins **Connect Apple Health** (Conectează Apple Health) pe pagina sa de configurare, ce primă sesiune ați ales,
-  dacă ați activat mementourile și dacă ați făcut promisiunea de la sfârșitul configurării. Măsurile corporale, sexul dvs.,
-  fotografiile corporale, estimarea, nivelul de grăsime corporală în sine și textul liber nu fac niciodată parte din aceasta;
+  „Nu știu”), tipul de obiectiv corporal pe care l-ați ales și ce imagine-țintă fixă a aplicației ați selectat (numai numele ei
+  în aplicație, fără niciun număr și nicio valoare corporală), dacă ați început testul de forță, ce ați răspuns când aplicația
+  v-a spus dacă obiectivul dvs. este realist în intervalul de timp ales, dacă ați modificat țintele de calorii și de proteine
+  propuse (numai da sau nu), dacă ați atins **Connect Apple Health** (Conectează Apple Health) pe pagina sa de configurare, ce primă
+  sesiune ați ales, dacă ați activat mementourile și dacă ați făcut promisiunea de la sfârșitul configurării. Măsurile corporale,
+  sexul dvs., fotografiile corporale, estimarea, nivelul de grăsime corporală în sine, valorile de calorii sau de proteine și textul
+  liber nu fac niciodată parte din aceasta;
 - ce a rezultat din evaluarea inițială: câte linii de abilități și etape ați revendicat, ce abilitate
   ați ales ca obiectiv, rangul dvs. de pornire și rangul fiecăreia dintre cele șase regiuni ale corpului dvs.;
 - când a fost afișat ecranul de cumpărare sau a fost închis, ce versiune a lui, ce planuri, prețuri,
@@ -171,13 +175,22 @@ Folosim **PostHog**, găzduit în **Uniunea Europeană**, pentru a înțelege cu
 - ce ecrane și funcții deschideți și când un antrenament în timp real începe, se încheie sau este abandonat.
   Aceste evenimente de antrenament includ secundele scurse, numărul de serii înregistrate, numărul de abilități
   diferite folosite și dacă a fost primul dvs. antrenament în timp real finalizat. Nu includ
-  numele exercițiilor individuale, repetările, menținerile, greutățile suplimentare sau notele.
+  numele exercițiilor individuale, repetările, menținerile, greutățile suplimentare sau notele;
+- cum folosiți bilanțul corporal și zona de nutriție, fără nicio valoare: când un bilanț corporal este început (și de unde, de
+  exemplu din memento), finalizat (cu numărul de fotografii și cât a durat), eșuat (numai tipul motivului, cum ar fi lipsa
+  rețelei) sau șters; când este înregistrată o masă și în ce mod (căutare, cod de bare, fotografie, manual sau din alimentele
+  recente), când o căutare nu a găsit nimic (numai modul și tipul motivului) și când vă modificați țintele de nutriție sau
+  obiectivul (numai unde l-ați modificat și tipul de obiectiv);
+- când aplicația cere iOS permisiunea pentru notificări sau pentru Apple Health și dacă ați acordat-o, când activați sau
+  dezactivați un memento și când schimbați limba aplicației (din care în care).
 
 Software-ul PostHog din aplicație atașează, de asemenea, informații tehnice standard fiecărui eveniment —
 cum ar fi modelul dispozitivului, versiunea iOS, versiunea aplicației, limba și fusul orar. Aplicația adaugă
 limba pe care ați ales-o în Ranked și dacă a fost instalată din App Store sau dintr-o versiune de test.
-Ca orice serviciu de internet, PostHog primește adresa IP a solicitării; din aceasta poate deduce o
-locație aproximativă (țară sau oraș).
+
+**Locație aproximativă:** Ca orice serviciu de internet, PostHog primește adresa IP a fiecărei solicitări. PostHog deduce din
+aceasta o locație aproximativă — țara, regiunea și orașul, niciodată poziția dvs. exactă — și o stochează, împreună cu adresa IP,
+odată cu evenimentele. Ranked nu vă cere locația și nu folosește serviciile de localizare ale iPhone-ului dvs.
 
 **Unde ați aflat de Ranked:** Răspunsul dvs. la „How did you find Ranked?” este păstrat pe dispozitivul dvs., astfel încât întrebarea
 este pusă o singură dată. Cu consimțământul dvs., este trimis împreună cu evenimentul pasului de configurare respectiv, iar de atunci
@@ -187,7 +200,7 @@ antrenament* (§8) elimină răspunsul stocat.
 
 **Ce nu se găsește acolo:** niciun nume, nicio dată de contact din formularul de feedback, niciun identificator al Contului Apple,
 nicio vârstă, niciun sex, nicio înălțime sau greutate, nicio dată din Apple Health, nicio fotografie, nicio estimare a grăsimii
-corporale, niciun punct forte sau nicio zonă prioritară dintr-un bilanț corporal, nicio descriere de masă, nicio înregistrare de
+corporale, niciun punct forte, nicio zonă prioritară sau nicio notă dintr-un bilanț corporal, nicio descriere de masă, nicio înregistrare de
 nutriție și nicio înregistrare individuală de antrenament.
 
 **Cum sunt grupate evenimentele:** După ce alegeți să partajați datele de utilizare, PostHog generează pe dispozitivul dvs. un
@@ -327,8 +340,9 @@ Ce se întâmplă cu fotografia unei mese sau cu descrierea unei mese:
   jurnale tehnice ale platformei sale, dintre care unele conțin adresa IP, de exemplu cele ale solicitărilor primite
   și ale conectărilor. Pentru planul nostru actual, Supabase indică o perioadă de păstrare a jurnalelor de 1 zi pentru API-ul și
   baza sa de date; Supabase nu indică dacă aceeași perioadă se aplică și celorlalte jurnale ale sale,
-  precum cele ale conectărilor și ale funcțiilor de server. Cât timp păstrează Anthropic o solicitare este reglementat
-  de termenii Anthropic.
+  precum cele ale conectărilor și ale funcțiilor de server. Anthropic declară că șterge solicitările și răspunsurile API-ului său
+  în termen de 30 de zile; mai mult timp numai atunci când este necesar pentru aplicarea politicii sale de utilizare (atunci până
+  la 2 ani) sau când legea o impune. Potrivit termenilor săi, Anthropic nu le poate folosi pentru a-și antrena modelele.
   [Politica de confidențialitate a Anthropic](https://www.anthropic.com/legal/privacy) ·
   [Politica de confidențialitate a Supabase](https://supabase.com/privacy).
 
@@ -382,14 +396,17 @@ Ce se întâmplă cu fotografiile unui bilanț corporal:
   numai astfel; această valoare nu provine de la dvs. Anthropic primește fotografiile și această informație, dar nu ID-ul dvs. de
   utilizator, adresa dvs. de rețea, vârsta, înălțimea sau greutatea dvs. ori alte date de la Ranked. Fotografiile nu sunt folosite
   pentru a vă identifica.
-- Anthropic răspunde cu un procent estimat de grăsime corporală și un interval, două puncte forte și două zone prioritare sau cu
-  informația că fotografiile nu arată suficient. Ranked vă arată un interval, un nivel de grăsime corporală, dacă ați indicat sexul,
-  și regiunile în cuvinte — niciodată un scor pe regiune. În timpul configurării confirmați nivelul sau alegeți altul. Dacă
-  răspunsul nu numește clar regiunile, Ranked nu afișează niciuna.
+- Anthropic răspunde cu un procent estimat de grăsime corporală și un interval, două puncte forte și două zone prioritare și,
+  pentru fiecare regiune pe care a putut-o vedea, o scurtă notă de antrenament aleasă dintr-o listă fixă (cât de dezvoltată este
+  regiunea în comparație cu restul aceluiași corp și următorul accent al antrenamentului, de exemplu „umerii posteriori”), sau cu
+  informația că fotografiile nu arată suficient. Funcția de server transmite mai departe numai răspunsurile care respectă această
+  listă fixă; cuvintele pe care le citiți sunt ale aplicației. Ranked vă arată un interval, un nivel de grăsime corporală, dacă ați
+  indicat sexul, și regiunile și notele lor în cuvinte — niciodată un scor, o notă sau un număr pe regiune. În timpul configurării
+  confirmați nivelul sau alegeți altul. Dacă răspunsul nu numește clar regiunile sau notele, Ranked nu afișează niciuna.
 - Rezultatul este o estimare aproximativă făcută de o AI din una sau două fotografii. Nu este o măsurătoare, nu este o evaluare
   medicală și nu este un diagnostic.
 - Pe telefonul dvs., Ranked salvează rezultatul bilanțului: data, procentul și intervalul estimate, nivelul de grăsime corporală,
-  punctele forte și zonele prioritare, dacă a existat o fotografie din spate, precum și rangul de antrenament și Power Level-ul dvs.
+  punctele forte și zonele prioritare, notele de antrenament pe regiune, dacă a existat o fotografie din spate, precum și rangul de antrenament și Power Level-ul dvs.
   din acel moment, astfel încât următorul bilanț să poată fi comparat cu acesta; în plus, o evaluare corporală periodică (§2). Un
   bilanț din configurare este salvat numai când finalizați configurarea. Fotografiile sunt salvate numai dacă alegeți **Keep photo**
   (Păstrează fotografia); ele sunt atunci stocate ca fotografiile dvs. de progres (§2). Dacă alegeți **Don’t keep** (Nu păstra),
@@ -402,7 +419,7 @@ Ce se întâmplă cu fotografiile unui bilanț corporal:
   Fotografiile care au părăsit deja telefonul dvs. pot fi totuși analizate, dar Ranked renunță la răspuns.
 - Funcția de server nu salvează fotografiile, sexul dvs. sau răspunsul și nu le scrie în jurnalul său. Pentru fiecare apel, jurnalul
   său conține numai starea rezultatului, durata și volumul de procesare AI utilizat (tokeni de intrare și de ieșire). Nu conține
-  nicio fotografie, niciun sex, nicio estimare, nicio regiune și niciun ID de utilizator.
+  nicio fotografie, niciun sex, nicio estimare, nicio regiune, nicio notă și niciun ID de utilizator.
 - Pentru o limită zilnică per utilizator și una pentru toți utilizatorii, Supabase stochează ID-ul dvs. de utilizator aleatoriu, data
   și numărul de bilanțuri corporale trimise în ziua respectivă; o fotografie din față și una din spate contează ca un singur bilanț.
   Cât timp sunt păstrate aceste contoare este descris la §7.
@@ -415,8 +432,8 @@ acesta arată rangul dvs. de antrenament, de câte luni participați și seria b
 un nivel de grăsime corporală sau o regiune — și părăsește telefonul dvs. numai prin foaia de partajare iOS, către destinația pe care
 o alegeți.
 
-Fotografiile corporale, sexul dvs. trimis împreună cu ele, estimările, precum și punctele forte și zonele prioritare nu sunt trimise
-către PostHog sau RevenueCat. Dacă partajați statisticile de utilizare, PostHog află despre bilanțul corporal numai ce ați ales pe
+Fotografiile corporale, sexul dvs. trimis împreună cu ele, estimările, punctele forte și zonele prioritare, precum și notele nu sunt
+trimise către PostHog sau RevenueCat. Dacă partajați statisticile de utilizare, PostHog află despre bilanțul corporal numai ce ați ales pe
 pagina de configurare, cum ați stabilit nivelul de grăsime corporală (§3.1) și, ca pentru orice parte a aplicației, ce ecrane ale
 acestuia deschideți.
 
@@ -477,9 +494,18 @@ aceleași drepturi de bază enumerate la §8 potrivit art. 25 și următoarele d
   contoarele și ID-urile de utilizator anonime se află, de asemenea, în Frankfurt.
 - **Cloudflare** este locul în care ajunge mai întâi fiecare solicitare către Supabase; transmite solicitarea
   către Supabase (§3.6, §3.7).
-- **Anthropic, PBC** are sediul în Statele Unite și analizează fotografiile meselor și descrierile meselor
-  (§3.6) și fotografiile unui bilanț corporal împreună cu sexul trimis odată cu ele (§3.7), pe care le primește din
-  regiunea Frankfurt a Supabase.
+- **Anthropic** analizează fotografiile meselor și descrierile meselor (§3.6) și fotografiile unui bilanț corporal împreună cu
+  sexul trimis odată cu ele (§3.7), pe care le primește din regiunea Frankfurt a Supabase. Partenerul nostru contractual este
+  Anthropic Ireland, Limited; prelucrarea are loc la Anthropic, PBC în Statele Unite.
+- **Cloudflare, Inc.** (Statele Unite) operează Worker-ul care primește mesajele de feedback (§3.3), iar **Apple** le stochează
+  în CloudKit.
+
+**Transferuri către Statele Unite.** Statele Unite nu au un nivel de protecție a datelor recunoscut ca adecvat pentru fiecare
+companie. Pentru RevenueCat, Supabase și Anthropic, transferul se bazează pe clauzele contractuale standard ale Comisiei Europene
+(Decizia 2021/914), care fac parte din condițiile de prelucrare a datelor ale acestor furnizori, acceptate de Ranked odată cu
+condițiile lor de utilizare a serviciului, împreună cu adaptările pe care aceste condiții le prevăd pentru Elveția și Regatul Unit.
+Nu ne bazăm pe o certificare în temeiul Data Privacy Framework UE-SUA sau Elveția-SUA. Pentru bilanțul corporal, pagina dinaintea
+fotografiilor vă spune, de asemenea, că acestea ajung în SUA. Ne puteți cere o copie a garanțiilor la adresa de mai sus.
 
 ---
 
@@ -509,7 +535,7 @@ automată o dată pe zi șterge:
 Aceste perioade presupun că rularea zilnică reușește; dacă una eșuează, următoarea rulare șterge ce este scadent.
 Dacă alegeți *Șterge datele locale de antrenament*, Ranked încearcă să șteargă mai devreme ID-ul de utilizator anonim
 pentru fotografiile și descrierile meselor (§8). Jurnalele tehnice ale Supabase sunt păstrate așa cum este descris la §3.6.
-Cât timp păstrează Anthropic o solicitare este reglementat de termenii Anthropic.
+Anthropic șterge solicitările și răspunsurile în termen de 30 de zile, cu excepțiile descrise la §3.6.
 
 Produsele găsite printr-o căutare de produse sunt păstrate pe dispozitivul dvs. cel mult 30 de zile (§3.5).
 

@@ -156,11 +156,15 @@ gli invia un elenco fisso di eventi:
   i giorni di allenamento a settimana, gli esercizi per sessione, il tuo principale ostacolo, se hai risposto alle
   domande di confronto e di forza, cosa hai scelto nella pagina del Body check (foto, dopo, no,
   oppure interrotto mentre le foto venivano analizzate), come hai impostato il tuo livello di grasso
-  corporeo iniziale (dal Body check, a mano, oppure "Non lo so"), se hai toccato **Connect Apple
-  Health** nella relativa pagina di configurazione, quale prima sessione hai scelto, se hai attivato i
-  promemoria e se hai fatto la promessa alla fine della configurazione. Le misure corporee, il tuo
-  sesso, le foto del corpo, la stima, il livello di grasso corporeo in sé e il testo libero non ne
-  fanno mai parte;
+  corporeo iniziale (dal Body check, a mano, oppure "Non lo so"), il tipo di obiettivo corporeo che
+  hai scelto e quale delle immagini obiettivo fisse dell'app hai selezionato (solo il suo nome
+  nell'app, nessun numero e nessun valore corporeo), se hai avviato il test di forza, come hai
+  risposto quando l'app ti ha detto se il tuo obiettivo è realistico nel tempo che hai scelto, se hai
+  modificato gli obiettivi di calorie e proteine suggeriti (solo sì o no), se hai toccato **Connect
+  Apple Health** nella relativa pagina di configurazione, quale prima sessione hai scelto, se hai
+  attivato i promemoria e se hai fatto la promessa alla fine della configurazione. Le misure
+  corporee, il tuo sesso, le foto del corpo, la stima, il livello di grasso corporeo in sé, i valori
+  di calorie o proteine e il testo libero non ne fanno mai parte;
 - cosa ha prodotto la valutazione iniziale: quante linee di abilità e quali livelli hai dichiarato, quale abilità
   hai scelto come obiettivo, il tuo rango iniziale e il rango di ciascuna delle tue sei regioni del corpo;
 - quando è stata mostrata o chiusa la schermata di acquisto, quale versione, quali piani, prezzi,
@@ -180,13 +184,25 @@ gli invia un elenco fisso di eventi:
 - quali schermate e funzioni apri e quando un allenamento dal vivo inizia, finisce o viene abbandonato.
   Questi eventi di allenamento comprendono i secondi trascorsi, il numero di serie registrate, il numero di abilità
   distinte usate e se si trattava del tuo primo allenamento dal vivo completato. Non comprendono
-  i nomi dei singoli esercizi, le ripetizioni, le tenute, i pesi aggiuntivi né le note.
+  i nomi dei singoli esercizi, le ripetizioni, le tenute, i pesi aggiuntivi né le note;
+- come usi il Body check e l'area alimentazione, senza alcun valore: quando un Body check viene
+  avviato (e da dove, ad esempio dal promemoria), completato (con il numero di foto e quanto è
+  durato), non riesce (solo il tipo di motivo, ad esempio l'assenza di rete) o viene eliminato;
+  quando viene registrato un pasto e in quale modo (ricerca, codice a barre, foto, a mano o dagli
+  alimenti recenti), quando una ricerca non ha trovato nulla (solo il modo e il tipo di motivo), e
+  quando modifichi i tuoi obiettivi di alimentazione o il tuo obiettivo (solo dove lo hai modificato
+  e il tipo di obiettivo);
+- quando l'app chiede a iOS il permesso per le notifiche o per Apple Health e se lo hai concesso,
+  quando attivi o disattivi un promemoria, e quando cambi la lingua dell'app (da quale a quale).
 
 Il software PostHog all'interno dell'app associa inoltre a ogni evento informazioni tecniche standard,
 come il modello del tuo dispositivo, la versione di iOS, la versione dell'app, la lingua e il fuso orario. L'app aggiunge la
 lingua che hai scelto in Ranked e se è stata installata dall'App Store o da una versione di test.
-Come qualsiasi servizio internet, PostHog riceve l'indirizzo IP della richiesta; da esso può ricavare
-una posizione approssimativa (paese o città).
+
+**Posizione approssimativa:** Come qualsiasi servizio internet, PostHog riceve l'indirizzo IP di ogni
+richiesta. PostHog ne ricava una posizione approssimativa — paese, regione e città, mai la tua
+posizione esatta — e la memorizza, insieme all'indirizzo IP, con gli eventi. Ranked non ti chiede la
+tua posizione e non usa i servizi di localizzazione del tuo iPhone.
 
 **Dove hai trovato Ranked:** La tua risposta a «How did you find Ranked?» (cioè «Come hai trovato
 Ranked?») viene conservata sul tuo dispositivo, così la domanda viene posta una sola volta. Con il tuo
@@ -197,7 +213,7 @@ profilo presso PostHog. *Elimina i dati locali di allenamento* (§8) rimuove la 
 
 **Cosa non c'è:** nessun nome, nessun recapito del modulo di feedback, nessun identificativo dell'Apple Account,
 nessuna età, sesso, altezza o peso corporeo, nessun dato di Apple Health, nessuna foto, nessuna stima
-del grasso corporeo, nessun punto di forza né area prioritaria di un Body check, nessuna descrizione di
+del grasso corporeo, nessun punto di forza, area prioritaria o nota di un Body check, nessuna descrizione di
 pasti, nessuna voce di alimentazione e nessuna singola voce di allenamento.
 
 **Come vengono raggruppati gli eventi:** Dopo che scegli di condividere i dati d'uso, PostHog genera un
@@ -348,8 +364,10 @@ Cosa succede con la foto di un pasto o con la descrizione di un pasto:
   registri tecnici della propria piattaforma, alcuni dei quali contengono l'indirizzo IP, ad esempio delle richieste in
   arrivo e degli accessi. Per il nostro piano attuale, Supabase indica un periodo di conservazione dei registri di 1 giorno per le
   proprie API e per il database; Supabase non indica se lo stesso periodo si applichi ai suoi altri registri,
-  come quelli degli accessi e delle funzioni server. Per quanto tempo Anthropic conserva una richiesta è regolato
-  dalle condizioni di Anthropic.
+  come quelli degli accessi e delle funzioni server. Anthropic dichiara di eliminare le richieste e le
+  risposte della sua API entro 30 giorni; più a lungo solo se necessario per far rispettare le sue
+  norme di utilizzo (in tal caso fino a 2 anni) o se la legge lo richiede. In base alle sue
+  condizioni, Anthropic non può usarle per addestrare i suoi modelli.
   [L'informativa sulla privacy di Anthropic](https://www.anthropic.com/legal/privacy) ·
   [L'informativa sulla privacy di Supabase](https://supabase.com/privacy).
 
@@ -414,15 +432,20 @@ Cosa succede con le foto di un Body check:
   indirizzo di rete, la tua età, altezza o peso né altri dati di Ranked. Le foto non vengono usate per
   identificarti.
 - Anthropic risponde con una percentuale stimata di grasso corporeo e un intervallo, due punti di
-  forza e due aree prioritarie, oppure con l'informazione che le foto non mostrano abbastanza. Ranked
-  ti mostra un intervallo, un livello di grasso corporeo se hai indicato il tuo sesso, e le regioni a
-  parole — mai un punteggio per regione. Durante la configurazione confermi il livello oppure ne
-  scegli un altro. Se la risposta non indica chiaramente le regioni, Ranked non ne mostra nessuna.
+  forza e due aree prioritarie e, per ogni regione che ha potuto vedere, una breve nota di
+  allenamento scelta da un elenco fisso (quanto la regione è sviluppata rispetto al resto dello
+  stesso corpo, e la prossima priorità di allenamento, ad esempio «spalle posteriori»), oppure con
+  l'informazione che le foto non mostrano abbastanza. La funzione server inoltra solo le risposte che
+  rispettano questo elenco fisso; le parole che leggi sono quelle dell'app. Ranked ti mostra un
+  intervallo, un livello di grasso corporeo se hai indicato il tuo sesso, e le regioni e le loro note
+  a parole — mai un punteggio, un voto o un numero per regione. Durante la configurazione confermi il
+  livello oppure ne scegli un altro. Se la risposta non indica chiaramente le regioni o le note,
+  Ranked non ne mostra nessuna.
 - Il risultato è una stima approssimativa fatta da un'IA a partire da una o due foto. Non è una
   misura, non è una valutazione medica e non è una diagnosi.
 - Sul tuo telefono, Ranked salva il risultato del Body check: la data, la percentuale stimata e
-  l'intervallo, il livello di grasso corporeo, i punti di forza e le aree prioritarie, se c'era una
-  foto da dietro, e il tuo rango di allenamento e il tuo Power Level in quel momento, in modo che il
+  l'intervallo, il livello di grasso corporeo, i punti di forza e le aree prioritarie, le note di
+  allenamento per regione, se c'era una foto da dietro, e il tuo rango di allenamento e il tuo Power Level in quel momento, in modo che il
   Body check successivo possa essere confrontato con esso; inoltre un check-in corporeo (§2). Un Body
   check della configurazione viene salvato solo quando completi la configurazione. Le foto vengono
   salvate solo se scegli **Keep photo** (cioè «Conserva foto»); in tal caso vengono conservate come le
@@ -438,7 +461,7 @@ Cosa succede con le foto di un Body check:
 - La funzione server non salva le foto, il tuo sesso né la risposta e non li scrive nel proprio
   registro. Per ogni chiamata, il suo registro contiene solo lo stato dell'esito, la durata e la
   quantità di elaborazione di IA utilizzata (token in ingresso e in uscita). Non contiene alcuna foto,
-  alcun sesso, alcuna stima, alcuna regione e alcun identificativo utente.
+  alcun sesso, alcuna stima, alcuna regione, alcuna nota e alcun identificativo utente.
 - Per un limite giornaliero per utente e uno su tutti gli utenti, Supabase conserva il tuo
   identificativo utente casuale, la data e il numero di Body check inviati quel giorno; una foto di
   fronte e una da dietro contano come un solo Body check. Per quanto tempo questi contatori vengono
@@ -454,8 +477,8 @@ allenamento, da quanti mesi partecipi e la tua serie di Body check — mai una f
 livello di grasso corporeo o una regione — e lascia il tuo telefono solo tramite il foglio di
 condivisione di iOS, verso la destinazione che scegli.
 
-Le foto del corpo, il tuo sesso inviato con esse, le stime e i punti di forza e le aree prioritarie
-non vengono inviati a PostHog né a RevenueCat. Se condividi le statistiche d'uso, PostHog viene a
+Le foto del corpo, il tuo sesso inviato con esse, le stime, i punti di forza e le aree prioritarie e
+le note non vengono inviati a PostHog né a RevenueCat. Se condividi le statistiche d'uso, PostHog viene a
 sapere sul Body check solo cosa hai scelto nella pagina della configurazione, come hai impostato il
 tuo livello di grasso corporeo (§3.1) e, come per ogni parte dell'app, quali delle sue schermate apri.
 
@@ -519,9 +542,21 @@ gli stessi diritti fondamentali elencati al §8 ai sensi dell'articolo 25 e segu
   anche il database con i contatori e gli identificativi utente anonimi si trova a Francoforte.
 - **Cloudflare** è dove arriva per prima ogni richiesta a Supabase; inoltra poi la richiesta a
   Supabase (§3.6, §3.7).
-- **Anthropic, PBC** ha sede negli Stati Uniti e analizza le foto e le descrizioni dei pasti (§3.6)
-  e le foto di un Body check con il sesso inviato insieme ad esse (§3.7), che riceve dalla regione di
-  Francoforte di Supabase.
+- **Anthropic** analizza le foto e le descrizioni dei pasti (§3.6) e le foto di un Body check con il
+  sesso inviato insieme ad esse (§3.7), che riceve dalla regione di Francoforte di Supabase. La
+  nostra controparte contrattuale è Anthropic Ireland, Limited; il trattamento avviene presso
+  Anthropic, PBC negli Stati Uniti.
+- **Cloudflare, Inc.** (Stati Uniti) gestisce il Worker che riceve i messaggi di feedback (§3.3), e
+  **Apple** li memorizza in CloudKit.
+
+**Trasferimenti verso gli Stati Uniti.** Gli Stati Uniti non hanno un livello di protezione dei dati
+riconosciuto come adeguato per ogni azienda. Per RevenueCat, Supabase e Anthropic, il trasferimento
+si basa sulle clausole contrattuali tipo della Commissione europea (Decisione 2021/914), che fanno
+parte delle condizioni sul trattamento dei dati di questi fornitori che Ranked ha accettato con le
+loro condizioni di servizio, insieme agli adattamenti che tali condizioni prevedono per la Svizzera e
+il Regno Unito. Non ci basiamo su una certificazione ai sensi dell'EU-U.S. Data Privacy Framework o
+dello Swiss-U.S. Data Privacy Framework. Per il Body check, anche la pagina che precede le foto ti
+dice che vanno negli USA. Puoi chiederci una copia delle garanzie all'indirizzo indicato sopra.
 
 ---
 
@@ -552,8 +587,8 @@ giorno elimina:
 
 Questi periodi presuppongono che l'esecuzione giornaliera vada a buon fine; se una esecuzione fallisce, la successiva elimina quanto è dovuto.
 Se scegli *Elimina i dati locali di allenamento*, Ranked cerca di eliminare prima l'identificativo utente anonimo
-per le foto e le descrizioni dei pasti (§8). I registri tecnici di Supabase sono conservati come descritto al §3.6. Per quanto tempo Anthropic conserva una richiesta
-è regolato dalle condizioni di Anthropic.
+per le foto e le descrizioni dei pasti (§8). I registri tecnici di Supabase sono conservati come descritto al §3.6. Anthropic elimina le richieste
+e le risposte entro 30 giorni, con le eccezioni descritte al §3.6.
 
 I prodotti trovati con una ricerca di prodotti sono conservati sul tuo dispositivo per al massimo 30 giorni (§3.5).
 

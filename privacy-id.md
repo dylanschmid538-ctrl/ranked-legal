@@ -149,10 +149,14 @@ mengirimkan daftar peristiwa yang tetap kepadanya:
   keluarga), jenis tujuan, tingkat peralatan Anda, hari latihan per minggu, latihan per sesi, hambatan utama Anda,
   apakah Anda menjawab pertanyaan perbandingan dan kekuatan, apa yang Anda pilih di halaman cek bentuk tubuh (foto,
   nanti, tidak, atau berhenti saat foto-foto sedang dianalisis), bagaimana Anda menetapkan tingkat lemak tubuh awal
-  Anda (dari cek bentuk tubuh, secara manual, atau "Aku tidak tahu"), apakah Anda mengetuk **Connect Apple Health**
-  di halaman penyiapannya, sesi pertama mana yang Anda pilih, apakah Anda mengaktifkan pengingat, dan
-  apakah Anda membuat janji di akhir penyiapan. Ukuran tubuh, jenis kelamin Anda, foto-foto tubuh, perkiraannya,
-  tingkat lemak tubuh itu sendiri, dan teks bebas tidak pernah menjadi bagian dari ini;
+  Anda (dari cek bentuk tubuh, secara manual, atau "Aku tidak tahu"), jenis tujuan tubuh yang Anda pilih dan
+  gambaran target tetap aplikasi mana yang Anda pilih (hanya namanya di aplikasi, tanpa angka dan tanpa nilai
+  tubuh), apakah Anda memulai tes kekuatan, bagaimana Anda menjawab saat aplikasi menyatakan apakah tujuan Anda
+  realistis dalam waktu yang Anda pilih, apakah Anda mengubah target kalori dan protein yang disarankan (hanya ya
+  atau tidak), apakah Anda mengetuk **Connect Apple Health** di halaman penyiapannya, sesi pertama mana yang Anda
+  pilih, apakah Anda mengaktifkan pengingat, dan apakah Anda membuat janji di akhir penyiapan. Ukuran tubuh, jenis
+  kelamin Anda, foto-foto tubuh, perkiraannya, tingkat lemak tubuh itu sendiri, angka kalori atau protein, dan teks
+  bebas tidak pernah menjadi bagian dari ini;
 - hasil penilaian awal: berapa banyak jalur keterampilan dan tahap yang Anda klaim, keterampilan
   mana yang Anda pilih sebagai tujuan, peringkat awal Anda, dan peringkat masing-masing dari enam wilayah tubuh Anda;
 - saat layar pembelian ditampilkan atau ditutup, versi yang mana, paket, harga,
@@ -172,13 +176,25 @@ mengirimkan daftar peristiwa yang tetap kepadanya:
 - layar dan fitur mana yang Anda buka, dan saat latihan langsung dimulai, berakhir, atau ditinggalkan.
   Peristiwa latihan ini mencakup detik yang berlalu, jumlah set yang dicatat, jumlah
   keterampilan berbeda yang digunakan, dan apakah ini latihan langsung pertama Anda yang selesai. Peristiwa ini tidak mencakup
-  nama latihan individual, repetisi, durasi tahan, beban tambahan, atau catatan.
+  nama latihan individual, repetisi, durasi tahan, beban tambahan, atau catatan;
+- cara Anda menggunakan cek bentuk tubuh dan bagian nutrisi, tanpa nilai apa pun: saat cek bentuk tubuh dimulai
+  (dan dari mana, misalnya dari pengingat), selesai (dengan jumlah foto dan berapa lama prosesnya), gagal (hanya
+  jenis alasannya, seperti tidak ada jaringan), atau dihapus; saat makanan dicatat dan dengan cara apa (pencarian,
+  barcode, foto, secara manual, atau dari makanan terbaru), saat pencarian tidak menemukan apa pun (hanya caranya
+  dan jenis alasannya), dan saat Anda mengubah target nutrisi atau tujuan Anda (hanya di mana Anda mengubahnya dan
+  jenis tujuannya);
+- saat aplikasi meminta izin iOS untuk notifikasi atau Apple Health dan apakah Anda mengizinkannya, saat Anda
+  mengaktifkan atau menonaktifkan pengingat, dan saat Anda mengganti bahasa aplikasi (dari bahasa apa ke bahasa
+  apa).
 
 Perangkat lunak PostHog di dalam aplikasi juga menyertakan informasi teknis standar pada setiap peristiwa —
 seperti model perangkat, versi iOS, versi aplikasi, bahasa, dan zona waktu Anda. Aplikasi menambahkan
 bahasa yang Anda pilih di Ranked dan apakah aplikasi dipasang dari App Store atau versi uji coba.
-Seperti layanan internet lainnya, PostHog menerima alamat IP dari permintaan; PostHog dapat menurunkan
-perkiraan lokasi (negara atau kota) darinya.
+
+**Perkiraan lokasi:** Seperti layanan internet lainnya, PostHog menerima alamat IP dari setiap permintaan. PostHog
+menurunkan perkiraan lokasi darinya — negara, daerah, dan kota, tidak pernah posisi tepat Anda — dan menyimpannya,
+bersama alamat IP tersebut, dengan peristiwa-peristiwa itu. Ranked tidak meminta lokasi Anda dan tidak menggunakan
+layanan lokasi iPhone Anda.
 
 **Dari mana Anda mengetahui Ranked:** Jawaban Anda atas "How did you find Ranked?" disimpan di perangkat Anda,
 sehingga pertanyaan itu hanya diajukan sekali. Dengan persetujuan Anda, jawaban itu dikirim bersama peristiwa
@@ -189,8 +205,8 @@ bagian dari peristiwa: Ranked tidak menetapkannya sebagai properti profil di Pos
 
 **Yang tidak ada di dalamnya:** tidak ada nama, tidak ada informasi kontak dari formulir masukan, tidak ada pengenal Akun Apple,
 tidak ada usia, jenis kelamin, tinggi badan, atau berat badan, tidak ada data Apple Health, tidak ada foto, tidak ada perkiraan
-lemak tubuh, tidak ada keunggulan atau area fokus dari cek bentuk tubuh, tidak ada deskripsi makanan, tidak ada
-catatan nutrisi, dan tidak ada catatan latihan individual.
+lemak tubuh, tidak ada keunggulan, area fokus, atau catatan dari cek bentuk tubuh, tidak ada deskripsi makanan,
+tidak ada catatan nutrisi, dan tidak ada catatan latihan individual.
 
 **Cara peristiwa dikelompokkan:** Setelah Anda memilih untuk membagikan data penggunaan, PostHog membuat pengenal
 acak yang tetap di perangkat Anda dan mengelompokkan peristiwa di bawahnya. Jika Anda juga menyetujui pengaitan penggunaan
@@ -329,8 +345,10 @@ Yang terjadi pada foto makanan atau deskripsi makanan:
   log teknis platformnya, sebagian di antaranya berisi alamat IP, misalnya dari permintaan masuk
   dan proses masuk. Untuk paket kami saat ini, Supabase menyatakan masa retensi log selama 1 hari untuk
   API dan basis datanya; Supabase tidak menyatakan apakah jangka waktu yang sama berlaku untuk log lainnya,
-  seperti log proses masuk dan fungsi server. Berapa lama Anthropic menyimpan suatu permintaan diatur
-  oleh ketentuan Anthropic.
+  seperti log proses masuk dan fungsi server. Anthropic menyatakan bahwa Anthropic menghapus permintaan dan
+  jawaban API-nya dalam 30 hari; lebih lama hanya jika diperlukan untuk menegakkan kebijakan penggunaannya (dalam
+  hal itu hingga 2 tahun) atau jika diwajibkan oleh hukum. Berdasarkan ketentuannya, Anthropic tidak boleh
+  menggunakannya untuk melatih model-modelnya.
   [Kebijakan privasi Anthropic](https://www.anthropic.com/legal/privacy) ·
   [Kebijakan privasi Supabase](https://supabase.com/privacy).
 
@@ -387,15 +405,20 @@ Yang terjadi pada foto-foto cek bentuk tubuh:
   dengan cara itu; nilai ini tidak berasal dari Anda. Anthropic menerima foto-foto dan informasi ini, tetapi tidak
   menerima ID pengguna Anda, alamat jaringan Anda, usia, tinggi badan, atau berat badan Anda, maupun data lain dari
   Ranked. Foto-foto itu tidak digunakan untuk mengidentifikasi Anda.
-- Anthropic menjawab dengan perkiraan persentase lemak tubuh dan suatu rentang, dua keunggulan dan dua area fokus,
-  atau dengan informasi bahwa foto-foto tidak cukup menunjukkan. Ranked menampilkan kepada Anda suatu rentang, suatu
-  tingkat lemak tubuh jika Anda memberikan jenis kelamin, dan wilayah-wilayah itu dalam kata-kata — tidak pernah
-  skor per wilayah. Saat penyiapan, Anda mengonfirmasi tingkat itu atau memilih tingkat lain. Jika jawaban tidak
-  menyebutkan wilayah dengan jelas, Ranked tidak menampilkan wilayah apa pun.
+- Anthropic menjawab dengan perkiraan persentase lemak tubuh dan suatu rentang, dua keunggulan dan dua area fokus
+  serta, untuk setiap wilayah yang dapat dilihatnya, catatan latihan singkat yang dipilih dari daftar tetap (seberapa
+  berkembang wilayah itu dibandingkan dengan bagian lain dari tubuh yang sama, dan penekanan latihan berikutnya,
+  misalnya "bahu belakang"), atau dengan informasi bahwa foto-foto tidak cukup menunjukkan. Fungsi server hanya
+  meneruskan jawaban yang mematuhi daftar tetap ini; kata-kata yang Anda baca berasal dari aplikasi itu sendiri.
+  Ranked menampilkan kepada Anda suatu rentang, suatu tingkat lemak tubuh jika Anda memberikan jenis kelamin, dan
+  wilayah-wilayah itu beserta catatannya dalam kata-kata — tidak pernah skor, nilai, atau angka per wilayah. Saat
+  penyiapan, Anda mengonfirmasi tingkat itu atau memilih tingkat lain. Jika jawaban tidak menyebutkan wilayah atau
+  catatannya dengan jelas, Ranked tidak menampilkan keduanya.
 - Hasilnya adalah perkiraan kasar oleh AI dari satu atau dua foto. Ini bukan pengukuran, bukan penilaian medis,
   dan bukan diagnosis.
 - Di ponsel Anda, Ranked menyimpan hasil cek: tanggal, perkiraan persentase dan rentangnya, tingkat lemak tubuh,
-  keunggulan dan area fokus, apakah ada foto dari belakang, serta peringkat latihan dan Power Level Anda pada saat
+  keunggulan dan area fokus, catatan latihan per wilayah, apakah ada foto dari belakang, serta peringkat latihan
+  dan Power Level Anda pada saat
   itu, agar cek berikutnya dapat dibandingkan dengannya; ditambah satu check-in tubuh (§2). Cek dari penyiapan
   baru disimpan saat Anda menyelesaikan penyiapan. Foto-foto hanya disimpan jika Anda memilih **Keep photo**;
   foto-foto itu kemudian disimpan seperti foto progres Anda (§2). Jika Anda memilih **Don’t keep**, foto-foto itu
@@ -410,7 +433,7 @@ Yang terjadi pada foto-foto cek bentuk tubuh:
 - Fungsi server tidak menyimpan foto-foto, jenis kelamin Anda, maupun jawabannya dan tidak menuliskannya ke
   lognya. Untuk setiap panggilan, lognya hanya berisi status hasil, durasi, dan jumlah pemrosesan AI yang
   digunakan (token untuk masukan dan keluaran). Log itu tidak berisi foto, jenis kelamin, perkiraan, wilayah,
-  maupun ID pengguna.
+  catatan, maupun ID pengguna.
 - Untuk batas harian per pengguna dan satu batas untuk semua pengguna, Supabase menyimpan ID pengguna acak Anda,
   tanggal, dan jumlah cek bentuk tubuh yang dikirim pada hari itu; foto dari depan dan foto dari belakang dihitung
   sebagai satu cek. Berapa lama penghitung ini disimpan dijelaskan pada §7.
@@ -424,8 +447,8 @@ lokal, hanya jika Anda sudah mengizinkan notifikasi untuk Ranked; teksnya tidak 
 Anda telah ikut serta, dan rangkaian cek Anda — tidak pernah foto, rentang, tingkat lemak tubuh, atau wilayah — dan
 kartu itu meninggalkan ponsel Anda hanya melalui lembar berbagi iOS, ke tujuan yang Anda pilih.
 
-Foto tubuh, jenis kelamin Anda yang dikirim bersamanya, perkiraannya, serta keunggulan dan area fokus tidak dikirim
-ke PostHog atau RevenueCat. Jika Anda membagikan statistik penggunaan, tentang cek bentuk tubuh PostHog hanya
+Foto tubuh, jenis kelamin Anda yang dikirim bersamanya, perkiraannya, keunggulan dan area fokus, serta catatannya
+tidak dikirim ke PostHog atau RevenueCat. Jika Anda membagikan statistik penggunaan, tentang cek bentuk tubuh PostHog hanya
 mengetahui apa yang Anda pilih di halaman penyiapan, bagaimana Anda menetapkan tingkat lemak tubuh Anda (§3.1), dan,
 seperti untuk setiap bagian aplikasi, layar mana darinya yang Anda buka.
 
@@ -487,9 +510,19 @@ hak-hak pokok yang sama sebagaimana tercantum pada §8 berdasarkan Pasal 25 dan 
   basis data dengan penghitung dan ID pengguna anonim juga berada di Frankfurt.
 - **Cloudflare** adalah tempat setiap permintaan ke Supabase tiba lebih dulu; Cloudflare meneruskan permintaan itu ke
   Supabase (§3.6, §3.7).
-- **Anthropic, PBC** berkedudukan di Amerika Serikat dan menganalisis foto makanan dan deskripsi makanan
-  (§3.6) serta foto-foto cek bentuk tubuh beserta jenis kelamin yang dikirim bersamanya (§3.7), yang diterimanya
-  dari wilayah Supabase di Frankfurt.
+- **Anthropic** menganalisis foto makanan dan deskripsi makanan (§3.6) serta foto-foto cek bentuk tubuh beserta
+  jenis kelamin yang dikirim bersamanya (§3.7), yang diterimanya dari wilayah Supabase di Frankfurt. Mitra kontrak
+  kami adalah Anthropic Ireland, Limited; pemrosesan dilakukan di Anthropic, PBC di Amerika Serikat.
+- **Cloudflare, Inc.** (Amerika Serikat) menjalankan Worker yang menerima pesan masukan (§3.3), dan **Apple**
+  menyimpannya di CloudKit.
+
+**Transfer ke Amerika Serikat.** Amerika Serikat tidak memiliki tingkat perlindungan data yang diakui memadai untuk
+setiap perusahaan. Untuk RevenueCat, Supabase, dan Anthropic, transfer didasarkan pada klausul kontrak standar
+Komisi Eropa (Keputusan 2021/914), yang merupakan bagian dari ketentuan pemrosesan data penyedia-penyedia ini yang
+telah diterima Ranked bersama ketentuan layanan mereka, beserta penyesuaian yang diatur oleh ketentuan tersebut untuk
+Swiss dan Inggris Raya. Kami tidak mengandalkan sertifikasi berdasarkan EU-U.S. atau Swiss-U.S. Data Privacy
+Framework. Untuk cek bentuk tubuh, halaman sebelum foto-foto juga memberi tahu Anda bahwa foto-foto itu dikirim ke
+AS. Anda dapat meminta salinan pengamanan tersebut kepada kami melalui alamat di atas.
 
 ---
 
@@ -518,8 +551,8 @@ tidak disimpan oleh fungsi server Ranked. Di ponsel Anda, Ranked hanya menyimpan
 
 Jangka waktu ini mengasumsikan bahwa proses harian berhasil dijalankan; jika satu proses gagal, proses berikutnya menghapus apa yang sudah jatuh tempo.
 Jika Anda memilih *Hapus data latihan lokal*, Ranked mencoba menghapus ID pengguna anonim untuk foto makanan
-dan deskripsi makanan lebih cepat (§8). Log teknis Supabase disimpan sebagaimana dijelaskan pada §3.6. Berapa lama Anthropic menyimpan suatu permintaan
-diatur oleh ketentuan Anthropic.
+dan deskripsi makanan lebih cepat (§8). Log teknis Supabase disimpan sebagaimana dijelaskan pada §3.6. Anthropic menghapus permintaan dan jawaban dalam
+30 hari, dengan pengecualian yang dijelaskan pada §3.6.
 
 Produk yang ditemukan dengan pencarian produk disimpan di perangkat Anda paling lama 30 hari (§3.5).
 

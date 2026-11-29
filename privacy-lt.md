@@ -161,11 +161,15 @@ Sąjungoje**. Programėlė siunčia jai nustatytą įvykių sąrašą:
   lygį, treniruočių dienas per savaitę, pratimus per treniruotę, pagrindinę kliūtį, ar atsakėte į
   palyginimo ir jėgos klausimus, ką pasirinkote kūno analizės puslapyje (nuotrauka, vėliau, ne
   arba nutraukta, kol nuotraukos buvo analizuojamos), kaip nustatėte pradinį kūno riebalų lygį
-  (pagal kūno analizę, rankiniu būdu ar „Nežinau“), ar bakstelėjote **Connect Apple Health**
+  (pagal kūno analizę, rankiniu būdu ar „Nežinau“), kokios rūšies kūno tikslą pasirinkote ir
+  kurį iš fiksuotų programėlės tikslo vaizdų išsirinkote (tik jo pavadinimą programėlėje, jokio
+  skaičiaus ir jokios kūno vertės), ar pradėjote jėgos testą, kaip atsakėte, kai programėlė
+  nurodė, ar Jūsų tikslas realus per pasirinktą laiką, ar pakeitėte siūlomus kalorijų ir baltymų
+  tikslus (tik taip ar ne), ar bakstelėjote **Connect Apple Health**
   (Prisijungti prie „Apple Health“) jam skirtame sąrankos puslapyje, kurią pirmąją treniruotę
   pasirinkote, ar įjungėte priminimus ir ar sąrankos pabaigoje davėte pažadą. Kūno matmenų, Jūsų
-  lyties, kūno nuotraukų, įvertinimo, paties kūno riebalų lygio ir laisvo teksto čia niekada
-  nėra;
+  lyties, kūno nuotraukų, įvertinimo, paties kūno riebalų lygio, kalorijų ar baltymų skaičių ir
+  laisvo teksto čia niekada nėra;
 - ką davė pradinis įvertinimas: kiek įgūdžių linijų ir pakopų pasiėmėte, kurį įgūdį pasirinkote
   savo tikslu, Jūsų pradinį reitingą ir kiekvieno iš šešių Jūsų kūno sričių reitingą;
 - kada buvo parodytas ar uždarytas pirkimo ekranas, kokia jo versija, kokius planus, kainas,
@@ -185,13 +189,25 @@ Sąjungoje**. Programėlė siunčia jai nustatytą įvykių sąrašą:
 - kuriuos ekranus ir funkcijas atidarote ir kada tiesioginė treniruotė prasideda, baigiasi ar
   nutraukiama. Šie treniruotės įvykiai apima praėjusias sekundes, užregistruotų serijų skaičių,
   skirtingų panaudotų įgūdžių skaičių ir ar tai buvo Jūsų pirmoji baigta tiesioginė treniruotė.
-  Juose nėra atskirų pratimų pavadinimų, pakartojimų, išlaikymų, papildomų svorių ar užrašų.
+  Juose nėra atskirų pratimų pavadinimų, pakartojimų, išlaikymų, papildomų svorių ar užrašų;
+- kaip naudojatės kūno analize ir mitybos sritimi, be jokios vertės: kada kūno analizė pradėta
+  (ir iš kur, pavyzdžiui, iš priminimo), baigta (su nuotraukų skaičiumi ir tuo, kiek laiko ji
+  truko), nepavyko (tik priežasties rūšis, pavyzdžiui, nėra tinklo) ar ištrinta; kada užregistruotas
+  valgis ir kokiu būdu (paieška, brūkšninis kodas, nuotrauka, rankiniu būdu ar iš neseniai
+  naudotų maisto produktų), kada paieška nieko nerado (tik būdas ir priežasties rūšis) ir kada
+  pakeičiate savo mitybos tikslus ar savo tikslą (tik kur jį pakeitėte ir tikslo rūšis);
+- kada programėlė paprašo „iOS“ leidimo pranešimams ar „Apple Health“ ir ar jį suteikėte, kada
+  įjungiate ar išjungiate priminimą ir kada pakeičiate programėlės kalbą (iš kurios į kurią).
 
 Programėlės viduje esanti „PostHog“ programinė įranga prie kiekvieno įvykio prideda ir įprastą
 techninę informaciją — pavyzdžiui, Jūsų įrenginio modelį, „iOS“ versiją, programėlės versiją,
 kalbą ir laiko juostą. Programėlė prideda „Ranked“ pasirinktą kalbą ir ar ji įdiegta iš „App
-Store“, ar iš bandomosios versijos. Kaip ir bet kuri interneto paslauga, „PostHog“ gauna užklausos
-IP adresą; iš jo ji gali nustatyti apytikrę vietą (šalį ar miestą).
+Store“, ar iš bandomosios versijos.
+
+**Apytikrė vieta:** Kaip ir bet kuri interneto paslauga, „PostHog“ gauna kiekvienos užklausos IP
+adresą. Iš jo „PostHog“ nustato apytikrę vietą — šalį, regioną ir miestą, niekada ne tikslią Jūsų
+buvimo vietą — ir saugo ją kartu su IP adresu prie įvykių. „Ranked“ neprašo Jūsų vietos ir
+nenaudoja Jūsų „iPhone“ vietos nustatymo paslaugų.
 
 **Kur radote „Ranked“:** Jūsų atsakymas į klausimą „How did you find Ranked?“ (Kaip radote
 „Ranked“?) laikomas Jūsų įrenginyje, todėl klausimas užduodamas tik vieną kartą. Gavus Jūsų
@@ -202,8 +218,8 @@ siunčiamas tik kaip įvykių dalis: „Ranked“ nenustato jo kaip profilio sav
 
 **Ko ten nėra:** jokio vardo, jokių atsiliepimų formos kontaktinių duomenų, jokio „Apple“ paskyros
 identifikatoriaus, jokio amžiaus, lyties, ūgio ar kūno svorio, jokių „Apple Health“ duomenų,
-jokių nuotraukų, jokio kūno riebalų įvertinimo, jokių kūno analizės stipriųjų pusių ar dėmesio
-sričių, jokių valgių aprašymų, jokių mitybos įrašų ir jokių atskirų treniruočių įrašų.
+jokių nuotraukų, jokio kūno riebalų įvertinimo, jokių kūno analizės stipriųjų pusių, dėmesio
+sričių ar pastabų, jokių valgių aprašymų, jokių mitybos įrašų ir jokių atskirų treniruočių įrašų.
 
 **Kaip įvykiai grupuojami:** Jums pasirinkus dalytis naudojimo duomenimis, „PostHog“ sukuria
 nuolatinį atsitiktinį identifikatorių Jūsų įrenginyje ir pagal jį grupuoja įvykius. Jei taip pat
@@ -366,8 +382,10 @@ Kas vyksta su maisto nuotrauka ar valgio aprašymu:
   pat saugo savo platformos techninius žurnalus, kai kuriuose iš jų yra IP adresas, pavyzdžiui,
   gaunamų užklausų ir prisijungimų. Mūsų dabartiniam planui „Supabase“ nurodo 1 dienos žurnalų
   saugojimo terminą savo API ir duomenų bazei; „Supabase“ nenurodo, ar tas pats terminas taikomas
-  kitiems jos žurnalams, pavyzdžiui, prisijungimų ir serverio funkcijų žurnalams. Kiek laiko
-  „Anthropic“ saugo užklausą, reglamentuoja „Anthropic“ sąlygos.
+  kitiems jos žurnalams, pavyzdžiui, prisijungimų ir serverio funkcijų žurnalams. „Anthropic“
+  nurodo, kad savo API užklausas ir atsakymus ištrina per 30 dienų; ilgiau — tik tada, kai to
+  reikia jos naudojimo politikai užtikrinti (tada iki 2 metų), arba kai to reikalauja įstatymas.
+  Pagal savo sąlygas „Anthropic“ negali jų naudoti savo modeliams mokyti.
   [„Anthropic“ privatumo politika](https://www.anthropic.com/legal/privacy) ·
   [„Supabase“ privatumo politika](https://supabase.com/privacy).
 
@@ -432,14 +450,19 @@ Kas vyksta su kūno analizės nuotraukomis:
   Jūsų amžiaus, ūgio ar svorio, nei jokių kitų „Ranked“ duomenų. Nuotraukos nenaudojamos Jums
   atpažinti.
 - „Anthropic“ atsako apskaičiuotu kūno riebalų procentu ir intervalu, dviem stipriosiomis pusėmis
-  ir dviem dėmesio sritimis arba informacija, kad nuotraukos neparodo pakankamai. „Ranked“ parodo
-  Jums intervalą, kūno riebalų lygį, jei nurodėte lytį, ir sritis žodžiais — niekada ne balą
-  kiekvienai sričiai. Sąrankos metu lygį patvirtinate arba pasirenkate kitą. Jei atsakyme sritys
-  nenurodytos aiškiai, „Ranked“ jų nerodo.
+  ir dviem dėmesio sritimis bei kiekvienai sričiai, kurią ji galėjo matyti, trumpa treniruočių
+  pastaba, pasirinkta iš fiksuoto sąrašo (kiek sritis išsivysčiusi, palyginti su likusia to paties
+  kūno dalimi, ir kitas treniruočių akcentas, pavyzdžiui, „užpakaliniai pečiai“), arba informacija,
+  kad nuotraukos neparodo pakankamai. Serverio funkcija perduoda tik tuos atsakymus, kurie laikosi
+  šio fiksuoto sąrašo; žodžiai, kuriuos skaitote, yra pačios programėlės. „Ranked“ parodo Jums
+  intervalą, kūno riebalų lygį, jei nurodėte lytį, ir sritis bei jų pastabas žodžiais — niekada ne
+  balą, įvertinimą ar skaičių kiekvienai sričiai. Sąrankos metu lygį patvirtinate arba pasirenkate
+  kitą. Jei atsakyme sritys ar pastabos nenurodytos aiškiai, „Ranked“ jų nerodo.
 - Rezultatas yra apytikslis dirbtinio intelekto įvertinimas pagal vieną ar dvi nuotraukas. Tai nėra
   matavimas, medicininis vertinimas ar diagnozė.
 - Jūsų telefone „Ranked“ išsaugo analizės rezultatą: datą, įvertintą procentą ir intervalą, kūno
-  riebalų lygį, stipriąsias puses ir dėmesio sritis, ar buvo nuotrauka iš nugaros, taip pat Jūsų
+  riebalų lygį, stipriąsias puses ir dėmesio sritis, kiekvienos srities treniruočių pastabas, ar
+  buvo nuotrauka iš nugaros, taip pat Jūsų
   treniruočių reitingą ir Power Level tuo metu, kad kitą analizę būtų galima su juo palyginti; be
   to, kūno patikrą (§2). Sąrankos metu atlikta analizė išsaugoma tik tada, kai užbaigiate sąranką.
   Nuotraukos išsaugomos tik tada, kai pasirenkate **Keep photo** (Palikti nuotrauką); tada jos
@@ -455,7 +478,7 @@ Kas vyksta su kūno analizės nuotraukomis:
 - Serverio funkcija neišsaugo nuotraukų, Jūsų lyties ar atsakymo ir neįrašo jų į savo žurnalą.
   Kiekvienam iškvietimui jos žurnale yra tik rezultato būsena, trukmė ir sunaudotas dirbtinio
   intelekto apdorojimo kiekis (įvesties ir išvesties žetonai). Jame nėra nuotraukos, lyties,
-  įvertinimo, sričių ar naudotojo identifikatoriaus.
+  įvertinimo, sričių, pastabų ar naudotojo identifikatoriaus.
 - Dienos ribai kiekvienam naudotojui ir bendrai ribai visiems naudotojams „Supabase“ saugo Jūsų
   atsitiktinį naudotojo identifikatorių, datą ir tą dieną išsiųstų kūno analizių skaičių; nuotrauka
   iš priekio ir nuotrauka iš nugaros skaičiuojamos kaip viena analizė. Kiek laiko šie skaitikliai
@@ -471,7 +494,7 @@ mėnesių dalyvaujate, ir Jūsų analizių serija — niekada ne nuotrauka, inte
 ar sritis — ir ji palieka Jūsų telefoną tik per „iOS“ bendrinimo langą, ten, kur pasirenkate.
 
 Kūno nuotraukos, kartu su jomis siunčiama Jūsų lytis, įvertinimai, stipriosios pusės ir dėmesio
-sritys nesiunčiami „PostHog“ ar „RevenueCat“. Jei dalijatės naudojimo statistika, „PostHog“ apie
+sritys bei pastabos nesiunčiami „PostHog“ ar „RevenueCat“. Jei dalijatės naudojimo statistika, „PostHog“ apie
 kūno analizę sužino tik tai, ką pasirinkote sąrankos puslapyje, kaip nustatėte savo kūno riebalų
 lygį (§3.1) ir, kaip ir apie bet kurią programėlės dalį, kuriuos jos ekranus atidarote.
 
@@ -537,9 +560,22 @@ asmenys turi tas pačias pagrindines teises, išvardytas §8, pagal revDSG 25 ir
   pat yra Frankfurte.
 - **„Cloudflare“** yra vieta, kurioje pirmiausia atsiduria kiekviena užklausa „Supabase“; ji
   perduoda užklausą „Supabase“ (§3.6, §3.7).
-- **„Anthropic, PBC“** įsikūrusi Jungtinėse Valstijose ir analizuoja maisto nuotraukas bei valgių
-  aprašymus (§3.6) ir kūno analizės nuotraukas su kartu siunčiama lytimi (§3.7), kuriuos gauna
-  iš „Supabase“ Frankfurto regiono.
+- **„Anthropic“** analizuoja maisto nuotraukas bei valgių aprašymus (§3.6) ir kūno analizės
+  nuotraukas su kartu siunčiama lytimi (§3.7), kuriuos gauna iš „Supabase“ Frankfurto regiono.
+  Mūsų sutarties šalis yra „Anthropic Ireland, Limited“; duomenys tvarkomi „Anthropic, PBC“
+  Jungtinėse Valstijose.
+- **„Cloudflare, Inc.“** (Jungtinės Valstijos) valdo „Worker“, kuris gauna atsiliepimų žinutes
+  (§3.3), o **„Apple“** jas saugo „CloudKit“.
+
+**Duomenų perdavimas į Jungtines Valstijas.** Jungtinėse Valstijose nėra duomenų apsaugos lygio,
+pripažinto tinkamu kiekvienai įmonei. „RevenueCat“, „Supabase“ ir „Anthropic“ atveju duomenų
+perdavimas grindžiamas Europos Komisijos standartinėmis sutarčių sąlygomis (Sprendimas 2021/914),
+kurios yra šių paslaugų teikėjų duomenų tvarkymo sąlygų dalis, kurias „Ranked“ priėmė su jų
+paslaugų teikimo sąlygomis, kartu su pritaikymais, kuriuos šios sąlygos numato Šveicarijai ir
+Jungtinei Karalystei. Nesiremiame sertifikavimu pagal ES ir JAV ar Šveicarijos ir JAV duomenų
+privatumo sistemą (Data Privacy Framework). Kūno analizės atveju puslapis prieš nuotraukas taip pat
+Jums nurodo, kad jos siunčiamos į JAV. Apsaugos priemonių kopijos galite paprašyti mūsų pirmiau
+nurodytu adresu.
 
 ---
 
@@ -571,8 +607,8 @@ aprašyta §2 ir §3.7. „Supabase“ kartą per dieną automatiškai paleidži
 Šie terminai grindžiami prielaida, kad kasdienė procedūra pavyksta; jei ji nepavyksta, kita
 procedūra ištrina tai, ko terminas jau suėjo. Jei pasirenkate *Ištrinti vietinius treniruočių
 duomenis*, „Ranked“ bando maisto nuotraukų ir valgių aprašymų anoniminį naudotojo identifikatorių
-ištrinti anksčiau (§8). „Supabase“ techniniai žurnalai saugomi, kaip aprašyta §3.6. Kiek laiko
-„Anthropic“ saugo užklausą, reglamentuoja „Anthropic“ sąlygos.
+ištrinti anksčiau (§8). „Supabase“ techniniai žurnalai saugomi, kaip aprašyta §3.6. „Anthropic“
+užklausas ir atsakymus ištrina per 30 dienų, išskyrus §3.6 aprašytas išimtis.
 
 Atlikus gaminių paiešką rasti gaminiai Jūsų įrenginyje saugomi ne ilgiau kaip 30 dienų (§3.5).
 
