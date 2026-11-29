@@ -516,8 +516,8 @@ wählen.
 Körperfotos, das mit ihnen gesendete Geschlecht, die Schätzungen, die Stärken und Fokusbereiche
 sowie die Hinweise gehen weder an PostHog noch an RevenueCat. Wenn Sie Nutzungsstatistiken teilen,
 erfährt PostHog über den Körper-Check nur, was Sie auf der Seite der Einrichtung gewählt und wie Sie
-Ihr Körperfettniveau festgelegt haben (§3.1), und, wie für jeden Teil der App, welche seiner
-Bildschirme Sie öffnen.
+Ihr Körperfettniveau festgelegt haben, wann ein Check gestartet, abgeschlossen, fehlgeschlagen
+oder gelöscht wurde (§3.1), und, wie für jeden Teil der App, welche seiner Bildschirme Sie öffnen.
 
 ---
 
@@ -557,7 +557,7 @@ Bildschirme Sie öffnen.
 | Daten aus Apple Health (§2.1) | Ihre Einwilligung, die Sie in der Abfrage von iOS geben und dort jederzeit widerrufen können. Die Daten werden nur auf Ihrem Gerät bearbeitet. |
 | Kamera (§2.2) | Ihre Anfrage: Sie starten die Kamera selbst und erlauben sie in iOS. Ein Barcode-Bild wird nur auf Ihrem Gerät bearbeitet. |
 | Foto oder Beschreibung einer Mahlzeit (§3.6) | Ihre Einwilligung, die Sie vor dem ersten Foto geben und jederzeit in den Einstellungen widerrufen können, siehe §8 |
-| Körper-Check: Schätzung des Körperfettanteils aus Fotos (§3.7) | Ihre ausdrückliche Einwilligung, die Sie auf der Seite vor den Fotos geben: bei der Einrichtung, indem Sie dort die Fotos aufnehmen oder auswählen; in der App mit **Weiter** vor Ihrem ersten Check (ausser Sie haben schon bei der Einrichtung einen gemacht) und danach, indem Sie die Fotos jedes Checks aufnehmen oder auswählen. Weil die Fotos, die Schätzung und die Stärken und Fokusbereiche Ihren Körper betreffen, behandeln wir sie als Gesundheitsdaten: Art. 9 Abs. 2 lit. a DSGVO; nach revDSG als besonders schützenswerte Personendaten (Art. 6 Abs. 7 lit. a revDSG). |
+| Körper-Check: Schätzung des Körperfettanteils aus Fotos (§3.7) | Ihre ausdrückliche Einwilligung, die Sie auf der Seite vor den Fotos geben: bei der Einrichtung, indem Sie dort die Fotos aufnehmen oder auswählen; in der App mit **Weiter** vor Ihrem ersten Check (ausser Sie haben schon bei der Einrichtung einen gemacht) und danach, indem Sie die Fotos jedes Checks aufnehmen oder auswählen. Weil die Fotos, die Schätzung, die Stärken und Fokusbereiche und die Trainingshinweise Ihren Körper betreffen, behandeln wir sie als Gesundheitsdaten: Art. 9 Abs. 2 lit. a DSGVO; nach revDSG als besonders schützenswerte Personendaten (Art. 6 Abs. 7 lit. a revDSG). |
 
 **Hier gelten zwei Rechtsordnungen, nicht eine.** Ranked wird aus der Schweiz betrieben, daher
 regelt das revidierte Schweizer Datenschutzgesetz (**revDSG**, in Kraft seit September 2023) diese
@@ -588,7 +588,7 @@ revDSG.
   Support entgegennimmt (§3.3), und **Apple** speichert sie in CloudKit.
 
 **Übermittlung in die Vereinigten Staaten.** Die Vereinigten Staaten haben kein Datenschutzniveau,
-das für jedes Unternehmen als angemessen anerkannt ist. Für RevenueCat, Supabase und Anthropic
+das für jedes Unternehmen als angemessen anerkannt ist. Für RevenueCat, Supabase, Anthropic und Cloudflare
 stützt sich die Übermittlung auf die Standardvertragsklauseln der Europäischen Kommission
 (Beschluss 2021/914). Sie sind Teil der Bedingungen dieser Anbieter zur Auftragsverarbeitung, die
 Ranked mit ihren Nutzungsbedingungen angenommen hat, zusammen mit den Anpassungen, die diese

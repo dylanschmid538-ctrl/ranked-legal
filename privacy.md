@@ -458,8 +458,9 @@ and it leaves your phone only through the iOS share sheet, to where you choose.
 
 Body photos, your sex sent with them, the estimates, the strengths and focus areas and the notes are not sent
 to PostHog or RevenueCat. If you share usage statistics, PostHog learns about the body check only
-what you chose on the setup page, how you set your body-fat level (§3.1) and, as for every part of
-the app, which of its screens you open.
+what you chose on the setup page, how you set your body-fat level, when a check is started,
+completed, failed or deleted (§3.1) and, as for every part of the app, which of its screens you
+open.
 
 ---
 
@@ -497,7 +498,7 @@ the app, which of its screens you open.
 | Apple Health data (§2.1) | Your consent, which you give in the iOS permission and can withdraw there at any time. The data is processed only on your device. |
 | Camera (§2.2) | Your request: you start the camera yourself and allow it in iOS. A barcode picture is processed only on your device. |
 | Meal photo and meal description (§3.6) | Your consent, which you give before the first photo and can withdraw at any time in Settings, see §8 |
-| Body check: body fat estimate from photos (§3.7) | Your explicit consent, which you give on the page before the photos: during setup by taking or choosing the photos there; in the app with **Continue** before your first check (unless you already did one during setup) and then by taking or choosing the photos of each check. Because the photos, the estimate and the strengths and focus areas concern your body, we treat them as data concerning health: GDPR Art. 9(2)(a); under the revDSG as sensitive personal data (Art. 6(7)(a) revDSG). |
+| Body check: body fat estimate from photos (§3.7) | Your explicit consent, which you give on the page before the photos: during setup by taking or choosing the photos there; in the app with **Continue** before your first check (unless you already did one during setup) and then by taking or choosing the photos of each check. Because the photos, the estimate, the strengths and focus areas and the training notes concern your body, we treat them as data concerning health: GDPR Art. 9(2)(a); under the revDSG as sensitive personal data (Art. 6(7)(a) revDSG). |
 
 **Two laws apply here, not one.** Ranked is operated from Switzerland, so the revised Swiss
 Federal Act on Data Protection (**revDSG**, in force since September 2023) governs this
@@ -526,7 +527,7 @@ the same core rights listed in §8 under Article 25 ff. revDSG.
   **Apple** stores them in CloudKit.
 
 **Transfers to the United States.** The United States does not have a level of data protection
-recognised as adequate for every company. For RevenueCat, Supabase and Anthropic, the transfer is
+recognised as adequate for every company. For RevenueCat, Supabase, Anthropic and Cloudflare, the transfer is
 based on the European Commission's standard contractual clauses (Decision 2021/914), which are part
 of these providers' data processing terms that Ranked has accepted with their terms of service,
 together with the adaptations these terms provide for Switzerland and the United Kingdom. We do not
