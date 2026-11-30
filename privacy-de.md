@@ -171,18 +171,14 @@ genutzt wird. Die App sendet eine feste Liste von Ereignissen:
   abgebrochen, während die Fotos ausgewertet wurden), wie Sie Ihr Start-Körperfettniveau festgelegt
   haben (aus dem Körper-Check, von Hand oder «Ich weiss es nicht»), die Art Ihres Körperziels und
   welches der festen Zielbilder der App Sie gewählt haben (nur sein Name in der App, keine Zahl und
-  kein Körperwert), ob Sie den Krafttest begonnen haben, wie Sie geantwortet haben, als die App
-  sagte, ob Ihr Ziel in der gewählten Zeit realistisch ist, ob Sie die vorgeschlagenen Ziele für
-  Kalorien und Eiweiss geändert haben (nur ja oder nein), ob Sie auf der Seite der Einrichtung
+  kein Körperwert), ob Sie auf der Seite der Einrichtung
   **Apple Health verbinden** getippt haben, welche erste Einheit Sie gewählt haben, ob Sie
   Erinnerungen eingeschaltet haben und ob Sie am Ende der Einrichtung das Versprechen abgegeben
   haben. Körpermasse, Ihr Geschlecht, die Körperfotos, die Schätzung, das Körperfettniveau selbst,
   Zahlen zu Kalorien oder Eiweiss und freier Text gehören nie dazu;
 - was die Ersteinstufung ergab: wie viele Skill-Linien und Stufen Sie angegeben haben, welchen
   Skill Sie als Ziel gewählt haben, Ihr Startrang und der Rang jeder Ihrer sechs Körperregionen;
-- wann der Kaufbildschirm gezeigt oder geschlossen wurde, welche Version davon, welche Pläne,
-  Preise, Währung und welches App-Store-Land er zeigte, und wann ein Kauf gestartet, abgeschlossen
-  oder wiederhergestellt wurde — mit dem betroffenen Produkt und Angebot; wenn die App später eine
+- wann der Kaufbildschirm gezeigt oder geschlossen wurde, welche Version davon, welche seiner Seiten Sie gesehen haben, warum er kam (das normale Angebot, das 24-Stunden-Angebot — mit den Minuten, die Sie weg waren, wenn es nach einer Rückkehr kam — oder nach einer abgelaufenen Probezeit oder einem abgelaufenen Abonnement), welche Pläne, Preise, Währung und welches App-Store-Land er zeigte, wann Sie das 24-Stunden-Angebot abgelehnt haben und wann ein Kauf gestartet, abgeschlossen, zur Freigabe gesendet (etwa über die Kaufanfrage der Familienfreigabe) oder wiederhergestellt wurde — mit dem betroffenen Produkt und Angebot; wenn die App später eine
   aktive Probezeit oder bezahlte Abo-Periode feststellt, ob der Zugang aktiv oder abgelaufen ist,
   die Verlängerungswahl und ob eine Kündigung oder ein Abrechnungsproblem festgestellt wurde, mit
   dem Produkt und ob es ein Sandbox-Kauf ist (das ist keine Aufzeichnung jeder Belastung, und es
@@ -200,21 +196,12 @@ genutzt wird. Die App sendet eine feste Liste von Ereignissen:
   geloggter Sätze, die Anzahl unterschiedlicher Skills und ob es Ihr erstes abgeschlossenes
   Live-Training war. Sie enthalten keine einzelnen Übungsnamen, Wiederholungen, Haltezeiten,
   Zusatzgewichte oder Notizen;
-- wie Sie den Körper-Check und den Ernährungsbereich nutzen, ohne jeden Wert: wann ein Körper-Check
-  gestartet (und von wo, etwa aus der Erinnerung), abgeschlossen (mit der Anzahl Fotos und der
-  Dauer), fehlgeschlagen (nur die Art des Grundes, etwa kein Netz) oder gelöscht wurde; wann eine
-  Mahlzeit eingetragen wurde und auf welchem Weg (Suche, Barcode, Foto, von Hand oder aus den
-  letzten Lebensmitteln), wann eine Suche nichts fand (nur der Weg und die Art des Grundes) und wann
-  Sie Ihre Ernährungsziele oder Ihr Ziel ändern (nur wo Sie es geändert haben und die Art des
-  Ziels);
-- wann die App iOS um die Erlaubnis für Mitteilungen oder Apple Health bittet und ob Sie sie
-  erteilt haben, wann Sie eine Erinnerung ein- oder ausschalten und wann Sie die Sprache der App
+- wie Sie den Körper-Check und den Ernährungsbereich nutzen, ohne jeden Wert: wann ein Körper-Check gestartet und abgeschlossen wurde (nur ob mit Fotos oder von Hand und wie lange er dauerte), nicht abgeschlossen werden konnte (nur eine feste Art von Grund, etwa kein Netz, das Tageslimit oder ein fehlgeschlagenes Speichern) oder gelöscht wurde — ein Check mit Fotos zählt erst, nachdem Sie der Auswertung der Fotos zugestimmt haben, und eine Ablehnung sendet nichts über Fotos; wann Sie Essen eintragen, auf welchem Weg (Suche, Barcode, Foto, Beschreibung, getippter Text, von Hand, aus Ihren letzten, häufigen oder eigenen Lebensmitteln oder von gestern wiederholt) und wie viele Einträge, nie welches Lebensmittel oder wie viel; wann eine Suche, ein Barcode oder ein Foto nichts fand oder fehlschlug (nur eine feste Art von Grund); wann Sie in den Einstellungen Ihre Ernährungsweise oder Ihren Ernährungsschwerpunkt ändern (nur dass und wo, nicht was); und wann Sie Ihr Ziel ändern (nur die Art des Ziels, die Art des Körperziels und der Name des Zielbilds);
+- wann iOS Ihnen die Frage nach Mitteilungen oder Apple Health zeigt und, bei Mitteilungen, ob Sie sie erlaubt haben (ob das Lesen von Apple-Health-Daten erlaubt wurde, teilt iOS Apps nicht mit), wann Sie eine Erinnerung ein- oder ausschalten und wann Sie die Sprache der App
   wechseln (von welcher zu welcher).
 
 Die PostHog-Software in der App fügt jedem Ereignis ausserdem übliche technische Angaben hinzu —
-etwa Gerätemodell, iOS-Version, App-Version, Sprache und Zeitzone. Die App ergänzt die Sprache,
-die Sie in Ranked gewählt haben, und ob sie aus dem App Store oder als Testversion installiert
-wurde.
+etwa Gerätemodell, iOS-Version, App-Version, Sprache und Zeitzone. Die App ergänzt die Sprache, die Sie in Ranked gewählt haben, ob sie aus dem App Store oder als Testversion installiert wurde und welcher Fassung der Einrichtung Sie zugeteilt wurden (ein Test zweier Reihenfolgen der Einrichtung). Die App zeichnet Tipps, Bildschirme und App-Starts nicht von selbst auf: Diese automatischen Funktionen von PostHog, auch das Erkennen wiederholter Tipps auf dieselbe Stelle («Rage Clicks»), sind ausgeschaltet, sodass nur die oben genannten Ereignisse gesendet werden.
 
 **Ungefährer Standort:** Wie jeder Internetdienst erhält PostHog die IP-Adresse jeder Anfrage.
 PostHog leitet daraus einen ungefähren Standort ab — Land, Region und Stadt, nie Ihre genaue
@@ -386,19 +373,14 @@ Was mit einem Foto oder einer Beschreibung einer Mahlzeit geschieht:
   erkannten Lebensmittel oder, wenn keines erkannt wurde, die Art des Grundes, und den Umfang der
   KI-Verarbeitung (Token für Eingabe und Ausgabe, einschliesslich derer der festen Anweisung, die
   Anthropic aus einem kurzlebigen Zwischenspeicher wiederverwendet). Es enthält kein Foto, keine
-  Beschreibung, keine Antwort der KI und keine Nutzerkennung.
+  Beschreibung, keine Antwort der KI und keine Nutzerkennung. Die eigene Aufzeichnung von Supabase zur selben Anfrage (nächste Punkte) enthält die anonyme Nutzerkennung dagegen.
 - Für ein Tageslimit pro Nutzer und eines über alle Nutzer speichert Supabase Ihre zufällige
   Nutzerkennung, das Datum und die Anzahl der an diesem Tag gesendeten Fotos und Beschreibungen.
   Wie lange diese Zähler aufbewahrt werden, steht in §7.
 - Bei jeder anonymen Anmeldung speichert Supabase die IP-Adresse und den User-Agent der Anfrage
   (Name und Version der App und eine Kennung des iOS-Systems). Sie werden höchstens so lange
   aufbewahrt wie die anonyme Nutzerkennung (§7).
-- Wie jede Internetanfrage übermittelt die Anfrage Supabase Ihre Netzwerkadresse. Supabase führt
-  zudem technische Protokolle seiner Plattform, von denen einige die IP-Adresse enthalten, zum
-  Beispiel zu eingehenden Anfragen und zu Anmeldungen. Für unseren derzeitigen Tarif nennt
-  Supabase für seine API und Datenbank eine Aufbewahrung der Protokolle von 1 Tag; ob dieselbe
-  Frist für seine übrigen Protokolle gilt, etwa die zu Anmeldungen und Serverfunktionen, gibt
-  Supabase nicht an. Anthropic gibt an, Anfragen und Antworten seiner API innerhalb von 30 Tagen
+- Wie jede Internetanfrage übermittelt die Anfrage Supabase Ihre Netzwerkadresse. Supabase führt zudem technische Protokolle seiner Plattform, zum Beispiel zu eingehenden Anfragen und zu Anmeldungen. Seine Aufzeichnung jeder Anfrage an die Serverfunktion enthält die anonyme Nutzerkennung der Anfrage, die IP-Adresse, einen daraus abgeleiteten ungefähren Ort (etwa Stadt und Postleitzahl), die Grösse der Anfrage, ihren Status und die Zeit — aber keinen Inhalt: kein Foto, keine Beschreibung und keine Antwort. Supabase bewahrt diese Protokolle nach seinen eigenen Fristen auf. Für unseren derzeitigen Tarif nennt Supabase einen Tag für seine API- und Datenbankprotokolle, wir haben solche Aufzeichnungen aber länger abrufbar gesehen (mindestens 12 Tage); eine feste Frist können wir deshalb nicht zusagen. Anthropic gibt an, Anfragen und Antworten seiner API innerhalb von 30 Tagen
   zu löschen; länger nur, wenn es nötig ist, um seine Nutzungsrichtlinie durchzusetzen (dann bis zu
   2 Jahre), oder wenn das Gesetz es verlangt. Nach seinen Bedingungen darf Anthropic sie nicht
   verwenden, um seine Modelle zu trainieren.
@@ -504,12 +486,12 @@ Was mit den Fotos eines Körper-Checks geschieht:
 - Die Serverfunktion speichert weder die Fotos noch Ihr Geschlecht noch die Antwort und schreibt
   nichts davon in ihr Protokoll. Pro Aufruf enthält ihr Protokoll nur den Status des Ergebnisses,
   die Dauer und den Umfang der KI-Verarbeitung (Token für Eingabe und Ausgabe). Es enthält kein
-  Foto, kein Geschlecht, keine Schätzung, keine Regionen, keine Hinweise und keine Nutzerkennung.
+  Foto, kein Geschlecht, keine Schätzung, keine Regionen, keine Hinweise und keine Nutzerkennung. Die eigene Aufzeichnung von Supabase zur selben Anfrage enthält die anonyme Nutzerkennung dagegen, wie in §3.6 beschrieben.
 - Für ein Tageslimit pro Nutzer und eines über alle Nutzer speichert Supabase Ihre zufällige
   Nutzerkennung, das Datum und die Anzahl der an diesem Tag gesendeten Körper-Checks; ein Foto von
   vorne und eines von hinten zählen als ein Check. Wie lange diese Zähler aufbewahrt werden, steht
   in §7.
-- Für die anonyme Anmeldung, die technischen Protokolle von Supabase und die Dauer, während der
+- Für die anonyme Anmeldung, die technischen Protokolle von Supabase (mit der anonymen Nutzerkennung, der IP-Adresse und einem ungefähren Ort jeder Anfrage, aber ohne Foto, Geschlecht und Antwort) und die Dauer, während der
   Anthropic eine Anfrage aufbewahrt, gilt dasselbe wie in §3.6; die anonyme Nutzerkennung des
   Körper-Checks wird wie in §7 beschrieben gelöscht.
 

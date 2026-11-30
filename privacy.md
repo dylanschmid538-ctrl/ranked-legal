@@ -152,17 +152,13 @@ sends it a fixed list of events:
   check page (photo, later, no, or stopped while the photos were being analysed), how you set your
   starting body-fat level (from the body check, by hand, or "I don't know"), the kind of body goal
   you chose and which of the app's fixed target pictures you picked (only its name in the app, no
-  number and no body value), whether you started the strength test, how you answered when the app
-  said whether your goal is realistic in the time you chose, whether you changed the suggested
-  calorie and protein targets (only yes or no), whether you tapped **Connect Apple Health** on its
+  number and no body value), whether you tapped **Connect Apple Health** on its
   setup page, which first session you picked, whether you turned on reminders, and whether you made
   the promise at the end of setup. Body measurements, your sex, the body photos, the estimate, the
   body-fat level itself, calorie or protein numbers and free text are never part of this;
 - what the initial assessment produced: how many skill lines and stages you claimed, which skill
   you chose as your goal, your starting rank and the rank of each of your six body regions;
-- when the purchase screen was shown or dismissed, which version of it, which plans, prices,
-  currency and App Store country it showed, and when a purchase was started, completed or
-  restored — with the product and offer it concerned; when the app later observes an active trial
+- when the purchase screen was shown or dismissed, which version of it, which of its pages you saw, why it was shown (the normal offer, the 24-hour offer — with how many minutes you had been away when it came after a return — or after a trial or subscription had ended), which plans, prices, currency and App Store country it showed, when you turned down the 24-hour offer, and when a purchase was started, completed, waiting for approval (for example Ask to Buy in Family Sharing) or restored — with the product and offer it concerned; when the app later observes an active trial
   or paid subscription period, whether access is active or expired, the renewal choice, and
   whether a cancellation or billing issue was detected, with the product and whether it is a
   sandbox purchase (this is not a record of every charge, and it is not sent while the app is
@@ -178,19 +174,12 @@ sends it a fixed list of events:
   These workout events include elapsed seconds, the number of logged sets, the number of distinct
   skills used, and whether this was your first completed live workout. They do not include
   individual exercise names, repetitions, holds, added weights or notes;
-- how you use the body check and the nutrition area, without any value: when a body check is
-  started (and from where, for example from the reminder), completed (with the number of photos and
-  how long it took), failed (only the kind of reason, such as no network) or deleted; when a meal is
-  logged and by which way (search, barcode, photo, by hand or from recent foods), when a lookup
-  found nothing (only the way and the kind of reason), and when you change your nutrition targets
-  or your goal (only where you changed it and the kind of goal);
-- when the app asks iOS for permission for notifications or Apple Health and whether you allowed
-  it, when you switch a reminder on or off, and when you change the app's language (from which to
+- how you use the body check and the nutrition area, without any value: when a body check is started and completed (only whether with photos or by hand, and how long it took), could not be finished (only a fixed kind of reason, such as no network, today's limit or a failed save) or deleted — a check with photos counts only after you agreed to the photo analysis, and declining it sends nothing about photos; when food is logged, by which way (search, barcode, photo, description, typed text, by hand, from your recent, frequent or own foods, or repeated from yesterday) and how many entries, never which food or how much; when a search, a barcode or a photo found nothing or failed (only a fixed kind of reason); when you change what you eat or your nutrition focus in the settings (only that and where, not what); and when you change your goal (only the kind of goal, the kind of body goal and the name of the target picture);
+- when iOS shows you the question for notifications or Apple Health and, for notifications, whether you allowed it (iOS does not tell apps whether reading Apple Health data was allowed), when you switch a reminder on or off, and when you change the app's language (from which to
   which).
 
 The PostHog software inside the app also attaches standard technical information to each event —
-such as your device model, iOS version, app version, language and time zone. The app adds the
-language you chose in Ranked and whether it was installed from the App Store or a test version.
+such as your device model, iOS version, app version, language and time zone. The app adds the language you chose in Ranked, whether it was installed from the App Store or a test version, and which version of the setup you were assigned to (a test of two setup orders). The app does not record taps, screens or app starts by itself: these automatic PostHog features, including the detection of repeated taps on the same spot ("rage clicks"), are turned off, so only the events listed above are sent.
 
 **Approximate location:** Like any internet service, PostHog receives the IP address of each
 request. PostHog derives an approximate location from it — country, region and city, never your
@@ -343,18 +332,14 @@ What happens with a meal photo or a meal description:
   duration, whether a photo or a description was sent, the number of foods recognised or, if none
   were, the kind of reason, and the amount of AI processing used (tokens for input and output,
   including those of the fixed instruction that Anthropic reuses from a short-lived cache). It
-  holds no photo, no description, no answer from the AI and no user ID.
+  holds no photo, no description, no answer from the AI and no user ID. Supabase's own record of the same request (next points) does contain the anonymous user ID.
 - For a daily limit per user and one over all users, Supabase stores your random user ID, the date
   and the number of photos and descriptions sent that day. How long these counters are kept is
   described in §7.
 - With each anonymous sign-in, Supabase stores the IP address and the user agent of the request
   (the app's name and version and an identifier of the iOS system). These are kept at most as long
   as the anonymous user ID (§7).
-- Like any internet request, the request gives Supabase your network address. Supabase also keeps
-  technical logs of its platform, some of which contain the IP address, for example of incoming
-  requests and of sign-ins. For our current plan, Supabase states a log retention of 1 day for its
-  API and database; Supabase does not state whether the same period applies to its other logs,
-  such as those of sign-ins and server functions. Anthropic states that it deletes the requests and
+- Like any internet request, the request gives Supabase your network address. Supabase also keeps technical logs of its platform, for example of incoming requests and of sign-ins. Its record of each request to the server function contains the anonymous user ID of the request, the IP address, an approximate location derived from it (such as city and postal code), the size of the request, its status and time — but no content: no photo, no description and no answer. Supabase keeps these logs according to its own retention periods. For our current plan, Supabase states one day for its API and database logs, but we have seen such records remain available for longer (at least 12 days), so we cannot promise a fixed period. Anthropic states that it deletes the requests and
   answers of its API within 30 days; longer only where needed to enforce its usage policy (then up
   to 2 years) or where the law requires it. Under its terms, Anthropic may not use them to train
   its models.
@@ -448,12 +433,11 @@ What happens with the photos of a body check:
 - The server function does not save the photos, your sex or the answer and does not write them to
   its log. For each call, its log holds only the result status, the duration and the amount of AI
   processing used (tokens for input and output). It holds no photo, no sex, no estimate, no
-  regions, no notes and no user ID.
+  regions, no notes and no user ID. Supabase's own record of the same request does contain the anonymous user ID, as described in §3.6.
 - For a daily limit per user and one over all users, Supabase stores your random user ID, the date
   and the number of body checks sent that day; a photo from the front and one from behind count as
   one check. How long these counters are kept is described in §7.
-- For the anonymous sign-in, Supabase's technical logs and the time Anthropic keeps a request, the
-  same applies as described in §3.6; the anonymous user ID of the body check is deleted as
+- For the anonymous sign-in, Supabase's technical logs (with the anonymous user ID, the IP address and an approximate location of each request, but no photo, no sex and no answer) and the time Anthropic keeps a request, the same applies as described in §3.6; the anonymous user ID of the body check is deleted as
   described in §7.
 
 Four weeks after your newest check, Ranked can remind you of the next one with a local
