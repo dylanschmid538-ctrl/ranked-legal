@@ -378,14 +378,20 @@ you can always log a body check-in without photos instead (**Log without a photo
 Before anything is sent, a page tells you where the photos go: "Your photos and your sex go to
 Anthropic’s AI service Claude in the USA." — or, if you did not give your sex, "Your photos go to
 Anthropic’s AI service Claude in the USA." — and that Ranked keeps a photo only if you choose to
-keep it, only on this iPhone. During setup this page comes before the scan, and the camera opens
-only when you tap **Take photo** (on a device without a camera, the button says **Add photo** and
-offers your photo library). In the app, the page comes before your first
-check, unless you already did one during setup, and you agree with **Continue**; Ranked notes this
-on your phone and opens later checks directly with the camera. iOS asks for camera access the first
-time the camera opens; you can also choose photos from your library. The photos are sent only after
-you have taken or chosen them and answered whether to keep them. Taking or choosing the photos of a
-check is your consent for that check; without it, nothing is sent.
+keep it, only on this iPhone. Ranked then asks for your explicit consent; without it, nothing is
+sent. During setup this page comes before the scan: when you tap **Take photo** (on a device without
+a camera, the button says **Add photo** and offers your photo library) or **Choose an existing
+photo**, a question asks first: "Your photos and your sex are sent to Claude, Anthropic’s AI service
+in the USA, to estimate your body fat. You can withdraw consent in Settings." — or, if you did not
+give your sex, the same without "and your sex" — and you agree with **Send photos to Claude**; only
+then does the camera or your library open. In the app, the page comes before your first check,
+unless you already agreed during setup, and you agree with **Send photos to Claude**. Ranked notes
+your consent on your phone and opens later checks directly with the camera, until you withdraw it
+in Settings (§8); after that, the next check asks again. If you did a body check before Ranked
+asked this question, that saved check counts as your consent, and Ranked notes it the same way.
+iOS asks for camera access the first time the camera opens; you can also choose photos from your
+library. The photos are sent only after you have taken or chosen them and answered whether to keep
+them, and only while your consent is noted on your phone.
 
 While you line up a photo, Ranked checks your pose and the light in the camera picture on your
 phone. For a later check it shows your last kept photos through the camera, so that you can stand
@@ -498,7 +504,7 @@ open.
 | Apple Health data (§2.1) | Your consent, which you give in the iOS permission and can withdraw there at any time. The data is processed only on your device. |
 | Camera (§2.2) | Your request: you start the camera yourself and allow it in iOS. A barcode picture is processed only on your device. |
 | Meal photo and meal description (§3.6) | Your consent, which you give before the first photo and can withdraw at any time in Settings, see §8 |
-| Body check: body fat estimate from photos (§3.7) | Your explicit consent, which you give on the page before the photos: during setup by taking or choosing the photos there; in the app with **Continue** before your first check (unless you already did one during setup) and then by taking or choosing the photos of each check. Because the photos, the estimate, the strengths and focus areas and the training notes concern your body, we treat them as data concerning health: GDPR Art. 9(2)(a); under the revDSG as sensitive personal data (Art. 6(7)(a) revDSG). |
+| Body check: body fat estimate from photos (§3.7) | Your explicit consent, which you give with **Send photos to Claude** before any photos are sent: during setup in the question before the camera or your library opens; in the app on the page before your first check (unless you already gave it during setup). You can withdraw it at any time in Settings, see §8. Because the photos, the estimate, the strengths and focus areas and the training notes concern your body, we treat them as data concerning health: GDPR Art. 9(2)(a); under the revDSG as sensitive personal data (Art. 6(7)(a) revDSG). |
 
 **Two laws apply here, not one.** Ranked is operated from Switzerland, so the revised Swiss
 Federal Act on Data Protection (**revDSG**, in force since September 2023) governs this
@@ -589,13 +595,20 @@ You can, at any time:
   photo or meal description is sent any more: descriptions are then read on your phone, and Ranked
   asks again before the next photo. A photo or description that is being uploaded at that moment
   is still sent. Your anonymous user ID at Supabase remains and is deleted after the periods in §7.
-- **Decide on each body check.** Nothing is sent unless you start a check and take or choose its
-  photos; in the app you can always log a check-in without a photo instead, and during setup you
-  can choose **Later** or **No**. Your agreement before the first check in the app is noted only on
-  your phone; *Delete local training data* removes it, and Ranked then asks again before the next
-  check. Photos that have been sent cannot be called back, but the server keeps nothing of them
-  (§3.7). You can delete a body check in the app, which also deletes its result and its kept
-  photos, or remove only its photos.
+- **Withdraw your consent to the body check** in Settings ▸ Account and data ▸ Privacy with the
+  switch **Send body check photos to Claude**. When you turn it off and confirm with **Withdraw**, no
+  body photos are sent any more: photos of a check that have not been sent yet are not sent, and the
+  next check asks again before anything is sent (§3.7). You can turn the switch on again there.
+  Photos that have already been sent cannot be called back, but the server keeps nothing of them
+  (§3.7); for the counters and the anonymous user ID at Supabase and for the time Anthropic keeps a
+  request, the periods in §7 apply. Withdrawing does not delete your body checks, their results or
+  their kept photos.
+- **Decide on each body check.** Even with your consent, nothing is sent unless you start a check
+  and take or choose its photos; in the app you can always log a check-in without a photo instead,
+  and during setup you can choose **Later** or **No**. Your consent is noted only on your phone;
+  *Delete local training data* removes it, and Ranked then asks again before the next check. You can
+  delete a body check in the app, which also deletes its result and its kept photos, or remove only
+  its photos.
 - **Stop Apple Health access** in Settings ▸ Apple Health or in the Health app (§2.1), and
   **stop camera access** in iOS Settings.
 - **Delete local training data** in Settings ▸ Account and data ▸ *Delete local training data*, or

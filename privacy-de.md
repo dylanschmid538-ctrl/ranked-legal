@@ -424,16 +424,23 @@ wählen; in der App können Sie stattdessen jederzeit ein Körper-Check-in ohne 
 Bevor etwas gesendet wird, sagt Ihnen eine Seite, wohin die Fotos gehen: «Deine Fotos und dein
 Geschlecht gehen an den KI-Dienst Claude von Anthropic in den USA.» — oder, wenn Sie Ihr Geschlecht
 nicht angegeben haben, «Deine Fotos gehen an den KI-Dienst Claude von Anthropic in den USA.» — und
-dass Ranked ein Foto nur behält, wenn Sie das wählen, und nur auf diesem iPhone. Bei der
-Einrichtung kommt diese Seite vor dem Scan, und die Kamera öffnet sich erst, wenn Sie auf **Foto
-aufnehmen** tippen (auf einem Gerät ohne Kamera heisst die Schaltfläche **Foto hinzufügen** und
-bietet Ihre Mediathek an). In der App kommt die Seite vor Ihrem ersten Check,
-ausser Sie haben schon bei der Einrichtung einen gemacht, und Sie stimmen mit **Weiter** zu; Ranked
-vermerkt das auf Ihrem Telefon und öffnet spätere Checks direkt mit der Kamera. iOS fragt beim
-ersten Öffnen der Kamera nach dem Kamerazugriff; Sie können auch Fotos aus Ihrer Mediathek wählen.
-Die Fotos werden erst gesendet, nachdem Sie sie aufgenommen oder ausgewählt und beantwortet haben,
-ob Sie sie behalten wollen. Indem Sie die Fotos eines Checks aufnehmen oder auswählen, willigen Sie
-für diesen Check ein; ohne das wird nichts gesendet.
+dass Ranked ein Foto nur behält, wenn Sie das wählen, und nur auf diesem iPhone. Danach fragt Ranked
+ausdrücklich nach Ihrer Einwilligung; ohne sie wird nichts gesendet. Bei der Einrichtung kommt diese
+Seite vor dem Scan: Wenn Sie auf **Foto aufnehmen** (auf einem Gerät ohne Kamera heisst die
+Schaltfläche **Foto hinzufügen** und bietet Ihre Mediathek an) oder **Bestehendes Foto wählen**
+tippen, erscheint zuerst eine Rückfrage: «Deine Fotos und dein Geschlecht werden an Claude, den
+KI-Dienst von Anthropic in den USA, gesendet, um dein Körperfett zu schätzen. Du kannst deine
+Zustimmung in den Einstellungen widerrufen.» — oder, wenn Sie Ihr Geschlecht nicht angegeben haben,
+dasselbe ohne «und dein Geschlecht» —, und Sie stimmen mit **Fotos an Claude senden** zu; erst dann
+öffnet sich die Kamera oder Ihre Mediathek. In der App kommt die Seite vor Ihrem ersten Check,
+ausser Sie haben schon bei der Einrichtung zugestimmt, und Sie stimmen mit **Fotos an Claude
+senden** zu. Ranked vermerkt Ihre Einwilligung auf Ihrem Telefon und öffnet spätere Checks direkt
+mit der Kamera, bis Sie sie in den Einstellungen widerrufen (§8); danach fragt der nächste Check
+erneut. Wenn Sie einen Körper-Check gemacht haben, bevor Ranked diese Frage stellte, gilt dieser
+gespeicherte Check als Ihre Einwilligung, und Ranked vermerkt sie ebenso. iOS fragt beim ersten
+Öffnen der Kamera nach dem Kamerazugriff; Sie können auch Fotos aus Ihrer Mediathek wählen. Die
+Fotos werden erst gesendet, nachdem Sie sie aufgenommen oder ausgewählt und beantwortet haben, ob
+Sie sie behalten wollen, und nur, solange Ihre Einwilligung auf Ihrem Telefon vermerkt ist.
 
 Während Sie ein Foto ausrichten, prüft Ranked im Kamerabild auf Ihrem Telefon Ihre Haltung und das
 Licht. Für einen späteren Check zeigt es Ihre zuletzt behaltenen Fotos durch die Kamera, damit Sie
@@ -557,7 +564,7 @@ oder gelöscht wurde (§3.1), und, wie für jeden Teil der App, welche seiner Bi
 | Daten aus Apple Health (§2.1) | Ihre Einwilligung, die Sie in der Abfrage von iOS geben und dort jederzeit widerrufen können. Die Daten werden nur auf Ihrem Gerät bearbeitet. |
 | Kamera (§2.2) | Ihre Anfrage: Sie starten die Kamera selbst und erlauben sie in iOS. Ein Barcode-Bild wird nur auf Ihrem Gerät bearbeitet. |
 | Foto oder Beschreibung einer Mahlzeit (§3.6) | Ihre Einwilligung, die Sie vor dem ersten Foto geben und jederzeit in den Einstellungen widerrufen können, siehe §8 |
-| Körper-Check: Schätzung des Körperfettanteils aus Fotos (§3.7) | Ihre ausdrückliche Einwilligung, die Sie auf der Seite vor den Fotos geben: bei der Einrichtung, indem Sie dort die Fotos aufnehmen oder auswählen; in der App mit **Weiter** vor Ihrem ersten Check (ausser Sie haben schon bei der Einrichtung einen gemacht) und danach, indem Sie die Fotos jedes Checks aufnehmen oder auswählen. Weil die Fotos, die Schätzung, die Stärken und Fokusbereiche und die Trainingshinweise Ihren Körper betreffen, behandeln wir sie als Gesundheitsdaten: Art. 9 Abs. 2 lit. a DSGVO; nach revDSG als besonders schützenswerte Personendaten (Art. 6 Abs. 7 lit. a revDSG). |
+| Körper-Check: Schätzung des Körperfettanteils aus Fotos (§3.7) | Ihre ausdrückliche Einwilligung, die Sie mit **Fotos an Claude senden** geben, bevor Fotos gesendet werden: bei der Einrichtung in der Rückfrage, bevor sich die Kamera oder Ihre Mediathek öffnet; in der App auf der Seite vor Ihrem ersten Check (ausser Sie haben schon bei der Einrichtung zugestimmt). Sie können sie jederzeit in den Einstellungen widerrufen, siehe §8. Weil die Fotos, die Schätzung, die Stärken und Fokusbereiche und die Trainingshinweise Ihren Körper betreffen, behandeln wir sie als Gesundheitsdaten: Art. 9 Abs. 2 lit. a DSGVO; nach revDSG als besonders schützenswerte Personendaten (Art. 6 Abs. 7 lit. a revDSG). |
 
 **Hier gelten zwei Rechtsordnungen, nicht eine.** Ranked wird aus der Schweiz betrieben, daher
 regelt das revidierte Schweizer Datenschutzgesetz (**revDSG**, in Kraft seit September 2023) diese
@@ -657,14 +664,22 @@ Sie können jederzeit:
   wieder. Ein Foto oder eine Beschreibung, die in diesem Moment hochgeladen wird, wird noch
   gesendet. Ihre anonyme Nutzerkennung bei Supabase bleibt bestehen und wird nach den Fristen in §7
   gelöscht.
-- **Über jeden Körper-Check entscheiden.** Es wird nichts gesendet, solange Sie keinen Check
-  starten und seine Fotos aufnehmen oder auswählen; in der App können Sie stattdessen jederzeit ein
-  Check-in ohne Foto eintragen, und bei der Einrichtung können Sie **Später** oder **Nein** wählen.
-  Ihre Zustimmung vor dem ersten Check in der App wird nur auf Ihrem Telefon vermerkt; *Lokale
-  Trainingsdaten löschen* entfernt sie, und Ranked fragt dann vor dem nächsten Check erneut.
-  Gesendete Fotos lassen sich nicht zurückholen, aber der Server bewahrt nichts davon auf (§3.7).
-  Sie können einen Körper-Check in der App löschen, was auch sein Ergebnis und seine behaltenen
-  Fotos löscht, oder nur seine Fotos entfernen.
+- **Ihre Einwilligung zum Körper-Check widerrufen** unter Einstellungen ▸ Konto und Daten ▸
+  Datenschutz mit dem Schalter **Körper-Check-Fotos an Claude senden**. Wenn Sie ihn ausschalten und
+  mit **Widerrufen** bestätigen, werden keine Körperfotos mehr gesendet: Fotos eines Checks, die noch
+  nicht gesendet wurden, werden nicht gesendet, und der nächste Check fragt erneut, bevor etwas
+  gesendet wird (§3.7). Sie können den Schalter dort wieder einschalten. Bereits gesendete Fotos
+  lassen sich nicht zurückholen, aber der Server bewahrt nichts davon auf (§3.7); für die Zähler und
+  die anonyme Nutzerkennung bei Supabase und für die Zeit, die Anthropic eine Anfrage aufbewahrt,
+  gelten die Fristen in §7. Der Widerruf löscht weder Ihre Körper-Checks noch deren Ergebnisse oder
+  behaltene Fotos.
+- **Über jeden Körper-Check entscheiden.** Auch mit Ihrer Einwilligung wird nichts gesendet,
+  solange Sie keinen Check starten und seine Fotos aufnehmen oder auswählen; in der App können Sie
+  stattdessen jederzeit ein Check-in ohne Foto eintragen, und bei der Einrichtung können Sie
+  **Später** oder **Nein** wählen. Ihre Einwilligung wird nur auf Ihrem Telefon vermerkt; *Lokale
+  Trainingsdaten löschen* entfernt sie, und Ranked fragt dann vor dem nächsten Check erneut. Sie
+  können einen Körper-Check in der App löschen, was auch sein Ergebnis und seine behaltenen Fotos
+  löscht, oder nur seine Fotos entfernen.
 - **Den Zugriff auf Apple Health beenden** unter Einstellungen ▸ Apple Health oder in der
   Health-App (§2.1), und **den Kamerazugriff beenden** in den iOS-Einstellungen.
 - **Lokale Trainingsdaten löschen** unter Einstellungen ▸ Konto und Daten ▸ *Lokale Trainingsdaten
