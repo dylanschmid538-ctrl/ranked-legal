@@ -65,7 +65,7 @@ Stocké dans la base de données propre à l’application sur votre téléphone
 - Votre plan d’entraînement, votre calendrier, vos rappels et vos préférences
 - Vos réponses lors de la configuration, telles que votre objectif, votre expérience, votre
   équipement et vos jours d’entraînement
-- Vos mesures corporelles (âge, sexe, taille, poids), que vous les ayez saisies ou reprises
+- Vos mensurations (âge, sexe, taille, poids), que vous les ayez saisies ou reprises
   d’Apple Santé (§2.1). Seul votre sexe peut être envoyé, avec les photos d’un bilan corporel (§3.7).
 - Votre objectif, y compris le niveau de masse grasse de départ et le niveau visé, ainsi que le
   niveau d’activité que vous avez choisis. Si vous avez repris le niveau de départ d’un bilan corporel,
@@ -173,8 +173,8 @@ l’application est utilisée. L’application lui envoie une liste fixe d’év
   départ (à partir du bilan corporel, à la main, ou « Je ne sais pas »), le type d’objectif corporel que
   vous avez choisi et laquelle des images cibles fixes de l’application vous avez retenue
   (uniquement son nom dans l’application, sans nombre ni valeur corporelle), si vous avez touché **Connecter Apple Santé** sur sa page de configuration, la première séance que vous avez choisie, si vous avez activé
-  les rappels, et si vous avez pris l’engagement à la fin de la configuration. Les mesures
-  corporelles, votre sexe, les photos de votre corps, l’estimation, le niveau de masse grasse
+  les rappels, et si vous avez pris l’engagement à la fin de la configuration. Les mensurations,
+  votre sexe, les photos de votre corps, l’estimation, le niveau de masse grasse
   lui-même, les valeurs de calories ou de protéines et les textes libres n’en font jamais partie ;
 - ce que l’évaluation initiale a produit : combien de lignées de compétences et de paliers vous avez
   revendiqués, la compétence que vous avez choisie comme objectif, votre rang de départ et le rang
@@ -295,7 +295,7 @@ page : Ranked ne charge le lecteur YouTube intégré que lorsque vous touchez la
 pour lire la vidéo ; dans la configuration, l’extrait est alors lu sans le son et en boucle sur la
 même page. Le chargement du lecteur transmet à Google/YouTube votre adresse réseau et les données de requête
 du navigateur/lecteur, l’identifiant fixe de la vidéo, et une référence d’application identifiant
-Ranked. Ranked n’y ajoute ni votre nom, ni vos mesures corporelles, ni votre journal
+Ranked. Ranked n’y ajoute ni votre nom, ni vos mensurations, ni votre journal
 d’entraînement, ni votre plan d’entraînement, ni votre identifiant PostHog, ni votre identifiant
 RevenueCat. Vous pouvez utiliser l’exercice sans charger la vidéo. Le
 lien distinct **Regarder sur YouTube** vous fait quitter Ranked. La
@@ -680,7 +680,7 @@ Vous pouvez, à tout moment :
   **arrêter l’accès à l’appareil photo** dans les réglages d’iOS.
 - **Supprimer les données d’entraînement locales** dans Réglages ▸ Compte et données ▸
   *Supprimer les données d’entraînement locales*, ou supprimer l’application. Cela supprime les
-  enregistrements locaux de l’application, y compris vos mesures corporelles, vos entrées **Mesures corporelles**,
+  enregistrements locaux de l’application, y compris vos mensurations, vos entrées **Mesures corporelles**,
   les résultats de vos bilans corporels, vos saisies nutritionnelles, le cache des recherches de
   produits, votre réponse à « Comment as-tu découvert Ranked ? » et
   vos photos ; cela ne résilie pas votre abonnement App Store. *Supprimer les données d’entraînement
