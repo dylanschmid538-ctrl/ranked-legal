@@ -169,7 +169,7 @@ genutzt wird. Die App sendet eine feste Liste von Ereignissen:
   Woche, Übungen pro Einheit, Ihr grösstes Hindernis, ob Sie die Vergleichs- und Kraftfragen
   beantwortet haben, was Sie auf der Seite zum Körper-Check gewählt haben (Foto, später, nein oder
   abgebrochen, während die Fotos ausgewertet wurden), wie Sie Ihr Start-Körperfettniveau festgelegt
-  haben (aus dem Körper-Check, von Hand oder «Ich weiss es nicht»), die Art Ihres Körperziels und
+  haben (aus dem Körper-Check, von Hand oder «Weiss ich nicht»), die Art Ihres Körperziels und
   welches der festen Zielbilder der App Sie gewählt haben (nur sein Name in der App, keine Zahl und
   kein Körperwert), ob Sie auf der Seite der Einrichtung
   **Apple Health verbinden** getippt haben, welche erste Einheit Sie gewählt haben, ob Sie
@@ -459,7 +459,7 @@ Was mit den Fotos eines Körper-Checks geschieht:
   Stärken und zwei Fokusbereichen und, für jede Region, die es sehen konnte, einem kurzen
   Trainingshinweis aus einer festen Liste (wie weit die Region im Vergleich mit dem Rest desselben
   Körpers entwickelt ist und der nächste Schwerpunkt im Training, zum Beispiel «hintere
-  Schultern»), oder mit der Angabe, dass die Fotos zu wenig zeigen. Die Serverfunktion gibt nur
+  Schulter»), oder mit der Angabe, dass die Fotos zu wenig zeigen. Die Serverfunktion gibt nur
   Antworten weiter, die sich an diese feste Liste halten; die Worte, die Sie lesen, stammen von der
   App selbst. Ranked zeigt Ihnen eine Spanne, ein Körperfettniveau, wenn Sie Ihr Geschlecht
   angegeben haben, und die Regionen und ihre Hinweise in Worten — nie einen Wert, eine Note oder
