@@ -100,7 +100,7 @@ nu scrie nimic în Apple Health.
   Ranked cere să citească data nașterii, înălțimea și greutatea dvs. Le citește o singură dată, calculează
   vârsta dvs. în ani împliniți și completează numerele dvs. Le puteți modifica în continuare. Numerele pe care
   le confirmați sunt salvate ca numerele pe care le introduceți singur (§2). Data nașterii în sine nu este salvată.
-- **Valorile de somn și de puls, în timpul configurării sau la pagina Corp.** Dacă atingeți **Connect Apple Health** (Conectează Apple Health)
+- **Valorile de somn și de puls, în timpul configurării sau la pagina Corp.** Dacă atingeți **Conectează Apple Health**
   pe pagina de configurare corespunzătoare, conectați Apple Health la pagina Corp sau activați **Citește valorile din Apple Health** în
   Setări ▸ Apple Health, Ranked cere să citească somnul dvs. (durată și ore), pulsul de repaus și
   variabilitatea ritmului cardiac (HRV). Citește valorile din aproximativ ultimele șase săptămâni și le afișează,
@@ -126,7 +126,7 @@ prima dată:
   trimisă spre analiză, așa cum este descris la §3.6, și nu este salvată. Puteți, de asemenea, să alegeți în schimb o fotografie din
   bibliotecă.
 - **Pentru a face fotografiile unui bilanț corporal**, în timpul configurării sau în aplicație. Fotografiile sunt trimise pentru
-  estimare, așa cum este descris la §3.7, și sunt salvate pe telefonul dvs. numai dacă alegeți **Keep photo** (Păstrează fotografia).
+  estimare, așa cum este descris la §3.7, și sunt salvate pe telefonul dvs. numai dacă alegeți **Păstrează fotografia**.
   Cât timp vă poziționați pentru o fotografie, imaginea camerei este verificată pe telefonul dvs. în privința posturii și a luminii;
   nimic din această verificare nu este trimis. Puteți, de asemenea, să alegeți în schimb fotografii din bibliotecă.
 
@@ -152,7 +152,7 @@ Folosim **PostHog**, găzduit în **Uniunea Europeană**, pentru a înțelege cu
   „Nu știu”), tipul de obiectiv corporal pe care l-ați ales și ce imagine-țintă fixă a aplicației ați selectat (numai numele ei
   în aplicație, fără niciun număr și nicio valoare corporală), dacă ați început testul de forță, ce ați răspuns când aplicația
   v-a spus dacă obiectivul dvs. este realist în intervalul de timp ales, dacă ați modificat țintele de calorii și de proteine
-  propuse (numai da sau nu), dacă ați atins **Connect Apple Health** (Conectează Apple Health) pe pagina sa de configurare, ce primă
+  propuse (numai da sau nu), dacă ați atins **Conectează Apple Health** pe pagina sa de configurare, ce primă
   sesiune ați ales, dacă ați activat mementourile și dacă ați făcut promisiunea de la sfârșitul configurării. Măsurile corporale,
   sexul dvs., fotografiile corporale, estimarea, nivelul de grăsime corporală în sine, valorile de calorii sau de proteine și textul
   liber nu fac niciodată parte din aceasta;
@@ -292,7 +292,7 @@ Politica de confidențialitate proprie a Open Food Facts se aplică serverelor s
 
 ### 3.6 Fotografia unei mese și descrierea unei mese (Supabase și Anthropic)
 
-Dacă zona de nutriție este activată, puteți înregistra o masă dintr-o fotografie (**Photo**, adică fotografie) sau o puteți descrie în cuvinte
+Dacă zona de nutriție este activată, puteți înregistra o masă dintr-o fotografie (**Fotografie**) sau o puteți descrie în cuvinte
 (**Text**). Înainte de prima fotografie, Ranked vă spune: „Fotografia sau descrierea ta este trimisă către Claude, serviciul AI al Anthropic, pentru a recunoaște alimentul. Ranked nu salvează nici una, nici alta. Poți retrage consimțământul în Setări.” O fotografie este trimisă numai după ce atingeți **Trimite fotografia**. Dacă atingeți
 **Anulează**, nu se trimite nimic. Cum puteți retrage acest consimțământ este descris la §8.
 
@@ -356,20 +356,28 @@ fotografie din spate și numește două puncte forte și două zone prioritare d
 brațe, abdomen și picioare). Îl puteți face în timpul configurării, înainte de a alege nivelul de grăsime corporală de pornire, și mai
 târziu în aplicație, unde Ranked vă sugerează un nou bilanț la fiecare patru săptămâni. Este oferit numai dacă vârsta pe care ați
 indicat-o în configurare este de 18 ani sau mai mult. Este opțional: în timpul configurării puteți atinge **Mai târziu**, **Nu** sau
-**Continue without a scan** (Continuă fără scanare) ori puteți alege singur nivelul; în aplicație puteți oricând să
-înregistrați în schimb o evaluare corporală periodică fără fotografii (**Log without a photo**).
+**Continuă fără scanare** ori puteți alege singur nivelul; în aplicație puteți oricând să
+înregistrați în schimb o evaluare corporală periodică fără fotografii (**Înregistrează fără fotografie**).
 
 Înainte de a fi trimis ceva, o pagină vă spune unde ajung fotografiile: „Your photos and your sex go to Anthropic’s AI service Claude
 in the USA.” (Fotografiile tale și sexul tău ajung la serviciul AI Claude al Anthropic, în SUA.) — sau, dacă nu v-ați indicat sexul,
 „Your photos go to Anthropic’s AI service Claude in the USA.” (Fotografiile tale ajung la serviciul AI Claude al Anthropic, în SUA.) —
-și că Ranked păstrează o fotografie numai dacă alegeți să o păstrați, numai pe acest iPhone. În timpul configurării, această pagină
-apare înainte de scanare, iar camera se deschide numai când atingeți **Fă o fotografie** (pe un dispozitiv fără cameră,
-butonul se numește **Adaugă o fotografie** și vă oferă biblioteca foto). În aplicație,
-pagina apare înaintea primului dvs. bilanț, cu excepția cazului în care ați făcut deja unul în timpul configurării, iar dvs. vă dați
-acordul cu **Continuă**; Ranked notează acest lucru pe telefonul dvs. și deschide bilanțurile ulterioare direct cu camera. iOS cere
-accesul la cameră prima dată când se deschide camera; puteți, de asemenea, să alegeți fotografii din bibliotecă. Fotografiile sunt
-trimise numai după ce le-ați făcut sau ales și ați răspuns dacă doriți să le păstrați. Faptul că faceți sau alegeți fotografiile unui
-bilanț reprezintă consimțământul dvs. pentru acel bilanț; fără acesta, nu se trimite nimic.
+și că Ranked păstrează o fotografie numai dacă alegeți să o păstrați, numai pe acest iPhone. Apoi
+Ranked vă cere consimțământul explicit; fără acesta, nu se trimite nimic. În timpul configurării,
+această pagină apare înainte de scanare: când atingeți **Fă o fotografie** (pe un dispozitiv fără
+cameră, butonul se numește **Adaugă o fotografie** și vă oferă biblioteca foto) sau **Alege o fotografie existentă**, apare mai întâi o întrebare: „Fotografiile tale și sexul tău sunt trimise
+către Claude, serviciul AI al Anthropic din SUA, pentru a estima grăsimea ta corporală. Poți retrage
+consimțământul în Setări.” — sau, dacă nu v-ați indicat sexul, aceeași întrebare fără „și sexul tău”
+— iar dvs. vă dați acordul cu **Trimite fotografiile către Claude**; abia apoi se deschide camera
+sau biblioteca dvs. În aplicație, pagina apare înaintea primului dvs. bilanț, cu excepția cazului în
+care v-ați dat deja acordul în timpul configurării, iar dvs. vă dați acordul cu **Trimite fotografiile către Claude**. Ranked notează consimțământul dvs. pe telefonul dvs. și deschide
+bilanțurile ulterioare direct cu camera, până când îl retrageți în Setări (§8); după aceea,
+următorul bilanț întreabă din nou. Dacă ați făcut un bilanț corporal înainte ca Ranked să pună
+această întrebare, acel bilanț salvat contează ca consimțământul dvs., iar Ranked îl notează în
+același mod. iOS cere accesul la cameră prima dată când se deschide camera; puteți, de asemenea, să
+alegeți fotografii din bibliotecă. Fotografiile sunt trimise numai după ce le-ați făcut sau ales și
+ați răspuns dacă doriți să le păstrați, și numai cât timp consimțământul dvs. este notat pe
+telefonul dvs.
 
 Cât timp vă poziționați pentru o fotografie, Ranked verifică postura și lumina în imaginea camerei, pe telefonul dvs. Pentru un
 bilanț ulterior, vă arată prin cameră ultimele fotografii păstrate, astfel încât să puteți sta în aceeași poziție, și compară postura
@@ -408,8 +416,7 @@ Ce se întâmplă cu fotografiile unui bilanț corporal:
 - Pe telefonul dvs., Ranked salvează rezultatul bilanțului: data, procentul și intervalul estimate, nivelul de grăsime corporală,
   punctele forte și zonele prioritare, notele de antrenament pe regiune, dacă a existat o fotografie din spate, precum și rangul de antrenament și Power Level-ul dvs.
   din acel moment, astfel încât următorul bilanț să poată fi comparat cu acesta; în plus, o evaluare corporală periodică (§2). Un
-  bilanț din configurare este salvat numai când finalizați configurarea. Fotografiile sunt salvate numai dacă alegeți **Keep photo**
-  (Păstrează fotografia); ele sunt atunci stocate ca fotografiile dvs. de progres (§2). Dacă alegeți **Don’t keep** (Nu păstra),
+  bilanț din configurare este salvat numai când finalizați configurarea. Fotografiile sunt salvate numai dacă alegeți **Păstrează fotografia**; ele sunt atunci stocate ca fotografiile dvs. de progres (§2). Dacă alegeți **Nu păstra**,
   fotografiile nu sunt scrise niciodată în memoria de stocare a telefonului: Ranked le păstrează numai în memoria aplicației cât timp
   are nevoie de ele (până sosește răspunsul, astfel încât să poată fi trimise din nou după o eroare, și, în timpul configurării,
   până când o finalizați) și apoi renunță la ele.
@@ -473,7 +480,7 @@ acestuia deschideți.
 | Date din Apple Health (§2.1) | Consimțământul dvs., pe care îl dați în permisiunea iOS și pe care îl puteți retrage acolo oricând. Datele sunt prelucrate numai pe dispozitivul dvs. |
 | Camera (§2.2) | Solicitarea dvs.: porniți camera dvs. înșivă și o permiteți în iOS. Imaginea unui cod de bare este prelucrată numai pe dispozitivul dvs. |
 | Fotografia unei mese și descrierea unei mese (§3.6) | Consimțământul dvs., pe care îl dați înainte de prima fotografie și pe care îl puteți retrage oricând în Setări, a se vedea §8 |
-| Bilanțul corporal: estimarea grăsimii corporale din fotografii (§3.7) | Consimțământul dvs. explicit, pe care îl dați pe pagina dinaintea fotografiilor: în timpul configurării, prin faptul că faceți sau alegeți acolo fotografiile; în aplicație, cu **Continuă** înaintea primului dvs. bilanț (cu excepția cazului în care ați făcut deja unul în timpul configurării) și apoi prin faptul că faceți sau alegeți fotografiile fiecărui bilanț. Deoarece fotografiile, estimarea, punctele forte și zonele prioritare, precum și notele de antrenament privesc corpul dvs., le tratăm ca date privind sănătatea: art. 9 alin. (2) lit. (a) GDPR; potrivit revDSG, ca date personale sensibile (art. 6 alin. 7 lit. a revDSG). |
+| Bilanțul corporal: estimarea grăsimii corporale din fotografii (§3.7) | Consimțământul dvs. explicit, pe care îl dați cu **Trimite fotografiile către Claude** înainte de a fi trimise fotografii: în timpul configurării, în întrebarea dinaintea deschiderii camerei sau a bibliotecii dvs.; în aplicație, pe pagina dinaintea primului dvs. bilanț (cu excepția cazului în care l-ați dat deja în timpul configurării). Îl puteți retrage oricând în Setări, a se vedea §8. Deoarece fotografiile, estimarea, punctele forte și zonele prioritare, precum și notele de antrenament privesc corpul dvs., le tratăm ca date privind sănătatea: art. 9 alin. (2) lit. (a) GDPR; potrivit revDSG, ca date personale sensibile (art. 6 alin. 7 lit. a revDSG). |
 
 **Se aplică două legi, nu una.** Ranked este operată din Elveția, deci Legea federală elvețiană
 revizuită privind protecția datelor (**revDSG**, în vigoare din septembrie 2023) guvernează această
@@ -560,13 +567,23 @@ Puteți, oricând:
   este trimisă: descrierile sunt atunci citite pe telefonul dvs., iar Ranked întreabă din nou înainte de următoarea fotografie.
   O fotografie sau o descriere care este încărcată în acel moment este totuși trimisă. ID-ul dvs. de utilizator anonim de la
   Supabase rămâne și este șters după perioadele de la §7.
-- **Să decideți pentru fiecare bilanț corporal.** Nu se trimite nimic decât dacă porniți un bilanț și faceți sau alegeți
-  fotografiile acestuia; în aplicație puteți oricând să înregistrați în schimb o evaluare corporală periodică fără fotografie, iar în
-  timpul configurării puteți alege **Mai târziu** sau **Nu**. Acordul dvs. dinaintea primului bilanț din aplicație este notat numai
-  pe telefonul dvs.; *Șterge datele locale de antrenament* îl elimină, iar Ranked vă întreabă apoi din nou înaintea următorului
-  bilanț. Fotografiile care au fost trimise nu mai pot fi retrase, dar serverul nu păstrează nimic din ele (§3.7). Puteți șterge un
-  bilanț corporal în aplicație, ceea ce șterge și rezultatul și fotografiile păstrate ale acestuia, sau puteți elimina numai
-  fotografiile sale.
+- **Să retrageți consimțământul pentru bilanțul corporal** în Setări ▸ Cont și date ▸
+  Confidențialitate cu comutatorul **Trimite fotografiile verificării corporale către Claude**. Când
+  îl dezactivați și confirmați cu **Retrage**, nicio fotografie a corpului nu mai este trimisă:
+  fotografiile unui bilanț care nu au fost încă trimise nu sunt trimise, iar următorul bilanț
+  întreabă din nou înainte de a se trimite ceva (§3.7). Puteți reactiva comutatorul acolo.
+  Fotografiile care au fost deja trimise nu mai pot fi retrase, dar serverul nu păstrează nimic din
+  ele (§3.7); pentru contoare și pentru ID-ul de utilizator anonim de la Supabase, precum și pentru
+  perioada cât păstrează Anthropic o solicitare, se aplică perioadele de la §7. Retragerea
+  consimțământului nu șterge bilanțurile dvs. corporale, rezultatele lor sau fotografiile lor
+  păstrate.
+- **Să decideți pentru fiecare bilanț corporal.** Chiar și cu consimțământul dvs., nu se trimite
+  nimic decât dacă porniți un bilanț și faceți sau alegeți fotografiile acestuia; în aplicație
+  puteți oricând să înregistrați în schimb o evaluare corporală periodică fără fotografie, iar în
+  timpul configurării puteți alege **Mai târziu** sau **Nu**. Consimțământul dvs. este notat numai
+  pe telefonul dvs.; *Șterge datele locale de antrenament* îl elimină, iar Ranked vă întreabă apoi
+  din nou înaintea următorului bilanț. Puteți șterge un bilanț corporal în aplicație, ceea ce șterge
+  și rezultatul și fotografiile păstrate ale acestuia, sau puteți elimina numai fotografiile sale.
 - **Să opriți accesul la Apple Health** în Setări ▸ Apple Health sau în aplicația Health (§2.1) și
   **să opriți accesul la cameră** în Setări iOS.
 - **Să ștergeți datele locale de antrenament** în Setări ▸ Cont și date ▸ *Șterge datele locale de antrenament*,

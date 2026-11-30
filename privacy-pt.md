@@ -109,10 +109,9 @@ não escreve nada no Apple Health.
   calcula a sua idade em anos completos e preenche as suas medidas. Pode continuar a alterá-las. As
   medidas que confirmar são guardadas como as medidas que escreve você mesmo (§2). A sua data de
   nascimento em si não é guardada.
-- **Valores de sono e cardíacos, durante a configuração ou em Corpo.** Se tocar em **Connect Apple
-  Health** (em inglês; ligar o Apple Health) na página de configuração dedicada, ligar o Apple
+- **Valores de sono e cardíacos, durante a configuração ou em Corpo.** Se tocar em **Ligar o Apple Health** na página de configuração dedicada, ligar o Apple
   Health em Corpo, ou ativar **Ler valores do Apple Health** em
-  Definições ▸ Apple Health (em inglês: Read values from Apple Health), o Ranked pede para ler o seu sono (duração e horas), a sua
+  Definições ▸ Apple Health, o Ranked pede para ler o seu sono (duração e horas), a sua
   frequência cardíaca em repouso e a sua variabilidade da frequência cardíaca (HRV). Lê os valores
   das últimas seis semanas, aproximadamente, e mostra-os juntamente com uma estimativa de
   recuperação calculada no seu telemóvel. Estes valores são mantidos apenas na memória da aplicação
@@ -138,7 +137,7 @@ O Ranked só usa a câmara quando a inicia você mesmo, e o iOS pede a sua autor
   também escolher uma fotografia da sua fototeca.
 - **Para tirar as fotografias de um Body check**, durante a configuração ou na aplicação. As
   fotografias são enviadas para a estimativa, como descrito em §3.7, e só são guardadas no seu
-  telemóvel se escolher **Keep photo** (em inglês; conservar fotografia). Enquanto enquadra uma
+  telemóvel se escolher **Guardar fotografia**. Enquanto enquadra uma
   fotografia, a imagem da câmara é verificada no seu telemóvel quanto à sua pose e à luz; nada dessa
   verificação é enviado. Pode também escolher fotografias da sua fototeca.
 
@@ -166,7 +165,7 @@ aplicação envia-lhe uma lista fixa de eventos:
   da aplicação escolheu (apenas o seu nome na aplicação, sem número e sem valor corporal), se iniciou
   o teste de força, como respondeu quando a aplicação indicou se o seu objetivo é realista no tempo
   que escolheu, se alterou as metas de calorias e proteína sugeridas (apenas sim ou não), se tocou
-  em **Connect Apple Health** na respetiva página de configuração, que primeira sessão escolheu, se
+  em **Ligar o Apple Health** na respetiva página de configuração, que primeira sessão escolheu, se
   ativou os lembretes e se fez a promessa no final da configuração. As medidas corporais, o seu
   sexo, as fotografias do corpo, a estimativa, o próprio nível de gordura corporal, os números de
   calorias ou de proteína e o texto livre nunca fazem parte disto;
@@ -239,7 +238,7 @@ referência é pseudónima, não anónima: os eventos a ela associados podem con
 vez, e uma vez para os atletas existentes que ainda não escolheram, o Ranked pergunta-lhe uma só
 vez. Essa única escolha abrange tanto a partilha da atividade da aplicação como a sua associação ao
 seu período de teste e assinatura, e o ecrã di-lo. Mais tarde pode alterar de forma independente a
-partilha de utilização e a ligação à assinatura em Definições ▸ Conta e dados (Account and data).
+partilha de utilização e a ligação à assinatura em Definições ▸ Conta e dados.
 Desativar a partilha de utilização pára os novos eventos e fecha a ligação de análise; desativar
 apenas a ligação à assinatura pára os novos eventos associados. As escolhas ficam guardadas no seu
 dispositivo e mantêm-se após as atualizações da aplicação. A retirada não apaga automaticamente os
@@ -328,11 +327,10 @@ A política de privacidade do próprio Open Food Facts aplica-se aos seus servid
 ### 3.6 Fotografia de refeição e descrição de refeição (Supabase e Anthropic)
 
 Se a área de nutrição estiver ativada, pode registar uma refeição a partir de uma fotografia
-(**Photo**, em inglês; fotografia) ou descrevê-la por palavras (**Text**, em inglês; texto). Antes
+(**Fotografia**, em inglês; fotografia) ou descrevê-la por palavras (**Texto**, em inglês; texto). Antes
 da primeira fotografia, o Ranked diz-lhe: “A tua fotografia ou descrição é enviada para o Claude, o
 serviço de IA da Anthropic, para reconhecer o alimento. O Ranked não guarda nenhuma das duas. Podes
-retirar o consentimento nas Definições.” Uma fotografia só é enviada depois de tocar em **Enviar
-fotografia**. Se tocar em **Cancelar**, nada é enviado. Como retirar este consentimento é descrito
+retirar o consentimento nas Definições.” Uma fotografia só é enviada depois de tocar em **Enviar fotografia**. Se tocar em **Cancelar**, nada é enviado. Como retirar este consentimento é descrito
 em §8.
 
 Sem este consentimento, uma descrição nunca sai do seu telemóvel: o Ranked lê-a com a sua própria
@@ -405,25 +403,32 @@ quiser, de uma segunda de costas, e indica dois pontos fortes e duas áreas prio
 regiões do corpo (ombros, peito, costas, braços, abdominais e pernas). Pode fazê-lo durante a
 configuração, antes de escolher o seu nível inicial de gordura corporal, e mais tarde na aplicação,
 onde o Ranked sugere um novo Body check a cada quatro semanas. Só é oferecido se a idade que indicou
-na configuração for 18 anos ou mais. É facultativo: durante a configuração pode tocar em **Mais
-tarde** ou **Não**, **Continue without a scan** (em inglês; continuar sem digitalização) ou escolher
+na configuração for 18 anos ou mais. É facultativo: durante a configuração pode tocar em **Mais tarde** ou **Não**, **Continuar sem verificação** ou escolher
 o nível você mesmo; na aplicação pode sempre fazer, em vez disso, um registo corporal sem
-fotografias (**Log without a photo**, em inglês; registar sem fotografia).
+fotografias (**Registar sem fotografia**, em inglês; registar sem fotografia).
 
 Antes de ser enviado seja o que for, uma página diz-lhe para onde vão as fotografias:
 “Your photos and your sex go to Anthropic’s AI service Claude in the USA.” (em português: “As tuas
 fotografias e o teu sexo vão para o serviço de IA Claude, da Anthropic, nos EUA.”) — ou, se não indicou o seu
 sexo, “Your photos go to Anthropic’s AI service Claude in the USA.” (em português: “As tuas
 fotografias vão para o serviço de IA Claude, da Anthropic, nos EUA.”) — e que o Ranked só conserva
-uma fotografia se escolher conservá-la, e apenas neste iPhone. Durante a configuração, esta página
-surge antes da digitalização, e a câmara só abre quando toca em **Tirar fotografia** (num dispositivo sem câmara, o botão
-chama-se **Adicionar fotografia** e oferece a sua fototeca). Na aplicação, a página surge antes do seu primeiro Body check, a não ser que já tenha
-feito um durante a configuração, e dá o seu acordo com **Continuar**; o Ranked anota isso no seu
-telemóvel e abre os Body checks seguintes diretamente com a câmara. O iOS pede a autorização para a
-câmara na primeira vez que a câmara abre; pode também escolher fotografias da sua fototeca. As
-fotografias só são enviadas depois de as ter tirado ou escolhido e de ter respondido se as quer
-conservar. Tirar ou escolher as fotografias de um Body check constitui o seu consentimento para esse
-Body check; sem ele, nada é enviado.
+uma fotografia se escolher conservá-la, e apenas neste iPhone. Depois disso, o Ranked pede o seu
+consentimento explícito; sem ele, nada é enviado. Durante a configuração, esta página surge antes da
+digitalização: quando toca em **Tirar fotografia** (num dispositivo sem câmara, o botão chama-se
+**Adicionar fotografia** e oferece a sua fototeca) ou em **Escolher uma fotografia existente**,
+surge primeiro uma pergunta: “As tuas fotografias e o teu sexo são enviados para o Claude, o serviço
+de IA da Anthropic nos EUA, para estimar a tua massa gorda. Podes retirar o consentimento nas
+Definições.” — ou, se não indicou o seu sexo, o mesmo sem “e o teu sexo” — e dá o seu acordo com
+**Enviar fotografias para o Claude**; só então abre a câmara ou a sua fototeca. Na aplicação, a
+página surge antes do seu primeiro Body check, a não ser que já tenha dado o seu acordo durante a
+configuração, e dá o seu acordo com **Enviar fotografias para o Claude**. O Ranked anota o seu
+consentimento no seu telemóvel e abre os Body checks seguintes diretamente com a câmara, até o
+retirar nas Definições (§8); depois disso, o Body check seguinte volta a perguntar. Se fez um Body
+check antes de o Ranked fazer esta pergunta, esse Body check guardado conta como o seu
+consentimento, e o Ranked anota-o da mesma forma. O iOS pede a autorização para a câmara na primeira
+vez que a câmara abre; pode também escolher fotografias da sua fototeca. As fotografias só são
+enviadas depois de as ter tirado ou escolhido e de ter respondido se as quer conservar, e apenas
+enquanto o seu consentimento estiver anotado no seu telemóvel.
 
 Enquanto enquadra uma fotografia, o Ranked verifica no seu telemóvel a sua pose e a luz na imagem da
 câmara. Para um Body check posterior, mostra as suas últimas fotografias conservadas através da
@@ -472,8 +477,8 @@ O que acontece com as fotografias de um Body check:
   treino por região, se houve uma fotografia de costas, e a sua classificação de treino e o seu Power Level nesse momento, para que
   o Body check seguinte possa ser comparado com ele; e ainda um registo corporal (§2). Um Body check
   da configuração só é guardado quando concluir a configuração. As fotografias só são guardadas se
-  escolher **Keep photo** (em inglês; conservar fotografia); são então guardadas como as suas
-  fotografias de progresso (§2). Se escolher **Don’t keep** (em inglês; não conservar), as
+  escolher **Guardar fotografia**; são então guardadas como as suas
+  fotografias de progresso (§2). Se escolher **Não guardar**, as
   fotografias nunca são escritas no armazenamento do seu telemóvel: o Ranked mantém-nas apenas na
   memória da aplicação enquanto precisa delas (até chegar a resposta, para que possam ser enviadas
   de novo após um erro, e, durante a configuração, até a concluir) e depois descarta-as.
@@ -546,7 +551,7 @@ abre.
 | Dados do Apple Health (§2.1) | O seu consentimento, que dá na autorização do iOS e pode retirar aí a qualquer momento. Os dados são tratados apenas no seu dispositivo. |
 | Câmara (§2.2) | O seu pedido: inicia a câmara você mesmo e permite-a no iOS. A imagem de um código de barras é processada apenas no seu dispositivo. |
 | Fotografia de refeição e descrição de refeição (§3.6) | O seu consentimento, que dá antes da primeira fotografia e pode retirar a qualquer momento nas Definições, ver §8 |
-| Body check: estimativa de gordura corporal a partir de fotografias (§3.7) | O seu consentimento explícito, que dá na página antes das fotografias: durante a configuração, ao tirar ou escolher aí as fotografias; na aplicação, com **Continuar** antes do seu primeiro Body check (a não ser que já tenha feito um durante a configuração) e depois ao tirar ou escolher as fotografias de cada Body check. Como as fotografias, a estimativa, os pontos fortes e as áreas prioritárias e as notas de treino dizem respeito ao seu corpo, tratamo-los como dados relativos à saúde: artigo 9.º, n.º 2, alínea a), do RGPD; ao abrigo da LPD revista, como dados pessoais sensíveis (artigo 6.º, n.º 7, alínea a), da LPD revista). |
+| Body check: estimativa de gordura corporal a partir de fotografias (§3.7) | O seu consentimento explícito, que dá com **Enviar fotografias para o Claude** antes de serem enviadas quaisquer fotografias: durante a configuração, na pergunta antes de a câmara ou a sua fototeca abrir; na aplicação, na página antes do seu primeiro Body check (a não ser que já o tenha dado durante a configuração). Pode retirá-lo a qualquer momento nas Definições, ver §8. Como as fotografias, a estimativa, os pontos fortes e as áreas prioritárias e as notas de treino dizem respeito ao seu corpo, tratamo-los como dados relativos à saúde: artigo 9.º, n.º 2, alínea a), do RGPD; ao abrigo da LPD revista, como dados pessoais sensíveis (artigo 6.º, n.º 7, alínea a), da LPD revista). |
 
 **Aplicam-se duas leis, não apenas uma.** O Ranked é operado a partir da Suíça, pelo que este
 tratamento é regido pela Lei Federal Suíça de Proteção de Dados revista (**LPD revista**, em vigor
@@ -648,14 +653,22 @@ Pode, a qualquer momento:
   passam a ser lidas no seu telemóvel, e o Ranked volta a perguntar antes da fotografia seguinte.
   Uma fotografia ou descrição que esteja a ser carregada nesse momento é ainda assim enviada. O seu
   ID de utilizador anónimo na Supabase permanece e é eliminado após os prazos de §7.
-- **Decidir a cada Body check.** Nada é enviado a não ser que inicie um Body check e tire ou escolha
-  as respetivas fotografias; na aplicação pode sempre fazer, em vez disso, um registo corporal sem
-  fotografia, e durante a configuração pode escolher **Mais tarde** ou **Não**. O seu acordo antes do
-  primeiro Body check na aplicação só é anotado no seu telemóvel; *Eliminar dados locais de treino*
-  remove-o, e o Ranked volta então a perguntar antes do Body check seguinte. As fotografias que já
-  tenham sido enviadas não podem ser recuperadas, mas o servidor não conserva nada delas (§3.7). Pode
-  eliminar um Body check na aplicação, o que elimina também o respetivo resultado e as fotografias
-  conservadas, ou remover apenas as fotografias.
+- **Retirar o seu consentimento para o Body check** em Definições ▸ Conta e dados ▸ Privacidade, com
+  o interruptor **Enviar fotografias da verificação do corpo para o Claude**. Ao desativá-lo e
+  confirmar com **Retirar**, deixa de ser enviada qualquer fotografia do corpo: as fotografias de um
+  Body check que ainda não foram enviadas não são enviadas, e o Body check seguinte volta a
+  perguntar antes de ser enviado seja o que for (§3.7). Pode voltar a ativar o interruptor aí. As
+  fotografias que já tenham sido enviadas não podem ser recuperadas, mas o servidor não conserva
+  nada delas (§3.7); para os contadores e o ID de utilizador anónimo na Supabase e para o tempo
+  durante o qual a Anthropic conserva um pedido, aplicam-se os prazos de §7. Retirar o consentimento
+  não elimina os seus Body checks, os respetivos resultados nem as fotografias conservadas.
+- **Decidir a cada Body check.** Mesmo com o seu consentimento, nada é enviado a não ser que inicie
+  um Body check e tire ou escolha as respetivas fotografias; na aplicação pode sempre fazer, em vez
+  disso, um registo corporal sem fotografia, e durante a configuração pode escolher **Mais tarde**
+  ou **Não**. O seu consentimento só é anotado no seu telemóvel; *Eliminar dados locais de treino*
+  remove-o, e o Ranked volta então a perguntar antes do Body check seguinte. Pode eliminar um Body
+  check na aplicação, o que elimina também o respetivo resultado e as fotografias conservadas, ou
+  remover apenas as fotografias.
 - **Parar o acesso ao Apple Health** em Definições ▸ Apple Health ou na aplicação Saúde (§2.1), e
   **parar o acesso à câmara** nas Definições do iOS.
 - **Eliminar os dados locais de treino** em Definições ▸ Conta e dados ▸ *Eliminar dados locais de

@@ -102,8 +102,7 @@ schrijft niets naar Apple Health.
   in hele jaren en vult uw cijfers in. U kunt ze nog aanpassen. De cijfers die u bevestigt, worden
   opgeslagen zoals cijfers die u zelf invoert (§2). Uw geboortedatum zelf wordt niet opgeslagen.
 - **Slaap- en hartwaarden, tijdens de inrichting of onder Lichaam (Body).** Als u op de inrichtingspagina
-  daarvoor op **Connect Apple Health** tikt, Apple Health koppelt onder Lichaam (Body), of **Waarden uit Apple
-  Health lezen (Read values from Apple Health)** inschakelt bij Instellingen ▸ Apple Health, vraagt Ranked om uw slaap (duur en tijden), uw
+  daarvoor op **Gezondheid-app koppelen** tikt, Apple Health koppelt onder Lichaam (Body), of **Waarden uit de Gezondheid-app lezen** inschakelt bij Instellingen ▸ Gezondheid-app, vraagt Ranked om uw slaap (duur en tijden), uw
   rusthartslag en uw hartslagvariabiliteit (HRV) te lezen. Het leest de waarden van ongeveer de afgelopen
   zes weken en toont ze, samen met een herstelschatting die op uw telefoon wordt berekend.
   Deze waarden worden alleen in het geheugen van de app bewaard zolang deze draait: Ranked slaat ze niet
@@ -111,7 +110,7 @@ schrijft niets naar Apple Health.
 
 Ranked stuurt geen gegevens uit Apple Health naar ons, naar de analysedienst of naar anderen, en slaat ze
 niet op in iCloud. U kunt de toegang op elk moment intrekken in de Gezondheid-app
-(Profiel ▸ Apps ▸ Ranked; Profile ▸ Apps ▸ Ranked), en u kunt het lezen uitschakelen bij Instellingen ▸ Apple Health.
+(Profiel ▸ Apps ▸ Ranked; Profile ▸ Apps ▸ Ranked), en u kunt het lezen uitschakelen bij Instellingen ▸ Gezondheid-app.
 
 ### 2.2 Camera
 
@@ -127,7 +126,7 @@ Ranked gebruikt de camera alleen wanneer u die zelf start, en iOS vraagt de eers
   daarvan ook een foto uit uw bibliotheek kiezen.
 - **Om de foto's van een lichaamscheck te maken**, tijdens de inrichting of in de app. De foto's worden
   voor de schatting verzonden zoals beschreven in §3.7 en worden alleen op uw telefoon opgeslagen als u
-  **Keep photo** kiest. Terwijl u een foto uitlijnt, wordt het camerabeeld op uw telefoon gecontroleerd op
+  **Foto bewaren** kiest. Terwijl u een foto uitlijnt, wordt het camerabeeld op uw telefoon gecontroleerd op
   uw houding en het licht; niets van die controle wordt verzonden. U kunt in plaats daarvan ook foto's uit
   uw bibliotheek kiezen.
 
@@ -154,7 +153,7 @@ app stuurt een vaste lijst gebeurtenissen:
   gekozen (alleen de naam ervan in de app, geen getal en geen lichaamswaarde), of u de krachttest hebt
   gestart, hoe u hebt geantwoord toen de app aangaf of uw doel realistisch is in de tijd die u hebt gekozen,
   of u de voorgestelde doelen voor calorieën en eiwit hebt gewijzigd (alleen ja of nee), of u op de
-  bijbehorende inrichtingspagina op **Connect Apple Health** hebt getikt, welke eerste sessie u hebt
+  bijbehorende inrichtingspagina op **Gezondheid-app koppelen** hebt getikt, welke eerste sessie u hebt
   gekozen, of u herinneringen hebt ingeschakeld en of u de belofte aan het einde van de inrichting hebt
   gedaan. Lichaamsmaten, uw geslacht, de lichaamsfoto's, de schatting, het lichaamsvetniveau zelf,
   getallen voor calorieën of eiwit en vrije tekst maken hier nooit deel van uit;
@@ -221,7 +220,7 @@ feedback worden niet aan PostHog doorgegeven.
 atleten die nog niet hebben gekozen, vraagt Ranked het u eenmaal. Die ene keuze geldt voor zowel het delen
 van appactiviteit als het koppelen ervan aan uw proefperiode en abonnement, en het scherm zegt dat ook. U
 kunt het delen van gebruik en de koppeling met het abonnement later onafhankelijk van elkaar wijzigen bij
-Instellingen ▸ Account en gegevens (Settings ▸ Account and data). Het uitschakelen van het delen van gebruik stopt nieuwe gebeurtenissen en sluit de
+Instellingen ▸ Account en gegevens. Het uitschakelen van het delen van gebruik stopt nieuwe gebeurtenissen en sluit de
 analyseverbinding; het uitschakelen van alleen de koppeling met het abonnement stopt nieuwe gekoppelde
 gebeurtenissen. De keuzes worden op uw apparaat opgeslagen en blijven behouden bij app-updates.
 Intrekking wist reeds verzonden gebeurtenissen niet automatisch.
@@ -304,7 +303,7 @@ Het eigen privacybeleid van Open Food Facts is van toepassing op zijn servers.
 ### 3.6 Maaltijdfoto en maaltijdbeschrijving (Supabase en Anthropic)
 
 Als het voedingsgedeelte is ingeschakeld, kunt u een maaltijd vastleggen aan de hand van een foto
-(**Photo**, foto) of in woorden beschrijven (**Text**, tekst). Vóór de eerste foto laat Ranked u weten: "Je
+(**Foto**) of in woorden beschrijven (**Tekst**). Vóór de eerste foto laat Ranked u weten: "Je
 foto of beschrijving wordt naar Claude, de AI-dienst van Anthropic, gestuurd om het eten te herkennen.
 Ranked bewaart geen van beide. Je kunt je toestemming intrekken in Instellingen." Een foto wordt pas
 verzonden nadat u op **Foto versturen** hebt getikt. Als u op **Annuleren** tikt, wordt er niets verzonden.
@@ -376,21 +375,27 @@ een tweede foto van achteren, en noemt twee sterke punten en twee focusgebieden 
 beginniveau van het lichaamsvet kiest, en later in de app, waar Ranked elke vier weken een nieuwe check
 voorstelt. Hij wordt alleen aangeboden als de leeftijd die u tijdens de inrichting hebt opgegeven 18 jaar
 of ouder is. Het is optioneel: tijdens de inrichting kunt u op **Later**, **Nee** of
-**Continue without a scan** tikken of het niveau zelf kiezen; in de app kunt u in plaats daarvan altijd
-een lichaamscheck-in zonder foto's vastleggen (**Log without a photo**).
+**Doorgaan zonder scan** tikken of het niveau zelf kiezen; in de app kunt u in plaats daarvan altijd
+een lichaamscheck-in zonder foto's vastleggen (**Loggen zonder foto**).
 
 Voordat er iets wordt verzonden, vertelt een pagina u waar de foto's naartoe gaan: "Your photos and your
 sex go to Anthropic’s AI service Claude in the USA." — of, als u uw geslacht niet hebt opgegeven, "Your
 photos go to Anthropic’s AI service Claude in the USA." — en dat Ranked een foto alleen bewaart als u
-ervoor kiest die te bewaren, en alleen op deze iPhone. Tijdens de inrichting komt deze pagina vóór de
-scan, en de camera gaat alleen open wanneer u op **Foto maken** tikt (op een apparaat zonder camera
-heet de knop **Foto toevoegen** en biedt die uw fotobibliotheek aan). In de app
-komt de pagina vóór uw eerste check, tenzij u er tijdens de inrichting al een hebt gedaan, en u stemt in
-met **Doorgaan**; Ranked legt dit op uw telefoon vast en opent latere checks direct met de camera. iOS
-vraagt om cameratoegang wanneer de camera voor het eerst opengaat; u kunt ook foto's uit uw bibliotheek
-kiezen. De foto's worden pas verzonden nadat u ze hebt genomen of gekozen en hebt aangegeven of u ze wilt
-bewaren. Het nemen of kiezen van de foto's van een check is uw toestemming voor die check; zonder die
-toestemming wordt er niets verzonden.
+ervoor kiest die te bewaren, en alleen op deze iPhone. Daarna vraagt Ranked om uw uitdrukkelijke
+toestemming; zonder die toestemming wordt er niets verzonden. Tijdens de inrichting komt deze pagina
+vóór de scan: wanneer u op **Foto maken** tikt (op een apparaat zonder camera heet de knop **Foto toevoegen** en biedt die uw fotobibliotheek aan) of op **Bestaande foto kiezen**, verschijnt eerst
+een vraag: "Je foto’s en je geslacht worden naar Claude, de AI-dienst van Anthropic in de VS,
+gestuurd om je vetpercentage te schatten. Je kunt je toestemming intrekken in Instellingen." — of,
+als u uw geslacht niet hebt opgegeven, hetzelfde zonder "en je geslacht" — en u stemt in met
+**Foto’s naar Claude sturen**; pas dan gaat de camera of uw bibliotheek open. In de app komt de
+pagina vóór uw eerste check, tenzij u er tijdens de inrichting al mee hebt ingestemd, en u stemt in
+met **Foto’s naar Claude sturen**. Ranked legt uw toestemming vast op uw telefoon en opent latere
+checks direct met de camera, totdat u die intrekt in Instellingen (§8); daarna vraagt de volgende
+check het opnieuw. Als u een lichaamscheck hebt gedaan voordat Ranked deze vraag stelde, geldt die
+opgeslagen check als uw toestemming, en Ranked legt die op dezelfde manier vast. iOS vraagt om
+cameratoegang wanneer de camera voor het eerst opengaat; u kunt ook foto's uit uw bibliotheek
+kiezen. De foto's worden pas verzonden nadat u ze hebt genomen of gekozen en hebt aangegeven of u ze
+wilt bewaren, en alleen zolang uw toestemming op uw telefoon is vastgelegd.
 
 Terwijl u een foto uitlijnt, controleert Ranked op uw telefoon uw houding en het licht in het camerabeeld.
 Bij een latere check toont het uw laatst bewaarde foto's in het camerabeeld, zodat u op dezelfde manier
@@ -436,8 +441,8 @@ Wat er met de foto's van een lichaamscheck gebeurt:
   regio, of er een foto van achteren was,
   en uw trainingsrang en Power Level op dat moment, zodat de volgende check ermee kan worden vergeleken;
   daarnaast een lichaamscheck-in (§2). Een check uit de inrichting wordt pas opgeslagen wanneer u de
-  inrichting voltooit. De foto's worden alleen opgeslagen als u **Keep photo** kiest; ze worden dan
-  bewaard zoals uw voortgangsfoto's (§2). Als u **Don’t keep** kiest, worden de foto's nooit naar de
+  inrichting voltooit. De foto's worden alleen opgeslagen als u **Foto bewaren** kiest; ze worden dan
+  bewaard zoals uw voortgangsfoto's (§2). Als u **Niet bewaren** kiest, worden de foto's nooit naar de
   opslag van uw telefoon geschreven: Ranked bewaart ze alleen in het geheugen van de app zolang het ze
   nodig heeft (totdat het antwoord binnenkomt, zodat ze na een fout opnieuw kunnen worden verzonden, en
   tijdens de inrichting totdat u die voltooit) en gooit ze daarna weg.
@@ -506,7 +511,7 @@ opent.
 | Apple Health-gegevens (§2.1) | Uw toestemming, die u geeft in de iOS-toestemmingsvraag en daar op elk moment kunt intrekken. De gegevens worden uitsluitend op uw apparaat verwerkt. |
 | Camera (§2.2) | Uw verzoek: u start de camera zelf en staat dit toe in iOS. Een barcodebeeld wordt uitsluitend op uw apparaat verwerkt. |
 | Maaltijdfoto en maaltijdbeschrijving (§3.6) | Uw toestemming, die u geeft vóór de eerste foto en op elk moment in Instellingen kunt intrekken, zie §8 |
-| Lichaamscheck: schatting van het lichaamsvet op basis van foto's (§3.7) | Uw uitdrukkelijke toestemming, die u geeft op de pagina vóór de foto's: tijdens de inrichting door daar de foto's te nemen of te kiezen; in de app met **Doorgaan** vóór uw eerste check (tenzij u er tijdens de inrichting al een hebt gedaan) en daarna door de foto's van elke check te nemen of te kiezen. Omdat de foto's, de schatting, de sterke punten en focusgebieden en de trainingsopmerkingen uw lichaam betreffen, behandelen wij ze als gezondheidsgegevens: artikel 9, lid 2, onder a, AVG; onder de revDSG als bijzondere persoonsgegevens (artikel 6, lid 7, onder a, revDSG). |
+| Lichaamscheck: schatting van het lichaamsvet op basis van foto's (§3.7) | Uw uitdrukkelijke toestemming, die u geeft met **Foto’s naar Claude sturen** voordat er foto's worden verzonden: tijdens de inrichting in de vraag voordat de camera of uw bibliotheek opengaat; in de app op de pagina vóór uw eerste check (tenzij u die al tijdens de inrichting hebt gegeven). U kunt die op elk moment intrekken in Instellingen, zie §8. Omdat de foto's, de schatting, de sterke punten en focusgebieden en de trainingsopmerkingen uw lichaam betreffen, behandelen wij ze als gezondheidsgegevens: artikel 9, lid 2, onder a, AVG; onder de revDSG als bijzondere persoonsgegevens (artikel 6, lid 7, onder a, revDSG). |
 
 **Hier gelden twee wetten, niet één.** Ranked wordt vanuit Zwitserland beheerd; daarom valt deze verwerking
 onder de herziene Zwitserse federale wet inzake gegevensbescherming (**revDSG**, van kracht sinds september
@@ -591,7 +596,7 @@ Al het andere op uw apparaat blijft daar totdat u het in de app verwijdert of de
 
 U kunt op elk moment:
 
-- **Uw toestemming voor analyse intrekken** bij Instellingen ▸ Account en gegevens (Settings ▸ Account and data). Dit stopt nieuwe
+- **Uw toestemming voor analyse intrekken** bij Instellingen ▸ Account en gegevens. Dit stopt nieuwe
   analysegebeurtenissen direct, zonder dat u een reden hoeft op te geven. U kunt in plaats daarvan alleen de
   koppeling tussen gebruik en abonnement uitschakelen; dat stopt nieuwe gekoppelde gebeurtenissen terwijl het
   delen van gebruik ingeschakeld blijft. Geen van beide handelingen zegt uw abonnement op of wist
@@ -602,14 +607,23 @@ U kunt op elk moment:
   uw telefoon gelezen, en Ranked vraagt het opnieuw vóór de volgende foto. Een foto of beschrijving die op
   dat moment wordt geüpload, wordt nog wel verzonden. Uw anonieme gebruikers-ID bij Supabase blijft bestaan
   en wordt verwijderd na de termijnen in §7.
-- **Per lichaamscheck beslissen.** Er wordt niets verzonden tenzij u een check start en de foto's ervan
-  neemt of kiest; in de app kunt u in plaats daarvan altijd een check-in zonder foto vastleggen, en tijdens
-  de inrichting kunt u **Later** of **Nee** kiezen. Uw instemming vóór de eerste check in de app wordt
-  alleen op uw telefoon vastgelegd; *Lokale trainingsgegevens verwijderen* verwijdert die, en Ranked vraagt
-  het dan opnieuw vóór de volgende check. Foto's die zijn verzonden, kunnen niet worden teruggehaald, maar
-  de server bewaart er niets van (§3.7). U kunt een lichaamscheck in de app verwijderen, waarmee ook het
-  resultaat en de bewaarde foto's ervan worden verwijderd, of alleen de foto's ervan verwijderen.
-- **De toegang tot Apple Health stopzetten** bij Instellingen ▸ Apple Health of in de Gezondheid-app (§2.1),
+- **Uw toestemming voor de lichaamscheck intrekken** bij Instellingen ▸ Account en gegevens ▸
+  Privacy met de schakelaar **Foto’s van de lichaamscheck naar Claude sturen**. Wanneer u die uitzet
+  en bevestigt met **Intrekken**, worden er geen lichaamsfoto's meer verzonden: foto's van een check
+  die nog niet zijn verzonden, worden niet verzonden, en de volgende check vraagt het opnieuw
+  voordat er iets wordt verzonden (§3.7). U kunt de schakelaar daar weer aanzetten. Foto's die al
+  zijn verzonden, kunnen niet worden teruggehaald, maar de server bewaart er niets van (§3.7); voor
+  de tellers en het anonieme gebruikers-ID bij Supabase en voor de tijd dat Anthropic een verzoek
+  bewaart, gelden de termijnen in §7. Het intrekken verwijdert noch uw lichaamschecks, noch de
+  resultaten of bewaarde foto's ervan.
+- **Per lichaamscheck beslissen.** Ook met uw toestemming wordt er niets verzonden tenzij u een
+  check start en de foto's ervan neemt of kiest; in de app kunt u in plaats daarvan altijd een
+  check-in zonder foto vastleggen, en tijdens de inrichting kunt u **Later** of **Nee** kiezen. Uw
+  toestemming wordt alleen op uw telefoon vastgelegd; *Lokale trainingsgegevens verwijderen*
+  verwijdert die, en Ranked vraagt het dan opnieuw vóór de volgende check. U kunt een lichaamscheck
+  in de app verwijderen, waarmee ook het resultaat en de bewaarde foto's ervan worden verwijderd, of
+  alleen de foto's ervan verwijderen.
+- **De toegang tot Apple Health stopzetten** bij Instellingen ▸ Gezondheid-app of in de Gezondheid-app (§2.1),
   en **de cameratoegang stopzetten** in de iOS-instellingen.
 - **Lokale trainingsgegevens verwijderen** bij Instellingen ▸ Account en gegevens ▸ *Lokale trainingsgegevens verwijderen*,
   of de app verwijderen. Dit verwijdert de lokale gegevens van de app, inclusief uw lichaamscijfers,

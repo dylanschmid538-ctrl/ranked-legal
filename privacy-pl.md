@@ -110,9 +110,8 @@ niczego nie zapisuje w Apple Health.
   możesz je zmienić. Liczby, które potwierdzisz, są zapisywane tak jak liczby wpisane przez Ciebie
   samego (§2). Sama data urodzenia nie jest zapisywana.
 - **Wartości snu i tętna, podczas konfiguracji lub w sekcji Ciało (Body).** Jeśli dotkniesz
-  **Connect Apple Health** (Połącz z Apple Health) na odpowiedniej stronie konfiguracji, połączysz
-  Apple Health w sekcji Ciało albo włączysz **Read values from
-  Apple Health** (Odczytuj wartości z Apple Health) w Ustawienia ▸ Apple Health, Ranked prosi o
+  **Połącz Apple Health** na odpowiedniej stronie konfiguracji, połączysz
+  Apple Health w sekcji Ciało albo włączysz **Odczytuj wartości z Apple Health** w Ustawienia ▸ Apple Health, Ranked prosi o
   odczyt Twojego snu (czas trwania i godziny), tętna spoczynkowego oraz zmienności rytmu serca
   (HRV). Odczytuje wartości z mniej więcej ostatnich sześciu tygodni i pokazuje je razem z oceną
   regeneracji, która jest obliczana w telefonie. Wartości te są przechowywane tylko w pamięci
@@ -138,7 +137,7 @@ pierwszym razie:
   możesz też wybrać zdjęcie z biblioteki.
 - **Aby zrobić zdjęcia do analizy sylwetki**, podczas konfiguracji lub w aplikacji. Zdjęcia są
   wysyłane do oszacowania, tak jak opisano w §3.7, i są zapisywane w Twoim telefonie tylko wtedy,
-  gdy wybierzesz **Keep photo**. Gdy ustawiasz kadr zdjęcia, obraz z aparatu jest sprawdzany w
+  gdy wybierzesz **Zachowaj zdjęcie**. Gdy ustawiasz kadr zdjęcia, obraz z aparatu jest sprawdzany w
   telefonie pod kątem Twojej pozy i oświetlenia; nic z tego sprawdzenia nie jest wysyłane. Zamiast
   tego możesz też wybrać zdjęcia z biblioteki.
 
@@ -167,7 +166,7 @@ używana. Aplikacja wysyła do niego ustaloną listę zdarzeń:
   (tylko jego nazwa w aplikacji, bez liczby i bez wartości dotyczącej ciała), czy rozpocząłeś(-ęłaś)
   test siły, jak odpowiedziałeś(-aś), gdy aplikacja powiedziała, czy Twój cel jest realny w
   wybranym czasie, czy zmieniłeś(-aś) proponowane cele kaloryczne i białkowe (tylko tak lub nie),
-  czy dotknąłeś(-ęłaś) **Connect Apple Health** na odpowiedniej stronie konfiguracji, którą pierwszą
+  czy dotknąłeś(-ęłaś) **Połącz Apple Health** na odpowiedniej stronie konfiguracji, którą pierwszą
   sesję wybrałeś(-aś), czy włączyłeś(-aś) przypomnienia oraz czy złożyłeś(-aś) obietnicę na końcu
   konfiguracji. Wymiary ciała, Twoja płeć, zdjęcia ciała, oszacowanie, sam poziom tkanki
   tłuszczowej, liczby kalorii lub białka i dowolny tekst nigdy nie są jego częścią;
@@ -238,7 +237,7 @@ Dane kontaktowe z opinii nie są przekazywane do PostHog.
 jednorazowo w przypadku istniejących sportowców, którzy jeszcze nie zdecydowali, Ranked pyta o to
 jeden raz. Ten jeden wybór obejmuje zarówno udostępnianie aktywności w aplikacji, jak i powiązanie
 jej z Twoim okresem próbnym i subskrypcją, i ekran to mówi. Później możesz niezależnie zmienić
-udostępnianie użycia i powiązanie z subskrypcją w Ustawienia ▸ Konto i dane (Account and data).
+udostępnianie użycia i powiązanie z subskrypcją w Ustawienia ▸ Konto i dane.
 Wyłączenie udostępniania użycia zatrzymuje nowe zdarzenia i zamyka połączenie analityczne;
 wyłączenie samego powiązania z subskrypcją zatrzymuje nowe zdarzenia powiązane. Wybory są
 zapisywane na Twoim urządzeniu i przetrwają aktualizacje aplikacji. Wycofanie zgody nie usuwa
@@ -325,8 +324,8 @@ Do serwerów Open Food Facts stosuje się jego własna polityka prywatności.
 
 ### 3.6 Zdjęcie posiłku i opis posiłku (Supabase i Anthropic)
 
-Jeśli obszar żywienia jest włączony, możesz zapisać posiłek ze zdjęcia (**Photo**, czyli Zdjęcie)
-albo opisać go słowami (**Text**, czyli Tekst). Przed pierwszym zdjęciem Ranked informuje Cię:
+Jeśli obszar żywienia jest włączony, możesz zapisać posiłek ze zdjęcia (**Zdjęcie**)
+albo opisać go słowami (**Tekst**). Przed pierwszym zdjęciem Ranked informuje Cię:
 „Twoje zdjęcie lub opis jest wysyłane do Claude, usługi AI firmy Anthropic, aby rozpoznać jedzenie.
 Ranked nie zapisuje żadnego z nich. Zgodę możesz wycofać w Ustawieniach.” Zdjęcie jest wysyłane
 dopiero po dotknięciu **Wyślij zdjęcie**. Jeśli dotkniesz **Anuluj**, nic nie jest wysyłane. Jak
@@ -400,20 +399,26 @@ sześciu regionów ciała (barki, klatka piersiowa, plecy, ręce, brzuch i nogi)
 podczas konfiguracji, zanim wybierzesz swój początkowy poziom tkanki tłuszczowej, a później w
 aplikacji, gdzie Ranked co cztery tygodnie proponuje nową analizę. Jest oferowana tylko wtedy, gdy
 wiek podany w konfiguracji wynosi 18 lat lub więcej. Jest dobrowolna: podczas konfiguracji możesz
-dotknąć **Później**, **Nie** lub **Continue without a scan** albo wybrać poziom samodzielnie; w
-aplikacji zamiast tego zawsze możesz zapisać kontrolę sylwetki bez zdjęć (**Log without a photo**).
+dotknąć **Później**, **Nie** lub **Kontynuuj bez oceny** albo wybrać poziom samodzielnie; w
+aplikacji zamiast tego zawsze możesz zapisać kontrolę sylwetki bez zdjęć (**Zapisz bez zdjęcia**).
 
 Zanim cokolwiek zostanie wysłane, strona informuje Cię, dokąd trafiają zdjęcia: „Your photos and
 your sex go to Anthropic’s AI service Claude in the USA.” — albo, jeśli nie podałeś(-aś) płci,
 „Your photos go to Anthropic’s AI service Claude in the USA.” — oraz że Ranked zachowuje zdjęcie
-tylko wtedy, gdy zdecydujesz się je zachować, i tylko na tym iPhonie. Podczas konfiguracji ta strona
-pojawia się przed skanowaniem, a aparat otwiera się dopiero po dotknięciu **Zrób zdjęcie** (na
-urządzeniu bez aparatu przycisk nazywa się **Dodaj zdjęcie** i otwiera bibliotekę zdjęć). W aplikacji strona pojawia się przed Twoją pierwszą analizą, chyba że
-wykonałeś(-aś) już jedną podczas konfiguracji, a Ty wyrażasz akceptację przyciskiem **Dalej**;
-Ranked odnotowuje to w Twoim telefonie i kolejne analizy otwiera od razu z aparatem. iOS prosi o
-dostęp do aparatu przy pierwszym otwarciu aparatu; możesz też wybrać zdjęcia z biblioteki. Zdjęcia
-są wysyłane dopiero wtedy, gdy je zrobisz lub wybierzesz i odpowiesz, czy je zachować. Zrobienie lub
-wybranie zdjęć do analizy jest Twoją zgodą na tę analizę; bez niej nic nie jest wysyłane.
+tylko wtedy, gdy zdecydujesz się je zachować, i tylko na tym iPhonie. Następnie Ranked prosi o Twoją
+wyraźną zgodę; bez niej nic nie jest wysyłane. Podczas konfiguracji ta strona pojawia się przed
+skanowaniem: gdy dotkniesz **Zrób zdjęcie** (na urządzeniu bez aparatu przycisk nazywa się **Dodaj zdjęcie** i otwiera bibliotekę zdjęć) albo **Wybierz istniejące zdjęcie**, najpierw pojawia się
+pytanie: „Twoje zdjęcia i Twoja płeć są wysyłane do Claude, usługi AI firmy Anthropic w USA, aby
+oszacować Twój poziom tkanki tłuszczowej. Zgodę możesz wycofać w Ustawieniach.” — albo, jeśli nie
+podałeś(-aś) płci, to samo bez „i Twoja płeć” — a Ty wyrażasz zgodę przyciskiem **Wyślij zdjęcia do Claude**; dopiero wtedy otwiera się aparat lub Twoja biblioteka. W aplikacji strona pojawia się
+przed Twoją pierwszą analizą, chyba że wyraziłeś(-aś) już zgodę podczas konfiguracji, a Ty wyrażasz
+zgodę przyciskiem **Wyślij zdjęcia do Claude**. Ranked odnotowuje Twoją zgodę w Twoim telefonie i
+kolejne analizy otwiera od razu z aparatem, dopóki nie wycofasz jej w Ustawieniach (§8); potem
+następna analiza pyta ponownie. Jeśli wykonałeś(-aś) analizę sylwetki, zanim Ranked zadał to
+pytanie, ta zapisana analiza jest uznawana za Twoją zgodę, a Ranked odnotowuje ją w ten sam sposób.
+iOS prosi o dostęp do aparatu przy pierwszym otwarciu aparatu; możesz też wybrać zdjęcia z
+biblioteki. Zdjęcia są wysyłane dopiero wtedy, gdy je zrobisz lub wybierzesz i odpowiesz, czy je
+zachować, i tylko dopóki Twoja zgoda jest odnotowana w Twoim telefonie.
 
 Gdy ustawiasz kadr zdjęcia, Ranked sprawdza w telefonie Twoją pozę i oświetlenie na obrazie z
 aparatu. Przy kolejnej analizie pokazuje przez aparat Twoje ostatnio zachowane zdjęcia, abyś
@@ -459,8 +464,8 @@ Co dzieje się ze zdjęciami z analizy sylwetki:
   tłuszczowej, mocne strony i obszary priorytetowe, uwagi treningowe dla poszczególnych regionów,
   informację, czy było zdjęcie z tyłu, oraz Twoją rangę treningową i Power Level w tym momencie, aby można było porównać z nim następną analizę; a
   także kontrolę sylwetki (§2). Analiza z konfiguracji jest zapisywana dopiero wtedy, gdy ukończysz
-  konfigurację. Zdjęcia są zapisywane tylko wtedy, gdy wybierzesz **Keep photo**; są wtedy
-  przechowywane tak jak Twoje zdjęcia postępów (§2). Jeśli wybierzesz **Don’t keep**, zdjęcia nigdy
+  konfigurację. Zdjęcia są zapisywane tylko wtedy, gdy wybierzesz **Zachowaj zdjęcie**; są wtedy
+  przechowywane tak jak Twoje zdjęcia postępów (§2). Jeśli wybierzesz **Nie zachowuj**, zdjęcia nigdy
   nie są zapisywane w pamięci masowej Twojego telefonu: Ranked trzyma je tylko w pamięci aplikacji,
   dopóki ich potrzebuje (do czasu nadejścia odpowiedzi, aby można je było wysłać ponownie po błędzie,
   a podczas konfiguracji do jej ukończenia), a następnie je odrzuca.
@@ -535,7 +540,7 @@ otwierasz.
 | Dane z Apple Health (§2.1) | Twoja zgoda, której udzielasz w zezwoleniu iOS i którą możesz tam w każdej chwili wycofać. Dane są przetwarzane wyłącznie na Twoim urządzeniu. |
 | Aparat (§2.2) | Twoja prośba: sam uruchamiasz aparat i zezwalasz na niego w iOS. Obraz kodu kreskowego jest przetwarzany wyłącznie na Twoim urządzeniu. |
 | Zdjęcie posiłku i opis posiłku (§3.6) | Twoja zgoda, której udzielasz przed pierwszym zdjęciem i którą możesz w każdej chwili wycofać w Ustawieniach, zob. §8 |
-| Analiza sylwetki: oszacowanie tkanki tłuszczowej na podstawie zdjęć (§3.7) | Twoja wyraźna zgoda, której udzielasz na stronie przed zdjęciami: podczas konfiguracji, robiąc lub wybierając tam zdjęcia; w aplikacji przyciskiem **Dalej** przed Twoją pierwszą analizą (chyba że wykonałeś(-aś) już jedną podczas konfiguracji), a następnie robiąc lub wybierając zdjęcia do każdej analizy. Ponieważ zdjęcia, oszacowanie, mocne strony i obszary priorytetowe oraz uwagi treningowe dotyczą Twojego ciała, traktujemy je jako dane dotyczące zdrowia: art. 9 ust. 2 lit. a RODO; według revDSG jako wrażliwe dane osobowe (art. 6 ust. 7 lit. a revDSG). |
+| Analiza sylwetki: oszacowanie tkanki tłuszczowej na podstawie zdjęć (§3.7) | Twoja wyraźna zgoda, której udzielasz przyciskiem **Wyślij zdjęcia do Claude**, zanim jakiekolwiek zdjęcia zostaną wysłane: podczas konfiguracji w pytaniu, zanim otworzy się aparat lub Twoja biblioteka; w aplikacji na stronie przed Twoją pierwszą analizą (chyba że udzieliłeś(-aś) jej już podczas konfiguracji). Możesz ją wycofać w każdej chwili w Ustawieniach, zob. §8. Ponieważ zdjęcia, oszacowanie, mocne strony i obszary priorytetowe oraz uwagi treningowe dotyczą Twojego ciała, traktujemy je jako dane dotyczące zdrowia: art. 9 ust. 2 lit. a RODO; według revDSG jako wrażliwe dane osobowe (art. 6 ust. 7 lit. a revDSG). |
 
 **Obowiązują tu dwa porządki prawne, nie jeden.** Ranked jest prowadzony ze Szwajcarii, więc to
 zrewidowana szwajcarska federalna ustawa o ochronie danych (**revDSG**, obowiązująca od września
@@ -623,27 +628,35 @@ aplikację.
 
 Możesz w każdej chwili:
 
-- **Wycofać zgodę na analitykę** w Ustawienia ▸ Konto i dane (Account and data). Natychmiast
+- **Wycofać zgodę na analitykę** w Ustawienia ▸ Konto i dane. Natychmiast
   zatrzymuje to nowe zdarzenia analityczne, bez konieczności podawania przyczyny. Możesz zamiast
   tego wyłączyć tylko powiązanie użycia z subskrypcją; zatrzymuje to nowe zdarzenia powiązane,
   podczas gdy udostępnianie użycia pozostaje włączone. Żadne z tych działań nie anuluje Twojej
   subskrypcji ani automatycznie nie usuwa zdarzeń już wysłanych.
-- **Wycofać zgodę na zdjęcia posiłków i opisy posiłków** w Ustawienia ▸ Konto i dane (Account and
-  data) ▸ Prywatność przełącznikiem **Wysyłaj zdjęcia posiłków i opisy do Claude**. Po jego
+- **Wycofać zgodę na zdjęcia posiłków i opisy posiłków** w Ustawienia ▸ Konto i dane ▸ Prywatność przełącznikiem **Wysyłaj zdjęcia posiłków i opisy do Claude**. Po jego
   wyłączeniu żadne zdjęcie posiłku ani opis posiłku nie jest już wysyłane: opisy są wtedy
   odczytywane w Twoim telefonie, a Ranked pyta ponownie przed następnym zdjęciem. Zdjęcie lub opis,
   które są w tym momencie przesyłane, są nadal wysyłane. Twój anonimowy identyfikator użytkownika w
   Supabase pozostaje i jest usuwany po upływie okresów z §7.
-- **Zdecydować przy każdej analizie sylwetki.** Nic nie jest wysyłane, dopóki nie rozpoczniesz
-  analizy i nie zrobisz lub nie wybierzesz jej zdjęć; w aplikacji zamiast tego zawsze możesz zapisać
-  kontrolę sylwetki bez zdjęcia, a podczas konfiguracji możesz wybrać **Później** lub **Nie**. Twoja
-  akceptacja przed pierwszą analizą w aplikacji jest odnotowywana wyłącznie w Twoim telefonie; *Usuń
-  lokalne dane treningowe* ją usuwa, a Ranked pyta wtedy ponownie przed następną analizą. Wysłanych
-  zdjęć nie da się odwołać, ale serwer nic z nich nie przechowuje (§3.7). Możesz usunąć analizę
-  sylwetki w aplikacji, co usuwa też jej wynik i zachowane zdjęcia, albo usunąć tylko jej zdjęcia.
+- **Wycofać zgodę na analizę sylwetki** w Ustawienia ▸ Konto i dane ▸ Prywatność
+  przełącznikiem **Wysyłaj zdjęcia z oceny sylwetki do Claude**. Gdy go wyłączysz i potwierdzisz
+  przyciskiem **Cofnij**, żadne zdjęcia ciała nie są już wysyłane: zdjęcia analizy, które nie
+  zostały jeszcze wysłane, nie są wysyłane, a następna analiza pyta ponownie, zanim cokolwiek
+  zostanie wysłane (§3.7). Możesz tam ponownie włączyć przełącznik. Zdjęć już wysłanych nie da się
+  odwołać, ale serwer nic z nich nie przechowuje (§3.7); dla liczników i anonimowego identyfikatora
+  użytkownika w Supabase oraz dla czasu, przez który Anthropic przechowuje żądanie, obowiązują
+  okresy z §7. Wycofanie zgody nie usuwa Twoich analiz sylwetki, ich wyników ani ich zachowanych
+  zdjęć.
+- **Zdecydować przy każdej analizie sylwetki.** Nawet przy Twojej zgodzie nic nie jest wysyłane,
+  dopóki nie rozpoczniesz analizy i nie zrobisz lub nie wybierzesz jej zdjęć; w aplikacji zamiast
+  tego zawsze możesz zapisać kontrolę sylwetki bez zdjęcia, a podczas konfiguracji możesz wybrać
+  **Później** lub **Nie**. Twoja zgoda jest odnotowywana wyłącznie w Twoim telefonie; *Usuń lokalne
+  dane treningowe* ją usuwa, a Ranked pyta wtedy ponownie przed następną analizą. Możesz usunąć
+  analizę sylwetki w aplikacji, co usuwa też jej wynik i zachowane zdjęcia, albo usunąć tylko jej
+  zdjęcia.
 - **Zatrzymać dostęp do Apple Health** w Ustawienia ▸ Apple Health lub w aplikacji Zdrowie (§2.1)
   oraz **zatrzymać dostęp do aparatu** w Ustawieniach iOS.
-- **Usunąć lokalne dane treningowe** w Ustawienia ▸ Konto i dane (Account and data) ▸ *Usuń lokalne
+- **Usunąć lokalne dane treningowe** w Ustawienia ▸ Konto i dane ▸ *Usuń lokalne
   dane treningowe* albo usunąć aplikację. Usuwa to lokalne zapisy aplikacji, w tym Twoje wymiary
   ciała, kontrole sylwetki, wyniki Twoich analiz sylwetki, wpisy o żywieniu, pamięć podręczną
   wyszukiwań produktów, Twoją odpowiedź na pytanie „How did you find Ranked?” i Twoje zdjęcia; nie

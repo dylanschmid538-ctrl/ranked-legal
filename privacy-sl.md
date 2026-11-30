@@ -101,15 +101,13 @@ Izbris aplikacije izbriše vse to iz naprave. Obnoviti tega ne moremo, ker tega 
 Ranked lahko iz aplikacije Apple Health bere dve vrsti podatkov. Pred tem od sistema iOS zahteva
 vaše dovoljenje in v Apple Health ničesar ne zapisuje.
 
-- **Vaše številke, med nastavitvijo.** Če se na zaslonu za vaše številke dotaknete **Uvozi iz Apple
-  Health** (Import from Apple Health), Ranked zahteva dovoljenje za branje vašega datuma rojstva,
+- **Vaše številke, med nastavitvijo.** Če se na zaslonu za vaše številke dotaknete **Import from Apple Health** (Uvozi iz Apple Health), Ranked zahteva dovoljenje za branje vašega datuma rojstva,
   višine in teže. Prebere jih enkrat, izračuna vašo starost v polnih letih in izpolni vaše številke.
   Še vedno jih lahko spremenite. Številke, ki jih potrdite, se shranijo enako kot številke, ki jih
   vnesete sami (§2). Vaš datum rojstva sam se ne shrani.
-- **Spanje in srčne vrednosti, med nastavitvijo ali pod Telo** (Body). Če se dotaknete **Connect
-  Apple Health** (Poveži Apple Health) na strani nastavitve zanj, tam povežete Apple Health pod
-  Telo ali vklopite **Preberi vrednosti iz Apple Health** (Read values from Apple Health) v
-  Nastavitve ▸ Apple Health, Ranked zahteva dovoljenje za branje vašega spanja (trajanje in časi), vašega srčnega utripa v mirovanju in variabilnosti
+- **Spanje in srčne vrednosti, med nastavitvijo ali pod Telo** (Body). Če se dotaknete **Connect Apple Health** (Poveži Apple Health) na strani nastavitve zanj, tam povežete Apple Health pod
+  Telo ali vklopite **Read values from Apple Health** (Preberi vrednosti iz Apple Health) v
+  Settings ▸ Apple Health, Ranked zahteva dovoljenje za branje vašega spanja (trajanje in časi), vašega srčnega utripa v mirovanju in variabilnosti
   vašega srčnega utripa (HRV). Prebere vrednosti približno zadnjih šestih tednov in jih prikaže
   skupaj z oceno regeneracije, ki se izračuna v vašem telefonu. Te vrednosti se hranijo samo v
   pomnilniku aplikacije, medtem ko teče: Ranked jih ne shranjuje, pripomočki pa jih ne prikazujejo.
@@ -117,8 +115,7 @@ vaše dovoljenje in v Apple Health ničesar ne zapisuje.
 
 Ranked podatkov iz aplikacije Apple Health ne pošilja ne nam, ne analitični storitvi, ne nikomur
 drugemu in jih ne shranjuje v iCloud. Dostop lahko kadar koli umaknete v aplikaciji Zdravje (Health)
-(Profil ▸ Aplikacije ▸ Ranked; Profile ▸ Apps ▸ Ranked), branje pa lahko izklopite v Nastavitve ▸
-Apple Health.
+(Profil ▸ Aplikacije ▸ Ranked; Profile ▸ Apps ▸ Ranked), branje pa lahko izklopite v Settings ▸ Apple Health.
 
 ### 2.2 Kamera
 
@@ -210,7 +207,7 @@ uporablja lokacijskih storitev vašega iPhona.
 zato se vprašanje postavi samo enkrat. Z vašo privolitvijo se pošlje z dogodkom tega koraka
 nastavitve, od takrat naprej pa ga aplikacija doda vsakemu poznejšemu dogodku
 (`acquisition_source`), da lahko vidimo, kako ljudje najdejo Ranked. Pošlje se samo kot del
-dogodkov: Ranked ga pri PostHogu ne nastavi kot lastnost profila. *Izbriši lokalne podatke o vadbi*
+dogodkov: Ranked ga pri PostHogu ne nastavi kot lastnost profila. *Delete local training data*
 (§8) shranjeni odgovor odstrani.
 
 **Česa ni zraven:** nobenega imena, nobenih kontaktnih podatkov iz obrazca za povratne informacije,
@@ -231,8 +228,7 @@ storitvi PostHog ne posredujejo.
 **Vaša izbira:** Analitika je privzeto izklopljena. Ko prvič odprete aplikacijo in enkrat za
 obstoječe športnike, ki se še niso odločili, vas Ranked vpraša enkrat. Ta ena izbira zajema deljenje
 dejavnosti v aplikaciji in njeno povezavo z vašim preizkusnim obdobjem in naročnino, kar zaslon tudi
-pove. Deljenje uporabe in povezavo z naročnino lahko pozneje neodvisno spremenite v Nastavitve ▸
-Račun in podatki (Account and data). Izklop deljenja uporabe ustavi nove dogodke in zapre analitično
+pove. Deljenje uporabe in povezavo z naročnino lahko pozneje neodvisno spremenite v Settings ▸ Account and data (Nastavitve ▸ Račun in podatki). Izklop deljenja uporabe ustavi nove dogodke in zapre analitično
 povezavo; izklop samo povezave z naročnino ustavi nove povezane dogodke. Izbire so shranjene v vaši
 napravi in preživijo posodobitve aplikacije. Umik samodejno ne izbriše že poslanih dogodkov.
 
@@ -249,7 +245,7 @@ in različica aplikacije. Vašo namestitev prepozna po naključnem identifikator
 in shrani v vašo napravo. RevenueCatu ne dajemo vašega imena, e-poštnega naslova ali katere koli
 druge identitete, in ker Ranked nima računov, tudi ni česa dati.
 
-Ko se dotaknete **Obnovi nakupe** (Restore Purchases), aplikacija Apple vpraša po nakupih, opravljenih
+Ko se dotaknete **Restore Purchases** (Obnovi nakupe), aplikacija Apple vpraša po nakupih, opravljenih
 z računom Apple, prijavljenim v napravi, in izid na enak način posreduje RevenueCatu.
 
 Pomoč pri naročninah se zagotavlja prek storitve RevenueCat Customer Center. Ko jo odprete,
@@ -285,7 +281,7 @@ brez zvoka in v zanki na isti strani. Ob nalaganju predvajalnika Google/YouTube 
 omrežni naslov in podatke o zahtevi brskalnika/predvajalnika, stalni ID videoposnetka ter referer
 aplikacije, ki označuje Ranked. Ranked ne doda vašega imena, telesnih mer, dnevnika vadbe, načrta
 vadbe, identifikatorja PostHog ali identifikatorja RevenueCat. Vajo lahko uporabljate brez nalaganja
-videoposnetka. Ločena povezava **Oglej si na YouTubu** (Watch on YouTube) vas odpelje iz aplikacije
+videoposnetka. Ločena povezava **Watch on YouTube** (Oglej si na YouTubu) vas odpelje iz aplikacije
 Ranked. [Googlova politika zasebnosti](https://policies.google.com/privacy) opisuje njegovo obdelavo
 in hrambo; Ranked ne more izbrisati podatkov, ki jih hrani YouTube.
 
@@ -308,7 +304,7 @@ aplikacije, polja izdelka, ki jih aplikacija potrebuje, in isto oznako aplikacij
 Food Facts razkrije vaš omrežni naslov; ne vsebuje nobenega identifikatorja, nobenih telesnih
 podatkov in ničesar iz vaših dnevnikov. Najdeni izdelki se v vaši napravi hranijo v predpomnilniku
 največ 30 dni (največ 500 izdelkov), ki ni del vaših varnostnih kopij, zato isto iskanje v tem času
-ne potrebuje nove zahteve. *Izbriši lokalne podatke o vadbi* (§8) ta predpomnilnik odstrani.
+ne potrebuje nove zahteve. *Delete local training data* (§8) ta predpomnilnik odstrani.
 
 Za strežnike storitve Open Food Facts velja njena lastna politika zasebnosti.
 
@@ -396,15 +392,24 @@ Anthropic’s AI service Claude in the USA." (Vaše fotografije in vaš spol gre
 umetne inteligence Claude v ZDA.) — ali, če spola niste navedli, „Your photos go to Anthropic’s AI
 service Claude in the USA." (Vaše fotografije gredo Anthropicovi storitvi umetne inteligence Claude
 v ZDA.) — in da Ranked fotografijo obdrži samo, če se odločite, da jo obdržite, in sicer samo v tem
-telefonu iPhone. Med nastavitvijo je ta stran pred skeniranjem, kamera pa se odpre šele, ko se
-dotaknete **Take photo** (Posnemi fotografijo) (v napravi brez kamere gumb piše **Add photo**
-(Dodaj fotografijo) in ponudi vašo knjižnico fotografij). V
-aplikaciji je stran pred vašo prvo analizo, razen če ste eno že opravili med nastavitvijo, strinjate
-pa se s **Continue** (Nadaljuj); Ranked to zabeleži v vašem telefonu in poznejše analize odpre
-neposredno s kamero. Sistem iOS zahteva dostop do kamere, ko se kamera prvič odpre; fotografije
-lahko izberete tudi iz svoje knjižnice. Fotografije se pošljejo šele, ko ste jih posneli ali izbrali
-in odgovorili, ali jih želite obdržati. To, da posnamete ali izberete fotografije analize, je vaša
-privolitev za to analizo; brez tega se ne pošlje nič.
+telefonu iPhone. Nato Ranked zahteva vašo izrecno privolitev; brez nje se ne pošlje nič. Med
+nastavitvijo je ta stran pred skeniranjem: ko se dotaknete **Take photo** (Posnemi fotografijo) (v
+napravi brez kamere gumb piše **Add photo** (Dodaj fotografijo) in ponudi vašo knjižnico fotografij)
+ali **Choose an existing photo** (Izberi obstoječo fotografijo), se najprej pojavi vprašanje: „Your
+photos and your sex are sent to Claude, Anthropic’s AI service in the USA, to estimate your body
+fat. You can withdraw consent in Settings." (Vaše fotografije in vaš spol se pošljejo storitvi
+Claude, Anthropicovi storitvi umetne inteligence v ZDA, da se oceni vaša telesna maščoba. Privolitev
+lahko umaknete v Nastavitvah.) — ali, če spola niste navedli, isto vprašanje brez „and your sex" (in
+vaš spol) — in se strinjate s **Send photos to Claude** (Pošlji fotografije storitvi Claude); šele
+nato se odpre kamera ali vaša knjižnica. V aplikaciji je stran pred vašo prvo analizo, razen če ste
+privolitev že dali med nastavitvijo, strinjate pa se s **Send photos to Claude** (Pošlji fotografije
+storitvi Claude); Ranked vašo privolitev zabeleži v vašem telefonu in poznejše analize odpre
+neposredno s kamero, dokler je ne umaknete v Nastavitvah (§8); po tem vas naslednja analiza znova
+vpraša. Če ste analizo telesa opravili, preden je Ranked zastavil to vprašanje, ta shranjena analiza
+šteje kot vaša privolitev, Ranked pa to zabeleži enako. Sistem iOS zahteva dostop do kamere, ko se
+kamera prvič odpre; fotografije lahko izberete tudi iz svoje knjižnice. Fotografije se pošljejo
+šele, ko ste jih posneli ali izbrali in odgovorili, ali jih želite obdržati, in samo dokler je vaša
+privolitev zabeležena v vašem telefonu.
 
 Medtem ko se postavljate za fotografijo, Ranked v vašem telefonu na sliki kamere preveri vašo držo
 in svetlobo. Pri poznejši analizi vam skozi kamero prikaže vaše zadnje obdržane fotografije, da se
@@ -455,8 +460,7 @@ Kaj se zgodi s fotografijami analize telesa:
   znova, med nastavitvijo pa dokler je ne zaključite), nato pa jih zavrže.
 - Ko Ranked ustvari naslednje tedne vašega načrta vadbe, uporabi področja za napredek iz vaše
   najnovejše analize, v vašem telefonu.
-- Če se med nastavitvijo, medtem ko se fotografije analizirajo, dotaknete **Choose the stage
-  myself** (Stopnjo izberem sam), Ranked preneha čakati na odgovor. Fotografije, ki so telefon že
+- Če se med nastavitvijo, medtem ko se fotografije analizirajo, dotaknete **Choose the stage myself** (Stopnjo izberem sam), Ranked preneha čakati na odgovor. Fotografije, ki so telefon že
   zapustile, se lahko še vedno analizirajo, vendar Ranked odgovor zavrže.
 - Strežniška funkcija fotografij, vašega spola ali odgovora ne shranjuje in jih ne zapisuje v svoj
   dnevnik. Njen dnevnik za vsak klic vsebuje samo stanje rezultata, trajanje in porabljeno količino
@@ -519,7 +523,7 @@ in, tako kot za vsak del aplikacije, katere njene zaslone odprete.
 | Podatki iz aplikacije Apple Health (§2.1) | Vaša privolitev, ki jo date v dovoljenju sistema iOS in jo tam lahko kadar koli umaknete. Podatki se obdelujejo samo v vaši napravi. |
 | Kamera (§2.2) | Vaša zahteva: kamero zaženete sami in jo dovolite v sistemu iOS. Slika črtne kode se obdela samo v vaši napravi. |
 | Fotografija obroka in opis obroka (§3.6) | Vaša privolitev, ki jo date pred prvo fotografijo in jo lahko kadar koli umaknete v Nastavitvah, glejte §8 |
-| Analiza telesa: ocena telesne maščobe iz fotografij (§3.7) | Vaša izrecna privolitev, ki jo date na strani pred fotografijami: med nastavitvijo tako, da tam posnamete ali izberete fotografije; v aplikaciji s **Continue** (Nadaljuj) pred vašo prvo analizo (razen če ste eno že opravili med nastavitvijo) in nato tako, da posnamete ali izberete fotografije vsake analize. Ker se fotografije, ocena, močne točke in področja za napredek ter vadbene opombe nanašajo na vaše telo, jih obravnavamo kot podatke o zdravju: člen 9(2)(a) GDPR; po revDSG kot občutljive osebne podatke (člen 6(7)(a) revDSG). |
+| Analiza telesa: ocena telesne maščobe iz fotografij (§3.7) | Vaša izrecna privolitev, ki jo date s **Send photos to Claude** (Pošlji fotografije storitvi Claude), preden se pošlje katera koli fotografija: med nastavitvijo v vprašanju, preden se odpre kamera ali vaša knjižnica; v aplikaciji na strani pred vašo prvo analizo (razen če ste jo že dali med nastavitvijo). Umaknete jo lahko kadar koli v Nastavitvah, glej §8. Ker se fotografije, ocena, močne točke in področja za napredek ter vadbene opombe nanašajo na vaše telo, jih obravnavamo kot podatke o zdravju: člen 9(2)(a) GDPR; po revDSG kot občutljive osebne podatke (člen 6(7)(a) revDSG). |
 
 **Tu veljata dva pravna reda, ne eden.** Ranked se upravlja iz Švice, zato to obdelavo ureja
 prenovljeni švicarski zvezni zakon o varstvu podatkov (**revDSG**, v veljavi od septembra 2023).
@@ -584,7 +588,7 @@ samo tisto, kar opisujeta §2 in §3.7. Pri Supabase samodejni zagon enkrat na d
   po tem, ko je bil ustvarjen. Naslednja analiza telesa se nato prijavi z novim.
 
 Ta obdobja predpostavljajo, da dnevni zagon uspe; če kateri spodleti, naslednji zagon izbriše, kar
-je zapadlo. Če izberete *Izbriši lokalne podatke o vadbi*, Ranked poskusi anonimni ID uporabnika
+je zapadlo. Če izberete *Delete local training data*, Ranked poskusi anonimni ID uporabnika
 za fotografije obrokov in opise obrokov izbrisati prej (§8). Tehnični dnevniki Supabase se hranijo,
 kot je opisano v §3.6. Anthropic zahteve in odgovore izbriše v 30 dneh, z izjemami, opisanimi v §3.6.
 
@@ -603,33 +607,36 @@ aplikacije.
 
 Kadar koli lahko:
 
-- **Umaknete privolitev v analitiko** v Nastavitve ▸ Račun in podatki. To takoj ustavi nove
+- **Umaknete privolitev v analitiko** v Settings ▸ Account and data. To takoj ustavi nove
   analitične dogodke, ne da bi bilo treba navesti razlog. Namesto tega lahko izklopite samo povezavo
   med uporabo in naročnino; to ustavi nove povezane dogodke, medtem ko deljenje uporabe ostane
   vklopljeno. Nobeno dejanje ne prekliče vaše naročnine in samodejno ne izbriše že poslanih
   dogodkov.
-- **Umaknete privolitev za fotografije obrokov in opise obrokov** v Nastavitve ▸ Račun in podatki ▸
-  Zasebnost (Privacy) s stikalom **Send photos and descriptions to Claude** (Pošlji fotografije in
+- **Umaknete privolitev za fotografije obrokov in opise obrokov** v Settings ▸ Account and data ▸ Privacy (Nastavitve ▸ Račun in podatki ▸ Zasebnost) s stikalom **Send photos and descriptions to Claude** (Pošlji fotografije in
   opise storitvi Claude). Ko ga izklopite, se nobena fotografija obroka ali opis obroka ne pošilja
   več: opisi se nato preberejo v vašem telefonu, Ranked pa vas pred naslednjo fotografijo znova
   vpraša. Fotografija ali opis, ki se v tistem trenutku nalaga, se še vedno pošlje. Vaš anonimni ID
   uporabnika pri Supabase ostane in se izbriše po obdobjih iz §7.
-- **Odločite o vsaki analizi telesa.** Nič se ne pošlje, razen če zaženete analizo ter posnamete ali
-  izberete njene fotografije; v aplikaciji lahko namesto tega vedno zabeležite telesno kontrolo brez
-  fotografije, med nastavitvijo pa lahko izberete **Later** (Pozneje) ali **No** (Ne). Vaše
-  strinjanje pred prvo analizo v aplikaciji se zabeleži samo v vašem telefonu; *Izbriši lokalne
-  podatke o vadbi* ga odstrani, Ranked pa vas nato pred naslednjo analizo znova vpraša. Poslanih
-  fotografij ni mogoče priklicati nazaj, vendar strežnik od njih ne hrani ničesar (§3.7). Analizo
+- **Umaknete privolitev za analizo telesa** v Settings ▸ Account and data ▸ Privacy (Nastavitve ▸ Račun in podatki ▸ Zasebnost) s
+  stikalom **Send body check photos to Claude** (Pošlji fotografije analize telesa storitvi Claude).
+  Ko ga izklopite in potrdite z **Withdraw** (Umakni), se fotografije telesa ne pošiljajo več:
+  fotografije analize, ki še niso poslane, se ne pošljejo, naslednja analiza pa vas pred pošiljanjem
+  česar koli znova vpraša (§3.7). Stikalo lahko tam znova vklopite. Poslanih fotografij ni mogoče
+  priklicati nazaj, vendar strežnik od njih ne hrani ničesar (§3.7); za števce in anonimni ID
+  uporabnika pri Supabase ter za čas, ki ga Anthropic hrani zahtevo, veljajo obdobja iz §7. Umik
+  privolitve ne izbriše vaših analiz telesa, njihovih rezultatov ali njihovih obdržanih fotografij.
+- **Odločite o vsaki analizi telesa.** Tudi z vašo privolitvijo se nič ne pošlje, razen če zaženete
+  analizo ter posnamete ali izberete njene fotografije; v aplikaciji lahko namesto tega vedno
+  zabeležite telesno kontrolo brez fotografije, med nastavitvijo pa lahko izberete **Later**
+  (Pozneje) ali **No** (Ne). Vaša privolitev se zabeleži samo v vašem telefonu; *Delete local training data* jo odstrani, Ranked pa vas nato pred naslednjo analizo znova vpraša. Analizo
   telesa lahko v aplikaciji izbrišete, s čimer se izbrišeta tudi njen rezultat in njene obdržane
   fotografije, ali pa odstranite samo njene fotografije.
-- **Ustavite dostop do Apple Health** v Nastavitve ▸ Apple Health ali v aplikaciji Zdravje (Health)
+- **Ustavite dostop do Apple Health** v Settings ▸ Apple Health ali v aplikaciji Zdravje (Health)
   (§2.1) in **ustavite dostop do kamere** v Nastavitvah sistema iOS.
-- **Izbrišete lokalne podatke o vadbi** v Nastavitve ▸ Račun in podatki ▸ *Izbriši lokalne podatke o
-  vadbi* (Delete local training data) ali izbrišete aplikacijo. S tem se odstranijo lokalni zapisi
+- **Izbrišete lokalne podatke o vadbi** v Settings ▸ Account and data ▸ *Delete local training data* (Izbriši lokalne podatke o vadbi) ali izbrišete aplikacijo. S tem se odstranijo lokalni zapisi
   aplikacije, vključno z vašimi telesnimi številkami, telesnimi kontrolami, rezultati vaših analiz
   telesa, vnosi o prehrani, predpomnilnikom iskanj izdelkov, vašim odgovorom na „How did you find
-  Ranked?" in vašimi fotografijami; naročnine v trgovini App Store ne prekliče. *Izbriši lokalne
-  podatke o vadbi* odstrani tudi vašo privolitev za fotografije obrokov in opise obrokov, vaše
+  Ranked?" in vašimi fotografijami; naročnine v trgovini App Store ne prekliče. *Delete local training data* odstrani tudi vašo privolitev za fotografije obrokov in opise obrokov, vaše
   strinjanje z analizo telesa, čakajoči opomnik na analizo telesa ter obe anonimni prijavi v
   Supabase (za obroke in za analizo telesa) iz naprave, Ranked pa takoj poskusi izbrisati anonimni
   ID uporabnika za obroke pri Supabase. Če to ne uspe, na primer brez omrežne povezave, veljajo

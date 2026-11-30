@@ -99,15 +99,14 @@ nemali.
 Ranked môže čítať dva druhy údajov z Apple Health. Najprv požiada systém iOS o vaše
 povolenie a do Apple Health nič nezapisuje.
 
-- **Vaše čísla, počas nastavenia.** Ak na obrazovke pre vaše čísla klepnete na **Importovať z
-  aplikácie Zdravie**, Ranked požiada o prečítanie vášho dátumu narodenia, výšky a hmotnosti.
+- **Vaše čísla, počas nastavenia.** Ak na obrazovke pre vaše čísla klepnete na **Importovať z aplikácie Zdravie**, Ranked požiada o prečítanie vášho dátumu narodenia, výšky a hmotnosti.
   Prečíta ich raz, vypočíta váš vek v celých rokoch a vyplní vaše čísla. Stále ich môžete zmeniť.
   Čísla, ktoré potvrdíte, sa uložia ako čísla, ktoré zadáte sami (§2). Samotný dátum narodenia sa
   neukladá.
 - **Hodnoty spánku a srdca, počas nastavenia alebo v sekcii Telo.** Ak na príslušnej stránke
-  nastavenia klepnete na **Connect Apple Health** (Pripojiť Apple Health), pripojíte Apple Health v
-  sekcii Telo alebo v Nastaveniach ▸ Apple Health zapnete
-  **Čítať hodnoty z Apple Health** (Read values from Apple Health), Ranked požiada o prečítanie
+  nastavenia klepnete na **Pripojiť aplikáciu Zdravie**, pripojíte Apple Health v
+  sekcii Telo alebo v Nastaveniach ▸ Zdravie zapnete
+  **Čítať hodnoty z aplikácie Zdravie**, Ranked požiada o prečítanie
   vášho spánku (trvanie a časy), pokojovej srdcovej frekvencie a variability srdcovej frekvencie
   (HRV). Prečíta hodnoty zhruba za posledných šesť týždňov a zobrazí ich spolu s odhadom regenerácie,
   ktorý sa počíta vo vašom telefóne. Tieto hodnoty sa uchovávajú len v pamäti aplikácie, kým beží:
@@ -115,7 +114,7 @@ povolenie a do Apple Health nič nezapisuje.
 
 Ranked neodosiela žiadne údaje z Apple Health nám, analytickej službe ani nikomu inému a neukladá
 ich do iCloudu. Prístup môžete kedykoľvek odvolať v aplikácii Zdravie (Health) (Profil ▸ Aplikácie
-▸ Ranked; Profile ▸ Apps ▸ Ranked) a čítanie môžete vypnúť v Nastaveniach ▸ Apple Health.
+▸ Ranked; Profile ▸ Apps ▸ Ranked) a čítanie môžete vypnúť v Nastaveniach ▸ Zdravie.
 
 ### 2.2 Kamera
 
@@ -130,7 +129,7 @@ povolenie:
 - **Na nafotenie jedla**, ak v oblasti výživy zapisujete jedlo z fotky. Fotka sa odošle na
   analýzu, ako je opísané v §3.6, a neukladá sa. Namiesto toho môžete vybrať aj fotku z knižnice.
 - **Na zhotovenie fotiek analýzy postavy**, počas nastavenia alebo v aplikácii. Fotky sa odošlú na
-  odhad, ako je opísané v §3.7, a vo vašom telefóne sa uložia, len ak zvolíte **Keep photo**. Kým
+  odhad, ako je opísané v §3.7, a vo vašom telefóne sa uložia, len ak zvolíte **Ponechať fotku**. Kým
   fotku nastavujete do záberu, obraz z kamery sa vo vašom telefóne overuje z hľadiska vášho postoja
   a svetla; nič z tohto overenia sa neodosiela. Namiesto toho môžete vybrať aj fotky z knižnice.
 
@@ -158,7 +157,7 @@ používa. Aplikácia mu odosiela pevný zoznam udalostí:
   vybrali (len jeho názov v aplikácii, žiadne číslo a žiadna telesná hodnota), či ste začali test
   sily, ako ste odpovedali, keď vám aplikácia povedala, či je váš cieľ v zvolenom čase reálny, či
   ste zmenili navrhované ciele pre kalórie a bielkoviny (len áno alebo nie), či ste na príslušnej
-  stránke nastavenia klepli na **Connect Apple Health** (Pripojiť Apple Health), ktorý prvý tréning
+  stránke nastavenia klepli na **Pripojiť aplikáciu Zdravie**, ktorý prvý tréning
   ste zvolili, či ste zapli pripomienky a či ste na konci nastavenia dali sľub. Telesné miery, vaše
   pohlavie, fotky tela, odhad, samotná úroveň telesného tuku, čísla kalórií či bielkovín a voľný
   text nikdy nie sú súčasťou týchto údajov;
@@ -227,7 +226,7 @@ väzby sa PostHogu neodovzdávajú.
 športovcov, ktorí sa ešte nerozhodli, sa vás Ranked opýta jedenkrát. Táto jedna voľba zahŕňa
 zdieľanie aktivity v aplikácii aj jej prepojenie s vaším skúšobným obdobím a predplatným a obrazovka
 to uvádza. Neskôr môžete zdieľanie používania a prepojenie s predplatným meniť nezávisle v
-Nastaveniach ▸ Účet a údaje (Account and data). Vypnutie zdieľania používania zastaví nové udalosti
+Nastaveniach ▸ Účet a údaje. Vypnutie zdieľania používania zastaví nové udalosti
 a ukončí analytické spojenie; vypnutie len prepojenia s predplatným zastaví nové prepojené udalosti.
 Voľby sa ukladajú vo vašom zariadení a prežijú aktualizácie aplikácie. Odvolanie automaticky
 nevymaže už odoslané udalosti.
@@ -311,7 +310,7 @@ Na servery Open Food Facts sa vzťahujú jeho vlastné zásady ochrany súkromia
 
 ### 3.6 Fotka jedla a popis jedla (Supabase a Anthropic)
 
-Ak je oblasť výživy zapnutá, môžete zapísať jedlo z fotky (**Photo**, fotka) alebo ho opísať
+Ak je oblasť výživy zapnutá, môžete zapísať jedlo z fotky (**Fotka**) alebo ho opísať
 slovami (**Text**, popis). Pred prvou fotkou vám Ranked oznámi: „Tvoja fotka alebo popis sa odošle
 do Claude, AI služby spoločnosti Anthropic, ktorá rozpozná jedlo. Ranked neukladá ani jedno. Súhlas
 môžeš odvolať v Nastaveniach.“ Fotka sa odošle, až keď klepnete na **Odoslať fotku**. Ak klepnete
@@ -383,20 +382,27 @@ hrudník, chrbát, ruky, brucho a nohy). Môžete ju urobiť počas nastavenia, 
 východiskovú úroveň telesného tuku, a neskôr v aplikácii, kde Ranked každé štyri týždne navrhne
 novú analýzu. Ponúka sa, len ak je vek, ktorý ste uviedli pri nastavení, 18 rokov alebo viac. Je
 nepovinná: počas nastavenia môžete klepnúť na **Neskôr**, **Nie** alebo
-**Continue without a scan**, alebo si úroveň zvoliť sami; v aplikácii môžete namiesto toho vždy zaznamenať telesnú kontrolu bez
-fotiek (**Log without a photo**).
+**Pokračovať bez skenu**, alebo si úroveň zvoliť sami; v aplikácii môžete namiesto toho vždy zaznamenať telesnú kontrolu bez
+fotiek (**Zapísať bez fotky**).
 
 Skôr než sa čokoľvek odošle, stránka vám oznámi, kam fotky idú: „Your photos and your sex go to
 Anthropic’s AI service Claude in the USA.“ — alebo, ak ste pohlavie neuviedli, „Your photos go to
 Anthropic’s AI service Claude in the USA.“ — a že Ranked fotku ponechá, len ak sa rozhodnete ju
-ponechať, a len v tomto iPhone. Počas nastavenia je táto stránka pred skenovaním a kamera sa otvorí,
-až keď klepnete na **Odfotiť** (na zariadení bez kamery má tlačidlo názov **Pridať fotku** a ponúkne
-vašu knižnicu fotiek). V aplikácii je stránka pred vašou prvou
-analýzou, pokiaľ ste už jednu neurobili počas nastavenia, a vy ju odsúhlasíte tlačidlom
-**Pokračovať**; Ranked si to poznačí vo vašom telefóne a ďalšie analýzy otvára rovno s kamerou.
-Systém iOS sa opýta na prístup ku kamere pri prvom otvorení kamery; fotky môžete vybrať aj
-z knižnice. Fotky sa odošlú, až keď ich odfotíte alebo vyberiete a odpoviete, či ich ponechať.
-Odfotenie alebo výber fotiek analýzy je váš súhlas pre túto analýzu; bez neho sa nič neodošle.
+ponechať, a len v tomto iPhone. Ranked si potom vyžiada váš výslovný súhlas; bez neho sa nič
+neodošle. Počas nastavenia je táto stránka pred skenovaním: keď klepnete na **Odfotiť** (na
+zariadení bez kamery má tlačidlo názov **Pridať fotku** a ponúkne vašu knižnicu fotiek) alebo na
+**Vybrať existujúcu fotku**, najprv sa zobrazí otázka: „Tvoje fotky a tvoje pohlavie sa odosielajú
+do Claude, AI služby spoločnosti Anthropic v USA, na odhad tvojho telesného tuku. Súhlas môžeš
+odvolať v Nastaveniach.“ — alebo, ak ste pohlavie neuviedli, to isté bez „a tvoje pohlavie“ — a vy
+súhlasíte tlačidlom **Odoslať fotky do Claude**; až potom sa otvorí kamera alebo vaša knižnica. V
+aplikácii je stránka pred vašou prvou analýzou, okrem prípadu, keď ste už súhlasili počas
+nastavenia, a vy súhlasíte tlačidlom **Odoslať fotky do Claude**. Ranked si váš súhlas poznačí vo
+vašom telefóne a ďalšie analýzy otvára rovno s kamerou, kým ho neodvoláte v Nastaveniach (§8); potom
+sa ďalšia analýza opýta znova. Ak ste urobili analýzu postavy skôr, než Ranked položil túto otázku,
+táto uložená analýza sa počíta ako váš súhlas a Ranked si ho poznačí rovnako. Systém iOS sa opýta na
+prístup ku kamere pri prvom otvorení kamery; fotky môžete vybrať aj z knižnice. Fotky sa odošlú, až
+keď ich odfotíte alebo vyberiete a odpoviete, či ich ponechať, a len dovtedy, kým je váš súhlas
+poznačený vo vašom telefóne.
 
 Kým fotku nastavujete do záberu, Ranked vo vašom telefóne overuje v obraze z kamery váš postoj a
 svetlo. Pri neskoršej analýze zobrazí cez kameru vaše naposledy ponechané fotky, aby ste sa mohli
@@ -440,8 +446,8 @@ postaviť rovnako, a porovná postoj vo vašom telefóne. Nič z toho sa neodosi
   telesného tuku, silné stránky a prioritné oblasti, tréningové poznámky pre jednotlivé oblasti,
   údaj, či bola urobená fotka zozadu, a vašu tréningovú hodnosť a Power Level v danom okamihu, aby sa s ním dala porovnať ďalšia analýza; okrem
   toho telesnú kontrolu (§2). Analýza z nastavenia sa uloží, až keď nastavenie dokončíte. Fotky sa
-  uložia, len ak zvolíte **Keep photo**; potom sa uchovávajú ako vaše fotky pokroku (§2). Ak
-  zvolíte **Don’t keep**, fotky sa nikdy nezapíšu do úložiska vášho telefónu: Ranked ich drží len
+  uložia, len ak zvolíte **Ponechať fotku**; potom sa uchovávajú ako vaše fotky pokroku (§2). Ak
+  zvolíte **Neponechať**, fotky sa nikdy nezapíšu do úložiska vášho telefónu: Ranked ich drží len
   v pamäti aplikácie, kým ich potrebuje (kým nepríde odpoveď, aby sa mohli po chybe odoslať znova,
   a počas nastavenia, kým nastavenie nedokončíte), a potom ich zahodí.
 - Keď Ranked vytvára ďalšie týždne vášho tréningového plánu, použije vo vašom telefóne prioritné
@@ -511,7 +517,7 @@ každej časti aplikácie, ktoré jej obrazovky otvárate.
 | Údaje z Apple Health (§2.1) | Váš súhlas, ktorý udeľujete v povolení systému iOS a môžete ho tam kedykoľvek odvolať. Údaje sa spracúvajú len vo vašom zariadení. |
 | Kamera (§2.2) | Vaša požiadavka: kameru spúšťate sami a povoľujete ju v systéme iOS. Obraz čiarového kódu sa spracúva len vo vašom zariadení. |
 | Fotka jedla a popis jedla (§3.6) | Váš súhlas, ktorý udeľujete pred prvou fotkou a môžete ho kedykoľvek odvolať v Nastaveniach, pozri §8 |
-| Analýza postavy: odhad telesného tuku z fotiek (§3.7) | Váš výslovný súhlas, ktorý udeľujete na stránke pred fotkami: počas nastavenia tým, že tam fotky odfotíte alebo vyberiete; v aplikácii tlačidlom **Pokračovať** pred vašou prvou analýzou (pokiaľ ste už jednu neurobili počas nastavenia) a potom tým, že odfotíte alebo vyberiete fotky každej analýzy. Keďže fotky, odhad, silné stránky a prioritné oblasti a tréningové poznámky sa týkajú vášho tela, považujeme ich za údaje týkajúce sa zdravia: čl. 9 ods. 2 písm. a) GDPR; podľa revDSG ako citlivé osobné údaje (čl. 6 ods. 7 písm. a) revDSG). |
+| Analýza postavy: odhad telesného tuku z fotiek (§3.7) | Váš výslovný súhlas, ktorý udeľujete tlačidlom **Odoslať fotky do Claude** skôr, než sa odošlú akékoľvek fotky: počas nastavenia v otázke predtým, než sa otvorí kamera alebo vaša knižnica; v aplikácii na stránke pred vašou prvou analýzou (okrem prípadu, keď ste ho už udelili počas nastavenia). Môžete ho kedykoľvek odvolať v Nastaveniach, pozri §8. Keďže fotky, odhad, silné stránky a prioritné oblasti a tréningové poznámky sa týkajú vášho tela, považujeme ich za údaje týkajúce sa zdravia: čl. 9 ods. 2 písm. a) GDPR; podľa revDSG ako citlivé osobné údaje (čl. 6 ods. 7 písm. a) revDSG). |
 
 **Platia tu dva právne poriadky, nie jeden.** Ranked sa prevádzkuje zo Švajčiarska, takže toto
 spracúvanie upravuje revidovaný švajčiarsky federálny zákon o ochrane údajov (**revDSG**, účinný od
@@ -605,14 +611,21 @@ Kedykoľvek môžete:
   popis jedla sa už neodošle: popisy sa potom čítajú vo vašom telefóne a Ranked sa pred ďalšou
   fotkou znova opýta. Fotka alebo popis, ktoré sa v tej chvíli nahrávajú, sa ešte odošlú. Vaše
   anonymné ID používateľa v Supabase zostáva a maže sa po lehotách uvedených v §7.
-- **Rozhodnúť o každej analýze postavy.** Nič sa neodošle, pokiaľ nespustíte analýzu a neodfotíte
-  alebo nevyberiete jej fotky; v aplikácii môžete namiesto toho vždy zaznamenať telesnú kontrolu bez
-  fotky a počas nastavenia môžete zvoliť **Neskôr** alebo **Nie**. Vaše odsúhlasenie pred prvou
-  analýzou v aplikácii sa zaznamená len vo vašom telefóne; *Odstrániť miestne tréningové údaje* ho
-  odstráni a Ranked sa potom pred ďalšou analýzou opýta znova. Odoslané fotky nemožno vziať späť,
-  ale server z nich nič neuchováva (§3.7). Analýzu postavy môžete v aplikácii odstrániť, čím sa
+- **Odvolať súhlas s analýzou postavy** v Nastaveniach ▸ Účet a údaje ▸ Súkromie prepínačom
+  **Odosielať fotky z kontroly postavy do Claude**. Keď ho vypnete a potvrdíte tlačidlom
+  **Odvolať**, žiadne fotky tela sa už neodošlú: fotky analýzy, ktoré sa ešte neodoslali, sa
+  neodošlú, a ďalšia analýza sa pred odoslaním čohokoľvek opýta znova (§3.7). Prepínač tam môžete
+  znova zapnúť. Už odoslané fotky nemožno vziať späť, ale server z nich nič neuchováva (§3.7); pre
+  počítadlá a anonymné ID používateľa v Supabase a pre dobu, po ktorú Anthropic uchováva požiadavku,
+  platia lehoty z §7. Odvolanie súhlasu neodstráni vaše analýzy postavy, ich výsledky ani ich
+  ponechané fotky.
+- **Rozhodnúť o každej analýze postavy.** Ani s vaším súhlasom sa nič neodošle, pokiaľ nespustíte
+  analýzu a neodfotíte alebo nevyberiete jej fotky; v aplikácii môžete namiesto toho vždy zaznamenať
+  telesnú kontrolu bez fotky a počas nastavenia môžete zvoliť **Neskôr** alebo **Nie**. Váš súhlas
+  sa zaznamená len vo vašom telefóne; *Odstrániť miestne tréningové údaje* ho odstráni a Ranked sa
+  potom pred ďalšou analýzou opýta znova. Analýzu postavy môžete v aplikácii odstrániť, čím sa
   odstráni aj jej výsledok a ponechané fotky, alebo odstrániť len jej fotky.
-- **Zastaviť prístup k Apple Health** v Nastaveniach ▸ Apple Health alebo v aplikácii Zdravie
+- **Zastaviť prístup k Apple Health** v Nastaveniach ▸ Zdravie alebo v aplikácii Zdravie
   (§2.1) a **zastaviť prístup ku kamere** v Nastaveniach systému iOS.
 - **Odstrániť miestne tréningové údaje** v Nastaveniach ▸ Účet a údaje ▸ *Odstrániť miestne
   tréningové údaje* alebo odstrániť aplikáciu. Tým sa odstránia miestne záznamy aplikácie vrátane
