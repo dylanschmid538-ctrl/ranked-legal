@@ -21,7 +21,7 @@ Ranked upravlja **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Švica**,
 
 **Vaša starost, višina in telesna teža nikoli ne zapustijo vaše naprave.** Formula ranga jih
 uporablja v vašem telefonu. Ne pošiljajo se ne nam ne analitični storitvi. Tudi vaš spol ostane v
-vaši napravi, razen če zaženete analizo telesa: takrat se pošlje skupaj z njenimi fotografijami
+vaši napravi, razen če zaženete analizo telesa („Body check"): takrat se pošlje skupaj z njenimi fotografijami
 (§3.7). Tudi vaši vnosi **Body values** (Telesne vrednosti), rezultati vaših analiz telesa, vaše shranjene fotografije
 (profilna, začetna in fotografije napredka ter fotografije analize telesa, ki se jih odločite
 obdržati), vaši vnosi o prehrani in vse, kar Ranked prebere iz aplikacije Apple Health (§2), ostanejo
@@ -299,9 +299,9 @@ Za strežnike storitve Open Food Facts velja njena lastna politika zasebnosti.
 ### 3.6 Fotografija obroka in opis obroka (Supabase in Anthropic)
 
 Če je področje prehrane vklopljeno, lahko obrok zabeležite iz fotografije (**Photo**, fotografija)
-ali ga opišete z besedami (**Text**, besedilo). Pred prvo fotografijo vam Ranked sporoči: „Vaša
+ali ga opišete z besedami (**Text**, besedilo). Pred prvo fotografijo vam Ranked sporoči: „Your photo or description is sent to Anthropic’s AI service Claude to recognize the food. Ranked does not save either. You can withdraw consent in Settings." (Vaša
 fotografija ali vaš opis se pošlje Anthropicovi storitvi umetne inteligence Claude za prepoznavanje
-hrane. Ranked ne shrani nobenega od njiju. Privolitev lahko umaknete v Nastavitvah." Fotografija se
+hrane. Ranked ne shrani nobenega od njiju. Privolitev lahko umaknete v Nastavitvah.) Fotografija se
 pošlje šele, ko se dotaknete **Send photo** (Pošlji fotografijo). Če se dotaknete **Cancel**
 (Prekliči), se ne pošlje nič. Kako to privolitev umaknete, je opisano v §8.
 
@@ -361,7 +361,7 @@ skenirajte črtno kodo ali jo opišite brez zgornje privolitve.
 
 ### 3.7 Analiza telesa: ocena telesne maščobe iz fotografij (Supabase in Anthropic)
 
-Analiza telesa oceni vašo telesno maščobo iz fotografije vašega telesa od spredaj in, če želite,
+Analiza telesa („Body check") oceni vašo telesno maščobo iz fotografije vašega telesa od spredaj in, če želite,
 druge fotografije od zadaj ter med šestimi telesnimi regijami (ramena, prsi, hrbet, roke, trebuh in
 noge) navede dve močni točki in dve področji za napredek. Opravite jo lahko med nastavitvijo, preden
 izberete svojo začetno raven telesne maščobe, in pozneje v aplikaciji, kjer Ranked vsake štiri tedne

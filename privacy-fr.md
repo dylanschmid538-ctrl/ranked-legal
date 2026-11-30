@@ -332,7 +332,7 @@ La politique de confidentialité propre à Open Food Facts s’applique à ses s
 ### 3.6 Photo de repas et description de repas (Supabase et Anthropic)
 
 Si l’espace nutrition est activé, vous pouvez enregistrer un repas à partir d’une photo (**Photo**)
-ou le décrire par des mots (**Texte**, « texte »). Avant la première photo, Ranked vous indique :
+ou le décrire par des mots (**Texte**). Avant la première photo, Ranked vous indique :
 « Ta photo ou ta description est envoyée à Claude, le service d’IA d’Anthropic, pour reconnaître
 l’aliment. Ranked n’enregistre ni l’une ni l’autre. Tu peux retirer ton consentement dans les
 Réglages. » Une photo n’est envoyée qu’après que vous avez touché **Envoyer la photo**. Si vous
@@ -407,8 +407,7 @@ l’application, où Ranked propose un nouveau bilan corporel toutes les quatre 
 que si l’âge que vous avez indiqué lors de la configuration est de 18 ans ou plus. Il est
 facultatif : pendant la configuration, vous pouvez toucher **Plus tard** ou **Non**,
 **Continuer sans bilan** ou choisir vous-même le niveau ; dans l’application, vous pouvez
-toujours enregistrer à la place vos **Mesures corporelles** sans photos (**Enregistrer sans photo**,
-« enregistrer sans photo »).
+toujours enregistrer à la place vos **Mesures corporelles** sans photos (**Enregistrer sans photo**).
 
 Avant tout envoi, une page vous indique où vont les photos :
 « Tes photos et ton sexe sont envoyés au service d’IA Claude d’Anthropic, aux États-Unis. » — ou, si

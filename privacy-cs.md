@@ -145,7 +145,7 @@ mu odesílá pevně stanovený seznam událostí:
 - kterého kroku úvodního nastavení jste dosáhli, který jste dokončili nebo z něhož jste se vrátili
   a jak dlouho každý trval;
 - některé odpovědi z úvodního nastavení, pouze jako pevně dané možnosti nebo počty: kde jste Ranked
-  našli (jedna z devíti pevně daných odpovědí na otázku „How did you find Ranked?“, například
+  našli (jedna z devíti pevně daných odpovědí na otázku „Odkud znáš Ranked?“, například
   Instagram, App Store nebo přátelé či rodina), druh cíle, úroveň vybavení, tréninkové dny v týdnu,
   cviky na trénink, vaše hlavní překážka, zda jste odpověděli na otázky o porovnání a síle, co jste
   zvolili na stránce kontroly postavy (fotografie, později, ne, nebo přerušení během analýzy
@@ -186,7 +186,7 @@ požadavku. PostHog z ní odvodí přibližnou polohu — zemi, region a město,
 polohu — a uloží ji spolu s IP adresou u událostí. Ranked se vás na polohu neptá a nepoužívá
 polohové služby vašeho iPhonu.
 
-**Kde jste Ranked našli:** Vaše odpověď na otázku „How did you find Ranked?“ se uchovává ve vašem
+**Kde jste Ranked našli:** Vaše odpověď na otázku „Odkud znáš Ranked?“ se uchovává ve vašem
 zařízení, takže se otázka položí jen jednou. S vaším souhlasem se odešle s událostí tohoto kroku
 nastavení a od té doby ji aplikace přidává ke každé další události (`acquisition_source`), abychom
 viděli, jak lidé Ranked nacházejí. Odesílá se pouze jako součást událostí: Ranked ji u PostHogu
@@ -350,7 +350,7 @@ kontrolu. Nabízí se, pouze pokud je věk, který jste v nastavení uvedli, 18 
 nepovinná: během nastavení můžete klepnout na **Později**, **Ne** nebo **Pokračovat bez skenu**,
 nebo zvolit úroveň sami; v aplikaci můžete místo toho vždy zaznamenat své **Tělesné hodnoty** bez fotografií (**Zapsat bez fotky**).
 
-Než se cokoli odešle, stránka vám sdělí, kam fotografie putují: „Your photos and your sex go to Anthropic’s AI service Claude in the USA.“ — nebo, pokud jste své pohlaví neuvedli, „Your photos go to Anthropic’s AI service Claude in the USA.“ — a že Ranked fotografii ponechá, pouze pokud se rozhodnete ji ponechat, a pouze v tomto iPhonu. Ranked se pak zeptá na váš výslovný souhlas; bez něj se nic neodešle. Během nastavení je tato stránka před skenováním: když klepnete na **Pořídit fotku** (na zařízení bez fotoaparátu má tlačítko název **Přidat fotku** a nabídne vaši knihovnu fotografií) nebo **Vybrat existující fotku**, nejprve se zobrazí otázka: „Tvoje fotky a tvé pohlaví se odešlou do Claude, AI služby společnosti Anthropic v USA, k odhadu tvého tělesného tuku. Souhlas můžeš odvolat v Nastavení.“ — nebo, pokud jste své pohlaví neuvedli, totéž bez „a tvé pohlaví“ — a souhlas udělíte tlačítkem **Odeslat fotky do Claude**; teprve poté se otevře fotoaparát nebo vaše knihovna. V aplikaci je stránka před vaší první kontrolou, pokud jste souhlas již neudělili během nastavení, a souhlas udělíte tlačítkem **Odeslat fotky do Claude**. Ranked si váš souhlas poznamená ve vašem telefonu a další kontroly otevírá rovnou s fotoaparátem, dokud jej neodvoláte v Nastavení (§8); poté se další kontrola zeptá znovu. Pokud jste provedli kontrolu postavy dříve, než se Ranked na tuto otázku začal ptát, počítá se tato uložená kontrola jako váš souhlas a Ranked si ji poznamená stejným způsobem. iOS požádá o přístup k fotoaparátu při prvním otevření fotoaparátu; můžete také vybrat fotografie ze své knihovny. Fotografie se odešlou, teprve když je pořídíte nebo vyberete a odpovíte, zda je ponechat, a pouze po dobu, kdy je váš souhlas poznamenán ve vašem telefonu.
+Než se cokoli odešle, stránka vám sdělí, kam fotografie putují: „Tvé fotky a tvé pohlaví jdou do AI služby Claude od společnosti Anthropic v USA.“ — nebo, pokud jste své pohlaví neuvedli, „Tvé fotky jdou do AI služby Claude od společnosti Anthropic v USA.“ — a že Ranked fotografii ponechá, pouze pokud se rozhodnete ji ponechat, a pouze v tomto iPhonu. Ranked se pak zeptá na váš výslovný souhlas; bez něj se nic neodešle. Během nastavení je tato stránka před skenováním: když klepnete na **Pořídit fotku** (na zařízení bez fotoaparátu má tlačítko název **Přidat fotku** a nabídne vaši knihovnu fotografií) nebo **Vybrat existující fotku**, nejprve se zobrazí otázka: „Tvoje fotky a tvé pohlaví se odešlou do Claude, AI služby společnosti Anthropic v USA, k odhadu tvého tělesného tuku. Souhlas můžeš odvolat v Nastavení.“ — nebo, pokud jste své pohlaví neuvedli, totéž bez „a tvé pohlaví“ — a souhlas udělíte tlačítkem **Odeslat fotky do Claude**; teprve poté se otevře fotoaparát nebo vaše knihovna. V aplikaci je stránka před vaší první kontrolou, pokud jste souhlas již neudělili během nastavení, a souhlas udělíte tlačítkem **Odeslat fotky do Claude**. Ranked si váš souhlas poznamená ve vašem telefonu a další kontroly otevírá rovnou s fotoaparátem, dokud jej neodvoláte v Nastavení (§8); poté se další kontrola zeptá znovu. Pokud jste provedli kontrolu postavy dříve, než se Ranked na tuto otázku začal ptát, počítá se tato uložená kontrola jako váš souhlas a Ranked si ji poznamená stejným způsobem. iOS požádá o přístup k fotoaparátu při prvním otevření fotoaparátu; můžete také vybrat fotografie ze své knihovny. Fotografie se odešlou, teprve když je pořídíte nebo vyberete a odpovíte, zda je ponechat, a pouze po dobu, kdy je váš souhlas poznamenán ve vašem telefonu.
 
 Zatímco fotografii rámujete, Ranked ve vašem telefonu ověřuje v obrazu z fotoaparátu váš postoj a
 světlo. Pro pozdější kontrolu zobrazí přes fotoaparát vaše naposledy ponechané fotografie, abyste se
@@ -573,7 +573,7 @@ Můžete kdykoli:
   **ukončit přístup k fotoaparátu** v Nastavení iOS.
 - **Smazat místní tréninková data** v Nastavení ▸ Účet a data ▸ *Smazat místní tréninková data*,
   nebo smazat aplikaci. Tím se odstraní místní záznamy aplikace, včetně vašich tělesných údajů, záznamů **Tělesné hodnoty**, výsledků vašich kontrol postavy, záznamů o výživě, mezipaměť vyhledávání produktů, vaší
-  odpovědi na otázku „How did you find Ranked?“ a vašich fotografií; neruší to vaše
+  odpovědi na otázku „Odkud znáš Ranked?“ a vašich fotografií; neruší to vaše
   předplatné v App Store. *Smazat místní tréninková data* také odstraní ze zařízení váš souhlas
   s fotografiemi jídel a popisy jídel, vaše odsouhlasení kontroly postavy, naplánovanou připomínku
   kontroly postavy a obě anonymní přihlášení k Supabase (pro jídla a pro kontrolu postavy) a Ranked se

@@ -192,7 +192,7 @@ Sąjungoje**. Programėlė siunčia jai nustatytą įvykių sąrašą:
 
 Programėlės viduje esanti „PostHog“ programinė įranga prie kiekvieno įvykio prideda ir įprastą
 techninę informaciją — pavyzdžiui, Jūsų įrenginio modelį, „iOS“ versiją, programėlės versiją,
-kalbą ir laiko juostą. Programėlė prideda „Ranked“ pasirinktą kalbą, ar ji įdiegta iš „App Store“, ar iš bandomosios versijos, ir kurią sąrankos versiją Jums paskyrė (dviejų sąrankos tvarkų bandymas). „PostHog“ programinė įranga pati nieko neįrašo: jos automatinis bakstelėjimų, ekranų ir programėlės paleidimų įrašymas, įskaitant pakartotinų bakstelėjimų toje pačioje vietoje aptikimą („rage clicks“), yra išjungtas. Aukščiau išvardytus įvykius, ir tik juos, siunčia pati programėlė.
+kalbą ir laiko juostą. Programėlė prideda kalbą, kurią pasirinkote „Ranked“, ar ji įdiegta iš „App Store“, ar iš bandomosios versijos, ir kurią sąrankos versiją Jums paskyrė (dviejų sąrankos tvarkų bandymas). „PostHog“ programinė įranga pati nieko neįrašo: jos automatinis bakstelėjimų, ekranų ir programėlės paleidimų įrašymas, įskaitant pakartotinų bakstelėjimų toje pačioje vietoje aptikimą („rage clicks“), yra išjungtas. Aukščiau išvardytus įvykius, ir tik juos, siunčia pati programėlė.
 
 **Apytikrė vieta:** Kaip ir bet kuri interneto paslauga, „PostHog“ gauna kiekvienos užklausos IP
 adresą. Iš jo „PostHog“ nustato apytikrę vietą — šalį, regioną ir miestą, niekada ne tikslią Jūsų
@@ -465,7 +465,7 @@ Kas vyksta su kūno analizės nuotraukomis:
 - Kai „Ranked“ sudaro kitas Jūsų treniruočių plano savaites, ji Jūsų telefone naudoja naujausios
   Jūsų analizės dėmesio sritis.
 - Jei sąrankos metu, kol nuotraukos analizuojamos, bakstelite **Choose the stage myself**
-  (Pasirinksiu lygį pats), „Ranked“ nustoja laukti atsakymo. Nuotraukos, kurios jau paliko Jūsų
+  (Pasirinksiu pakopą pats), „Ranked“ nustoja laukti atsakymo. Nuotraukos, kurios jau paliko Jūsų
   telefoną, vis tiek gali būti išanalizuotos, bet „Ranked“ atsakymą atmeta.
 - Serverio funkcija neišsaugo nuotraukų, Jūsų lyties ar atsakymo ir neįrašo jų į savo žurnalą.
   Kiekvienam iškvietimui jos žurnale yra tik rezultato būsena, trukmė ir sunaudotas dirbtinio
@@ -615,7 +615,7 @@ pačią programėlę.
 
 Galite bet kada:
 
-- **Atšaukti sutikimą analitikai** Settings ▸ Account and data. Tai iškart sustabdo naujus
+- **Atšaukti sutikimą analitikai** Settings ▸ Account and data (Nustatymuose ▸ Paskyra ir duomenys). Tai iškart sustabdo naujus
   analitikos įvykius ir nereikalauja nurodyti priežasties. Vietoj to galite išjungti tik ryšį tarp
   naudojimo ir prenumeratos; tai sustabdo naujus susietus įvykius, o dalijimasis naudojimu lieka
   įjungtas. Nei vienas iš šių veiksmų neatšaukia Jūsų prenumeratos ir automatiškai neištrina jau
