@@ -21,7 +21,7 @@ kontak **dylan.schmid538@gmail.com**. Monica Dede Schmid adalah pengendali pemro
 **Usia, tinggi badan, dan berat badan Anda tidak pernah meninggalkan perangkat.** Rumus peringkat menggunakannya di
 ponsel Anda. Data itu tidak dikirim kepada kami, dan tidak dikirim ke layanan analitik. Jenis kelamin Anda
 juga tetap di perangkat, kecuali Anda memulai cek tubuh: maka jenis kelamin dikirim bersama foto-fotonya
-(§3.7). Check-in tubuh, hasil cek tubuh Anda, foto tersimpan Anda (foto profil, foto awal, dan foto
+(§3.7). Catatan **Nilai tubuh** Anda, hasil cek tubuh Anda, foto tersimpan Anda (foto profil, foto awal, dan foto
 progres, serta foto cek tubuh yang Anda pilih untuk disimpan), catatan nutrisi Anda, dan semua yang dibaca
 Ranked dari Apple Health (§2) juga tetap di perangkat Anda.
 
@@ -61,7 +61,7 @@ Disimpan di basis data aplikasi pada ponsel Anda dan tidak pernah dikirim:
 - Tujuan Anda, termasuk tingkat lemak tubuh awal dan target serta tingkat aktivitas yang Anda pilih. Jika
   Anda mengambil tingkat awal dari cek tubuh, tujuan memuat tingkat yang Anda konfirmasi; hasil cek itu
   sendiri disimpan sebagaimana dijelaskan di bawah.
-- Check-in tubuh Anda: tanggal, berat badan, dan tingkat lemak tubuh, serta asal tingkat tersebut (dipilih
+- Catatan **Nilai tubuh** Anda: tanggal, berat badan, dan tingkat lemak tubuh, serta asal tingkat tersebut (dipilih
   oleh Anda, diperkirakan dari cek tubuh, atau "Aku tidak tahu"). Tingkat lemak tubuh berupa rentang kasar
   seperti "Terdefinisi", bukan persentase hasil pengukuran.
 - Nutrisi Anda, jika Anda mengaktifkan bagian nutrisi: makanan dan hidangan yang Anda catat, rencana makan, makanan
@@ -70,7 +70,7 @@ Disimpan di basis data aplikasi pada ponsel Anda dan tidak pernah dikirim:
 - Catatan latihan Anda
 
 Aplikasi tidak mengecualikan basis data ini dari cadangan perangkat Anda. Jika Anda memakai iCloud Backup atau
-cadangan komputer, data latihan, check-in tubuh, dan nutrisi Anda menjadi bagian dari cadangan itu dan
+cadangan komputer, data latihan, nilai tubuh, dan nutrisi Anda menjadi bagian dari cadangan itu dan
 kembali saat Anda memulihkannya — sesuai ketentuan Apple, bukan ketentuan kami.
 
 Nama, foto profil, foto awal (sebelum) dan foto progres Anda, foto cek tubuh yang Anda pilih untuk disimpan,
@@ -117,7 +117,7 @@ pada pertama kali:
 - **Untuk memindai barcode** pada kemasan makanan. Gambar kamera diproses di ponsel Anda untuk membaca
   nomornya. Gambar tidak disimpan dan tidak dikirim; hanya nomornya yang dapat dicari seperti dijelaskan
   pada §3.5. Anda juga dapat mengetik nomornya.
-- **Untuk mengambil foto progres** saat check-in tubuh. Foto hanya disimpan di perangkat Anda, seperti
+- **Untuk mengambil foto progres** saat Anda mencatat **Nilai tubuh** Anda. Foto hanya disimpan di perangkat Anda, seperti
   dijelaskan pada §2. Anda juga dapat memilih foto dari pustaka Anda.
 - **Untuk memotret makanan**, jika Anda mencatat makanan dari foto di bagian nutrisi. Foto dikirim
   untuk dianalisis seperti dijelaskan pada §3.6 dan tidak disimpan. Anda juga dapat memilih foto dari
@@ -139,6 +139,7 @@ Anda. Anda dapat mencabut akses kamera kapan saja di Pengaturan iOS.
 Kami menggunakan **PostHog**, yang dihosting di **Uni Eropa**, untuk memahami cara aplikasi digunakan. Aplikasi
 mengirimkan daftar peristiwa yang tetap kepadanya:
 
+- bahwa Anda setuju membagikan data penggunaan (sekali, tepat setelah Anda memilihnya), saat Anda membuka aplikasi atau membawanya kembali ke depan, dan saat kunjungan baru dimulai (saat Anda memulai aplikasi, atau kembali setelah lebih dari 30 menit tidak aktif);
 - langkah penyiapan mana yang Anda capai, selesaikan, atau kembali darinya, dan berapa lama masing-masing berlangsung;
 - beberapa jawaban penyiapan, hanya sebagai pilihan tetap atau jumlah: dari mana Anda mengetahui Ranked (salah satu
   dari sembilan jawaban tetap untuk "Bagaimana kamu menemukan Ranked?", seperti Instagram, App Store, atau teman atau
@@ -153,7 +154,7 @@ mengirimkan daftar peristiwa yang tetap kepadanya:
   bebas tidak pernah menjadi bagian dari ini;
 - hasil penilaian awal: berapa banyak jalur keterampilan dan tahap yang Anda klaim, keterampilan
   mana yang Anda pilih sebagai tujuan, peringkat awal Anda, dan peringkat masing-masing dari enam wilayah tubuh Anda;
-- saat layar pembelian ditampilkan atau ditutup, versi yang mana, halaman mana saja darinya yang Anda lihat, mengapa layar itu ditampilkan (penawaran biasa, penawaran 24 jam — dengan berapa menit Anda telah pergi saat penawaran itu muncul setelah Anda kembali — atau setelah masa uji coba atau langganan berakhir), paket, harga, mata uang, dan negara App Store apa yang ditampilkannya, saat Anda menolak penawaran 24 jam, dan saat pembelian dimulai, selesai, menunggu persetujuan (misalnya "Minta Beli" di Berbagi Keluarga), atau dipulihkan — beserta produk dan penawaran yang bersangkutan; saat aplikasi kemudian mengamati masa uji coba aktif
+- saat layar pembelian ditampilkan atau ditutup, versi yang mana, halaman mana saja darinya yang Anda lihat, mengapa layar itu ditampilkan (penawaran biasa, penawaran 24 jam — dengan berapa menit Anda telah pergi saat penawaran itu muncul setelah Anda kembali — atau setelah masa uji coba atau langganan berakhir), paket, harga, mata uang, dan negara App Store apa yang ditampilkannya, saat Anda menolak penawaran 24 jam, dan saat pembelian dimulai, selesai, menunggu persetujuan (misalnya ketika orang tua harus lebih dahulu mengizinkan pembelian melalui Keluarga Berbagi), atau dipulihkan — beserta produk dan penawaran yang bersangkutan; saat aplikasi kemudian mengamati masa uji coba aktif
   atau periode langganan berbayar, apakah akses aktif atau kedaluwarsa, pilihan perpanjangan, dan
   apakah pembatalan atau masalah penagihan terdeteksi, beserta produk dan apakah itu pembelian
   sandbox (ini bukan catatan setiap pembebanan biaya, dan tidak dikirim saat aplikasi
@@ -169,13 +170,13 @@ mengirimkan daftar peristiwa yang tetap kepadanya:
   Peristiwa latihan ini mencakup detik yang berlalu, jumlah set yang dicatat, jumlah
   keterampilan berbeda yang digunakan, dan apakah ini latihan langsung pertama Anda yang selesai. Peristiwa ini tidak mencakup
   nama latihan individual, repetisi, durasi tahan, beban tambahan, atau catatan;
-- cara Anda menggunakan cek tubuh dan bagian nutrisi, tanpa nilai apa pun: saat cek tubuh dimulai dan selesai (hanya apakah dengan foto atau secara manual, dan berapa lama prosesnya), tidak dapat diselesaikan (hanya jenis alasan yang tetap, seperti tidak ada jaringan, batas hari ini, atau penyimpanan yang gagal), atau dihapus — cek dengan foto hanya dihitung setelah Anda menyetujui analisis foto, dan penolakan tidak mengirim apa pun tentang foto; saat makanan dicatat, dengan cara apa (pencarian, barcode, foto, deskripsi, teks yang diketik, secara manual, dari makanan terbaru, sering, atau milik Anda sendiri, atau diulang dari kemarin) dan berapa banyak entri, tidak pernah makanan apa atau berapa banyak; saat pencarian, barcode, atau foto tidak menemukan apa pun atau gagal (hanya jenis alasan yang tetap); saat Anda mengubah apa yang Anda makan atau fokus nutrisi Anda di pengaturan (hanya itu dan di mana, bukan apa); dan saat Anda mengubah tujuan Anda (hanya jenis tujuan, jenis tujuan tubuh, dan nama gambaran target);
-- saat iOS menampilkan pertanyaan untuk notifikasi atau Apple Health dan, untuk notifikasi, apakah Anda mengizinkannya (iOS tidak memberi tahu aplikasi apakah pembacaan data Apple Health diizinkan), saat Anda
+- cara Anda menggunakan cek tubuh dan bagian nutrisi, tanpa nilai apa pun: saat cek tubuh dimulai dan selesai (hanya apakah dengan foto atau secara manual, dan berapa lama prosesnya), tidak dapat diselesaikan (hanya jenis alasan yang tetap, seperti tidak ada jaringan, batas hari ini, atau penyimpanan yang gagal), atau dihapus — cek dengan foto hanya dihitung setelah Anda menyetujui analisis foto, dan penolakan tidak mengirim apa pun tentang foto; saat makanan dicatat, dengan cara apa (pencarian, barcode, foto, deskripsi, teks yang diketik, secara manual, dari makanan terbaru, sering, atau milik Anda sendiri, atau diulang dari kemarin) dan berapa banyak entri, tidak pernah makanan apa atau berapa banyak; saat pencarian, barcode, atau foto tidak menemukan apa pun atau gagal (hanya jenis alasan yang tetap); saat Anda mengubah apa yang Anda makan atau fokus nutrisi Anda, di pengaturan atau di bagian nutrisi (hanya itu dan di mana, bukan apa); dan saat Anda mengubah tujuan Anda (hanya jenis tujuan, jenis tujuan tubuh, dan nama gambaran target);
+- saat iOS menampilkan pertanyaan untuk notifikasi atau Apple Health, dari mana di aplikasi pertanyaan itu diajukan (misalnya penyiapan, pengaturan, atau suatu pengingat) dan, untuk notifikasi, apakah Anda mengizinkannya (iOS tidak memberi tahu aplikasi apakah pembacaan data Apple Health diizinkan), saat Anda
   mengaktifkan atau menonaktifkan pengingat, dan saat Anda mengganti bahasa aplikasi (dari bahasa apa ke bahasa
   apa).
 
 Perangkat lunak PostHog di dalam aplikasi juga menyertakan informasi teknis standar pada setiap peristiwa —
-seperti model perangkat, versi iOS, versi aplikasi, bahasa, dan zona waktu Anda. Aplikasi menambahkan bahasa yang Anda pilih di Ranked, apakah aplikasi dipasang dari App Store atau versi uji coba, dan versi penyiapan mana yang ditetapkan untuk Anda (uji coba dua urutan penyiapan). Aplikasi tidak merekam ketukan, layar, atau peluncuran aplikasi dengan sendirinya: fitur otomatis PostHog ini, termasuk deteksi ketukan berulang di tempat yang sama ("rage clicks"), dinonaktifkan, sehingga hanya peristiwa yang tercantum di atas yang dikirim.
+seperti model perangkat, versi iOS, versi aplikasi, bahasa, dan zona waktu Anda. Aplikasi menambahkan bahasa yang Anda pilih di Ranked, apakah aplikasi dipasang dari App Store atau versi uji coba, dan versi penyiapan mana yang ditetapkan untuk Anda (uji coba dua urutan penyiapan). Perangkat lunak PostHog tidak merekam apa pun dengan sendirinya: perekaman otomatis ketukan, layar, dan peluncuran aplikasi, termasuk deteksi ketukan berulang di tempat yang sama ("rage clicks"), dinonaktifkan. Aplikasi sendiri yang mengirim peristiwa yang tercantum di atas, dan hanya itu.
 
 **Perkiraan lokasi:** Seperti layanan internet lainnya, PostHog menerima alamat IP dari setiap permintaan. PostHog
 menurunkan perkiraan lokasi darinya — negara, daerah, dan kota, tidak pernah posisi tepat Anda — dan menyimpannya,
@@ -320,14 +321,14 @@ Yang terjadi pada foto makanan atau deskripsi makanan:
   lognya. Untuk setiap panggilan, lognya hanya berisi status hasil, durasi, apakah foto atau deskripsi
   yang dikirim, jumlah makanan yang dikenali atau, jika tidak ada, jenis alasannya, dan jumlah pemrosesan AI
   yang digunakan (token untuk masukan dan keluaran, termasuk token instruksi tetap yang digunakan ulang oleh
-  Anthropic dari cache berumur pendek). Log itu tidak berisi foto, deskripsi, jawaban dari AI, maupun ID pengguna. Catatan Supabase sendiri atas permintaan yang sama (poin berikutnya) memang berisi ID pengguna anonim.
+  Anthropic dari cache berumur pendek). Log itu tidak berisi foto, deskripsi, maupun jawaban dari AI, dan fungsi kami tidak menuliskan ID pengguna ke dalamnya. Terpisah dari log ini, platform Supabase menyimpan catatannya sendiri atas setiap permintaan, dan catatan itu memang berisi ID pengguna anonim (poin berikutnya).
 - Untuk batas harian per pengguna dan satu batas untuk semua pengguna, Supabase menyimpan ID pengguna acak Anda,
   tanggal, dan jumlah foto dan deskripsi yang dikirim pada hari itu. Berapa lama penghitung ini disimpan
   dijelaskan pada §7.
 - Pada setiap proses masuk anonim, Supabase menyimpan alamat IP dan user agent dari permintaan tersebut
   (nama dan versi aplikasi serta pengenal sistem iOS). Data ini disimpan paling lama selama
   ID pengguna anonim (§7).
-- Seperti permintaan internet lainnya, permintaan ini memberikan alamat jaringan Anda kepada Supabase. Supabase juga menyimpan log teknis platformnya, misalnya dari permintaan masuk dan proses masuk. Catatannya atas setiap permintaan ke fungsi server berisi ID pengguna anonim dari permintaan tersebut, alamat IP, perkiraan lokasi yang diturunkan darinya (seperti kota dan kode pos), ukuran permintaan, status, dan waktunya — tetapi tanpa isi: tanpa foto, tanpa deskripsi, dan tanpa jawaban. Supabase menyimpan log ini menurut masa penyimpanannya sendiri. Untuk paket kami saat ini, Supabase menyatakan 1 hari untuk log API dan basis datanya, tetapi kami pernah melihat catatan seperti itu tetap tersedia lebih lama (setidaknya 12 hari), sehingga kami tidak dapat menjanjikan jangka waktu yang tetap. Anthropic menyatakan bahwa Anthropic menghapus permintaan dan
+- Seperti permintaan internet lainnya, permintaan ini memberikan alamat jaringan Anda kepada Supabase. Supabase juga menyimpan log teknis platformnya, misalnya dari permintaan masuk dan proses masuk. Catatannya atas setiap permintaan ke fungsi server berisi ID pengguna anonim dari permintaan tersebut, alamat IP, perkiraan lokasi yang diturunkan darinya (negara, daerah, kota, kode pos, dan zona waktu), penyedia jaringan, user agent (aplikasi dan sistem yang membuat permintaan), sidik jari teknis dari koneksi terenkripsi, ukuran permintaan, status, dan waktunya — tetapi tanpa isi: tanpa foto, tanpa deskripsi, dan tanpa jawaban. Supabase menyimpan log ini menurut masa penyimpanannya sendiri. Untuk paket kami saat ini, Supabase menyatakan 1 hari untuk log API dan basis datanya, tetapi kami pernah melihat catatan seperti itu tetap tersedia lebih lama (setidaknya 12 hari), sehingga kami tidak dapat menjanjikan jangka waktu yang tetap. Anthropic menyatakan bahwa Anthropic menghapus permintaan dan
   jawaban API-nya dalam 30 hari; lebih lama hanya jika diperlukan untuk menegakkan kebijakan penggunaannya (dalam
   hal itu hingga 2 tahun) atau jika diwajibkan oleh hukum. Berdasarkan ketentuannya, Anthropic tidak boleh
   menggunakannya untuk melatih model-modelnya.
@@ -346,7 +347,7 @@ punggung, lengan, perut, dan kaki). Anda dapat melakukannya saat penyiapan, sebe
 tubuh awal, dan kemudian di aplikasi, tempat Ranked menyarankan cek baru setiap empat minggu. Cek ini hanya
 ditawarkan jika usia yang Anda berikan saat penyiapan adalah 18 tahun atau lebih. Ini opsional: saat penyiapan,
 Anda dapat mengetuk **Nanti**, **Tidak**, atau **Lanjut tanpa pemindaian**, atau
-memilih tingkatnya sendiri; di aplikasi, Anda selalu dapat mencatat check-in tubuh tanpa foto sebagai gantinya
+memilih tingkatnya sendiri; di aplikasi, Anda selalu dapat mencatat **Nilai tubuh** tanpa foto sebagai gantinya
 (**Catat tanpa foto**).
 
 Sebelum apa pun dikirim, sebuah halaman memberi tahu Anda ke mana foto-foto pergi: "Fotomu dan jenis kelaminmu dikirim ke Claude, layanan AI dari Anthropic, di AS." — atau, jika Anda tidak memberikan jenis kelamin, "Fotomu dikirim ke Claude, layanan AI dari Anthropic, di AS." — dan bahwa Ranked menyimpan foto hanya jika Anda memilih untuk
@@ -405,7 +406,7 @@ Yang terjadi pada foto-foto cek tubuh:
 - Di ponsel Anda, Ranked menyimpan hasil cek: tanggal, perkiraan persentase dan rentangnya, tingkat lemak tubuh,
   keunggulan dan area fokus, catatan latihan per wilayah, apakah ada foto dari belakang, serta peringkat latihan
   dan Power Level Anda pada saat
-  itu, agar cek berikutnya dapat dibandingkan dengannya; ditambah satu check-in tubuh (§2). Cek dari penyiapan
+  itu, agar cek berikutnya dapat dibandingkan dengannya; ditambah satu catatan **Nilai tubuh** (§2). Cek dari penyiapan
   baru disimpan saat Anda menyelesaikan penyiapan. Foto-foto hanya disimpan jika Anda memilih **Simpan foto**;
   foto-foto itu kemudian disimpan seperti foto progres Anda (§2). Jika Anda memilih **Jangan simpan**, foto-foto itu
   tidak pernah ditulis ke penyimpanan ponsel Anda: Ranked menyimpannya hanya di memori aplikasi selama diperlukan
@@ -418,11 +419,11 @@ Yang terjadi pada foto-foto cek tubuh:
   jawabannya.
 - Fungsi server tidak menyimpan foto-foto, jenis kelamin Anda, maupun jawabannya dan tidak menuliskannya ke
   lognya. Untuk setiap panggilan, lognya hanya berisi status hasil, durasi, dan jumlah pemrosesan AI yang
-  digunakan (token untuk masukan dan keluaran). Log itu tidak berisi foto, jenis kelamin, perkiraan, wilayah, catatan, maupun ID pengguna. Catatan Supabase sendiri atas permintaan yang sama memang berisi ID pengguna anonim, seperti dijelaskan pada §3.6.
+  digunakan (token untuk masukan dan keluaran). Log itu tidak berisi foto, jenis kelamin, perkiraan, wilayah, maupun catatan, dan fungsi kami tidak menuliskan ID pengguna ke dalamnya. Terpisah dari log ini, platform Supabase menyimpan catatannya sendiri atas setiap permintaan, dan catatan itu memang berisi ID pengguna anonim, seperti dijelaskan pada §3.6.
 - Untuk batas harian per pengguna dan satu batas untuk semua pengguna, Supabase menyimpan ID pengguna acak Anda,
   tanggal, dan jumlah cek tubuh yang dikirim pada hari itu; foto dari depan dan foto dari belakang dihitung
   sebagai satu cek. Berapa lama penghitung ini disimpan dijelaskan pada §7.
-- Untuk proses masuk anonim, log teknis Supabase (dengan ID pengguna anonim, alamat IP, dan perkiraan lokasi dari setiap permintaan, tetapi tanpa foto, tanpa jenis kelamin, dan tanpa jawaban), dan lama Anthropic menyimpan suatu permintaan, berlaku
+- Untuk proses masuk anonim, log teknis Supabase (dengan ID pengguna anonim, alamat IP, perkiraan lokasi, penyedia jaringan, user agent, dan sidik jari koneksi dari setiap permintaan, tetapi tanpa foto, tanpa jenis kelamin, dan tanpa jawaban), dan lama Anthropic menyimpan suatu permintaan, berlaku
   hal yang sama seperti dijelaskan pada §3.6; ID pengguna anonim untuk cek tubuh dihapus sebagaimana
   dijelaskan pada §7.
 
@@ -434,7 +435,7 @@ kartu itu meninggalkan ponsel Anda hanya melalui lembar berbagi iOS, ke tujuan y
 
 Foto tubuh, jenis kelamin Anda yang dikirim bersamanya, perkiraannya, keunggulan dan area fokus, serta catatannya
 tidak dikirim ke PostHog atau RevenueCat. Jika Anda membagikan statistik penggunaan, tentang cek tubuh PostHog hanya
-mengetahui apa yang Anda pilih di halaman penyiapan, bagaimana Anda menetapkan tingkat lemak tubuh Anda, saat cek dimulai, selesai, gagal, atau dihapus (§3.1), dan,
+mengetahui apa yang Anda pilih di halaman penyiapan, bagaimana Anda menetapkan tingkat lemak tubuh Anda, saat cek dimulai, selesai, tidak dapat diselesaikan, atau dihapus (§3.1), dan,
 seperti untuk setiap bagian aplikasi, layar mana darinya yang Anda buka.
 
 ---
@@ -568,15 +569,15 @@ Anda dapat, kapan saja:
   persetujuan tidak menghapus cek tubuh Anda, hasilnya, atau foto yang disimpan darinya.
 - **Memutuskan untuk setiap cek tubuh.** Bahkan dengan persetujuan Anda, tidak ada yang dikirim kecuali
   Anda memulai suatu cek dan mengambil atau memilih foto-fotonya; di aplikasi Anda selalu dapat mencatat
-  check-in tanpa foto sebagai gantinya, dan saat penyiapan Anda dapat memilih **Nanti** atau **Tidak**.
+  **Nilai tubuh** tanpa foto sebagai gantinya, dan saat penyiapan Anda dapat memilih **Nanti** atau **Tidak**.
   Persetujuan Anda hanya dicatat di ponsel Anda; *Hapus data latihan lokal* menghapusnya, dan Ranked kemudian
   bertanya lagi sebelum cek berikutnya. Anda dapat menghapus cek tubuh di aplikasi, yang juga menghapus
   hasilnya dan foto yang disimpan darinya, atau hanya menghapus foto-fotonya.
 - **Menghentikan akses Apple Health** di Pengaturan ▸ App Kesehatan atau di aplikasi Kesehatan (§2.1), dan
   **menghentikan akses kamera** di Pengaturan iOS.
 - **Hapus data latihan lokal** di Pengaturan ▸ Akun dan data ▸ *Hapus data latihan lokal*,
-  atau hapus aplikasi. Ini menghapus catatan lokal aplikasi, termasuk angka tubuh Anda, check-in
-  tubuh, hasil cek tubuh Anda, catatan nutrisi, cache pencarian produk, jawaban Anda atas "Bagaimana kamu menemukan Ranked?", dan foto Anda; ini tidak membatalkan langganan App Store Anda.
+  atau hapus aplikasi. Ini menghapus catatan lokal aplikasi, termasuk angka tubuh Anda, catatan
+  **Nilai tubuh**, hasil cek tubuh Anda, catatan nutrisi, cache pencarian produk, jawaban Anda atas "Bagaimana kamu menemukan Ranked?", dan foto Anda; ini tidak membatalkan langganan App Store Anda.
   *Hapus data latihan lokal* juga menghapus persetujuan Anda untuk foto makanan dan deskripsi makanan, pernyataan
   setuju Anda untuk cek tubuh, pengingat cek tubuh yang sudah dijadwalkan, serta kedua proses masuk
   Supabase anonim (untuk makanan dan untuk cek tubuh) dari perangkat, dan Ranked mencoba menghapus

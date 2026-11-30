@@ -21,7 +21,7 @@ contacto **dylan.schmid538@gmail.com**. Monica Dede Schmid é a responsável pel
 **A sua idade, altura e peso corporal nunca saem do dispositivo.** A fórmula de classificação usa-os
 no telemóvel. Não são enviados para nós nem para o serviço de análise. O seu sexo também fica no
 dispositivo, a não ser que inicie uma verificação do corpo: nesse caso, é enviado juntamente com as respetivas
-fotografias (§3.7). Os seus registos corporais, os resultados das suas verificações do corpo, as suas
+fotografias (§3.7). As suas entradas de **Valores corporais**, os resultados das suas verificações do corpo, as suas
 fotografias guardadas (de perfil, inicial e de progresso, e as fotografias de verificação do corpo que escolher
 conservar), as suas entradas de nutrição e tudo o que o Ranked lê do Apple Health (§2) também ficam
 no dispositivo.
@@ -65,7 +65,7 @@ Guardado na base de dados própria da aplicação no seu telemóvel e nunca tran
 - O seu objetivo, incluindo o nível de gordura corporal inicial e o pretendido e o nível de
   atividade que escolheu. Se tiver tomado o nível inicial de uma verificação do corpo, o objetivo contém o
   nível que confirmou; o resultado da própria verificação do corpo é conservado como descrito abaixo.
-- Os seus registos corporais: data, peso e nível de gordura corporal, bem como a origem desse nível
+- As suas entradas de **Valores corporais**: data, peso e nível de gordura corporal, bem como a origem desse nível
   (escolhido por si, estimado a partir de uma verificação do corpo, ou “Não sei”). O nível de gordura corporal
   é uma faixa aproximada, como “Definido”, nunca uma percentagem medida.
 - A sua nutrição, se ativar a área de nutrição: refeições e alimentos que regista, planos de
@@ -75,7 +75,7 @@ Guardado na base de dados própria da aplicação no seu telemóvel e nunca tran
 - As suas notas de treino
 
 A aplicação não exclui esta base de dados da cópia de segurança do dispositivo. Se usar uma cópia
-de segurança do iCloud (iCloud Backup) ou do computador, os seus dados de treino, de registos
+de segurança do iCloud (iCloud Backup) ou do computador, os seus dados de treino, de valores
 corporais e de nutrição fazem parte dela e são repostos quando a restaurar — segundo as condições
 da Apple, não as nossas.
 
@@ -128,7 +128,7 @@ O Ranked só usa a câmara quando a inicia você mesmo, e o iOS pede a sua autor
 - **Para ler um código de barras** na embalagem de um alimento. A imagem da câmara é processada no
   seu telemóvel para ler o número. A imagem não é guardada nem enviada; apenas o número pode ser
   consultado, como descrito em §3.5. Pode também escrever o número.
-- **Para tirar uma fotografia de progresso** durante um registo corporal. A fotografia é guardada
+- **Para tirar uma fotografia de progresso** quando regista os seus **Valores corporais**. A fotografia é guardada
   apenas no seu dispositivo, como descrito em §2. Pode também escolher uma fotografia da sua
   fototeca.
 - **Para fotografar uma refeição**, se registar uma refeição a partir de uma fotografia na área de
@@ -152,6 +152,7 @@ fotografias do seu corpo. Pode retirar o acesso à câmara a qualquer momento na
 Usamos o **PostHog**, alojado na **União Europeia**, para perceber como a aplicação é usada. A
 aplicação envia-lhe uma lista fixa de eventos:
 
+- que concordou em partilhar dados de utilização (uma só vez, logo após a sua escolha), quando abre a aplicação ou a volta a pôr em primeiro plano, e quando começa uma nova visita (quando inicia a aplicação, ou regressa após mais de 30 minutos de ausência);
 - que etapa da configuração alcançou, concluiu ou da qual voltou atrás, e quanto tempo demorou cada uma;
 - algumas respostas da configuração, apenas como opções fixas ou contagens: onde encontrou o Ranked
   (uma de nove respostas fixas a “Como encontraste o Ranked?”,
@@ -168,7 +169,7 @@ aplicação envia-lhe uma lista fixa de eventos:
 - o que a avaliação inicial produziu: quantas linhas de competências e etapas reivindicou, que
   competência escolheu como objetivo, a sua classificação inicial e a classificação de cada uma das
   suas seis regiões do corpo;
-- quando o ecrã de compra foi mostrado ou dispensado, que versão dele, quais das suas páginas viu, porque foi mostrado (a oferta normal, a oferta de 24 horas — com quantos minutos esteve ausente quando surgiu após um regresso — ou depois de um período de teste ou de uma assinatura ter terminado), que planos, preços, moeda e país da App Store mostrou, quando recusou a oferta de 24 horas, e quando uma compra foi iniciada, concluída, ficou a aguardar aprovação (por exemplo, Pedir para Comprar na Partilha em Família) ou foi restaurada — com o produto e a oferta em causa; quando a aplicação observa mais tarde um período de teste ou de
+- quando o ecrã de compra foi mostrado ou dispensado, que versão dele, quais das suas páginas viu, porque foi mostrado (a oferta normal, a oferta de 24 horas — com quantos minutos esteve ausente quando surgiu após um regresso — ou depois de um período de teste ou de uma assinatura ter terminado), que planos, preços, moeda e país da App Store mostrou, quando recusou a oferta de 24 horas, e quando uma compra foi iniciada, concluída, ficou a aguardar aprovação (por exemplo, Pedir para comprar na Partilha com a família) ou foi restaurada — com o produto e a oferta em causa; quando a aplicação observa mais tarde um período de teste ou de
   assinatura paga ativo, se o acesso está ativo ou expirado, a escolha de renovação, e se foi
   detetado um cancelamento ou um problema de faturação, com o produto e se é uma compra em sandbox
   (isto não é um registo de cada cobrança e não é enviado enquanto a aplicação está fechada). Os
@@ -184,13 +185,13 @@ aplicação envia-lhe uma lista fixa de eventos:
   Estes eventos de treino incluem os segundos decorridos, o número de séries registadas, o número
   de competências diferentes usadas e se foi o seu primeiro treino em direto concluído. Não incluem
   nomes de exercícios individuais, repetições, sustentações, pesos adicionais nem notas;
-- como usa a verificação do corpo e a área de nutrição, sem qualquer valor: quando uma verificação do corpo é iniciada e concluída (apenas se com fotografias ou manualmente, e quanto tempo demorou), não pôde ser terminada (apenas um tipo de motivo fixo, como a falta de rede, o limite de hoje ou uma falha ao guardar) ou é eliminada — uma verificação do corpo com fotografias só conta depois de ter concordado com a análise das fotografias, e recusá-la não envia nada sobre fotografias; quando um alimento é registado, de que forma (pesquisa, código de barras, fotografia, descrição, texto escrito, manualmente, a partir dos seus alimentos recentes, frequentes ou próprios, ou repetido de ontem) e quantas entradas, nunca que alimento nem quanto; quando uma pesquisa, um código de barras ou uma fotografia não encontrou nada ou falhou (apenas um tipo de motivo fixo); quando altera o que come ou o seu foco de nutrição nas definições (apenas isso e onde, não o quê); e quando altera o seu objetivo (apenas o tipo de objetivo, o tipo de objetivo corporal e o nome da imagem-alvo);
-- quando o iOS lhe mostra a pergunta sobre as notificações ou o Apple Health e, no caso das notificações, se a permitiu (o iOS não diz às aplicações se a leitura dos dados do Apple Health foi permitida), quando ativa ou desativa um lembrete, e quando muda o idioma da aplicação (de qual para
+- como usa a verificação do corpo e a área de nutrição, sem qualquer valor: quando uma verificação do corpo é iniciada e concluída (apenas se com fotografias ou manualmente, e quanto tempo demorou), não pôde ser terminada (apenas um tipo de motivo fixo, como a falta de rede, o limite de hoje ou uma falha ao guardar) ou é eliminada — uma verificação do corpo com fotografias só conta depois de ter concordado com a análise das fotografias, e recusá-la não envia nada sobre fotografias; quando um alimento é registado, de que forma (pesquisa, código de barras, fotografia, descrição, texto escrito, manualmente, a partir dos seus alimentos recentes, frequentes ou próprios, ou repetido de ontem) e quantas entradas, nunca que alimento nem quanto; quando uma pesquisa, um código de barras ou uma fotografia não encontrou nada ou falhou (apenas um tipo de motivo fixo); quando altera o que come ou o seu foco de nutrição, nas definições ou na área de nutrição (apenas isso e onde, não o quê); e quando altera o seu objetivo (apenas o tipo de objetivo, o tipo de objetivo corporal e o nome da imagem-alvo);
+- quando o iOS lhe mostra a pergunta sobre as notificações ou o Apple Health, a partir de que ponto da aplicação foi feita (por exemplo a configuração, as definições ou um lembrete) e, no caso das notificações, se a permitiu (o iOS não diz às aplicações se a leitura dos dados do Apple Health foi permitida), quando ativa ou desativa um lembrete, e quando muda o idioma da aplicação (de qual para
   qual).
 
 O software PostHog dentro da aplicação associa também a cada evento informação técnica habitual —
 como o modelo do dispositivo, a versão do iOS, a versão da aplicação, o idioma e o fuso horário. A
-aplicação acrescenta o idioma que escolheu no Ranked, se foi instalada a partir da App Store ou de uma versão de teste, e a que versão da configuração foi atribuído (um teste de duas ordens de configuração). A aplicação não regista, por si só, toques, ecrãs nem arranques da aplicação: estas funções automáticas do PostHog, incluindo a deteção de toques repetidos no mesmo ponto (“rage clicks”), estão desativadas, pelo que só são enviados os eventos enumerados acima.
+aplicação acrescenta o idioma que escolheu no Ranked, se foi instalada a partir da App Store ou de uma versão de teste, e a que versão da configuração foi atribuído (um teste de duas ordens de configuração). O software PostHog não regista nada por si só: o seu registo automático de toques, ecrãs e arranques da aplicação, incluindo a deteção de toques repetidos no mesmo ponto (“rage clicks”), está desativado. A própria aplicação envia os eventos enumerados acima, e só esses.
 
 **Localização aproximada:** Como qualquer serviço de internet, o PostHog recebe o endereço IP de
 cada pedido. O PostHog deduz dele uma localização aproximada — país, região e cidade, nunca a sua
@@ -357,14 +358,14 @@ O que acontece com uma fotografia de refeição ou uma descrição de refeição
   resultado, a duração, se foi enviada uma fotografia ou uma descrição, o número de alimentos
   reconhecidos ou, se não foi reconhecido nenhum, o tipo de motivo, e a quantidade de processamento
   de IA utilizada (tokens de entrada e de saída, incluindo os da instrução fixa que a Anthropic
-  reutiliza a partir de uma cache de curta duração). Não contém fotografia, descrição, resposta da IA nem ID de utilizador. O registo próprio da Supabase do mesmo pedido (pontos seguintes) contém, sim, o ID de utilizador anónimo.
+  reutiliza a partir de uma cache de curta duração). Não contém fotografia, descrição nem resposta da IA, e a nossa função não escreve nele nenhum ID de utilizador. Separadamente deste registo, a plataforma da Supabase guarda o seu próprio registo de cada pedido, e esse registo contém, sim, o ID de utilizador anónimo (pontos seguintes).
 - Para um limite diário por utilizador e outro sobre todos os utilizadores, a Supabase guarda o seu
   ID de utilizador aleatório, a data e o número de fotografias e descrições enviadas nesse dia.
   Durante quanto tempo estes contadores são conservados é descrito em §7.
 - Em cada início de sessão anónimo, a Supabase guarda o endereço IP e o agente de utilizador (user
   agent) do pedido (o nome e a versão da aplicação e um identificador do sistema iOS). Estes dados são
   conservados, no máximo, tanto tempo quanto o ID de utilizador anónimo (§7).
-- Como qualquer pedido de internet, o pedido dá à Supabase o seu endereço de rede. A Supabase mantém também registos técnicos da sua plataforma, por exemplo dos pedidos recebidos e dos inícios de sessão. O seu registo de cada pedido à função de servidor contém o ID de utilizador anónimo do pedido, o endereço IP, uma localização aproximada derivada dele (como a cidade e o código postal), o tamanho do pedido, o seu estado e a hora — mas nenhum conteúdo: nenhuma fotografia, nenhuma descrição e nenhuma resposta. A Supabase conserva estes registos de acordo com os seus próprios períodos de conservação. Para o nosso plano atual, a Supabase indica um dia para os registos da sua API e base de dados, mas vimos que tais registos continuam disponíveis durante mais tempo (pelo menos 12 dias), pelo que não podemos prometer um período fixo. A Anthropic indica que elimina os pedidos e as respostas da sua API no prazo
+- Como qualquer pedido de internet, o pedido dá à Supabase o seu endereço de rede. A Supabase mantém também registos técnicos da sua plataforma, por exemplo dos pedidos recebidos e dos inícios de sessão. O seu registo de cada pedido à função de servidor contém o ID de utilizador anónimo do pedido, o endereço IP, uma localização aproximada derivada dele (país, região, cidade, código postal e fuso horário), o fornecedor de rede, o agente de utilizador (a aplicação e o sistema que fazem o pedido), uma impressão digital técnica da ligação cifrada, o tamanho do pedido, o seu estado e a hora — mas nenhum conteúdo: nenhuma fotografia, nenhuma descrição e nenhuma resposta. A Supabase conserva estes registos de acordo com os seus próprios períodos de conservação. Para o nosso plano atual, a Supabase indica um dia para os registos da sua API e base de dados, mas vimos que tais registos continuam disponíveis durante mais tempo (pelo menos 12 dias), pelo que não podemos prometer um período fixo. A Anthropic indica que elimina os pedidos e as respostas da sua API no prazo
   de 30 dias; durante mais tempo apenas quando necessário para fazer cumprir a sua política de
   utilização (então até 2 anos) ou quando a lei o exige. Nos termos das suas condições, a Anthropic
   não os pode usar para treinar os seus modelos.
@@ -383,7 +384,7 @@ regiões do corpo (ombros, peito, costas, braços, abdominais e pernas). Pode fa
 configuração, antes de escolher o seu nível inicial de gordura corporal, e mais tarde na aplicação,
 onde o Ranked sugere uma nova verificação do corpo a cada quatro semanas. Só é oferecida se a idade que indicou
 na configuração for 18 anos ou mais. É facultativa: durante a configuração pode tocar em **Mais tarde** ou **Não**, **Continuar sem verificação** ou escolher
-o nível você mesmo; na aplicação pode sempre fazer, em vez disso, um registo corporal sem
+o nível você mesmo; na aplicação pode sempre fazer, em vez disso, os seus **Valores corporais** sem
 fotografias (**Registar sem fotografia**, em inglês; registar sem fotografia).
 
 Antes de ser enviado seja o que for, uma página diz-lhe para onde vão as fotografias:
@@ -451,7 +452,7 @@ O que acontece com as fotografias de uma verificação do corpo:
 - No seu telemóvel, o Ranked guarda o resultado da verificação do corpo: a data, a percentagem estimada e o
   intervalo, o nível de gordura corporal, os pontos fortes e as áreas prioritárias, as notas de
   treino por região, se houve uma fotografia de costas, e a sua classificação de treino e o seu Power Level nesse momento, para que
-  a verificação do corpo seguinte possa ser comparado com ele; e ainda um registo corporal (§2). Uma verificação do corpo
+  a verificação do corpo seguinte possa ser comparado com ele; e ainda uma entrada de **Valores corporais** (§2). Uma verificação do corpo
   da configuração só é guardado quando concluir a configuração. As fotografias só são guardadas se
   escolher **Guardar fotografia**; são então guardadas como as suas
   fotografias de progresso (§2). Se escolher **Não guardar**, as
@@ -465,12 +466,12 @@ O que acontece com as fotografias de uma verificação do corpo:
 - A função de servidor não guarda as fotografias, o seu sexo nem a resposta e não os escreve no seu
   registo. O respetivo registo contém, para cada chamada, apenas o estado do resultado, a duração e
   a quantidade de processamento de IA utilizada (tokens de entrada e de saída). Não contém
-  fotografia, sexo, estimativa, regiões, notas nem ID de utilizador. O registo próprio da Supabase do mesmo pedido contém, sim, o ID de utilizador anónimo, como descrito em §3.6.
+  fotografia, sexo, estimativa, regiões nem notas, e a nossa função não escreve nele nenhum ID de utilizador. Separadamente deste registo, a plataforma da Supabase guarda o seu próprio registo de cada pedido, e esse registo contém, sim, o ID de utilizador anónimo, como descrito em §3.6.
 - Para um limite diário por utilizador e outro sobre todos os utilizadores, a Supabase guarda o seu
   ID de utilizador aleatório, a data e o número de verificações do corpo enviadas nesse dia; uma fotografia de
   frente e uma de costas contam como uma só verificação do corpo. Durante quanto tempo estes contadores são
   conservados é descrito em §7.
-- Quanto ao início de sessão anónimo, aos registos técnicos da Supabase (com o ID de utilizador anónimo, o endereço IP e uma localização aproximada de cada pedido, mas sem fotografia, sem sexo e sem resposta) e ao tempo durante o qual a
+- Quanto ao início de sessão anónimo, aos registos técnicos da Supabase (com o ID de utilizador anónimo, o endereço IP, uma localização aproximada, o fornecedor de rede, o agente de utilizador e uma impressão digital da ligação de cada pedido, mas sem fotografia, sem sexo e sem resposta) e ao tempo durante o qual a
   Anthropic conserva um pedido, aplica-se o mesmo que se descreve em §3.6; o ID de utilizador
   anónimo da verificação do corpo é eliminado como descrito em §7.
 
@@ -484,7 +485,7 @@ partilha do iOS, para onde escolher.
 As fotografias do corpo, o seu sexo enviado com elas, as estimativas, os pontos fortes e as áreas
 prioritárias e as notas não são enviados ao PostHog nem à RevenueCat. Se partilhar estatísticas de utilização,
 o PostHog só fica a saber, sobre a verificação do corpo, o que escolheu na página da configuração, como definiu
-o seu nível de gordura corporal, quando uma verificação do corpo é iniciada, concluída, falha ou é eliminada (§3.1) e, como para qualquer parte da aplicação, quais dos seus ecrãs
+o seu nível de gordura corporal, quando uma verificação do corpo é iniciada ou concluída, não pôde ser terminada ou é eliminada (§3.1) e, como para qualquer parte da aplicação, quais dos seus ecrãs
 abre.
 
 ---
@@ -638,7 +639,7 @@ Pode, a qualquer momento:
   não elimina as suas verificações do corpo, os respetivos resultados nem as fotografias conservadas.
 - **Decidir a cada verificação do corpo.** Mesmo com o seu consentimento, nada é enviado a não ser que inicie
   uma verificação do corpo e tire ou escolha as respetivas fotografias; na aplicação pode sempre fazer, em vez
-  disso, um registo corporal sem fotografia, e durante a configuração pode escolher **Mais tarde**
+  disso, os seus **Valores corporais** sem fotografia, e durante a configuração pode escolher **Mais tarde**
   ou **Não**. O seu consentimento só é anotado no seu telemóvel; *Eliminar dados locais de treino*
   remove-o, e o Ranked volta então a perguntar antes da verificação do corpo seguinte. Pode eliminar uma verificação do corpo na aplicação, o que elimina também o respetivo resultado e as fotografias conservadas, ou
   remover apenas as fotografias.
@@ -646,7 +647,7 @@ Pode, a qualquer momento:
   **parar o acesso à câmara** nas Definições do iOS.
 - **Eliminar dados locais de treino** em Definições ▸ Conta e dados ▸ *Eliminar dados locais de
   treino*, ou eliminar a aplicação. Isto remove os registos locais da aplicação, incluindo as suas
-  medidas corporais, registos corporais, os resultados das suas verificações do corpo, entradas de nutrição, a
+  medidas corporais, entradas de **Valores corporais**, os resultados das suas verificações do corpo, entradas de nutrição, a
   cache das pesquisas de produtos, a sua resposta a “Como encontraste o Ranked?” e as suas fotografias; não cancela a sua assinatura da App Store. *Eliminar
   dados locais de treino* remove também do dispositivo o seu consentimento para fotografias e
   descrições de refeições, o seu acordo para a verificação do corpo, o lembrete pendente da verificação do corpo e ambos

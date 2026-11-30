@@ -21,7 +21,7 @@ contatto **dylan.schmid538@gmail.com**. Monica Dede Schmid è la titolare del tr
 **Età, altezza e peso corporeo non lasciano mai il tuo dispositivo.** La formula del rango li usa sul
 tuo telefono. Non vengono inviati a noi e non vengono inviati al servizio di analisi. Anche il tuo
 sesso resta sul tuo dispositivo, a meno che tu non avvii un controllo del corpo: in tal caso viene inviato
-insieme alle sue foto (§3.7). Anche i tuoi check-in corporei, i risultati dei tuoi controlli del corpo, le tue
+insieme alle sue foto (§3.7). Anche le tue voci **Valori corporei**, i risultati dei tuoi controlli del corpo, le tue
 foto salvate (foto profilo, foto iniziale e foto dei progressi, e le foto dei controlli del corpo che scegli di
 conservare), le tue voci di alimentazione e tutto ciò che Ranked legge da Apple Health (§2) restano
 sul tuo dispositivo.
@@ -63,7 +63,7 @@ Conservato nel database proprio dell'app sul tuo telefono e mai trasmesso:
 - Il tuo obiettivo, compresi il livello di grasso corporeo iniziale e quello da raggiungere e il livello di attività che hai scelto. Se
   hai ricavato il livello iniziale da un controllo del corpo, l'obiettivo contiene il livello che hai
   confermato; il risultato del controllo del corpo stesso viene conservato come descritto più avanti.
-- I tuoi check-in corporei: data, peso e livello di grasso corporeo, più la provenienza di tale livello
+- Le tue voci **Valori corporei**: data, peso e livello di grasso corporeo, più la provenienza di tale livello
   (scelto da te, stimato da un controllo del corpo, oppure "Non lo so"). Il livello di grasso corporeo è una
   fascia approssimativa, come "Definito", mai una percentuale misurata.
 - La tua alimentazione, se attivi l'area dell'alimentazione: pasti e alimenti che registri, piani
@@ -73,7 +73,7 @@ Conservato nel database proprio dell'app sul tuo telefono e mai trasmesso:
 - Le tue note di allenamento
 
 L'app non esclude questo database dal backup del tuo dispositivo. Se usi Backup iCloud o un backup su
-computer, i dati di allenamento, dei check-in corporei e dell'alimentazione fanno parte di quel backup e
+computer, i dati di allenamento, dei valori corporei e dell'alimentazione fanno parte di quel backup e
 tornano quando lo ripristini, alle condizioni di Apple, non alle nostre.
 
 Il tuo nome, la foto profilo, la foto iniziale (prima) e le foto dei progressi, le foto dei controlli del corpo
@@ -123,7 +123,7 @@ prima volta:
 - **Per scansionare un codice a barre** su una confezione alimentare. L'immagine della fotocamera viene elaborata sul tuo telefono per leggere
   il numero. L'immagine non viene salvata né inviata; solo il numero può essere cercato come descritto
   al §3.5. Puoi anche digitare il numero.
-- **Per scattare una foto dei progressi** durante un check-in corporeo. La foto è conservata solo sul tuo dispositivo, come
+- **Per scattare una foto dei progressi** quando registri i tuoi **Valori corporei**. La foto è conservata solo sul tuo dispositivo, come
   descritto al §2. Puoi anche scegliere una foto dalla tua libreria.
 - **Per fotografare un pasto**, se registri un pasto da una foto nell'area dell'alimentazione. La foto viene
   inviata per l'analisi come descritto al §3.6 e non viene salvata. Puoi anche scegliere una foto dalla tua
@@ -147,6 +147,7 @@ Impostazioni di iOS.
 Usiamo **PostHog**, ospitato nell'**Unione europea**, per capire come viene usata l'app. L'app
 gli invia un elenco fisso di eventi:
 
+- che hai accettato di condividere i dati d'uso (una sola volta, subito dopo la tua scelta), quando apri l'app o la riporti in primo piano, e quando inizia una nuova visita (quando avvii l'app, o ci torni dopo più di 30 minuti di assenza);
 - quale passaggio della configurazione hai raggiunto, completato o da cui sei tornato indietro, e quanto è durato ciascuno;
 - alcune risposte della configurazione, solo come opzioni fisse o conteggi: dove hai trovato Ranked (una
   di nove risposte fisse a «Come hai conosciuto Ranked?», come
@@ -162,7 +163,7 @@ gli invia un elenco fisso di eventi:
   di calorie o proteine e il testo libero non ne fanno mai parte;
 - cosa ha prodotto la valutazione iniziale: quante linee di abilità e quali livelli hai dichiarato, quale abilità
   hai scelto come obiettivo, il tuo rango iniziale e il rango di ciascuna delle tue sei regioni del corpo;
-- quando è stata mostrata o chiusa la schermata di acquisto, quale versione, quali delle sue pagine hai visto, perché è stata mostrata (l'offerta normale, l'offerta di 24 ore — con quanti minuti eri stato assente quando è arrivata dopo un ritorno — oppure dopo la fine di una prova o di un abbonamento), quali piani, prezzi, valuta e paese dell'App Store ha mostrato, quando hai rifiutato l'offerta di 24 ore, e quando un acquisto è stato avviato, completato, messo in attesa di approvazione (ad esempio Chiedi di acquistare in Condivisione in famiglia) o ripristinato, con il prodotto e l'offerta interessati; quando l'app osserva successivamente un periodo di prova attivo
+- quando è stata mostrata o chiusa la schermata di acquisto, quale versione, quali delle sue pagine hai visto, perché è stata mostrata (l'offerta normale, l'offerta di 24 ore — con quanti minuti eri stato assente quando è arrivata dopo un ritorno — oppure dopo la fine di una prova o di un abbonamento), quali piani, prezzi, valuta e paese dell'App Store ha mostrato, quando hai rifiutato l'offerta di 24 ore, e quando un acquisto è stato avviato, completato, messo in attesa di approvazione (ad esempio Chiedi di acquistare di In famiglia) o ripristinato, con il prodotto e l'offerta interessati; quando l'app osserva successivamente un periodo di prova attivo
   o di abbonamento a pagamento, se l'accesso è attivo o scaduto, la scelta di rinnovo e
   se è stata rilevata una disdetta o un problema di fatturazione, con il prodotto e se si tratta di un
   acquisto in sandbox (non è una registrazione di ogni addebito e non viene inviato mentre l'app è
@@ -178,11 +179,11 @@ gli invia un elenco fisso di eventi:
   Questi eventi di allenamento comprendono i secondi trascorsi, il numero di serie registrate, il numero di abilità
   distinte usate e se si trattava del tuo primo allenamento dal vivo completato. Non comprendono
   i nomi dei singoli esercizi, le ripetizioni, le tenute, i pesi aggiuntivi né le note;
-- come usi il controllo del corpo e l'area alimentazione, senza alcun valore: quando un controllo del corpo viene avviato e completato (solo se con foto o a mano, e quanto è durato), non è stato possibile portarlo a termine (solo un tipo di motivo fisso, ad esempio l'assenza di rete, il limite di oggi o un salvataggio non riuscito) o viene eliminato — un controllo del corpo con foto conta solo dopo che hai acconsentito all'analisi delle foto, e se la rifiuti non viene inviato nulla sulle foto; quando viene registrato un alimento, in quale modo (ricerca, codice a barre, foto, descrizione, testo digitato, a mano, dai tuoi alimenti recenti, frequenti o personali, oppure ripetuto da ieri) e quante voci, mai quale alimento né quanto; quando una ricerca, un codice a barre o una foto non ha trovato nulla o non è riuscita (solo un tipo di motivo fisso); quando modifichi cosa mangi o il tuo orientamento alimentare nelle impostazioni (solo questo e dove, non cosa); e quando modifichi il tuo obiettivo (solo il tipo di obiettivo, il tipo di obiettivo corporeo e il nome dell'immagine obiettivo);
-- quando iOS ti mostra la domanda per le notifiche o per Apple Health e, per le notifiche, se lo hai consentito (iOS non dice alle app se la lettura dei dati di Apple Health è stata consentita), quando attivi o disattivi un promemoria, e quando cambi la lingua dell'app (da quale a quale).
+- come usi il controllo del corpo e l'area alimentazione, senza alcun valore: quando un controllo del corpo viene avviato e completato (solo se con foto o a mano, e quanto è durato), non è stato possibile portarlo a termine (solo un tipo di motivo fisso, ad esempio l'assenza di rete, il limite di oggi o un salvataggio non riuscito) o viene eliminato — un controllo del corpo con foto conta solo dopo che hai acconsentito all'analisi delle foto, e se la rifiuti non viene inviato nulla sulle foto; quando viene registrato un alimento, in quale modo (ricerca, codice a barre, foto, descrizione, testo digitato, a mano, dai tuoi alimenti recenti, frequenti o personali, oppure ripetuto da ieri) e quante voci, mai quale alimento né quanto; quando una ricerca, un codice a barre o una foto non ha trovato nulla o non è riuscita (solo un tipo di motivo fisso); quando modifichi cosa mangi o il tuo orientamento alimentare, nelle impostazioni o nell'area alimentazione (solo questo e dove, non cosa); e quando modifichi il tuo obiettivo (solo il tipo di obiettivo, il tipo di obiettivo corporeo e il nome dell'immagine obiettivo);
+- quando iOS ti mostra la domanda per le notifiche o per Apple Health, da quale punto dell'app è stata posta (ad esempio la configurazione, le impostazioni o un promemoria) e, per le notifiche, se lo hai consentito (iOS non dice alle app se la lettura dei dati di Apple Health è stata consentita), quando attivi o disattivi un promemoria, e quando cambi la lingua dell'app (da quale a quale).
 
 Il software PostHog all'interno dell'app associa inoltre a ogni evento informazioni tecniche standard,
-come il modello del tuo dispositivo, la versione di iOS, la versione dell'app, la lingua e il fuso orario. L'app aggiunge la lingua che hai scelto in Ranked, se è stata installata dall'App Store o da una versione di test e quale versione della configurazione ti è stata assegnata (un test di due ordini di configurazione). L'app non registra da sola tocchi, schermate o avvii dell'app: queste funzioni automatiche di PostHog, compreso il rilevamento di tocchi ripetuti nello stesso punto («rage clicks»), sono disattivate, quindi vengono inviati solo gli eventi elencati sopra.
+come il modello del tuo dispositivo, la versione di iOS, la versione dell'app, la lingua e il fuso orario. L'app aggiunge la lingua che hai scelto in Ranked, se è stata installata dall'App Store o da una versione di test e quale versione della configurazione ti è stata assegnata (un test di due ordini di configurazione). Il software PostHog non registra nulla da solo: la sua registrazione automatica di tocchi, schermate e avvii dell'app, compreso il rilevamento di tocchi ripetuti nello stesso punto («rage clicks»), è disattivata. È l'app stessa a inviare gli eventi elencati sopra, e solo quelli.
 
 **Posizione approssimativa:** Come qualsiasi servizio internet, PostHog riceve l'indirizzo IP di ogni
 richiesta. PostHog ne ricava una posizione approssimativa — paese, regione e città, mai la tua
@@ -336,14 +337,14 @@ Cosa succede con la foto di un pasto o con la descrizione di un pasto:
   se è stata inviata una foto o una descrizione, il numero di alimenti riconosciuti oppure, se non ne è
   stato riconosciuto alcuno, il tipo di motivo, e la quantità di elaborazione di IA utilizzata (token
   in ingresso e in uscita, compresi quelli dell'istruzione fissa che Anthropic riutilizza da una cache
-  di breve durata). Non contiene alcuna foto, alcuna descrizione, alcuna risposta dell'IA e alcun identificativo utente. Il registro proprio di Supabase della stessa richiesta (punti seguenti) contiene invece l'identificativo utente anonimo.
+  di breve durata). Non contiene alcuna foto, alcuna descrizione e alcuna risposta dell'IA, e la nostra funzione non vi scrive alcun identificativo utente. Separatamente da questo registro, la piattaforma di Supabase conserva un proprio registro di ogni richiesta, e questo registro contiene l'identificativo utente anonimo (punti seguenti).
 - Per un limite giornaliero per utente e uno su tutti gli utenti, Supabase conserva il tuo identificativo utente casuale,
   la data e il numero di foto e di descrizioni inviate quel giorno. Per quanto tempo questi contatori
   vengono conservati è descritto al §7.
 - A ogni accesso anonimo, Supabase memorizza l'indirizzo IP e lo user agent della richiesta
   (il nome e la versione dell'app e un identificativo del sistema iOS). Vengono conservati al massimo
   per tutto il tempo in cui viene conservato l'identificativo utente anonimo (§7).
-- Come qualsiasi richiesta internet, la richiesta fornisce a Supabase il tuo indirizzo di rete. Supabase conserva inoltre registri tecnici della propria piattaforma, ad esempio delle richieste in arrivo e degli accessi. Il suo registro di ogni richiesta alla funzione server contiene l'identificativo utente anonimo della richiesta, l'indirizzo IP, una posizione approssimativa ricavata da esso (come città e codice postale), la dimensione della richiesta, il suo stato e l'ora — ma nessun contenuto: nessuna foto, nessuna descrizione e nessuna risposta. Supabase conserva questi registri secondo i propri periodi di conservazione. Per il nostro piano attuale, Supabase indica un giorno per i registri delle API e del database, ma abbiamo visto che tali registri restano disponibili più a lungo (almeno 12 giorni), quindi non possiamo promettere un periodo fisso. Anthropic dichiara di eliminare le richieste e le
+- Come qualsiasi richiesta internet, la richiesta fornisce a Supabase il tuo indirizzo di rete. Supabase conserva inoltre registri tecnici della propria piattaforma, ad esempio delle richieste in arrivo e degli accessi. Il suo registro di ogni richiesta alla funzione server contiene l'identificativo utente anonimo della richiesta, l'indirizzo IP, una posizione approssimativa ricavata da esso (paese, regione, città, codice postale e fuso orario), il fornitore di rete, lo user agent (l'app e il sistema che effettuano la richiesta), un'impronta tecnica della connessione cifrata, la dimensione della richiesta, il suo stato e l'ora — ma nessun contenuto: nessuna foto, nessuna descrizione e nessuna risposta. Supabase conserva questi registri secondo i propri periodi di conservazione. Per il nostro piano attuale, Supabase indica un giorno per i registri delle API e del database, ma abbiamo visto che tali registri restano disponibili più a lungo (almeno 12 giorni), quindi non possiamo promettere un periodo fisso. Anthropic dichiara di eliminare le richieste e le
   risposte della sua API entro 30 giorni; più a lungo solo se necessario per far rispettare le sue
   norme di utilizzo (in tal caso fino a 2 anni) o se la legge lo richiede. In base alle sue
   condizioni, Anthropic non può usarle per addestrare i suoi modelli.
@@ -363,7 +364,7 @@ scegliere il tuo livello di grasso corporeo iniziale, e più tardi nell'app, dov
 nuovo controllo del corpo ogni quattro settimane. Viene proposto solo se l'età che hai indicato nella
 configurazione è pari o superiore a 18 anni. È facoltativo: durante la configurazione puoi toccare
 **Dopo** o **No**, **Continua senza scansione** oppure scegliere tu il
-livello; nell'app puoi sempre registrare invece un check-in corporeo senza foto
+livello; nell'app puoi sempre registrare invece i tuoi **Valori corporei** senza foto
 (**Registra senza foto**, cioè «Registra senza foto»).
 
 Prima che venga inviato qualsiasi dato, una pagina ti dice dove vanno le foto: «Le tue foto e il tuo sesso vengono inviati a Claude, il servizio di IA di Anthropic, negli USA.» — oppure, se non hai indicato il tuo sesso, «Le tue foto vengono inviate a Claude, il servizio di IA di Anthropic, negli USA.» — e che Ranked conserva una foto solo se scegli di conservarla, e solo su questo iPhone. Ranked chiede
@@ -426,7 +427,7 @@ Cosa succede con le foto di un controllo del corpo:
 - Sul tuo telefono, Ranked salva il risultato del controllo del corpo: la data, la percentuale stimata e
   l'intervallo, il livello di grasso corporeo, i punti di forza e le aree prioritarie, le note di
   allenamento per regione, se c'era una foto da dietro, e il tuo rango di allenamento e il tuo Power Level in quel momento, in modo che il
-  controllo del corpo successivo possa essere confrontato con esso; inoltre un check-in corporeo (§2). Un controllo del corpo della configurazione viene salvato solo quando completi la configurazione. Le foto vengono
+  controllo del corpo successivo possa essere confrontato con esso; inoltre una voce **Valori corporei** (§2). Un controllo del corpo della configurazione viene salvato solo quando completi la configurazione. Le foto vengono
   salvate solo se scegli **Conserva la foto**; in tal caso vengono conservate come le
   tue foto dei progressi (§2). Se scegli **Non conservare**, le foto non vengono
   mai scritte nella memoria di archiviazione del tuo telefono: Ranked le tiene solo nella memoria
@@ -440,12 +441,12 @@ Cosa succede con le foto di un controllo del corpo:
 - La funzione server non salva le foto, il tuo sesso né la risposta e non li scrive nel proprio
   registro. Per ogni chiamata, il suo registro contiene solo lo stato dell'esito, la durata e la
   quantità di elaborazione di IA utilizzata (token in ingresso e in uscita). Non contiene alcuna foto,
-  alcun sesso, alcuna stima, alcuna regione, alcuna nota e alcun identificativo utente. Il registro proprio di Supabase della stessa richiesta contiene invece l'identificativo utente anonimo, come descritto al §3.6.
+  alcun sesso, alcuna stima, alcuna regione e alcuna nota, e la nostra funzione non vi scrive alcun identificativo utente. Separatamente da questo registro, la piattaforma di Supabase conserva un proprio registro di ogni richiesta, e questo registro contiene l'identificativo utente anonimo, come descritto al §3.6.
 - Per un limite giornaliero per utente e uno su tutti gli utenti, Supabase conserva il tuo
   identificativo utente casuale, la data e il numero di controlli del corpo inviati quel giorno; una foto di
   fronte e una da dietro contano come un solo controllo del corpo. Per quanto tempo questi contatori vengono
   conservati è descritto al §7.
-- Per l'accesso anonimo, i registri tecnici di Supabase (con l'identificativo utente anonimo, l'indirizzo IP e una posizione approssimativa di ogni richiesta, ma senza foto, senza sesso e senza risposta) e il periodo per cui Anthropic conserva una
+- Per l'accesso anonimo, i registri tecnici di Supabase (con l'identificativo utente anonimo, l'indirizzo IP, una posizione approssimativa, il fornitore di rete, lo user agent e un'impronta della connessione di ogni richiesta, ma senza foto, senza sesso e senza risposta) e il periodo per cui Anthropic conserva una
   richiesta vale quanto descritto al §3.6; l'identificativo utente anonimo del controllo del corpo viene
   eliminato come descritto al §7.
 
@@ -459,7 +460,7 @@ condivisione di iOS, verso la destinazione che scegli.
 Le foto del corpo, il tuo sesso inviato con esse, le stime, i punti di forza e le aree prioritarie e
 le note non vengono inviati a PostHog né a RevenueCat. Se condividi le statistiche d'uso, PostHog viene a
 sapere sul controllo del corpo solo cosa hai scelto nella pagina della configurazione, come hai impostato il
-tuo livello di grasso corporeo, quando un controllo del corpo viene avviato, completato, non riesce o viene eliminato (§3.1) e, come per ogni parte dell'app, quali delle sue schermate apri.
+tuo livello di grasso corporeo, quando un controllo del corpo viene avviato o completato, non è stato possibile portarlo a termine o viene eliminato (§3.1) e, come per ogni parte dell'app, quali delle sue schermate apri.
 
 ---
 
@@ -598,15 +599,15 @@ Puoi, in qualsiasi momento:
   richiesta valgono i periodi indicati al §7. La revoca non elimina i tuoi controlli del corpo, i loro risultati né le
   loro foto conservate.
 - **Decidere per ogni controllo del corpo.** Anche con il tuo consenso non viene inviato nulla a meno che tu non avvii un
-  controllo del corpo e ne scatti o scelga le foto; nell'app puoi sempre registrare invece un check-in corporeo senza
+  controllo del corpo e ne scatti o scelga le foto; nell'app puoi sempre registrare invece i tuoi **Valori corporei** senza
   foto, e durante la configurazione puoi scegliere **Dopo** o **No**. Il tuo consenso viene annotato solo sul
   tuo telefono; *Elimina i dati locali di allenamento* lo rimuove, e Ranked lo chiede di nuovo prima del controllo del corpo successivo. Puoi eliminare un controllo del corpo nell'app, cosa che elimina anche il suo risultato e le sue foto
   conservate, oppure rimuovere solo le sue foto.
 - **Interrompere l'accesso ad Apple Health** in Impostazioni ▸ Salute o nell'app Salute (§2.1), e
   **interrompere l'accesso alla fotocamera** in Impostazioni di iOS.
 - **Elimina i dati locali di allenamento** in Impostazioni ▸ Account e dati ▸ *Elimina i dati locali di allenamento*,
-  oppure eliminare l'app. Questo rimuove i registri locali dell'app, compresi i tuoi dati corporei, i check-in
-  corporei, i risultati dei tuoi controlli del corpo, le voci di alimentazione, la cache delle ricerche di
+  oppure eliminare l'app. Questo rimuove i registri locali dell'app, compresi i tuoi dati corporei, le voci **Valori corporei**,
+  i risultati dei tuoi controlli del corpo, le voci di alimentazione, la cache delle ricerche di
   prodotti, la tua risposta a «Come hai conosciuto Ranked?» e le tue
   foto; non annulla il tuo abbonamento all'App Store.
   *Elimina i dati locali di allenamento* rimuove inoltre dal dispositivo il tuo consenso alle foto e

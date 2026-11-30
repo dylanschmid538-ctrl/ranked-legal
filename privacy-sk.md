@@ -21,8 +21,7 @@ Ranked prevádzkuje **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Švaj
 
 **Váš vek, výška a telesná hmotnosť nikdy neopustia vaše zariadenie.** Vzorec hodnosti ich používa
 vo vašom telefóne. Neodosielajú sa nám ani analytickej službe. Aj vaše pohlavie zostáva vo vašom
-zariadení, pokiaľ nespustíte kontrolu postavy: vtedy sa odošle spolu s jej fotkami (§3.7). Vaše
-telesné kontroly, výsledky vašich kontrol postavy, vaše uložené fotky (profilová fotka, úvodná fotka
+zariadení, pokiaľ nespustíte kontrolu postavy: vtedy sa odošle spolu s jej fotkami (§3.7). Vaše záznamy **Telesné hodnoty**, výsledky vašich kontrol postavy, vaše uložené fotky (profilová fotka, úvodná fotka
 a fotky pokroku a fotky z kontroly postavy, ktoré sa rozhodnete ponechať), vaše záznamy o výžive a
 všetko, čo Ranked číta z Apple Health (§2), tiež zostávajú vo vašom zariadení.
 
@@ -65,7 +64,7 @@ Uložené vo vlastnej databáze aplikácie vo vašom telefóne a nikdy neprená�
 - Váš cieľ vrátane východiskovej a cieľovej úrovne telesného tuku a úrovne aktivity, ktoré ste
   zvolili. Ak ste východiskovú úroveň prevzali z kontroly postavy, cieľ obsahuje úroveň, ktorú ste
   potvrdili; samotný výsledok kontroly postavy sa uchováva, ako je opísané nižšie.
-- Vaše telesné kontroly: dátum, hmotnosť a úroveň telesného tuku, ako aj to, odkiaľ táto úroveň
+- Vaše záznamy **Telesné hodnoty**: dátum, hmotnosť a úroveň telesného tuku, ako aj to, odkiaľ táto úroveň
   pochádza (zvolili ste ju vy, bola odhadnutá kontrolou postavy, alebo „Neviem“). Úroveň telesného
   tuku je hrubé pásmo, napríklad „Vyrysovaná“, nikdy nie nameraná percentuálna hodnota.
 - Vaša výživa, ak zapnete oblasť výživy: jedlá a potraviny, ktoré zaznamenáte, jedálničky,
@@ -74,8 +73,7 @@ Uložené vo vlastnej databáze aplikácie vo vašom telefóne a nikdy neprená�
 - Vaše tréningové poznámky
 
 Aplikácia túto databázu nevylučuje zo zálohy vášho zariadenia. Ak používate zálohovanie do iCloudu
-(iCloud Backup) alebo zálohu cez počítač, vaše tréningové údaje, údaje z telesných kontrol a údaje
-o výžive sú jej súčasťou a pri obnove sa vrátia — za podmienok Apple, nie našich.
+(iCloud Backup) alebo zálohu cez počítač, vaše tréningové údaje, telesné hodnoty a údaje o výžive sú jej súčasťou a pri obnove sa vrátia — za podmienok Apple, nie našich.
 
 Vaše meno, profilová fotka, úvodná fotka (pred) a fotky pokroku, fotky z kontroly postavy, ktoré sa
 rozhodnete ponechať, a výsledky vašich kontrol postavy (§3.7: odhadnuté percento a rozsah, úroveň
@@ -124,7 +122,7 @@ povolenie:
 - **Na naskenovanie čiarového kódu** na obale potraviny. Obraz z kamery sa spracúva vo vašom
   telefóne, aby sa prečítalo číslo. Obraz sa neukladá ani neodosiela; vyhľadať sa dá len číslo, ako
   je opísané v §3.5. Číslo môžete namiesto toho aj napísať.
-- **Na zhotovenie fotky pokroku** počas telesnej kontroly. Fotka sa ukladá len vo vašom zariadení,
+- **Na zhotovenie fotky pokroku** keď zapisujete **Telesné hodnoty**. Fotka sa ukladá len vo vašom zariadení,
   ako je opísané v §2. Namiesto toho môžete vybrať aj fotku z knižnice.
 - **Na nafotenie jedla**, ak v oblasti výživy zapisujete jedlo z fotky. Fotka sa odošle na
   analýzu, ako je opísané v §3.6, a neukladá sa. Namiesto toho môžete vybrať aj fotku z knižnice.
@@ -145,6 +143,7 @@ tela. Prístup ku kamere môžete kedykoľvek odvolať v Nastaveniach systému i
 Používame **PostHog**, hostovaný v **Európskej únii**, aby sme porozumeli tomu, ako sa aplikácia
 používa. Aplikácia mu odosiela pevný zoznam udalostí:
 
+- že ste súhlasili so zdieľaním údajov o používaní (raz, hneď po tom, čo ste to zvolili), kedy otvoríte aplikáciu alebo ju vrátite do popredia a kedy sa začne nová návšteva (keď aplikáciu spustíte alebo sa vrátite po viac než 30 minútach neprítomnosti);
 - ktorého kroku nastavenia ste dosiahli, ktorý ste dokončili alebo z ktorého ste sa vrátili a ako
   dlho každý trval;
 - niektoré odpovede z nastavenia, len ako pevné možnosti alebo počty: kde ste Ranked našli (jedna
@@ -162,7 +161,7 @@ používa. Aplikácia mu odosiela pevný zoznam udalostí:
 - čo prinieslo úvodné hodnotenie: koľko línií zručností a stupňov ste si nárokovali, ktorú
   zručnosť ste zvolili ako svoj cieľ, vašu východiskovú hodnosť a hodnosť každej zo šiestich
   telesných oblastí;
-- kedy sa zobrazila nákupná obrazovka alebo bola zatvorená, ktorá jej verzia, ktoré jej stránky ste videli, prečo sa zobrazila (bežná ponuka, 24-hodinová ponuka — s počtom minút, počas ktorých ste boli preč, keď prišla po návrate — alebo po skončení skúšobného obdobia či predplatného), ktoré plány, ceny, mena a krajina App Store sa na nej zobrazili, kedy ste 24-hodinovú ponuku odmietli a kedy sa nákup začal, dokončil, čakal na schválenie (napríklad Požiadať o kúpu v Rodinnom zdieľaní) alebo obnovil — s produktom a ponukou, ktorých sa týkal; keď aplikácia neskôr zistí aktívne skúšobné obdobie
+- kedy sa zobrazila nákupná obrazovka alebo bola zatvorená, ktorá jej verzia, ktoré jej stránky ste videli, prečo sa zobrazila (bežná ponuka, 24-hodinová ponuka — s počtom minút, počas ktorých ste boli preč, keď prišla po návrate — alebo po skončení skúšobného obdobia či predplatného), ktoré plány, ceny, mena a krajina App Store sa na nej zobrazili, kedy ste 24-hodinovú ponuku odmietli a kedy sa nákup začal, dokončil, čakal na schválenie (napríklad keď nákup musí najprv povoliť rodič cez Rodinné zdieľanie) alebo obnovil — s produktom a ponukou, ktorých sa týkal; keď aplikácia neskôr zistí aktívne skúšobné obdobie
   alebo platené obdobie predplatného, či je prístup aktívny alebo vypršaný, voľbu obnovenia a či
   bolo zistené zrušenie alebo problém s fakturáciou, s produktom a údajom, či ide o nákup v
   testovacom prostredí (sandbox) (nejde o záznam každej platby a neodosiela sa, kým je aplikácia
@@ -178,11 +177,11 @@ používa. Aplikácia mu odosiela pevný zoznam udalostí:
   udalosti tréningu zahŕňajú uplynulé sekundy, počet zaznamenaných sérií, počet rôznych použitých
   zručností a údaj, či ide o váš prvý dokončený živý tréning. Neobsahujú názvy jednotlivých
   cvikov, opakovania, výdrže, prídavné záťaže ani poznámky;
-- ako používate kontrolu postavy a oblasť výživy, bez akejkoľvek hodnoty: kedy sa kontrola postavy začne a dokončí (len či s fotkami alebo ručne a ako dlho trvala), nemohla byť dokončená (len pevný druh dôvodu, napríklad chýbajúca sieť, dnešný limit alebo zlyhané uloženie) alebo sa vymaže — kontrola s fotkami sa počíta až po tom, čo ste súhlasili s analýzou fotiek, a odmietnutie neodošle nič o fotkách; kedy sa zaznamená jedlo, akým spôsobom (vyhľadávanie, čiarový kód, fotka, popis, napísaný text, ručne, z vašich nedávnych, častých alebo vlastných potravín, alebo zopakované zo včera) a koľko záznamov, nikdy ktoré jedlo ani koľko; kedy vyhľadávanie, čiarový kód alebo fotka nič nenašli alebo zlyhali (len pevný druh dôvodu); kedy v nastaveniach zmeníte, čo jete, alebo svoje výživové zameranie (len to a kde, nie čo); a kedy zmeníte svoj cieľ (len druh cieľa, druh telesného cieľa a názov cieľového obrázka);
-- kedy iOS zobrazí otázku pre upozornenia alebo Apple Health a, pri upozorneniach, či ste ho udelili (iOS aplikáciám nehovorí, či bolo čítanie údajov Apple Health povolené), kedy zapnete alebo vypnete pripomienku a kedy zmeníte jazyk aplikácie (z ktorého na ktorý).
+- ako používate kontrolu postavy a oblasť výživy, bez akejkoľvek hodnoty: kedy sa kontrola postavy začne a dokončí (len či s fotkami alebo ručne a ako dlho trvala), nemohla byť dokončená (len pevný druh dôvodu, napríklad chýbajúca sieť, dnešný limit alebo zlyhané uloženie) alebo sa vymaže — kontrola s fotkami sa počíta až po tom, čo ste súhlasili s analýzou fotiek, a odmietnutie neodošle nič o fotkách; kedy sa zaznamená jedlo, akým spôsobom (vyhľadávanie, čiarový kód, fotka, popis, napísaný text, ručne, z vašich nedávnych, častých alebo vlastných potravín, alebo zopakované zo včera) a koľko záznamov, nikdy ktoré jedlo ani koľko; kedy vyhľadávanie, čiarový kód alebo fotka nič nenašli alebo zlyhali (len pevný druh dôvodu); kedy zmeníte, čo jete, alebo svoje výživové zameranie, v nastaveniach alebo v oblasti výživy (len to a kde, nie čo); a kedy zmeníte svoj cieľ (len druh cieľa, druh telesného cieľa a názov cieľového obrázka);
+- kedy iOS zobrazí otázku pre upozornenia alebo Apple Health, z ktorého miesta v aplikácii bola položená (napríklad z úvodného nastavenia, z nastavení alebo z pripomienky) a, pri upozorneniach, či ste ho udelili (iOS aplikáciám nehovorí, či bolo čítanie údajov Apple Health povolené), kedy zapnete alebo vypnete pripomienku a kedy zmeníte jazyk aplikácie (z ktorého na ktorý).
 
 Softvér PostHog vo vnútri aplikácie k každej udalosti pripája aj bežné technické údaje — napríklad
-model vášho zariadenia, verziu iOS, verziu aplikácie, jazyk a časové pásmo. Aplikácia pridáva jazyk, ktorý ste zvolili v Ranked, údaj, či bola nainštalovaná z App Store alebo ako testovacia verzia, a ktorá verzia nastavenia vám bola pridelená (test dvoch poradí nastavenia). Aplikácia sama nezaznamenáva klepnutia, obrazovky ani spustenia aplikácie: tieto automatické funkcie PostHog, vrátane rozpoznávania opakovaných klepnutí na to isté miesto („rage clicks“), sú vypnuté, takže sa odosielajú len udalosti uvedené vyššie.
+model vášho zariadenia, verziu iOS, verziu aplikácie, jazyk a časové pásmo. Aplikácia pridáva jazyk, ktorý ste zvolili v Ranked, údaj, či bola nainštalovaná z App Store alebo ako testovacia verzia, a ktorá verzia nastavenia vám bola pridelená (test dvoch poradí nastavenia). Softvér PostHog sám nezaznamenáva nič: jeho automatické zaznamenávanie klepnutí, obrazoviek a spustení aplikácie, vrátane rozpoznávania opakovaných klepnutí na to isté miesto („rage clicks“), je vypnuté. Samotná aplikácia odosiela udalosti uvedené vyššie, a len tie.
 
 **Približná poloha:** Ako každá internetová služba aj PostHog dostáva IP adresu každej požiadavky.
 PostHog z nej odvodí približnú polohu — krajinu, región a mesto, nikdy nie vašu presnú polohu —
@@ -340,7 +339,7 @@ ako popis (**Analyzovať znova**).
   Pri každom volaní obsahuje jej protokol len stav výsledku, trvanie, údaj, či sa odoslala fotka
   alebo popis, počet rozpoznaných potravín alebo, ak sa nerozpoznala žiadna, druh dôvodu, a
   množstvo použitého spracovania AI (tokeny na vstupe a na výstupe vrátane tokenov pevného pokynu,
-  ktoré Anthropic opätovne používa z krátkodobej vyrovnávacej pamäte). Neobsahuje žiadnu fotku, žiadny popis, žiadnu odpoveď AI ani žiadne ID používateľa. Vlastný záznam Supabase o tej istej požiadavke (nasledujúce body) obsahuje anonymné ID používateľa.
+  ktoré Anthropic opätovne používa z krátkodobej vyrovnávacej pamäte). Neobsahuje žiadnu fotku, žiadny popis ani žiadnu odpoveď AI a naša funkcia do neho nezapisuje žiadne ID používateľa. Oddelene od tohto protokolu si platforma Supabase vedie vlastný záznam o každej požiadavke a ten záznam obsahuje anonymné ID používateľa (nasledujúce body).
 - Na dennú kvótu pre každého používateľa a jednu pre všetkých používateľov uchováva Supabase vaše
   náhodné ID používateľa, dátum a počet fotiek a popisov odoslaných v daný deň. Ako dlho sa tieto
   počítadlá uchovávajú, je opísané v §7.
@@ -348,7 +347,7 @@ ako popis (**Analyzovať znova**).
   verziu aplikácie a identifikátor systému iOS). Uchovávajú sa najviac tak dlho ako anonymné ID
   používateľa (§7).
 - Ako každá internetová požiadavka dáva aj táto požiadavka Supabase vašu sieťovú adresu. Supabase
-  tiež uchováva technické protokoly svojej platformy, napríklad prichádzajúcich požiadaviek a prihlásení. Jej záznam o každej požiadavke na serverovú funkciu obsahuje anonymné ID používateľa požiadavky, IP adresu, približnú polohu z nej odvodenú (napríklad mesto a PSČ), veľkosť požiadavky, jej stav a čas — ale žiadny obsah: žiadnu fotku, žiadny popis a žiadnu odpoveď. Supabase tieto protokoly uchováva podľa vlastných lehôt uchovávania. Pre náš aktuálny plán Supabase uvádza jeden deň pre protokoly svojho API a databázy, no videli sme, že takéto záznamy zostali dostupné dlhšie (aspoň 12 dní), takže nemôžeme sľúbiť pevnú lehotu. Anthropic
+  tiež uchováva technické protokoly svojej platformy, napríklad prichádzajúcich požiadaviek a prihlásení. Jej záznam o každej požiadavke na serverovú funkciu obsahuje anonymné ID používateľa požiadavky, IP adresu, približnú polohu z nej odvodenú (krajina, región, mesto, PSČ a časové pásmo), poskytovateľa siete, user agent (aplikáciu a systém, ktoré požiadavku odosielajú), technický odtlačok šifrovaného spojenia, veľkosť požiadavky, jej stav a čas — ale žiadny obsah: žiadnu fotku, žiadny popis a žiadnu odpoveď. Supabase tieto protokoly uchováva podľa vlastných lehôt uchovávania. Pre náš aktuálny plán Supabase uvádza jeden deň pre protokoly svojho API a databázy, no videli sme, že takéto záznamy zostali dostupné dlhšie (aspoň 12 dní), takže nemôžeme sľúbiť pevnú lehotu. Anthropic
   uvádza, že požiadavky a odpovede svojho API vymaže do 30 dní; dlhšie len tam, kde je to potrebné
   na presadzovanie jeho zásad používania (potom až 2 roky), alebo tam, kde to vyžaduje zákon. Podľa
   svojich podmienok ich Anthropic nesmie používať na trénovanie svojich modelov.
@@ -367,8 +366,7 @@ hrudník, chrbát, ruky, brucho a nohy). Môžete ju urobiť počas nastavenia, 
 východiskovú úroveň telesného tuku, a neskôr v aplikácii, kde Ranked každé štyri týždne navrhne
 novú kontrolu postavy. Ponúka sa, len ak je vek, ktorý ste uviedli pri nastavení, 18 rokov alebo viac. Je
 nepovinná: počas nastavenia môžete klepnúť na **Neskôr**, **Nie** alebo
-**Pokračovať bez skenu**, alebo si úroveň zvoliť sami; v aplikácii môžete namiesto toho vždy zaznamenať telesnú kontrolu bez
-fotiek (**Zapísať bez fotky**).
+**Pokračovať bez skenu**, alebo si úroveň zvoliť sami; v aplikácii môžete namiesto toho vždy zaznamenať **Telesné hodnoty** bez fotiek (**Zapísať bez fotky**).
 
 Skôr než sa čokoľvek odošle, stránka vám oznámi, kam fotky idú: „Tvoje fotky a tvoje pohlavie idú do AI služby Claude od Anthropic v USA.“ — alebo, ak ste pohlavie neuviedli, „Tvoje fotky idú do AI služby Claude od Anthropic v USA.“ — a že Ranked fotku ponechá, len ak sa rozhodnete ju
 ponechať, a len v tomto iPhone. Ranked si potom vyžiada váš výslovný súhlas; bez neho sa nič
@@ -427,8 +425,7 @@ postaviť rovnako, a porovná postoj vo vašom telefóne. Nič z toho sa neodosi
   ani diagnóza.
 - Vo vašom telefóne Ranked uloží výsledok kontroly postavy: dátum, odhadnuté percento a rozsah, úroveň
   telesného tuku, silné stránky a prioritné oblasti, tréningové poznámky pre jednotlivé oblasti,
-  údaj, či bola urobená fotka zozadu, a vašu tréningovú hodnosť a Power Level v danom okamihu, aby sa s ním dala porovnať ďalšia kontrola postavy; okrem
-  toho telesnú kontrolu (§2). Kontrola postavy z nastavenia sa uloží, až keď nastavenie dokončíte. Fotky sa
+  údaj, či bola urobená fotka zozadu, a vašu tréningovú hodnosť a Power Level v danom okamihu, aby sa s ním dala porovnať ďalšia kontrola postavy; okrem toho záznam **Telesné hodnoty** (§2). Kontrola postavy z nastavenia sa uloží, až keď nastavenie dokončíte. Fotky sa
   uložia, len ak zvolíte **Ponechať fotku**; potom sa uchovávajú ako vaše fotky pokroku (§2). Ak
   zvolíte **Neponechať**, fotky sa nikdy nezapíšu do úložiska vášho telefónu: Ranked ich drží len
   v pamäti aplikácie, kým ich potrebuje (kým nepríde odpoveď, aby sa mohli po chybe odoslať znova,
@@ -441,11 +438,11 @@ postaviť rovnako, a porovná postoj vo vašom telefóne. Nič z toho sa neodosi
 - Serverová funkcia fotky, vaše pohlavie ani odpoveď neukladá a nezapisuje ich do svojho protokolu.
   Pri každom volaní obsahuje jej protokol len stav výsledku, trvanie a množstvo použitého
   spracovania AI (tokeny na vstupe a na výstupe). Neobsahuje žiadnu fotku, žiadne pohlavie, žiadny
-  odhad, žiadne oblasti, žiadne poznámky ani žiadne ID používateľa. Vlastný záznam Supabase o tej istej požiadavke obsahuje anonymné ID používateľa, ako je opísané v §3.6.
+  odhad, žiadne oblasti a žiadne poznámky a naša funkcia do neho nezapisuje žiadne ID používateľa. Oddelene od tohto protokolu si platforma Supabase vedie vlastný záznam o každej požiadavke a ten záznam obsahuje anonymné ID používateľa, ako je opísané v §3.6.
 - Na dennú kvótu pre každého používateľa a jednu pre všetkých používateľov uchováva Supabase vaše
   náhodné ID používateľa, dátum a počet kontrol postavy odoslaných v daný deň; fotka spredu a fotka
   zozadu sa počítajú ako jedna kontrola postavy. Ako dlho sa tieto počítadlá uchovávajú, je opísané v §7.
-- Pre anonymné prihlásenie, technické protokoly Supabase (s anonymným ID používateľa, IP adresou a približnou polohou každej požiadavky, ale bez fotky, pohlavia a odpovede) a dobu, po ktorú Anthropic uchováva
+- Pre anonymné prihlásenie, technické protokoly Supabase (s anonymným ID používateľa, IP adresou, približnou polohou, poskytovateľom siete, user agentom a odtlačkom spojenia každej požiadavky, ale bez fotky, pohlavia a odpovede) a dobu, po ktorú Anthropic uchováva
   požiadavku, platí to isté, čo je opísané v §3.6; anonymné ID používateľa pre kontrolu postavy sa
   maže tak, ako je opísané v §7.
 
@@ -458,7 +455,7 @@ len cez ponuku zdieľania systému iOS, tam, kam zvolíte.
 Fotky tela, vaše pohlavie odoslané s nimi, odhady, silné stránky a prioritné oblasti a poznámky sa
 neodosielajú PostHogu ani RevenueCatu. Ak zdieľate štatistiky používania, PostHog sa o kontrole
 postavy dozvie len to, čo ste zvolili na stránke nastavenia, ako ste nastavili svoju úroveň
-telesného tuku, kedy sa kontrola postavy začne, dokončí, zlyhá alebo vymaže (§3.1) a, rovnako ako pri
+telesného tuku, kedy sa kontrola postavy začne, dokončí, nepodarí sa ju dokončiť alebo vymaže (§3.1) a, rovnako ako pri
 každej časti aplikácie, ktoré jej obrazovky otvárate.
 
 ---
@@ -602,8 +599,7 @@ Kedykoľvek môžete:
   počítadlá a anonymné ID používateľa v Supabase a pre dobu, po ktorú Anthropic uchováva požiadavku,
   platia lehoty z §7. Odvolanie súhlasu neodstráni vaše kontroly postavy, ich výsledky ani ich
   ponechané fotky.
-- **Rozhodnúť o každej kontrole postavy.** Ani s vaším súhlasom sa nič neodošle, pokiaľ nespustíte kontrolu postavy a neodfotíte alebo nevyberiete jej fotky; v aplikácii môžete namiesto toho vždy zaznamenať
-  telesnú kontrolu bez fotky a počas nastavenia môžete zvoliť **Neskôr** alebo **Nie**. Váš súhlas
+- **Rozhodnúť o každej kontrole postavy.** Ani s vaším súhlasom sa nič neodošle, pokiaľ nespustíte kontrolu postavy a neodfotíte alebo nevyberiete jej fotky; v aplikácii môžete namiesto toho vždy zaznamenať **Telesné hodnoty** bez fotky a počas nastavenia môžete zvoliť **Neskôr** alebo **Nie**. Váš súhlas
   sa zaznamená len vo vašom telefóne; *Odstrániť miestne tréningové údaje* ho odstráni a Ranked sa
   potom pred ďalšou kontrolou postavy opýta znova. Kontrolu postavy môžete v aplikácii odstrániť, čím sa
   odstráni aj jej výsledok a ponechané fotky, alebo odstrániť len jej fotky.
@@ -611,7 +607,7 @@ Kedykoľvek môžete:
   (§2.1) a **zastaviť prístup ku kamere** v Nastaveniach systému iOS.
 - **Odstrániť miestne tréningové údaje** v Nastaveniach ▸ Účet a údaje ▸ *Odstrániť miestne
   tréningové údaje* alebo odstrániť aplikáciu. Tým sa odstránia miestne záznamy aplikácie vrátane
-  vašich telesných čísel, telesných kontrol, výsledkov vašich kontrol postavy, záznamov o výžive,
+  vašich telesných čísel, záznamov **Telesné hodnoty**, výsledkov vašich kontrol postavy, záznamov o výžive,
   vyrovnávacej pamäte vyhľadávania produktov, vašej odpovede na otázku „Odkiaľ poznáš Ranked?“ a
   vašich fotiek; nezruší sa tým vaše predplatné z App Store. *Odstrániť miestne tréningové údaje*
   odstráni aj váš súhlas s fotkami jedla a popismi jedla, vaše odsúhlasenie kontroly postavy,

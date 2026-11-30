@@ -22,7 +22,7 @@ Ranked prowadzi **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Szwajcari
 **Wiek, wzrost i masa ciała nigdy nie opuszczają urządzenia.** Wzór rangi korzysta z nich w
 telefonie. Nie są wysyłane ani do nas, ani do usługi analitycznej. Płeć również pozostaje na
 urządzeniu, chyba że rozpoczniesz ocenę sylwetki: wtedy jest wysyłana razem z jej zdjęciami
-(§3.7). Również Twoje kontrole sylwetki, wyniki Twoich ocen sylwetki, zapisane zdjęcia (zdjęcie
+(§3.7). Również Twoje wpisy **Wartości ciała**, wyniki Twoich ocen sylwetki, zapisane zdjęcia (zdjęcie
 profilowe, zdjęcie początkowe i zdjęcia postępów oraz zdjęcia z oceny sylwetki, które zdecydujesz
 się zachować), wpisy o żywieniu i wszystko, co Ranked odczytuje z Apple Health (§2), pozostają na
 urządzeniu.
@@ -67,7 +67,7 @@ Zapisane we własnej bazie danych aplikacji w telefonie i nigdy nieprzesyłane:
 - Twój cel, w tym wybrany początkowy i docelowy poziom tkanki tłuszczowej oraz poziom aktywności.
   Jeśli poziom początkowy przyjąłeś(-łaś) z oceny sylwetki, cel zawiera poziom, który
   potwierdziłeś(-aś); sam wynik oceny sylwetki jest przechowywany w sposób opisany poniżej.
-- Twoje kontrole sylwetki: data, masa ciała i poziom tkanki tłuszczowej, a także źródło tego
+- Twoje wpisy **Wartości ciała**: data, masa ciała i poziom tkanki tłuszczowej, a także źródło tego
   poziomu (wybrany przez Ciebie, oszacowany w ocenie sylwetki albo „Nie wiem”). Poziom tkanki
   tłuszczowej to zgrubny przedział, taki jak „Wyrzeźbiona”, nigdy zmierzony procent.
 - Twoje żywienie, jeśli włączysz obszar żywienia: zapisywane posiłki i produkty, plany posiłków,
@@ -77,7 +77,7 @@ Zapisane we własnej bazie danych aplikacji w telefonie i nigdy nieprzesyłane:
 - Twoje notatki treningowe
 
 Aplikacja nie wyklucza tej bazy danych z kopii zapasowej urządzenia. Jeżeli korzystasz z iCloud
-Backup lub kopii na komputerze, dane treningowe, kontroli sylwetki i żywieniowe są częścią tej
+Backup lub kopii na komputerze, dane treningowe, wartości ciała i żywieniowe są częścią tej
 kopii i wracają przy jej przywracaniu — na warunkach Apple, nie naszych.
 
 Imię, zdjęcie profilowe, zdjęcie początkowe (przed) i zdjęcia postępów, zdjęcia z oceny sylwetki,
@@ -129,7 +129,7 @@ pierwszym razie:
 - **Aby zeskanować kod kreskowy** na opakowaniu żywności. Obraz z aparatu jest przetwarzany w
   telefonie w celu odczytania numeru. Obraz nie jest zapisywany ani wysyłany; wyszukać można
   wyłącznie numer, tak jak opisano w §3.5. Zamiast tego możesz też wpisać numer.
-- **Aby zrobić zdjęcie postępów** podczas kontroli sylwetki. Zdjęcie jest przechowywane tylko na
+- **Aby zrobić zdjęcie postępów** gdy zapisujesz **Wartości ciała**. Zdjęcie jest przechowywane tylko na
   Twoim urządzeniu, tak jak opisano w §2. Zamiast tego możesz też wybrać zdjęcie z biblioteki.
 - **Aby sfotografować posiłek**, jeśli w obszarze żywienia zapisujesz posiłek ze zdjęcia.
   Zdjęcie jest wysyłane do analizy, tak jak opisano w §3.6, i nie jest zapisywane. Zamiast tego
@@ -152,6 +152,7 @@ Twojego ciała. Dostęp do aparatu możesz w każdej chwili wycofać w Ustawieni
 Używamy **PostHog**, hostowanego w **Unii Europejskiej**, aby zrozumieć, jak aplikacja jest
 używana. Aplikacja wysyła do niego ustaloną listę zdarzeń:
 
+- to, że zgodziłeś(-aś) się na udostępnianie danych o użyciu (jednorazowo, zaraz po wyborze), kiedy otwierasz aplikację lub przywracasz ją na pierwszy plan oraz kiedy zaczyna się nowa wizyta (gdy uruchamiasz aplikację lub wracasz po ponad 30 minutach nieobecności);
 - do którego kroku konfiguracji doszedłeś(-aś), który ukończyłeś(-aś) lub z którego się
   cofnąłeś(-ęłaś) oraz ile każdy z nich trwał;
 - niektóre odpowiedzi z konfiguracji, wyłącznie jako ustalone opcje lub liczby: skąd
@@ -167,7 +168,7 @@ używana. Aplikacja wysyła do niego ustaloną listę zdarzeń:
   tłuszczowej, liczby kalorii lub białka i dowolny tekst nigdy nie są jego częścią;
 - wynik oceny początkowej: ile linii umiejętności i etapów zaliczyłeś(-aś), którą umiejętność
   wybrałeś(-aś) jako cel, Twoja ranga początkowa oraz ranga każdego z sześciu regionów ciała;
-- kiedy pokazano lub zamknięto ekran zakupu, w jakiej wersji, które jego strony widziałeś(-aś), dlaczego został pokazany (zwykła oferta, oferta 24-godzinna — z liczbą minut, przez które Cię nie było, gdy pojawiła się po powrocie — albo po zakończeniu okresu próbnego lub subskrypcji), jakie plany, ceny, walutę i kraj App Store pokazywał, kiedy odrzuciłeś(-aś) ofertę 24-godzinną oraz kiedy zakup został rozpoczęty, ukończony, oczekiwał na zatwierdzenie (na przykład Poproś o zakup w Udostępnianiu rodzinnym) lub przywrócony — z produktem i ofertą, których dotyczył; gdy aplikacja później zaobserwuje aktywny okres próbny lub płatny okres
+- kiedy pokazano lub zamknięto ekran zakupu, w jakiej wersji, które jego strony widziałeś(-aś), dlaczego został pokazany (zwykła oferta, oferta 24-godzinna — z liczbą minut, przez które Cię nie było, gdy pojawiła się po powrocie — albo po zakończeniu okresu próbnego lub subskrypcji), jakie plany, ceny, walutę i kraj App Store pokazywał, kiedy odrzuciłeś(-aś) ofertę 24-godzinną oraz kiedy zakup został rozpoczęty, ukończony, oczekiwał na zatwierdzenie (na przykład Poproś o zakup w Chmurze rodzinnej) lub przywrócony — z produktem i ofertą, których dotyczył; gdy aplikacja później zaobserwuje aktywny okres próbny lub płatny okres
   subskrypcji, to, czy dostęp jest aktywny, czy wygasły, wybór dotyczący odnowienia oraz to, czy
   wykryto anulowanie lub problem z rozliczeniem, z produktem i informacją, czy jest to zakup w
   piaskownicy (nie jest to zapis każdego obciążenia i nie jest wysyłane, gdy aplikacja jest
@@ -183,13 +184,13 @@ używana. Aplikacja wysyła do niego ustaloną listę zdarzeń:
   przerwany. Te zdarzenia treningu zawierają upłynione sekundy, liczbę zapisanych serii, liczbę
   różnych użytych umiejętności oraz to, czy był to Twój pierwszy ukończony trening na żywo. Nie
   zawierają nazw poszczególnych ćwiczeń, powtórzeń, zwisów, obciążeń dodatkowych ani notatek;
-- jak korzystasz z oceny sylwetki i obszaru żywienia, bez żadnych wartości: kiedy ocena sylwetki zostaje rozpoczęta i ukończona (tylko to, czy ze zdjęciami, czy ręcznie, oraz czas jej trwania), nie mogła zostać dokończona (tylko ustalony rodzaj przyczyny, na przykład brak sieci, dzisiejszy limit lub nieudany zapis) lub zostaje usunięta — ocena ze zdjęciami liczy się dopiero po tym, jak wyraziłeś(-aś) zgodę na analizę zdjęć, a odmowa nie wysyła niczego o zdjęciach; kiedy zapisywane jest jedzenie, w jaki sposób (wyszukiwanie, kod kreskowy, zdjęcie, opis, wpisany tekst, ręcznie, z ostatnio używanych, często używanych lub własnych produktów albo powtórzone z wczoraj) i ile wpisów, nigdy jakie jedzenie ani ile; kiedy wyszukiwanie, kod kreskowy lub zdjęcie niczego nie znalazło lub się nie powiodło (tylko ustalony rodzaj przyczyny); kiedy zmieniasz to, co jesz, lub swoje ukierunkowanie żywieniowe w ustawieniach (tylko to i gdzie, nie co); oraz kiedy zmieniasz swój cel (tylko rodzaj celu, rodzaj celu sylwetkowego i nazwę obrazu docelowego);
-- kiedy iOS pokazuje Ci pytanie o powiadomienia lub Apple Health i, w przypadku powiadomień, czy na nie zezwoliłeś(-aś) (iOS nie informuje aplikacji, czy odczyt danych Apple Health został dozwolony), kiedy włączasz lub wyłączasz przypomnienie oraz kiedy zmieniasz język aplikacji
+- jak korzystasz z oceny sylwetki i obszaru żywienia, bez żadnych wartości: kiedy ocena sylwetki zostaje rozpoczęta i ukończona (tylko to, czy ze zdjęciami, czy ręcznie, oraz czas jej trwania), nie mogła zostać dokończona (tylko ustalony rodzaj przyczyny, na przykład brak sieci, dzisiejszy limit lub nieudany zapis) lub zostaje usunięta — ocena ze zdjęciami liczy się dopiero po tym, jak wyraziłeś(-aś) zgodę na analizę zdjęć, a odmowa nie wysyła niczego o zdjęciach; kiedy zapisywane jest jedzenie, w jaki sposób (wyszukiwanie, kod kreskowy, zdjęcie, opis, wpisany tekst, ręcznie, z ostatnio używanych, często używanych lub własnych produktów albo powtórzone z wczoraj) i ile wpisów, nigdy jakie jedzenie ani ile; kiedy wyszukiwanie, kod kreskowy lub zdjęcie niczego nie znalazło lub się nie powiodło (tylko ustalony rodzaj przyczyny); kiedy zmieniasz to, co jesz, lub swoje ukierunkowanie żywieniowe, w ustawieniach lub w obszarze żywienia (tylko to i gdzie, nie co); oraz kiedy zmieniasz swój cel (tylko rodzaj celu, rodzaj celu sylwetkowego i nazwę obrazu docelowego);
+- kiedy iOS pokazuje Ci pytanie o powiadomienia lub Apple Health, skąd w aplikacji zostało zadane (na przykład z konfiguracji, ustawień lub przypomnienia) i, w przypadku powiadomień, czy na nie zezwoliłeś(-aś) (iOS nie informuje aplikacji, czy odczyt danych Apple Health został dozwolony), kiedy włączasz lub wyłączasz przypomnienie oraz kiedy zmieniasz język aplikacji
   (z którego na który).
 
 Oprogramowanie PostHog wewnątrz aplikacji dołącza też do każdego zdarzenia standardowe informacje
 techniczne — takie jak model urządzenia, wersja iOS, wersja aplikacji, język i strefa czasowa.
-Aplikacja dodaje język wybrany w Ranked, informację, czy została zainstalowana z App Store, czy jest wersją testową, oraz to, do której wersji konfiguracji zostałeś(-aś) przypisany(-a) (test dwóch kolejności konfiguracji). Aplikacja sama nie zapisuje dotknięć, ekranów ani uruchomień aplikacji: te automatyczne funkcje PostHog, w tym wykrywanie powtarzanych dotknięć w tym samym miejscu („rage clicks”), są wyłączone, więc wysyłane są tylko zdarzenia wymienione powyżej.
+Aplikacja dodaje język wybrany w Ranked, informację, czy została zainstalowana z App Store, czy jest wersją testową, oraz to, do której wersji konfiguracji zostałeś(-aś) przypisany(-a) (test dwóch kolejności konfiguracji). Oprogramowanie PostHog samo niczego nie zapisuje: jego automatyczne rejestrowanie dotknięć, ekranów i uruchomień aplikacji, w tym wykrywanie powtarzanych dotknięć w tym samym miejscu („rage clicks”), jest wyłączone. Sama aplikacja wysyła zdarzenia wymienione powyżej i tylko je.
 
 **Przybliżona lokalizacja:** Jak każda usługa internetowa, PostHog otrzymuje adres IP każdego
 żądania. PostHog wywodzi z niego przybliżoną lokalizację — kraj, region i miasto, nigdy Twoje
@@ -352,14 +353,14 @@ Co dzieje się ze zdjęciem posiłku lub opisem posiłku:
   wysłano zdjęcie, czy opis, liczbę rozpoznanych produktów lub, jeśli nie rozpoznano żadnego,
   rodzaj przyczyny, oraz ilość zużytego przetwarzania AI (tokeny wejściowe i wyjściowe, w tym
   tokeny stałego polecenia, które Anthropic ponownie wykorzystuje z krótkotrwałej pamięci
-  podręcznej). Nie zawiera żadnego zdjęcia, żadnego opisu, żadnej odpowiedzi AI ani żadnego identyfikatora użytkownika. Własny zapis Supabase tego samego żądania (kolejne punkty) zawiera anonimowy identyfikator użytkownika.
+  podręcznej). Nie zawiera żadnego zdjęcia, żadnego opisu ani żadnej odpowiedzi AI, a nasza funkcja nie zapisuje w nim żadnego identyfikatora użytkownika. Niezależnie od tego dziennika platforma Supabase prowadzi własny zapis każdego żądania, a ten zapis zawiera anonimowy identyfikator użytkownika (kolejne punkty).
 - Na potrzeby dziennego limitu na użytkownika i jednego łącznego dla wszystkich użytkowników
   Supabase przechowuje Twój losowy identyfikator użytkownika, datę i liczbę zdjęć i opisów
   wysłanych w danym dniu. Jak długo te liczniki są przechowywane, opisano w §7.
 - Przy każdym anonimowym logowaniu Supabase zapisuje adres IP i user agent żądania (nazwę i wersję
   aplikacji oraz identyfikator systemu iOS). Są one przechowywane co najwyżej tak długo, jak
   anonimowy identyfikator użytkownika (§7).
-- Jak każde żądanie internetowe, żądanie przekazuje Supabase Twój adres sieciowy. Supabase przechowuje też dzienniki techniczne swojej platformy, na przykład przychodzących żądań i logowań. Jego zapis każdego żądania do funkcji serwerowej zawiera anonimowy identyfikator użytkownika żądania, adres IP, przybliżoną lokalizację z niego wywiedzioną (na przykład miasto i kod pocztowy), rozmiar żądania, jego status i czas — ale żadnej treści: żadnego zdjęcia, żadnego opisu i żadnej odpowiedzi. Supabase przechowuje te dzienniki zgodnie z własnymi okresami przechowywania. Dla naszego obecnego planu Supabase podaje jeden dzień dla dzienników swojego API i bazy danych, ale widzieliśmy, że takie zapisy pozostawały dostępne dłużej (co najmniej 12 dni), więc nie możemy obiecać stałego okresu. Anthropic podaje, że usuwa żądania i odpowiedzi swojego API w ciągu 30 dni; dłużej
+- Jak każde żądanie internetowe, żądanie przekazuje Supabase Twój adres sieciowy. Supabase przechowuje też dzienniki techniczne swojej platformy, na przykład przychodzących żądań i logowań. Jego zapis każdego żądania do funkcji serwerowej zawiera anonimowy identyfikator użytkownika żądania, adres IP, przybliżoną lokalizację z niego wywiedzioną (kraj, region, miasto, kod pocztowy i strefę czasową), dostawcę sieci, user agent (aplikację i system wysyłające żądanie), techniczny odcisk zaszyfrowanego połączenia, rozmiar żądania, jego status i czas — ale żadnej treści: żadnego zdjęcia, żadnego opisu i żadnej odpowiedzi. Supabase przechowuje te dzienniki zgodnie z własnymi okresami przechowywania. Dla naszego obecnego planu Supabase podaje jeden dzień dla dzienników swojego API i bazy danych, ale widzieliśmy, że takie zapisy pozostawały dostępne dłużej (co najmniej 12 dni), więc nie możemy obiecać stałego okresu. Anthropic podaje, że usuwa żądania i odpowiedzi swojego API w ciągu 30 dni; dłużej
   tylko wtedy, gdy jest to potrzebne do egzekwowania jego zasad użytkowania (wtedy do 2 lat), lub
   gdy wymaga tego prawo. Zgodnie ze swoim regulaminem Anthropic nie może wykorzystywać ich do
   trenowania swoich modeli.
@@ -379,7 +380,7 @@ podczas konfiguracji, zanim wybierzesz swój początkowy poziom tkanki tłuszczo
 aplikacji, gdzie Ranked co cztery tygodnie proponuje nową ocenę sylwetki. Jest oferowana tylko wtedy, gdy
 wiek podany w konfiguracji wynosi 18 lat lub więcej. Jest dobrowolna: podczas konfiguracji możesz
 dotknąć **Później**, **Nie** lub **Kontynuuj bez oceny** albo wybrać poziom samodzielnie; w
-aplikacji zamiast tego zawsze możesz zapisać kontrolę sylwetki bez zdjęć (**Zapisz bez zdjęcia**).
+aplikacji zamiast tego zawsze możesz zapisać **Wartości ciała** bez zdjęć (**Zapisz bez zdjęcia**).
 
 Zanim cokolwiek zostanie wysłane, strona informuje Cię, dokąd trafiają zdjęcia: „Twoje zdjęcia i Twoja płeć trafiają do usługi AI Claude firmy Anthropic w USA.” — albo, jeśli nie podałeś(-aś) płci, „Twoje zdjęcia trafiają do usługi AI Claude firmy Anthropic w USA.” — oraz że Ranked zachowuje zdjęcie
 tylko wtedy, gdy zdecydujesz się je zachować, i tylko na tym iPhonie. Następnie Ranked prosi o Twoją
@@ -438,8 +439,7 @@ Co dzieje się ze zdjęciami z oceny sylwetki:
   pomiarem, oceną medyczną ani diagnozą.
 - W Twoim telefonie Ranked zapisuje wynik oceny sylwetki: datę, oszacowany procent i zakres, poziom tkanki
   tłuszczowej, mocne strony i obszary priorytetowe, uwagi treningowe dla poszczególnych regionów,
-  informację, czy było zdjęcie z tyłu, oraz Twoją rangę treningową i Power Level w tym momencie, aby można było porównać z nim następną ocenę sylwetki; a
-  także kontrolę sylwetki (§2). Ocena sylwetki z konfiguracji jest zapisywana dopiero wtedy, gdy ukończysz
+  informację, czy było zdjęcie z tyłu, oraz Twoją rangę treningową i Power Level w tym momencie, aby można było porównać z nim następną ocenę sylwetki; a także wpis **Wartości ciała** (§2). Ocena sylwetki z konfiguracji jest zapisywana dopiero wtedy, gdy ukończysz
   konfigurację. Zdjęcia są zapisywane tylko wtedy, gdy wybierzesz **Zachowaj zdjęcie**; są wtedy
   przechowywane tak jak Twoje zdjęcia postępów (§2). Jeśli wybierzesz **Nie zachowuj**, zdjęcia nigdy
   nie są zapisywane w pamięci masowej Twojego telefonu: Ranked trzyma je tylko w pamięci aplikacji,
@@ -453,12 +453,12 @@ Co dzieje się ze zdjęciami z oceny sylwetki:
 - Funkcja serwerowa nie zapisuje zdjęć, Twojej płci ani odpowiedzi i nie zapisuje ich w swoim
   dzienniku. Jej dziennik zawiera dla każdego wywołania tylko status wyniku, czas trwania oraz
   ilość zużytego przetwarzania AI (tokeny wejściowe i wyjściowe). Nie zawiera żadnego zdjęcia,
-  żadnej płci, żadnego oszacowania, żadnych regionów, żadnych uwag ani żadnego identyfikatora użytkownika. Własny zapis Supabase tego samego żądania zawiera anonimowy identyfikator użytkownika, tak jak opisano w §3.6.
+  żadnej płci, żadnego oszacowania, żadnych regionów i żadnych uwag, a nasza funkcja nie zapisuje w nim żadnego identyfikatora użytkownika. Niezależnie od tego dziennika platforma Supabase prowadzi własny zapis każdego żądania, a ten zapis zawiera anonimowy identyfikator użytkownika, tak jak opisano w §3.6.
 - Na potrzeby dziennego limitu na użytkownika i jednego łącznego dla wszystkich użytkowników
   Supabase przechowuje Twój losowy identyfikator użytkownika, datę i liczbę ocen sylwetki
   wysłanych w danym dniu; zdjęcie z przodu i zdjęcie z tyłu liczą się jako jedna ocena sylwetki. Jak długo
   te liczniki są przechowywane, opisano w §7.
-- Co do anonimowego logowania, dzienników technicznych Supabase (z anonimowym identyfikatorem użytkownika, adresem IP i przybliżoną lokalizacją każdego żądania, ale bez zdjęcia, płci i odpowiedzi) i czasu, przez jaki Anthropic
+- Co do anonimowego logowania, dzienników technicznych Supabase (z anonimowym identyfikatorem użytkownika, adresem IP, przybliżoną lokalizacją, dostawcą sieci, user agentem i odciskiem połączenia każdego żądania, ale bez zdjęcia, płci i odpowiedzi) i czasu, przez jaki Anthropic
   przechowuje żądanie, obowiązuje to samo, co opisano w §3.6; anonimowy identyfikator użytkownika
   dla oceny sylwetki jest usuwany tak, jak opisano w §7.
 
@@ -472,7 +472,7 @@ udostępniania iOS, tam, gdzie wybierzesz.
 Zdjęcia ciała, wysyłana z nimi płeć, oszacowania, mocne strony i obszary priorytetowe oraz uwagi nie są
 wysyłane do PostHog ani RevenueCat. Jeśli udostępniasz statystyki użycia, PostHog dowiaduje się o
 ocenie sylwetki tylko, co wybrałeś(-aś) na stronie konfiguracji, jak ustawiłeś(-aś) swój poziom
-tkanki tłuszczowej, kiedy ocena sylwetki zostaje rozpoczęta, ukończona, kończy się niepowodzeniem lub zostaje usunięta (§3.1) oraz, jak w przypadku każdej części aplikacji, które z jej ekranów
+tkanki tłuszczowej, kiedy ocena sylwetki zostaje rozpoczęta, ukończona, nie może zostać ukończona lub zostaje usunięta (§3.1) oraz, jak w przypadku każdej części aplikacji, które z jej ekranów
 otwierasz.
 
 ---
@@ -621,7 +621,7 @@ Możesz w każdej chwili:
   zdjęć.
 - **Zdecydować przy każdej ocenie sylwetki.** Nawet przy Twojej zgodzie nic nie jest wysyłane,
   dopóki nie rozpoczniesz oceny sylwetki i nie zrobisz lub nie wybierzesz jej zdjęć; w aplikacji zamiast
-  tego zawsze możesz zapisać kontrolę sylwetki bez zdjęcia, a podczas konfiguracji możesz wybrać
+  tego zawsze możesz zapisać **Wartości ciała** bez zdjęcia, a podczas konfiguracji możesz wybrać
   **Później** lub **Nie**. Twoja zgoda jest odnotowywana wyłącznie w Twoim telefonie; *Usuń lokalne
   dane treningowe* ją usuwa, a Ranked pyta wtedy ponownie przed następną oceną sylwetki. Możesz usunąć
   ocenę sylwetki w aplikacji, co usuwa też jej wynik i zachowane zdjęcia, albo usunąć tylko jej
@@ -630,7 +630,7 @@ Możesz w każdej chwili:
   oraz **zatrzymać dostęp do aparatu** w Ustawieniach iOS.
 - **Usunąć lokalne dane treningowe** w Ustawienia ▸ Konto i dane ▸ *Usuń lokalne
   dane treningowe* albo usunąć aplikację. Usuwa to lokalne zapisy aplikacji, w tym Twoje wymiary
-  ciała, kontrole sylwetki, wyniki Twoich ocen sylwetki, wpisy o żywieniu, pamięć podręczną
+  ciała, wpisy **Wartości ciała**, wyniki Twoich ocen sylwetki, wpisy o żywieniu, pamięć podręczną
   wyszukiwań produktów, Twoją odpowiedź na pytanie „Skąd wiesz o Ranked?” i Twoje zdjęcia; nie
   anuluje to Twojej subskrypcji App Store. *Usuń lokalne dane treningowe* usuwa też z urządzenia
   Twoją zgodę na zdjęcia posiłków i opisy posiłków, Twoją akceptację oceny sylwetki, zaplanowane

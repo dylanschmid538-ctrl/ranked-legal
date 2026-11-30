@@ -22,7 +22,7 @@ Ranked upravlja **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Švica**,
 **Vaša starost, višina in telesna teža nikoli ne zapustijo vaše naprave.** Formula ranga jih
 uporablja v vašem telefonu. Ne pošiljajo se ne nam ne analitični storitvi. Tudi vaš spol ostane v
 vaši napravi, razen če zaženete analizo telesa: takrat se pošlje skupaj z njenimi fotografijami
-(§3.7). Tudi vaše telesne kontrole, rezultati vaših analiz telesa, vaše shranjene fotografije
+(§3.7). Tudi vaši vnosi **Body values** (Telesne vrednosti), rezultati vaših analiz telesa, vaše shranjene fotografije
 (profilna, začetna in fotografije napredka ter fotografije analize telesa, ki se jih odločite
 obdržati), vaši vnosi o prehrani in vse, kar Ranked prebere iz aplikacije Apple Health (§2), ostanejo
 v vaši napravi.
@@ -67,7 +67,7 @@ Shranjeno v lastni podatkovni zbirki aplikacije v vašem telefonu in nikoli pren
 - Vaš cilj, vključno z začetno in ciljno ravnjo telesne maščobe ter ravnjo dejavnosti, ki ste ju
   izbrali. Če ste začetno raven prevzeli iz analize telesa, cilj vsebuje raven, ki ste jo potrdili;
   sam rezultat analize se hrani, kot je opisano spodaj.
-- Vaše telesne kontrole: datum, teža in raven telesne maščobe ter od kod ta raven izvira (izbrali
+- Vaši vnosi **Body values** (Telesne vrednosti): datum, teža in raven telesne maščobe ter od kod ta raven izvira (izbrali
   ste jo sami, ocenjena je bila z analizo telesa ali „Ne vem" (I don't know)). Raven telesne maščobe je groba skupina, na primer
   „Vitek" (Lean), nikoli izmerjen odstotek.
 - Vaša prehrana, če vklopite področje prehrane: obroki in živila, ki jih zabeležite, jedilniki,
@@ -77,8 +77,7 @@ Shranjeno v lastni podatkovni zbirki aplikacije v vašem telefonu in nikoli pren
 - Vaši zapiski o vadbi
 
 Aplikacija te podatkovne zbirke ne izloči iz varnostne kopije vaše naprave. Če uporabljate varnostno
-kopiranje v iCloud (iCloud Backup) ali varnostno kopijo prek računalnika, so vaši podatki o vadbi,
-telesnih kontrolah in prehrani njen del in se ob obnovitvi vrnejo — pod Applovimi pogoji, ne našimi.
+kopiranje v iCloud (iCloud Backup) ali varnostno kopijo prek računalnika, so vaši podatki o vadbi, telesnih vrednostih in prehrani njen del in se ob obnovitvi vrnejo — pod Applovimi pogoji, ne našimi.
 
 Vaše ime, profilna fotografija, začetna fotografija (pred vadbo) in fotografije napredka, fotografije
 analize telesa, ki se jih odločite obdržati, ter rezultati vaših analiz telesa (§3.7: ocenjeni
@@ -125,7 +124,7 @@ dovoljenje:
 - **Za skeniranje črtne kode** na embalaži živil. Slika kamere se obdela v vašem telefonu, da se
   prebere številka. Slika se ne shrani in se ne pošlje; poišče se lahko samo številka, kot je opisano
   v §3.5. Številko lahko tudi vnesete.
-- **Za fotografijo napredka** med telesno kontrolo. Fotografija se shrani samo v vaši napravi, kot
+- **Za fotografijo napredka** ko beležite **Body values** (Telesne vrednosti). Fotografija se shrani samo v vaši napravi, kot
   je opisano v §2. Namesto tega lahko izberete fotografijo iz svoje knjižnice.
 - **Za fotografiranje obroka**, če na področju prehrane obrok zabeležite iz fotografije. Fotografija
   se pošlje v analizo, kot je opisano v §3.6, in se ne shrani. Namesto tega lahko izberete
@@ -149,6 +148,7 @@ lahko kadar koli umaknete v Nastavitvah sistema iOS.
 Uporabljamo **PostHog**, gostovan v **Evropski uniji**, da razumemo, kako se aplikacija uporablja.
 Aplikacija mu pošilja stalen seznam dogodkov:
 
+- da ste privolili v deljenje podatkov o uporabi (enkrat, takoj po izbiri), kdaj odprete aplikacijo ali jo ponovno prinesete v ospredje, in kdaj se začne nov obisk (ko zaženete aplikacijo ali se vrnete po več kot 30 minutah odsotnosti);
 - do katerega koraka nastavitve ste prišli, katerega ste zaključili ali iz katerega ste se vrnili
   in kako dolgo je trajal posamezni korak;
 - nekateri odgovori iz nastavitve, samo kot stalne možnosti ali števila: kje ste izvedeli za Ranked
@@ -164,7 +164,7 @@ Aplikacija mu pošilja stalen seznam dogodkov:
   prosto besedilo nikoli niso del tega;
 - kaj je dala začetna ocena: koliko spretnostnih linij in stopenj ste uveljavili, katero spretnost
   ste izbrali za cilj, vaš začetni rang in rang vsake od vaših šestih telesnih regij;
-- kdaj je bil plačilni zaslon prikazan ali zaprt, katera različica, katere njegove strani ste videli, zakaj je bil prikazan (običajna ponudba, 24-urna ponudba — s številom minut, ko vas ni bilo, kadar se je pojavila po vrnitvi — ali po tem, ko se je preizkusno obdobje ali naročnina končala), kateri načrti, cene, valuta in država trgovine App Store so bili prikazani, kdaj ste 24-urno ponudbo zavrnili ter kdaj je bil nakup začet, zaključen, je čakal na odobritev (na primer Vprašaj za nakup v Družinskem deljenju) ali obnovljen — s pripadajočim izdelkom in ponudbo; ko aplikacija pozneje opazi dejavno preizkusno ali plačano
+- kdaj je bil plačilni zaslon prikazan ali zaprt, katera različica, katere njegove strani ste videli, zakaj je bil prikazan (običajna ponudba, 24-urna ponudba — s številom minut, ko vas ni bilo, kadar se je pojavila po vrnitvi — ali po tem, ko se je preizkusno obdobje ali naročnina končala), kateri načrti, cene, valuta in država trgovine App Store so bili prikazani, kdaj ste 24-urno ponudbo zavrnili ter kdaj je bil nakup začet, zaključen, je čakal na odobritev (na primer Nakup z dovoljenjem v Deljenju v družini) ali obnovljen — s pripadajočim izdelkom in ponudbo; ko aplikacija pozneje opazi dejavno preizkusno ali plačano
   obdobje naročnine, ali je dostop dejaven ali potekel, izbiro glede podaljšanja in ali je bila
   zaznana odpoved ali težava z obračunavanjem, s pripadajočim izdelkom in podatkom, ali gre za
   nakup v peskovniku (to ni zapis vsake bremenitve in se ne pošilja, medtem ko je aplikacija
@@ -179,12 +179,12 @@ Aplikacija mu pošilja stalen seznam dogodkov:
   vadbe vključujejo pretečene sekunde, število zabeleženih nizov, število različnih uporabljenih
   spretnosti in ali je šlo za vašo prvo zaključeno vadbo v živo. Ne vključujejo posameznih imen vaj,
   ponovitev, izdrž, dodatnih obremenitev ali zapiskov;
-- kako uporabljate analizo telesa in področje prehrane, brez kakršne koli vrednosti: kdaj se analiza telesa začne in zaključi (samo ali s fotografijami ali ročno ter koliko časa je trajala), ni mogla biti dokončana (samo stalna vrsta razloga, na primer brez omrežja, današnja omejitev ali neuspešno shranjevanje) ali se izbriše — analiza s fotografijami se šteje šele, ko ste privolili v analizo fotografij, zavrnitev pa o fotografijah ne pošlje ničesar; kdaj se zabeleži hrana, na kakšen način (iskanje, črtna koda, fotografija, opis, vneseno besedilo, ročno, iz vaših nedavnih, pogostih ali lastnih živil ali ponovljeno od včeraj) in koliko vnosov, nikoli katera hrana ali koliko; kdaj iskanje, črtna koda ali fotografija ni ničesar našla ali ni uspela (samo stalna vrsta razloga); kdaj v nastavitvah spremenite, kaj jeste, ali svoj prehranski poudarek (samo to in kje, ne kaj); in kdaj spremenite svoj cilj (samo vrsta cilja, vrsta telesnega cilja in ime ciljne podobe);
-- kdaj iOS prikaže vprašanje za obvestila ali Apple Health in, pri obvestilih, ali ste jih dovolili (iOS aplikacijam ne pove, ali je bilo branje podatkov Apple Health dovoljeno), kdaj vklopite ali izklopite opomnik in kdaj spremenite jezik aplikacije (iz katerega v katerega).
+- kako uporabljate analizo telesa in področje prehrane, brez kakršne koli vrednosti: kdaj se analiza telesa začne in zaključi (samo ali s fotografijami ali ročno ter koliko časa je trajala), ni mogla biti dokončana (samo stalna vrsta razloga, na primer brez omrežja, današnja omejitev ali neuspešno shranjevanje) ali se izbriše — analiza s fotografijami se šteje šele, ko ste privolili v analizo fotografij, zavrnitev pa o fotografijah ne pošlje ničesar; kdaj se zabeleži hrana, na kakšen način (iskanje, črtna koda, fotografija, opis, vneseno besedilo, ročno, iz vaših nedavnih, pogostih ali lastnih živil ali ponovljeno od včeraj) in koliko vnosov, nikoli katera hrana ali koliko; kdaj iskanje, črtna koda ali fotografija ni ničesar našla ali ni uspela (samo stalna vrsta razloga); kdaj spremenite, kaj jeste, ali svoj prehranski poudarek, v nastavitvah ali na področju prehrane (samo to in kje, ne kaj); in kdaj spremenite svoj cilj (samo vrsta cilja, vrsta telesnega cilja in ime ciljne podobe);
+- kdaj iOS prikaže vprašanje za obvestila ali Apple Health, od kod v aplikaciji je bilo zastavljeno (na primer iz nastavitve, iz nastavitev ali iz opomnika) in, pri obvestilih, ali ste jih dovolili (iOS aplikacijam ne pove, ali je bilo branje podatkov Apple Health dovoljeno), kdaj vklopite ali izklopite opomnik in kdaj spremenite jezik aplikacije (iz katerega v katerega).
 
 Programska oprema PostHog v aplikaciji vsakemu dogodku doda tudi običajne tehnične podatke — na
 primer model vaše naprave, različico sistema iOS, različico aplikacije, jezik in časovni pas.
-Aplikacija doda jezik, ki ste ga izbrali v aplikaciji Ranked, podatek, ali je bila nameščena iz trgovine App Store ali iz preizkusne različice, in katera različica nastavitve vam je bila dodeljena (preizkus dveh zaporedij nastavitve). Aplikacija sama ne beleži dotikov, zaslonov ali zagonov aplikacije: te samodejne funkcije PostHog, vključno z zaznavanjem ponavljajočih se dotikov na istem mestu („rage clicks"), so izklopljene, zato se pošiljajo samo zgoraj navedeni dogodki.
+Aplikacija doda jezik, ki ste ga izbrali v aplikaciji Ranked, podatek, ali je bila nameščena iz trgovine App Store ali iz preizkusne različice, in katera različica nastavitve vam je bila dodeljena (preizkus dveh zaporedij nastavitve). Programska oprema PostHog sama ne beleži ničesar: njeno samodejno beleženje dotikov, zaslonov in zagonov aplikacije, vključno z zaznavanjem ponavljajočih se dotikov na istem mestu („rage clicks"), je izklopljeno. Zgoraj navedene dogodke in samo te pošilja sama aplikacija.
 
 **Približna lokacija:** Kot vsaka internetna storitev PostHog prejme naslov IP vsake zahteve.
 PostHog iz njega izpelje približno lokacijo — državo, regijo in mesto, nikoli vašega natančnega
@@ -341,14 +341,14 @@ Kaj se zgodi s fotografijo obroka ali opisom obroka:
   dnevnik. Njen dnevnik za vsak klic vsebuje samo stanje rezultata, trajanje, podatek, ali je bila
   poslana fotografija ali opis, število prepoznanih živil ali, če ni bilo nobenega, vrsto razloga, in
   porabljeno količino obdelave z umetno inteligenco (žetone za vnos in izpis, vključno z žetoni
-  stalnega navodila, ki jih Anthropic znova uporabi iz kratkotrajnega predpomnilnika). Ne vsebuje fotografije, opisa, odgovora umetne inteligence ali ID-ja uporabnika. Supabasov lastni zapis iste zahteve (naslednje točke) vsebuje anonimni ID uporabnika.
+  stalnega navodila, ki jih Anthropic znova uporabi iz kratkotrajnega predpomnilnika). Ne vsebuje fotografije, opisa in odgovora umetne inteligence, naša funkcija pa vanj ne zapisuje ID-ja uporabnika. Ločeno od tega dnevnika platforma Supabase hrani lasten zapis vsake zahteve in ta zapis vsebuje anonimni ID uporabnika (naslednje točke).
 - Za dnevno omejitev na uporabnika in eno za vse uporabnike Supabase shrani vaš naključni ID
   uporabnika, datum in število fotografij in opisov, poslanih tisti dan. Kako dolgo se ti števci
   hranijo, je opisano v §7.
 - Ob vsaki anonimni prijavi Supabase shrani naslov IP in uporabniški agent (user agent) zahteve (ime
   in različico aplikacije ter oznako sistema iOS). Hranijo se največ toliko časa kot anonimni ID
   uporabnika (§7).
-- Kot vsaka internetna zahteva ta Supabasu razkrije vaš omrežni naslov. Supabase vodi tudi tehnične dnevnike svoje platforme, na primer o dohodnih zahtevah in o prijavah. Njegov zapis vsake zahteve do strežniške funkcije vsebuje anonimni ID uporabnika zahteve, naslov IP, iz njega izpeljano približno lokacijo (na primer mesto in poštno številko), velikost zahteve, njen status in čas — vendar nobene vsebine: nobene fotografije, nobenega opisa in nobenega odgovora. Supabase te dnevnike hrani po lastnih obdobjih hrambe. Za naš trenutni paket Supabase navaja en dan za dnevnike svojega API-ja in podatkovne zbirke, vendar smo videli, da so taki zapisi ostali na voljo dlje (vsaj 12 dni), zato ne moremo obljubiti stalnega obdobja. Anthropic navaja, da zahteve in odgovore svojega API-ja izbriše v
+- Kot vsaka internetna zahteva ta Supabasu razkrije vaš omrežni naslov. Supabase vodi tudi tehnične dnevnike svoje platforme, na primer o dohodnih zahtevah in o prijavah. Njegov zapis vsake zahteve do strežniške funkcije vsebuje anonimni ID uporabnika zahteve, naslov IP, iz njega izpeljano približno lokacijo (državo, regijo, mesto, poštno številko in časovni pas), ponudnika omrežja, user agent (aplikacijo in sistem, ki zahtevo pošilja), tehnični prstni odtis šifrirane povezave, velikost zahteve, njen status in čas — vendar nobene vsebine: nobene fotografije, nobenega opisa in nobenega odgovora. Supabase te dnevnike hrani po lastnih obdobjih hrambe. Za naš trenutni paket Supabase navaja en dan za dnevnike svojega API-ja in podatkovne zbirke, vendar smo videli, da so taki zapisi ostali na voljo dlje (vsaj 12 dni), zato ne moremo obljubiti stalnega obdobja. Anthropic navaja, da zahteve in odgovore svojega API-ja izbriše v
   30 dneh; dlje samo, kadar je to potrebno za uveljavljanje njegovega pravilnika o uporabi (takrat
   do 2 leti), ali kadar to zahteva zakon. Po svojih pogojih jih Anthropic ne sme uporabljati za
   učenje svojih modelov.
@@ -368,7 +368,7 @@ izberete svojo začetno raven telesne maščobe, in pozneje v aplikaciji, kjer R
 predlaga novo analizo. Ponudi se samo, če je starost, ki ste jo navedli med nastavitvijo, 18 let ali
 več. Je neobvezna: med nastavitvijo se lahko dotaknete **Later** (Pozneje), **No** (Ne) ali
 **Continue without a scan** (Nadaljuj brez skeniranja) ali pa raven izberete sami; v aplikaciji
-lahko namesto tega vedno zabeležite telesno kontrolo brez fotografij (**Log without a photo**).
+lahko namesto tega vedno zabeležite **Body values** (Telesne vrednosti) brez fotografij (**Log without a photo**).
 
 Preden se karkoli pošlje, vam stran sporoči, kam gredo fotografije: „Your photos and your sex go to
 Anthropic’s AI service Claude in the USA." (Vaše fotografije in vaš spol gredo Anthropicovi storitvi
@@ -435,7 +435,7 @@ Kaj se zgodi s fotografijami analize telesa:
 - Ranked v vašem telefonu shrani rezultat analize: datum, ocenjeni odstotek in razpon, raven
   telesne maščobe, močne točke in področja za napredek, vadbene opombe za posamezne regije,
   podatek, ali je bila fotografija od zadaj, ter vaš vadbeni rang in Power Level v tistem trenutku, da je mogoče naslednjo analizo primerjati z
-  njim; poleg tega še telesno kontrolo (§2). Analiza iz nastavitve se shrani šele, ko nastavitev
+  njim; poleg tega še vnos **Body values** (Telesne vrednosti) (§2). Analiza iz nastavitve se shrani šele, ko nastavitev
   zaključite. Fotografije se shranijo samo, če izberete **Keep photo** (Obdrži fotografijo); takrat
   se hranijo enako kot vaše fotografije napredka (§2). Če izberete **Don’t keep** (Ne obdrži), se
   fotografije nikoli ne zapišejo v shrambo vašega telefona: Ranked jih hrani samo v pomnilniku
@@ -447,12 +447,11 @@ Kaj se zgodi s fotografijami analize telesa:
   zapustile, se lahko še vedno analizirajo, vendar Ranked odgovor zavrže.
 - Strežniška funkcija fotografij, vašega spola ali odgovora ne shranjuje in jih ne zapisuje v svoj
   dnevnik. Njen dnevnik za vsak klic vsebuje samo stanje rezultata, trajanje in porabljeno količino
-  obdelave z umetno inteligenco (žetone za vnos in izpis). Ne vsebuje fotografije, spola, ocene,
-  regij, opomb ali ID-ja uporabnika. Supabasov lastni zapis iste zahteve vsebuje anonimni ID uporabnika, kot je opisano v §3.6.
+  obdelave z umetno inteligenco (žetone za vnos in izpis). Ne vsebuje fotografije, spola, ocene, regij in opomb, naša funkcija pa vanj ne zapisuje ID-ja uporabnika. Ločeno od tega dnevnika platforma Supabase hrani lasten zapis vsake zahteve in ta zapis vsebuje anonimni ID uporabnika, kot je opisano v §3.6.
 - Za dnevno omejitev na uporabnika in eno za vse uporabnike Supabase shrani vaš naključni ID
   uporabnika, datum in število analiz telesa, poslanih tisti dan; fotografija od spredaj in
   fotografija od zadaj štejeta kot ena analiza. Kako dolgo se ti števci hranijo, je opisano v §7.
-- Za anonimno prijavo, tehnične dnevnike Supabase (z anonimnim ID-jem uporabnika, naslovom IP in približno lokacijo vsake zahteve, vendar brez fotografije, spola in odgovora) in čas, ki ga Anthropic hrani zahtevo, velja isto,
+- Za anonimno prijavo, tehnične dnevnike Supabase (z anonimnim ID-jem uporabnika, naslovom IP, približno lokacijo, ponudnikom omrežja, user agentom in prstnim odtisom povezave vsake zahteve, vendar brez fotografije, spola in odgovora) in čas, ki ga Anthropic hrani zahtevo, velja isto,
   kot je opisano v §3.6; anonimni ID uporabnika za analizo telesa se izbriše, kot je opisano v §7.
 
 Štiri tedne po vaši najnovejši analizi vas lahko Ranked z lokalnim obvestilom opomni na naslednjo,
@@ -464,7 +463,7 @@ izberete.
 
 Fotografije telesa, vaš spol, poslan z njimi, ocene, močne točke in področja za napredek ter opombe se ne
 pošiljajo družbama PostHog ali RevenueCat. Če delite statistiko uporabe, PostHog o analizi telesa izve
-samo, kaj ste izbrali na strani nastavitve, kako ste določili svojo raven telesne maščobe, kdaj se analiza začne, zaključi, ne uspe ali izbriše (§3.1)
+samo, kaj ste izbrali na strani nastavitve, kako ste določili svojo raven telesne maščobe, kdaj se analiza začne, zaključi, ni mogla biti dokončana ali izbriše (§3.1)
 in, tako kot za vsak del aplikacije, katere njene zaslone odprete.
 
 ---
@@ -610,14 +609,14 @@ Kadar koli lahko:
   privolitve ne izbriše vaših analiz telesa, njihovih rezultatov ali njihovih obdržanih fotografij.
 - **Odločite o vsaki analizi telesa.** Tudi z vašo privolitvijo se nič ne pošlje, razen če zaženete
   analizo ter posnamete ali izberete njene fotografije; v aplikaciji lahko namesto tega vedno
-  zabeležite telesno kontrolo brez fotografije, med nastavitvijo pa lahko izberete **Later**
+  zabeležite **Body values** (Telesne vrednosti) brez fotografije, med nastavitvijo pa lahko izberete **Later**
   (Pozneje) ali **No** (Ne). Vaša privolitev se zabeleži samo v vašem telefonu; *Delete local training data* jo odstrani, Ranked pa vas nato pred naslednjo analizo znova vpraša. Analizo
   telesa lahko v aplikaciji izbrišete, s čimer se izbrišeta tudi njen rezultat in njene obdržane
   fotografije, ali pa odstranite samo njene fotografije.
 - **Ustavite dostop do Apple Health** v Settings ▸ Apple Health ali v aplikaciji Zdravje (Health)
   (§2.1) in **ustavite dostop do kamere** v Nastavitvah sistema iOS.
 - **Izbrišete lokalne podatke o vadbi** v Settings ▸ Account and data ▸ *Delete local training data* (Izbriši lokalne podatke o vadbi) ali izbrišete aplikacijo. S tem se odstranijo lokalni zapisi
-  aplikacije, vključno z vašimi telesnimi številkami, telesnimi kontrolami, rezultati vaših analiz
+  aplikacije, vključno z vašimi telesnimi številkami, vnosi **Body values** (Telesne vrednosti), rezultati vaših analiz
   telesa, vnosi o prehrani, predpomnilnikom iskanj izdelkov, vašim odgovorom na „How did you find
   Ranked?" in vašimi fotografijami; naročnine v trgovini App Store ne prekliče. *Delete local training data* odstrani tudi vašo privolitev za fotografije obrokov in opise obrokov, vaše
   strinjanje z analizo telesa, čakajoči opomnik na analizo telesa ter obe anonimni prijavi v
