@@ -247,7 +247,7 @@ můžete požádat e-mailem na **dylan.schmid538@gmail.com**.
 ### 3.4 Výuková videa (YouTube)
 
 Stránky cviků zobrazují dlaždici videa, kterou vykresluje aplikace, a otázky o síle v nastavení
-zobrazují kresbu cviku se symbolem přehrávání a textem „Video from YouTube“. Při otevření stránky se
+zobrazují kresbu cviku se symbolem přehrávání a textem „Video z YouTube“. Při otevření stránky se
 z YouTube nic nenačítá: teprve když klepnete na dlaždici nebo kresbu, aby se video přehrálo, Ranked
 načte vložený přehrávač YouTube; v nastavení se klip pak přehrává bez zvuku a ve smyčce na téže
 stránce. Načtení přehrávače poskytne Google/YouTube vaši síťovou adresu
