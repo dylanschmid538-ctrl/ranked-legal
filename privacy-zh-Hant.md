@@ -7,7 +7,7 @@ permalink: /privacy/zh-Hant/
 
 # 私隱政策 · Calisthenics Skills – Ranked
 
-**最後更新：2026-11-29**
+**最後更新：2026-12-02**
 
 本政策說明 Ranked 收集哪些資料、資料會送往何處，以及您可以如何處理。
 

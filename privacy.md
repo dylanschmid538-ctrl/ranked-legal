@@ -7,7 +7,7 @@ permalink: /privacy/
 
 # Privacy Policy · Calisthenics Skills – Ranked
 
-**Last updated: 2026-11-29**
+**Last updated: 2026-12-02**
 
 This policy describes what Ranked collects, where it goes, and what you can do about it.
 
