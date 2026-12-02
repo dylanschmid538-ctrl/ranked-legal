@@ -42,7 +42,7 @@ Följande lagras i appens egen databas på din telefon och överförs aldrig:
 - Dina svar från introduktionen, till exempel ditt mål, din erfarenhet, din utrustning och dina träningsdagar
 - Dina kroppsmått (ålder, kön, längd, kroppsvikt), oavsett om du skrivit in dem själv eller hämtat dem från Apple Health (§2.1). Bara ditt kön kan skickas, med fotona från en kroppskoll (§3.7).
 - Ditt mål, inklusive den startnivå och målnivå för kroppsfett samt den aktivitetsnivå som du valde. Om du tog startnivån från en kroppskoll innehåller målet den nivå som du bekräftade; själva resultatet av kroppskollen sparas enligt beskrivningen nedan.
-- Dina poster i **Kroppsvärden**: datum, vikt och kroppsfettnivå, samt varifrån nivån kommer (vald av dig, uppskattad utifrån en kroppskoll, eller "Jag vet inte"). Kroppsfettnivån är ett grovt intervall, till exempel "Definierad", aldrig en uppmätt procentsats.
+- Dina poster i **Kroppsvärden**: datum, vikt och kroppsfettnivå, samt varifrån nivån kommer (vald av dig, uppskattad utifrån en kroppskoll, eller "Vet inte"). Kroppsfettnivån är ett grovt intervall, till exempel "Definierad", aldrig en uppmätt procentsats.
 - Din kost, om du slår på kostområdet: måltider och livsmedel som du loggar, måltidsplaner, livsmedel som du sparar eller skannar (en skanning slås upp enligt §3.5) och kosttillskott som du följer. Kalori- och proteinmål beräknas på din telefon utifrån din profil och ditt mål.
 - Dina träningsanteckningar
 

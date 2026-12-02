@@ -42,7 +42,7 @@ Lagres i appens egen database på telefonen og overføres aldri:
 - Svarene dine fra oppsettet, for eksempel mål, erfaring, utstyr og treningsdager
 - Kroppsmålene dine (alder, kjønn, høyde, kroppsvekt), enten du har skrevet dem inn selv eller hentet dem fra Apple Health (§2.1). Bare kjønnet ditt kan sendes, sammen med bildene fra en kroppssjekk (§3.7).
 - Målet ditt, inkludert utgangs- og målnivået for kroppsfett og aktivitetsnivået du valgte. Hvis du tok utgangsnivået fra en kroppssjekk, inneholder målet nivået du bekreftet; selve resultatet av sjekken oppbevares slik det er beskrevet nedenfor.
-- Oppføringene dine i **Kroppsverdier**: dato, vekt og kroppsfettnivå, pluss hvor nivået kom fra (valgt av deg, estimert fra en kroppssjekk, eller «Jeg vet ikke»). Kroppsfettnivået er et grovt område, for eksempel «Definert», aldri en målt prosent.
+- Oppføringene dine i **Kroppsverdier**: dato, vekt og kroppsfettnivå, pluss hvor nivået kom fra (valgt av deg, estimert fra en kroppssjekk, eller «Vet ikke»). Kroppsfettnivået er et grovt område, for eksempel «Definert», aldri en målt prosent.
 - Ernæringen din, hvis du slår på ernæringsdelen: måltider og matvarer du logger, måltidsplaner, matvarer du lagrer eller skanner (en skanning slås opp som i §3.5) og kosttilskudd du følger. Kalori- og proteinmål beregnes på telefonen ut fra profilen og målet ditt.
 - Treningsnotatene dine
 

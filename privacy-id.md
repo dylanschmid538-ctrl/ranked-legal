@@ -62,7 +62,7 @@ Disimpan di basis data aplikasi pada ponsel Anda dan tidak pernah dikirim:
   Anda mengambil tingkat awal dari cek tubuh, tujuan memuat tingkat yang Anda konfirmasi; hasil cek itu
   sendiri disimpan sebagaimana dijelaskan di bawah.
 - Catatan **Nilai tubuh** Anda: tanggal, berat badan, dan tingkat lemak tubuh, serta asal tingkat tersebut (dipilih
-  oleh Anda, diperkirakan dari cek tubuh, atau "Aku tidak tahu"). Tingkat lemak tubuh berupa rentang kasar
+  oleh Anda, diperkirakan dari cek tubuh, atau "Tidak tahu"). Tingkat lemak tubuh berupa rentang kasar
   seperti "Terdefinisi", bukan persentase hasil pengukuran.
 - Nutrisi Anda, jika Anda mengaktifkan bagian nutrisi: makanan dan hidangan yang Anda catat, rencana makan, makanan
   yang Anda simpan atau pindai (pemindaian dicari seperti pada §3.5), dan suplemen yang Anda lacak. Target kalori dan

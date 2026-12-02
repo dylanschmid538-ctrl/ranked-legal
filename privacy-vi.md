@@ -42,7 +42,7 @@ Những thông tin sau được lưu trong cơ sở dữ liệu riêng của ứ
 - Các câu trả lời của bạn trong phần thiết lập, chẳng hạn mục tiêu, kinh nghiệm, dụng cụ và ngày tập
 - Các số đo cơ thể của bạn (tuổi, giới tính, chiều cao, cân nặng), dù bạn tự nhập hay lấy từ Apple Health (§2.1). Chỉ giới tính của bạn có thể được gửi đi, cùng với các ảnh của một lần kiểm tra cơ thể (§3.7).
 - Mục tiêu của bạn, gồm mức mỡ cơ thể ban đầu và mức mục tiêu cũng như mức độ hoạt động mà bạn đã chọn. Nếu bạn lấy mức ban đầu từ một lần kiểm tra cơ thể, mục tiêu chứa mức bạn đã xác nhận; bản thân kết quả của lần kiểm tra được giữ như mô tả bên dưới.
-- Các bản ghi **Chỉ số cơ thể** của bạn: ngày, cân nặng và mức mỡ cơ thể, cùng nguồn của mức đó (do bạn chọn, được ước tính từ một lần kiểm tra cơ thể, hoặc "Tôi không biết"). Mức mỡ cơ thể là một khoảng thô như "Nét", không bao giờ là một tỷ lệ phần trăm đo được.
+- Các bản ghi **Chỉ số cơ thể** của bạn: ngày, cân nặng và mức mỡ cơ thể, cùng nguồn của mức đó (do bạn chọn, được ước tính từ một lần kiểm tra cơ thể, hoặc "Mình không biết"). Mức mỡ cơ thể là một khoảng thô như "Nét", không bao giờ là một tỷ lệ phần trăm đo được.
 - Dữ liệu dinh dưỡng của bạn, nếu bạn bật phần dinh dưỡng: các bữa ăn và thực phẩm bạn ghi, kế hoạch bữa ăn, thực phẩm bạn lưu hoặc quét (mã quét được tra cứu như ở §3.5) và các chất bổ sung bạn theo dõi. Mục tiêu calo và protein được tính trên điện thoại của bạn từ hồ sơ và mục tiêu của bạn.
 - Ghi chú tập luyện của bạn
 

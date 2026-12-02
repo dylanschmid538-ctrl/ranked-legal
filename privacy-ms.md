@@ -42,7 +42,7 @@ Disimpan dalam pangkalan data aplikasi pada telefon anda dan tidak pernah dihant
 - Jawapan anda daripada persediaan, seperti matlamat, pengalaman, peralatan dan hari latihan anda
 - Ukuran badan anda (umur, jantina, tinggi, berat badan), sama ada anda menaipnya sendiri atau mengambilnya daripada Apple Health (§2.1). Hanya jantina anda boleh dihantar, bersama foto-foto semakan badan (§3.7).
 - Matlamat anda, termasuk tahap lemak badan permulaan dan sasaran serta tahap aktiviti yang anda pilih. Jika anda mengambil tahap permulaan daripada semakan badan, matlamat itu menyimpan tahap yang anda sahkan; hasil semakan itu sendiri disimpan seperti yang diterangkan di bawah.
-- Rekod **Nilai badan** anda: tarikh, berat dan tahap lemak badan, serta sumber tahap itu (dipilih oleh anda, dianggarkan daripada semakan badan, atau "Saya tidak tahu"). Tahap lemak badan ialah jalur kasar seperti "Terbentuk", bukan peratusan yang diukur.
+- Rekod **Nilai badan** anda: tarikh, berat dan tahap lemak badan, serta sumber tahap itu (dipilih oleh anda, dianggarkan daripada semakan badan, atau "Tidak tahu"). Tahap lemak badan ialah jalur kasar seperti "Terbentuk", bukan peratusan yang diukur.
 - Pemakanan anda, jika anda menghidupkan bahagian pemakanan: hidangan dan makanan yang anda rekodkan, pelan hidangan, makanan yang anda simpan atau imbas (imbasan dicari seperti dalam §3.5), dan suplemen yang anda jejaki. Sasaran kalori dan protein dikira pada telefon anda daripada profil dan matlamat anda.
 - Nota latihan anda
 
