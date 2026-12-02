@@ -229,7 +229,7 @@ the app version. It identifies your installation by a random identifier it gener
 stores on your device. We do not give RevenueCat your name, your email address or any other
 identity, and because Ranked has no accounts, there is none to give.
 
-When you tap **Restore Purchases**, the app asks Apple for the purchases made with the Apple
+When you tap **Restore purchases**, the app asks Apple for the purchases made with the Apple
 Account signed in on the device and passes the result to RevenueCat in the same way.
 
 Subscription help is provided through RevenueCat Customer Center. When you open it, RevenueCat
