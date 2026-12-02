@@ -68,8 +68,8 @@ Shranjeno v lastni podatkovni zbirki aplikacije v vašem telefonu in nikoli pren
   izbrali. Če ste začetno raven prevzeli iz analize telesa, cilj vsebuje raven, ki ste jo potrdili;
   sam rezultat analize se hrani, kot je opisano spodaj.
 - Vaši vnosi **Body values** (Telesne vrednosti): datum, teža in raven telesne maščobe ter od kod ta raven izvira (izbrali
-  ste jo sami, ocenjena je bila z analizo telesa ali „Ne vem" (I don't know)). Raven telesne maščobe je groba skupina, na primer
-  „Vitek" (Lean), nikoli izmerjen odstotek.
+  ste jo sami, ocenjena je bila z analizo telesa ali „I don't know" (Ne vem)). Raven telesne maščobe je groba skupina, na primer
+  „Lean" (Vitek), nikoli izmerjen odstotek.
 - Vaša prehrana, če vklopite področje prehrane: obroki in živila, ki jih zabeležite, jedilniki,
   živila, ki jih shranite ali skenirate (skeniranje se poišče, kot je opisano v §3.5), in
   prehranska dopolnila, ki jih spremljate. Cilja za kalorije in beljakovine se izračunata v vašem
@@ -104,8 +104,7 @@ vaše dovoljenje in v Apple Health ničesar ne zapisuje.
   višine in teže. Prebere jih enkrat, izračuna vašo starost v polnih letih in izpolni vaše številke.
   Še vedno jih lahko spremenite. Številke, ki jih potrdite, se shranijo enako kot številke, ki jih
   vnesete sami (§2). Vaš datum rojstva sam se ne shrani.
-- **Spanje in srčne vrednosti, med nastavitvijo ali pod Telo** (Body). Če se dotaknete **Connect Apple Health** (Poveži Apple Health) na strani nastavitve zanj, tam povežete Apple Health pod
-  Telo ali vklopite **Read values from Apple Health** (Preberi vrednosti iz Apple Health) v
+- **Spanje in srčne vrednosti, med nastavitvijo ali pod Body** (Telo). Če se dotaknete **Connect Apple Health** (Poveži Apple Health) na strani nastavitve zanj, tam povežete Apple Health pod Body ali vklopite **Read values from Apple Health** (Preberi vrednosti iz Apple Health) v
   Settings ▸ Apple Health, Ranked zahteva dovoljenje za branje vašega spanja (trajanje in časi), vašega srčnega utripa v mirovanju in variabilnosti
   vašega srčnega utripa (HRV). Prebere vrednosti približno zadnjih šestih tednov in jih prikaže
   skupaj z oceno regeneracije, ki se izračuna v vašem telefonu. Te vrednosti se hranijo samo v
@@ -156,8 +155,7 @@ Aplikacija mu pošilja stalen seznam dogodkov:
   ali prijatelji ali družina), vrsta cilja, raven vaše opreme, vadbeni dnevi na teden, vaje na
   vadbo, vaša glavna ovira, ali ste odgovorili na vprašanja o primerjavi in moči, kaj ste izbrali na
   strani analize telesa (fotografija, pozneje, ne ali prekinitev med analizo fotografij), kako ste
-  določili svojo začetno raven telesne maščobe (iz analize telesa, ročno ali „Ne vem" (I don't
-  know)), vrsta telesnega cilja, ki ste ga izbrali, in katero od stalnih ciljnih podob aplikacije
+  določili svojo začetno raven telesne maščobe (iz analize telesa, ročno ali „I don't know" (Ne vem)), vrsta telesnega cilja, ki ste ga izbrali, in katero od stalnih ciljnih podob aplikacije
   ste izbrali (samo njeno ime v aplikaciji, nobenega števila in nobene telesne vrednosti), ali ste se dotaknili **Connect Apple Health** na strani nastavitve zanj, katero prvo vadbo ste
   izbrali, ali ste vklopili opomnike in ali ste dali obljubo ob koncu nastavitve. Telesne mere, vaš
   spol, fotografije telesa, ocena, sama raven telesne maščobe, števila kalorij ali beljakovin in
@@ -233,7 +231,7 @@ in različica aplikacije. Vašo namestitev prepozna po naključnem identifikator
 in shrani v vašo napravo. RevenueCatu ne dajemo vašega imena, e-poštnega naslova ali katere koli
 druge identitete, in ker Ranked nima računov, tudi ni česa dati.
 
-Ko se dotaknete **Restore Purchases** (Obnovi nakupe), aplikacija Apple vpraša po nakupih, opravljenih
+Ko se dotaknete **Restore purchases** (Obnovi nakupe), aplikacija Apple vpraša po nakupih, opravljenih
 z računom Apple, prijavljenim v napravi, in izid na enak način posreduje RevenueCatu.
 
 Pomoč pri naročninah se zagotavlja prek storitve RevenueCat Customer Center. Ko jo odprete,
@@ -387,7 +385,7 @@ vaš spol) — in se strinjate s **Send photos to Claude** (Pošlji fotografije 
 nato se odpre kamera ali vaša knjižnica. V aplikaciji je stran pred vašo prvo analizo, razen če ste
 privolitev že dali med nastavitvijo, strinjate pa se s **Send photos to Claude** (Pošlji fotografije
 storitvi Claude); Ranked vašo privolitev zabeleži v vašem telefonu in poznejše analize odpre
-neposredno s kamero, dokler je ne umaknete v Nastavitvah (§8); po tem vas naslednja analiza znova
+neposredno s kamero, dokler je ne umaknete v Settings (Nastavitvah, §8); po tem vas naslednja analiza znova
 vpraša. Če ste analizo telesa opravili, preden je Ranked zastavil to vprašanje, ta shranjena analiza
 šteje kot vaša privolitev, Ranked pa to zabeleži enako. Sistem iOS zahteva dostop do kamere, ko se
 kamera prvič odpre; fotografije lahko izberete tudi iz svoje knjižnice. Fotografije se pošljejo
@@ -500,12 +498,12 @@ in, tako kot za vsak del aplikacije, katere njene zaslone odprete.
 | Kaj | Podlaga |
 |---|---|
 | Nakupi, preverjanje naročnine in pomoč pri naročnini (§3.2) | Izvajanje pogodbe |
-| Statistika uporabe (§3.1) | Vaša privolitev; kadar koli jo lahko umaknete v Nastavitvah, glejte §8 |
+| Statistika uporabe (§3.1) | Vaša privolitev; kadar koli jo lahko umaknete v Settings (Nastavitvah), glejte §8 |
 | Iskanje črtne kode in iskanje izdelkov (§3.5) | Izvajanje pogodbe: iskanje, ki ga zahtevate |
 | Podatki iz aplikacije Apple Health (§2.1) | Vaša privolitev, ki jo date v dovoljenju sistema iOS in jo tam lahko kadar koli umaknete. Podatki se obdelujejo samo v vaši napravi. |
 | Kamera (§2.2) | Vaša zahteva: kamero zaženete sami in jo dovolite v sistemu iOS. Slika črtne kode se obdela samo v vaši napravi. |
-| Fotografija obroka in opis obroka (§3.6) | Vaša privolitev, ki jo date pred prvo fotografijo in jo lahko kadar koli umaknete v Nastavitvah, glejte §8 |
-| Analiza telesa: ocena telesne maščobe iz fotografij (§3.7) | Vaša izrecna privolitev, ki jo date s **Send photos to Claude** (Pošlji fotografije storitvi Claude), preden se pošlje katera koli fotografija: med nastavitvijo v vprašanju, preden se odpre kamera ali vaša knjižnica; v aplikaciji na strani pred vašo prvo analizo (razen če ste jo že dali med nastavitvijo). Umaknete jo lahko kadar koli v Nastavitvah, glej §8. Ker se fotografije, ocena, močne točke in področja za napredek ter vadbene opombe nanašajo na vaše telo, jih obravnavamo kot podatke o zdravju: člen 9(2)(a) GDPR; po revDSG kot občutljive osebne podatke (člen 6(7)(a) revDSG). |
+| Fotografija obroka in opis obroka (§3.6) | Vaša privolitev, ki jo date pred prvo fotografijo in jo lahko kadar koli umaknete v Settings (Nastavitvah), glejte §8 |
+| Analiza telesa: ocena telesne maščobe iz fotografij (§3.7) | Vaša izrecna privolitev, ki jo date s **Send photos to Claude** (Pošlji fotografije storitvi Claude), preden se pošlje katera koli fotografija: med nastavitvijo v vprašanju, preden se odpre kamera ali vaša knjižnica; v aplikaciji na strani pred vašo prvo analizo (razen če ste jo že dali med nastavitvijo). Umaknete jo lahko kadar koli v Settings (Nastavitvah), glej §8. Ker se fotografije, ocena, močne točke in področja za napredek ter vadbene opombe nanašajo na vaše telo, jih obravnavamo kot podatke o zdravju: člen 9(2)(a) GDPR; po revDSG kot občutljive osebne podatke (člen 6(7)(a) revDSG). |
 
 **Tu veljata dva pravna reda, ne eden.** Ranked se upravlja iz Švice, zato to obdelavo ureja
 prenovljeni švicarski zvezni zakon o varstvu podatkov (**revDSG**, v veljavi od septembra 2023).

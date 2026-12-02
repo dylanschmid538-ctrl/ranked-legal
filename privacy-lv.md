@@ -68,8 +68,8 @@ Glabājas lietotnes pašas datubāzē Jūsu tālrunī un nekad netiek pārsūtī
   Ja sākuma līmeni pārņēmāt no ķermeņa pārbaudes, mērķī ir līmenis, ko apstiprinājāt; pašas
   pārbaudes rezultāts tiek glabāts, kā aprakstīts tālāk.
 - Jūsu **Body values** (Ķermeņa vērtības) ieraksti: datums, svars un ķermeņa tauku līmenis, kā arī tas, no kurienes šis
-  līmenis nācis (Jūsu izvēlēts, aplēsts ķermeņa pārbaudē vai „Nezinu” (“I don't know”)). Ķermeņa
-  tauku līmenis ir rupja josla, piemēram, „Tievs” (“Lean”), nekad nav izmērīta procentuālā vērtība.
+  līmenis nācis (Jūsu izvēlēts, aplēsts ķermeņa pārbaudē vai “I don't know” („Nezinu”)). Ķermeņa
+  tauku līmenis ir rupja josla, piemēram, “Lean” („Tievs”), nekad nav izmērīta procentuālā vērtība.
 - Jūsu uzturs, ja ieslēdzat uztura sadaļu: ēdienreizes un ēdieni, ko reģistrējat, ēdienkartes,
   ēdieni, ko saglabājat vai skenējat (skenēšana tiek meklēta, kā aprakstīts §3.5), un uztura
   bagātinātāji, kurus izsekojat. Kaloriju un olbaltumvielu mērķi tiek aprēķināti Jūsu tālrunī no
@@ -107,9 +107,9 @@ un tas neraksta neko Apple Health.
   datumu, augumu un svaru. Tas nolasa tos vienreiz, aprēķina Jūsu vecumu pilnos gados un aizpilda
   Jūsu rādītājus. Jūs joprojām varat tos mainīt. Rādītāji, ko apstiprināt, tiek saglabāti tāpat kā
   rādītāji, ko ievadāt paši (§2). Pats Jūsu dzimšanas datums netiek saglabāts.
-- **Miega un sirds vērtības iestatīšanas laikā vai sadaļā Ķermenis** (Body). Ja pieskaraties
+- **Miega un sirds vērtības iestatīšanas laikā vai sadaļā Body** (Ķermenis). Ja pieskaraties
   **Connect Apple Health** (Pievienot Apple Health) tam paredzētajā iestatīšanas lapā, pievienojat
-  Apple Health sadaļā Ķermenis vai ieslēdzat **Read values from Apple Health** (Nolasīt vērtības
+  Apple Health sadaļā Body vai ieslēdzat **Read values from Apple Health** (Nolasīt vērtības
   no Apple Health) sadaļā Settings ▸ Apple Health (Iestatījumi ▸ Apple Health),
   Ranked pieprasa nolasīt Jūsu miegu (ilgums un laiki), Jūsu miera stāvokļa sirdsdarbības
   ātrumu un Jūsu sirdsdarbības ātruma mainīgumu (HRV). Tas nolasa aptuveni pēdējo sešu nedēļu
@@ -161,7 +161,7 @@ tiek lietota. Lietotne tam sūta fiksētu notikumu sarakstu:
   aprīkojuma līmenis, treniņu dienas nedēļā, vingrinājumi vienā treniņā, Jūsu galvenais šķērslis,
   vai atbildējāt uz salīdzināšanas un spēka jautājumiem, ko izvēlējāties ķermeņa pārbaudes lapā
   (fotoattēls, vēlāk, nē vai apturēts, kamēr fotoattēli tika analizēti), kā iestatījāt savu
-  sākuma ķermeņa tauku līmeni (no ķermeņa pārbaudes, ar roku vai „Nezinu” (“I don't know”)), kāda
+  sākuma ķermeņa tauku līmeni (no ķermeņa pārbaudes, ar roku vai “I don't know” („Nezinu”)), kāda
   veida ķermeņa mērķi izvēlējāties un kuru no lietotnes fiksētajiem mērķa attēliem izvēlējāties
   (tikai tā nosaukums lietotnē, bez skaitļa un bez ķermeņa vērtības), vai pieskārāties **Connect Apple Health** (Pievienot Apple Health) tam paredzētajā iestatīšanas
   lapā, kuru pirmo treniņu izvēlējāties, vai ieslēdzāt atgādinājumus un vai iestatīšanas beigās
@@ -239,7 +239,7 @@ lietotnes versiju. Jūsu instalāciju tas atpazīst pēc nejauša identifikatora
 saglabā Jūsu ierīcē. Mēs nenododam RevenueCat Jūsu vārdu, Jūsu e-pasta adresi vai jebkādu citu
 identitāti, un, tā kā Ranked nav kontu, nav ko nodot.
 
-Kad pieskaraties **Restore Purchases** (Atjaunot pirkumus), lietotne pajautā Apple par pirkumiem,
+Kad pieskaraties **Restore purchases** (Atjaunot pirkumus), lietotne pajautā Apple par pirkumiem,
 kas veikti ar ierīcē pieteikto Apple kontu, un rezultātu tādā pašā veidā nodod RevenueCat.
 
 Atbalsts saistībā ar abonementiem tiek sniegts, izmantojot RevenueCat Customer Center. Kad to
@@ -397,7 +397,7 @@ bez “and your sex” („un Jūsu dzimums”) — un Jūs piekrītat ar **Send
 fotoattēlus Claude); tikai tad tiek atvērta kamera vai Jūsu bibliotēka. Lietotnē lapa ir pirms Jūsu
 pirmās pārbaudes, ja vien jau neesat piekrituši iestatīšanas laikā, un Jūs piekrītat ar **Send
 photos to Claude** (Sūtīt fotoattēlus Claude); Ranked Jūsu piekrišanu atzīmē Jūsu tālrunī un
-turpmākās pārbaudes atver uzreiz ar kameru, līdz Jūs to atsaucat iestatījumos (§8); pēc tam nākamā
+turpmākās pārbaudes atver uzreiz ar kameru, līdz Jūs to atsaucat Settings (iestatījumos, §8); pēc tam nākamā
 pārbaude jautā vēlreiz. Ja veicāt ķermeņa pārbaudi pirms tam, kad Ranked uzdeva šo jautājumu, šī
 saglabātā pārbaude tiek uzskatīta par Jūsu piekrišanu, un Ranked to atzīmē tāpat. iOS pieprasa
 piekļuvi kamerai, kad kamera tiek atvērta pirmo reizi; varat arī izvēlēties fotoattēlus no savas
@@ -511,12 +511,12 @@ tauku līmeni, kad ķermeņa pārbaude tiek sākta, pabeigta, nevarēja tikt pab
 | Kas | Pamats |
 |---|---|
 | Pirkumi, abonementa pārbaude un atbalsts saistībā ar abonementu (§3.2) | Līguma izpilde |
-| Lietojuma statistika (§3.1) | Jūsu piekrišana, ko varat jebkurā brīdī atsaukt Iestatījumos, skatīt §8 |
+| Lietojuma statistika (§3.1) | Jūsu piekrišana, ko varat jebkurā brīdī atsaukt Settings (Iestatījumos), skatīt §8 |
 | Svītrkoda meklēšana un produktu meklēšana (§3.5) | Līguma izpilde: meklēšana, ko Jūs pieprasāt |
 | Apple Health dati (§2.1) | Jūsu piekrišana, ko sniedzat iOS atļaujā un ko tur varat jebkurā brīdī atsaukt. Dati tiek apstrādāti tikai Jūsu ierīcē. |
 | Kamera (§2.2) | Jūsu pieprasījums: kameru palaižat paši un atļaujat iOS. Svītrkoda attēls tiek apstrādāts tikai Jūsu ierīcē. |
-| Ēdienreizes fotoattēls un ēdienreizes apraksts (§3.6) | Jūsu piekrišana, ko sniedzat pirms pirmā fotoattēla un ko varat jebkurā brīdī atsaukt Iestatījumos, skatīt §8 |
-| Ķermeņa pārbaude: ķermeņa tauku aplēse no fotoattēliem (§3.7) | Jūsu nepārprotama piekrišana, ko sniedzat ar **Send photos to Claude** (Sūtīt fotoattēlus Claude) pirms jebkuru fotoattēlu nosūtīšanas: iestatīšanas laikā jautājumā pirms tiek atvērta kamera vai Jūsu bibliotēka; lietotnē lapā pirms Jūsu pirmās pārbaudes (ja vien tā nav sniegta jau iestatīšanas laikā). Jūs to varat jebkurā laikā atsaukt iestatījumos, skat. §8. Tā kā fotoattēli, aplēse, stiprās puses un fokusa jomas un treniņa piezīmes attiecas uz Jūsu ķermeni, mēs tos uzskatām par datiem par veselību: VDAR 9. panta 2. punkta a) apakšpunkts; saskaņā ar revDSG kā sensitīvus personas datus (revDSG 6. panta 7. punkta a) apakšpunkts). |
+| Ēdienreizes fotoattēls un ēdienreizes apraksts (§3.6) | Jūsu piekrišana, ko sniedzat pirms pirmā fotoattēla un ko varat jebkurā brīdī atsaukt Settings (Iestatījumos), skatīt §8 |
+| Ķermeņa pārbaude: ķermeņa tauku aplēse no fotoattēliem (§3.7) | Jūsu nepārprotama piekrišana, ko sniedzat ar **Send photos to Claude** (Sūtīt fotoattēlus Claude) pirms jebkuru fotoattēlu nosūtīšanas: iestatīšanas laikā jautājumā pirms tiek atvērta kamera vai Jūsu bibliotēka; lietotnē lapā pirms Jūsu pirmās pārbaudes (ja vien tā nav sniegta jau iestatīšanas laikā). Jūs to varat jebkurā laikā atsaukt Settings (iestatījumos), skat. §8. Tā kā fotoattēli, aplēse, stiprās puses un fokusa jomas un treniņa piezīmes attiecas uz Jūsu ķermeni, mēs tos uzskatām par datiem par veselību: VDAR 9. panta 2. punkta a) apakšpunkts; saskaņā ar revDSG kā sensitīvus personas datus (revDSG 6. panta 7. punkta a) apakšpunkts). |
 
 **Šeit piemēro divas tiesību sistēmas, ne vienu.** Ranked tiek pārvaldīta no Šveices, tāpēc šo
 apstrādi regulē pārskatītais Šveices federālais datu aizsardzības likums (**revDSG**, spēkā kopš

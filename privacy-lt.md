@@ -68,8 +68,8 @@ Saugoma pačios programėlės duomenų bazėje Jūsų telefone ir niekada neperd
   lygį. Jei pradinį lygį paėmėte iš kūno analizės, tiksle saugomas Jūsų patvirtintas lygis; pats
   analizės rezultatas saugomas, kaip aprašyta toliau.
 - Jūsų **Body values** (Kūno vertės) įrašai: data, svoris ir kūno riebalų lygis, taip pat tai, iš kur tas lygis atsirado
-  (Jūsų pasirinktas, įvertintas pagal kūno analizę arba „Nežinau“ (I don't know)). Kūno riebalų
-  lygis yra apytikslis intervalas, pavyzdžiui, „Liesas“ (Lean), niekada ne išmatuotas procentas.
+  (Jūsų pasirinktas, įvertintas pagal kūno analizę arba „I don't know“ (Nežinau)). Kūno riebalų
+  lygis yra apytikslis intervalas, pavyzdžiui, „Lean“ (Liesas), niekada ne išmatuotas procentas.
 - Jūsų mityba, jei įjungiate mitybos sritį: užregistruoti valgiai ir maisto produktai, mitybos
   planai, išsaugoti ar nuskaityti maisto produktai (nuskaitymas ieškomas taip, kaip aprašyta
   §3.5) ir stebimi papildai. Kalorijų ir baltymų tikslai apskaičiuojami Jūsų telefone pagal Jūsų
@@ -107,9 +107,9 @@ leidimo ir nieko neįrašo į „Apple Health“.
   ir svorį. Ji nuskaito juos vieną kartą, apskaičiuoja Jūsų amžių pilnais metais ir užpildo Jūsų
   skaičius. Jų vis tiek galite keisti. Jūsų patvirtinti skaičiai išsaugomi kaip patys įvesti
   skaičiai (§2). Pati gimimo data neišsaugoma.
-- **Miego ir širdies reikšmės, sąrankos metu arba skiltyje Kūnas** (Body). Jei tam skirtame
+- **Miego ir širdies reikšmės, sąrankos metu arba skiltyje Body** (Kūnas). Jei tam skirtame
   sąrankos puslapyje bakstelite **Connect Apple Health** (Prisijungti prie „Apple Health“),
-  prijungiate „Apple Health“ skiltyje Kūnas arba Settings ▸ Apple Health (Nustatymuose ▸ „Apple Health“)
+  prijungiate „Apple Health“ skiltyje Body arba Settings ▸ Apple Health (Nustatymuose ▸ „Apple Health“)
   įjungiate **Read values from Apple Health** (Skaityti reikšmes iš „Apple Health“), „Ranked“
   paprašo leidimo skaityti Jūsų miegą (trukmę ir laikus), ramybės būsenos
   pulsą ir širdies ritmo kintamumą (HRV). Ji nuskaito maždaug paskutinių šešių savaičių reikšmes
@@ -161,7 +161,7 @@ Sąjungoje**. Programėlė siunčia jai nustatytą įvykių sąrašą:
   lygį, treniruočių dienas per savaitę, pratimus per treniruotę, pagrindinę kliūtį, ar atsakėte į
   palyginimo ir jėgos klausimus, ką pasirinkote kūno analizės puslapyje (nuotrauka, vėliau, ne
   arba nutraukta, kol nuotraukos buvo analizuojamos), kaip nustatėte pradinį kūno riebalų lygį
-  (pagal kūno analizę, rankiniu būdu ar „Nežinau“), kokios rūšies kūno tikslą pasirinkote ir
+  (pagal kūno analizę, rankiniu būdu ar „I don't know“ (Nežinau)), kokios rūšies kūno tikslą pasirinkote ir
   kurį iš fiksuotų programėlės tikslo vaizdų išsirinkote (tik jo pavadinimą programėlėje, jokio
   skaičiaus ir jokios kūno vertės), ar bakstelėjote **Connect Apple Health**
   (Prisijungti prie „Apple Health“) jam skirtame sąrankos puslapyje, kurią pirmąją treniruotę
@@ -242,7 +242,7 @@ versija ir programėlės versija. Jūsų diegimą jis atpažįsta pagal atsitikt
 kurį pats sukuria ir įrašo Jūsų įrenginyje. „RevenueCat“ neperduodame Jūsų vardo, el. pašto adreso
 ar jokios kitos tapatybės, o kadangi „Ranked“ neturi paskyrų, tokios tapatybės nėra ką ir perduoti.
 
-Kai bakstelite **Restore Purchases** (Atkurti pirkinius), programėlė paklausia „Apple“ apie
+Kai bakstelite **Restore purchases** (Atkurti pirkinius), programėlė paklausia „Apple“ apie
 pirkinius, atliktus įrenginyje prisijungusia „Apple“ paskyra, ir rezultatą tuo pačiu būdu perduoda
 „RevenueCat“.
 
@@ -406,7 +406,7 @@ sutinkate bakstelėdami **Send photos to Claude** (Siųsti nuotraukas „Claude�
 kamera ar Jūsų biblioteka. Programėlėje puslapis rodomas prieš pirmąją Jūsų analizę, nebent jau
 sutikote sąrankos metu, ir Jūs sutinkate bakstelėdami **Send photos to Claude** (Siųsti nuotraukas
 „Claude“); „Ranked“ Jūsų sutikimą pažymi Jūsų telefone ir vėlesnes analizes atidaro iškart su
-kamera, kol jo neatšaukiate Nustatymuose (§8); po to kita analizė paklausia vėl. Jei kūno analizę
+kamera, kol jo neatšaukiate Settings (Nustatymuose, §8); po to kita analizė paklausia vėl. Jei kūno analizę
 atlikote prieš tai, kai „Ranked“ uždavė šį klausimą, ta išsaugota analizė laikoma Jūsų sutikimu, ir
 „Ranked“ tai pažymi taip pat. „iOS“ prieigos prie kameros paprašo pirmą kartą atidarant kamerą;
 nuotraukas galite pasirinkti ir iš savo bibliotekos. Nuotraukos išsiunčiamos tik po to, kai jas
@@ -523,12 +523,12 @@ lygį, kada kūno analizė pradėta, baigta, negalėjo būti užbaigta ar ištri
 | Kas | Pagrindas |
 |---|---|
 | Pirkiniai, prenumeratos patikrinimas ir pagalba dėl prenumeratos (§3.2) | Sutarties vykdymas |
-| Naudojimo statistika (§3.1) | Jūsų sutikimas, kurį galite bet kada atšaukti Nustatymuose, žr. §8 |
+| Naudojimo statistika (§3.1) | Jūsų sutikimas, kurį galite bet kada atšaukti Settings (Nustatymuose), žr. §8 |
 | Brūkšninio kodo paieška ir gaminių paieška (§3.5) | Sutarties vykdymas: paieška, kurios prašote |
 | „Apple Health“ duomenys (§2.1) | Jūsų sutikimas, kurį duodate „iOS“ leidime ir kurį ten galite bet kada atšaukti. Duomenys tvarkomi tik Jūsų įrenginyje. |
 | Kamera (§2.2) | Jūsų prašymas: kamerą paleidžiate patys ir leidžiate ją „iOS“. Brūkšninio kodo vaizdas apdorojamas tik Jūsų įrenginyje. |
-| Maisto nuotrauka ir valgio aprašymas (§3.6) | Jūsų sutikimas, kurį duodate prieš pirmąją nuotrauką ir kurį galite bet kada atšaukti Nustatymuose, žr. §8 |
-| Kūno analizė: kūno riebalų įvertinimas pagal nuotraukas (§3.7) | Jūsų aiškus sutikimas, kurį duodate bakstelėdami **Send photos to Claude** (Siųsti nuotraukas „Claude“) prieš išsiunčiant bet kokias nuotraukas: sąrankos metu — klausime, prieš atidarant kamerą ar Jūsų biblioteką; programėlėje — puslapyje prieš pirmąją analizę (nebent jį jau davėte sąrankos metu). Jį galite bet kada atšaukti Nustatymuose, žr. §8. Kadangi nuotraukos, įvertinimas, stipriosios pusės ir dėmesio sritys bei treniruočių pastabos susiję su Jūsų kūnu, juos traktuojame kaip duomenis apie sveikatą: BDAR 9 straipsnio 2 dalies a punktas; pagal revDSG — kaip neskelbtinus asmens duomenis (revDSG 6 straipsnio 7 dalies a punktas). |
+| Maisto nuotrauka ir valgio aprašymas (§3.6) | Jūsų sutikimas, kurį duodate prieš pirmąją nuotrauką ir kurį galite bet kada atšaukti Settings (Nustatymuose), žr. §8 |
+| Kūno analizė: kūno riebalų įvertinimas pagal nuotraukas (§3.7) | Jūsų aiškus sutikimas, kurį duodate bakstelėdami **Send photos to Claude** (Siųsti nuotraukas „Claude“) prieš išsiunčiant bet kokias nuotraukas: sąrankos metu — klausime, prieš atidarant kamerą ar Jūsų biblioteką; programėlėje — puslapyje prieš pirmąją analizę (nebent jį jau davėte sąrankos metu). Jį galite bet kada atšaukti Settings (Nustatymuose), žr. §8. Kadangi nuotraukos, įvertinimas, stipriosios pusės ir dėmesio sritys bei treniruočių pastabos susiję su Jūsų kūnu, juos traktuojame kaip duomenis apie sveikatą: BDAR 9 straipsnio 2 dalies a punktas; pagal revDSG — kaip neskelbtinus asmens duomenis (revDSG 6 straipsnio 7 dalies a punktas). |
 
 **Čia taikomos dvi teisės sistemos, ne viena.** „Ranked“ valdoma iš Šveicarijos, todėl šį tvarkymą
 reglamentuoja peržiūrėtas Šveicarijos federalinis duomenų apsaugos įstatymas (**revDSG**, galiojantis
