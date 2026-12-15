@@ -138,8 +138,8 @@ und es schreibt nichts in Apple Health.
   der niedrigsten Aktivitätsstufe ausgeht. Ranked bewahrt diese Tagessummen auf Ihrem Telefon in
   den Einstellungen der App auf, für die letzten 60 Tage, die eine haben; die Einstellungen der App
   sind Teil der Sicherung Ihres Geräts. Solange der Schalter aus ist, wird nichts gelesen. Das
-  Ausschalten löscht die bereits aufbewahrten Summen nicht, und in dieser Version entfernt auch
-  *Lokale Trainingsdaten löschen* sie nicht; das Löschen der App entfernt sie.
+  Ausschalten löscht die bereits aufbewahrten Summen nicht; *Lokale Trainingsdaten löschen* und
+  das Löschen der App entfernen sie.
 
 Ranked sendet keine Daten aus Apple Health an uns, an den Analysedienst oder an sonst jemanden und
 speichert sie nicht in iCloud. Den Zugriff können Sie jederzeit in der Health-App entziehen

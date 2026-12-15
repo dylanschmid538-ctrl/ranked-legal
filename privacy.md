@@ -123,8 +123,8 @@ it writes nothing to Apple Health.
   calorie target, which then starts from the lowest activity level. Ranked keeps these daily
   totals on your phone, in the app's settings, for the 60 most recent days that have one; the
   app's settings are part of your device backup. While the switch is off, nothing is read.
-  Turning it off does not erase the totals already kept, and in this version *Delete local
-  training data* does not remove them either; deleting the app does.
+  Turning it off does not erase the totals already kept; *Delete local training data* and
+  deleting the app remove them.
 
 Ranked does not send any Apple Health data to us, to the analytics service or to anyone else,
 and does not store it in iCloud. You can withdraw access at any time in the Health app
