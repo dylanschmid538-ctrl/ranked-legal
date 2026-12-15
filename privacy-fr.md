@@ -8,7 +8,7 @@ permalink: /privacy/fr/
 
 # Politique de confidentialité · Calisthenics Skills – Ranked
 
-**Dernière mise à jour : 2026-12-02**
+**Dernière mise à jour : 2026-12-15**
 
 La présente politique décrit ce que Ranked collecte, où cela va et ce que vous pouvez y faire.
 
@@ -77,7 +77,8 @@ Stocké dans la base de données propre à l’application sur votre téléphone
 - Votre nutrition, si vous activez l’espace nutrition : repas et aliments que vous enregistrez,
   plans de repas, aliments que vous enregistrez ou scannez (un scan est recherché comme décrit au
   §3.5) et compléments alimentaires que vous suivez. Les objectifs de calories et de protéines sont
-  calculés sur votre téléphone à partir de votre profil et de votre objectif.
+  calculés sur votre téléphone à partir de votre profil et de votre objectif et, si vous activez
+  **Compter les calories brûlées**, de l’énergie active issue d’Apple Santé (§2.1).
 - Vos notes d’entraînement
 
 L’application n’exclut pas cette base de données de la sauvegarde de votre appareil. Si vous
@@ -88,7 +89,8 @@ restauration — selon les conditions d’Apple, pas les nôtres.
 Votre nom, votre photo de profil, votre photo de départ (avant) et vos photos de progression, les
 photos de bilan corporel que vous choisissez de conserver et les résultats de vos bilans corporels (§3.7 : le
 pourcentage estimé et la fourchette, le niveau de masse grasse, les points forts et les zones
-prioritaires, ainsi que votre rang d’entraînement et votre Power Level à ce moment-là) sont
+prioritaires, les scores par région et la valeur globale, ainsi que votre rang d’entraînement et votre
+Power Level à ce moment-là) sont
 conservés à part de cette base de données, uniquement sur cet appareil : avec la protection de
 fichiers la plus forte d’iOS (lisibles seulement lorsque l’appareil est déverrouillé), exclus des
 sauvegardes iCloud et sur ordinateur, et jamais synchronisés ni envoyés. Chaque photo est
@@ -99,14 +101,21 @@ résultats ne reviennent pas lorsque vous restaurez ou passez à un nouvel appar
 Les widgets de votre écran d’accueil et de votre écran verrouillé affichent quelques valeurs issues
 de l’application, par exemple votre rang, votre semaine d’entraînement ou les calories et protéines
 du jour. Ils les lisent dans un court récapitulatif que l’application conserve sur votre appareil.
-Ce récapitulatif ne contient rien d’Apple Santé, ni poids, ni niveau de masse grasse, ni photo.
+Ce récapitulatif ne contient ni poids, ni niveau de masse grasse, ni photo, ni valeurs de sommeil ou de
+fréquence cardiaque. Si vous activez **Compter les calories brûlées** (§2.1), l’objectif de calories qu’il
+contient inclut déjà l’énergie active signalée par Apple Santé.
+
+Pendant que l’offre de 24 heures est en cours, Ranked peut aussi l’afficher sous forme de Live Activity
+sur l’écran verrouillé et dans la Dynamic Island, avec la réduction et le temps restant. L’application la
+crée sur votre téléphone ; elle n’utilise aucun service push, et rien à son sujet ne quitte l’appareil.
+Vous pouvez désactiver les Live Activities de Ranked dans les réglages d’iOS.
 
 Supprimer l’application supprime tout cela de l’appareil. Nous ne pouvons rien récupérer, parce que
 nous ne l’avons jamais eu.
 
 ### 2.1 Apple Santé (lecture seule)
 
-Ranked peut lire deux types de données d’Apple Santé. Elle demande d’abord votre autorisation à iOS,
+Ranked peut lire trois types de données d’Apple Santé. Elle demande d’abord votre autorisation à iOS,
 et elle n’écrit rien dans Apple Santé.
 
 - **Vos chiffres, pendant la configuration.** Si vous touchez **Importer depuis Apple Santé** sur
@@ -122,10 +131,20 @@ et elle n’écrit rien dans Apple Santé.
   calculée sur votre téléphone. Ces valeurs ne sont conservées que dans la mémoire de l’application
   pendant son fonctionnement : Ranked ne les enregistre pas, et les widgets ne les affichent pas.
   Tant que l’interrupteur est désactivé, rien n’est lu.
+- **Énergie active, pour votre objectif de calories.** Si vous activez **Compter les calories brûlées** —
+  pendant la configuration, sur la page de nutrition ou dans les réglages de nutrition —, Ranked demande
+  à lire votre énergie active. Elle lit le total de chaque jour que l’espace nutrition affiche et
+  l’ajoute à l’objectif de calories de ce jour, qui part alors du niveau d’activité le plus bas. Ranked
+  conserve ces totaux journaliers sur votre téléphone, dans les réglages de l’application, pour les 60
+  jours les plus récents qui en ont un ; les réglages de l’application font partie de la sauvegarde de
+  votre appareil. Tant que l’interrupteur est désactivé, rien n’est lu. La désactivation n’efface pas
+  les totaux déjà conservés ; *Supprimer les données d’entraînement locales* et la suppression de
+  l’application les suppriment.
 
 Ranked n’envoie aucune donnée d’Apple Santé ni à nous, ni au service d’analyse, ni à quiconque, et
 ne la stocke pas dans iCloud. Vous pouvez retirer l’accès à tout moment dans l’app Santé
-(Profil ▸ Apps ▸ Ranked), et vous pouvez désactiver la lecture dans Réglages ▸ Apple Santé.
+(Profil ▸ Apps ▸ Ranked), et vous pouvez désactiver la lecture dans Réglages ▸ Apple Santé et, pour l’énergie active, avec
+**Compter les calories brûlées**.
 
 ### 2.2 Appareil photo
 
@@ -189,6 +208,10 @@ l’application est utilisée. L’application lui envoie une liste fixe d’év
 - quand votre rang a changé, et quelle compétence l’a déclenché ;
 - quand vous avez franchi un palier — quelle compétence, quel palier, et s’il provient d’une série
   enregistrée, d’une séance saisie après coup ou d’une revendication manuelle ;
+- quand vous confirmez un **Test de rang** : quelle compétence et quel palier, si le nombre que vous avez
+  saisi compte des répétitions ou des secondes, ce nombre, le rang obtenu, si le test a fait franchir le
+  palier et si vous avez utilisé une charge additionnelle ; et quand vous commencez à partager une carte
+  de test de rang (uniquement le palier, le rang et le format de la carte) ;
 - quand vous sélectionnez un plan d’entraînement (uniquement le nombre de jours d’entraînement par
   semaine et d’exercices) et quand vous ouvrez une séance (uniquement si elle est reprise, d’où vous
   l’avez ouverte et le nombre d’exercices prévus) ;
@@ -197,9 +220,16 @@ l’application est utilisée. L’application lui envoie une liste fixe d’év
   enregistrées, le nombre de compétences distinctes utilisées, et s’il s’agissait de votre première
   séance en direct terminée. Ils n’incluent pas les noms d’exercices individuels, les répétitions,
   les maintiens, les charges additionnelles ni les notes ;
-- la manière dont vous utilisez le bilan corporel et l’espace nutrition, sans aucune valeur : quand un bilan corporel est lancé et terminé (uniquement s’il l’a été avec photos ou à la main, et sa durée), n’a pas pu être mené à terme (uniquement un type de motif fixe, par exemple l’absence de réseau, la limite du jour ou un échec d’enregistrement) ou a été supprimé — un bilan corporel avec photos ne compte qu’une fois que vous avez accepté l’analyse des photos, et si vous la refusez, rien n’est envoyé au sujet des photos ; quand un aliment est enregistré, par quel moyen (recherche, code-barres, photo, description, texte saisi, à la main, à partir de vos aliments récents, fréquents ou personnels, ou repris d’hier) et combien d’entrées, jamais quel aliment ni quelle quantité ; quand une recherche, un code-barres ou une photo n’a rien trouvé ou a échoué (uniquement un type de motif fixe) ; quand vous modifiez ce que vous mangez ou votre orientation nutritionnelle, dans les réglages ou dans l’espace nutrition (uniquement cela et l’endroit, pas quoi) ; et quand vous modifiez votre objectif (uniquement le type d’objectif, le type d’objectif corporel et le nom de l’image cible) ;
+- la manière dont vous utilisez le bilan corporel et l’espace nutrition, sans aucune valeur : quand un bilan corporel est lancé et terminé (uniquement s’il l’a été avec photos ou à la main, sa durée et s’il a donné des scores, jamais les scores eux-mêmes), n’a pas pu être mené à terme (uniquement un type de motif fixe, par exemple l’absence de réseau, la limite du jour ou un échec d’enregistrement) ou a été supprimé — un bilan corporel avec photos ne compte qu’une fois que vous avez accepté l’analyse des photos, et si vous la refusez, rien n’est envoyé au sujet des photos ; quand un aliment est enregistré, par quel moyen (recherche, code-barres, photo, description, texte saisi, à la main, à partir de vos aliments récents, fréquents ou personnels, ou repris d’hier) et combien d’entrées, jamais quel aliment ni quelle quantité ; quand une recherche, un code-barres ou une photo n’a rien trouvé ou a échoué (uniquement un type de motif fixe) ; quand vous modifiez ce que vous mangez ou votre orientation nutritionnelle, dans les réglages ou dans l’espace nutrition (uniquement cela et l’endroit, pas quoi) ; et quand vous modifiez votre objectif (uniquement le type d’objectif, le type d’objectif corporel et le nom de l’image cible) ;
 - quand iOS vous pose la question pour les notifications ou Apple Santé, à partir de quel endroit de l’application elle a été posée (par exemple la configuration, les réglages ou un rappel) et, pour les notifications, si vous l’avez autorisée (iOS n’indique pas aux applications si la lecture des données Apple Santé a été autorisée), quand vous activez ou désactivez un rappel, et quand vous changez la langue de
-  l’application (de laquelle vers laquelle).
+  l’application (de laquelle vers laquelle) ;
+- lequel des types fixes de rappel de l’application a été programmé sur votre téléphone (par exemple le
+  rappel d’une configuration non terminée, de l’offre de 24 heures, de votre premier entraînement, de
+  vos compléments alimentaires ou de la fin d’un essai gratuit) et quand vous en ouvrez un en le
+  touchant — uniquement son type, jamais son texte ; le rappel du prochain bilan corporel n’est pas
+  compté. Pendant un essai gratuit, aussi quand l’un de ses deux rappels (premier entraînement, fin de
+  l’essai) a été programmé ou ouvert, et quel jour de l’essai vous avez terminé votre premier
+  entraînement.
 
 Le logiciel PostHog intégré à l’application joint aussi à chaque événement des informations
 techniques standard — telles que le modèle de votre appareil, la version d’iOS, la version de
@@ -219,9 +249,10 @@ données d’entraînement locales* (§8) supprime la réponse enregistrée.
 
 **Ce qui n’y figure pas :** aucun nom, aucune coordonnée issue du formulaire de commentaires, aucun
 identifiant de compte Apple, aucun âge, sexe, taille ni poids, aucune donnée d’Apple Santé, aucune
-photo, aucune estimation de la masse grasse, aucun point fort, aucune zone prioritaire ni aucune
+photo, aucune estimation de la masse grasse, aucun score, aucun point fort, aucune zone prioritaire ni aucune
 note issus d’un bilan corporel, aucune description de repas, aucune saisie nutritionnelle et aucune entrée de séance
-individuelle.
+individuelle (un test de rang confirmé envoie le seul nombre que vous avez saisi pour lui, comme
+énuméré ci-dessus).
 
 **Comment les événements sont regroupés :** Après que vous avez choisi de partager des données
 d’utilisation, PostHog génère sur votre appareil un identifiant aléatoire persistant et regroupe
@@ -341,7 +372,9 @@ touchez **Annuler**, rien n’est envoyé. La manière de retirer ce consentemen
 Sans ce consentement, une description ne quitte jamais votre téléphone : Ranked la lit avec sa propre
 liste d’aliments sur l’appareil. Avec ce consentement, une description est envoyée lorsque vous
 touchez **Analyser**. Dans la liste des aliments reconnus, vous pouvez aussi corriger la phrase qui
-décrit ce qui a été reconnu et la renvoyer comme description (**Réanalyser**).
+décrit ce qui a été reconnu et la renvoyer (**Réanalyser**). Après une description, la phrase corrigée
+est envoyée comme description. Après une photo, la même photo est renvoyée avec la phrase corrigée, de
+sorte que les aliments sont tirés de votre phrase et les quantités de la photo.
 
 Ce qui se passe avec une photo de repas ou une description de repas :
 
@@ -349,7 +382,8 @@ Ce qui se passe avec une photo de repas ou une description de repas :
   convertit en une nouvelle image sans localisation ni autres métadonnées. Ranked ne stocke pas la
   photo sur votre téléphone. D’une description, Ranked retire les caractères de contrôle et en envoie
   au plus les 500 premiers caractères.
-- L’application envoie la photo ou la description, avec la langue de l’application (par exemple
+- L’application envoie la photo, la description, ou la photo avec votre phrase corrigée, avec la langue
+  de l’application (par exemple
   « de-CH »), à une fonction serveur de Ranked chez **Supabase** (`food-scan`). Pour cela,
   l’application se connecte à Supabase de manière anonyme, avec un identifiant d’utilisateur
   aléatoire créé par Supabase. Ce n’est pas un compte : il ne contient ni nom, ni adresse e-mail, ni
@@ -361,11 +395,11 @@ Ce qui se passe avec une photo de repas ou une description de repas :
   déplacée vers une autre région, pas même lors d’une panne. La base de données de Supabase, qui
   contient les compteurs et l’identifiant d’utilisateur anonyme décrits ci-dessous, se trouve
   elle aussi à Francfort.
-- Depuis Francfort, la fonction serveur transmet la photo ou la description et la langue à
-  **Anthropic** et à son modèle d’IA Claude, avec une consigne fixe : énumérer les aliments et les
-  boissons et estimer leur poids en grammes et leurs valeurs nutritionnelles. Anthropic reçoit la
-  photo ou la description et la langue, mais ni votre identifiant d’utilisateur, ni votre adresse
-  réseau, ni aucune autre donnée de Ranked.
+- Depuis Francfort, la fonction serveur transmet ce que l’application a envoyé (la photo, la
+  description, ou les deux) et la langue à **Anthropic** et à son modèle d’IA Claude, avec une consigne
+  fixe : énumérer les aliments et les boissons et estimer leur poids en grammes et leurs valeurs
+  nutritionnelles. Anthropic reçoit la photo, la description ou les deux et la langue, mais ni votre
+  identifiant d’utilisateur, ni votre adresse réseau, ni aucune autre donnée de Ranked.
 - Anthropic répond par les noms des aliments dans votre langue et en anglais, des grammes estimés,
   une valeur de confiance, des valeurs nutritionnelles estimées pour 100 g, l’indication qu’un
   aliment est un plat, une partie d’un plat ou un produit emballé, et une phrase décrivant ce qui a
@@ -400,8 +434,9 @@ recherchant, en scannant un code-barres, ou en le décrivant sans le consentemen
 ### 3.7 Bilan corporel : estimation de la masse grasse à partir de photos (Supabase et Anthropic)
 
 Le bilan corporel estime votre masse grasse à partir d’une photo de votre corps de face et, si vous le
-souhaitez, d’une seconde de dos, et désigne deux points forts et deux zones prioritaires parmi six
-régions du corps (épaules, poitrine, dos, bras, abdominaux et jambes). Vous pouvez le faire pendant
+souhaitez, d’une seconde de dos, donne un score estimé de 0 à 100 pour chacune de six régions du corps
+(épaules, poitrine, dos, bras, abdominaux et jambes) que les photos montrent assez bien, et désigne
+parmi elles des points forts et des zones prioritaires. Vous pouvez le faire pendant
 la configuration, avant de choisir votre niveau de masse grasse de départ, puis plus tard dans
 l’application, où Ranked propose un nouveau bilan corporel toutes les quatre semaines. Il n’est proposé
 que si l’âge que vous avez indiqué lors de la configuration est de 18 ans ou plus. Il est
@@ -456,27 +491,37 @@ Ce qui se passe avec les photos d’un bilan corporel :
   modèle d’IA Claude, avec une consigne fixe : juger uniquement la composition corporelle visible,
   estimer le pourcentage de masse grasse et désigner les deux régions les plus développées et les
   deux régions où l’entraînement ferait la différence la plus visible, chacune comparée au reste du
-  même corps, sans juger l’apparence et sans vous comparer à d’autres personnes. Sans photo de dos,
-  le dos n’est pas jugé. Si vous n’avez pas indiqué votre sexe, la fonction serveur indique « male »
+  même corps, et donner à chaque région qu’elle peut juger un score de 0 à 100 pour son développement
+  musculaire visible comme état d’entraînement, sans juger l’apparence ni la santé et sans vous
+  comparer à d’autres personnes. Sans photo de dos, le dos n’est pas jugé ; les jambes ne sont jugées
+  que si la photo les montre suffisamment découvertes. Si vous n’avez pas indiqué votre sexe, la fonction serveur indique « male »
   à Claude, parce que l’estimation n’a été testée que de cette manière ; cette valeur ne vient pas
   de vous. Anthropic reçoit les photos et cette information, mais ni votre identifiant
   d’utilisateur, ni votre adresse réseau, ni votre âge, votre taille ou votre poids, ni aucune autre
   donnée de Ranked. Les photos ne sont pas utilisées pour vous identifier.
 - Anthropic répond par un pourcentage de masse grasse estimé et une fourchette, deux points forts
-  et deux zones prioritaires et, pour chaque région qu’il a pu voir, une courte note d’entraînement
-  choisie dans une liste fixe (le degré de développement de la région par rapport au reste du même
-  corps, et le prochain accent d’entraînement, par exemple « arrière des épaules »), ou par
-  l’indication que les photos n’en montrent pas assez. La fonction serveur ne transmet que les
-  réponses qui s’en tiennent à cette liste fixe ; les mots que vous lisez sont ceux de
-  l’application. Ranked vous montre une fourchette, un niveau de masse grasse si vous avez indiqué
-  votre sexe, et les régions et leurs notes sous forme de mots — jamais un score, une évaluation ou un
-  nombre par région. Pendant la configuration, vous confirmez le niveau ou en choisissez un autre.
-  Si la réponse ne désigne pas clairement les régions ou les notes, Ranked n’en affiche aucune.
-- Le résultat est une estimation approximative faite par une IA à partir d’une ou de deux photos.
-  Ce n’est ni une mesure, ni une évaluation médicale, ni un diagnostic.
+  et deux zones prioritaires, un score de 0 à 100 pour chaque région qu’il a pu juger et, pour chaque
+  région qu’il a pu voir, une courte note d’entraînement choisie dans une liste fixe (le degré de
+  développement de la région par rapport au reste du même corps, et le prochain accent
+  d’entraînement, par exemple « arrière des épaules »), ou par l’indication que les photos n’en
+  montrent pas assez. La fonction serveur ne transmet que les notes qui s’en tiennent à cette liste
+  fixe et que les scores entiers de 0 à 100 pour les régions qui peuvent être jugées, et elle ajoute
+  une valeur globale : la moyenne de ces scores. Les mots que vous lisez sont ceux de l’application.
+  Ranked vous montre une fourchette, un niveau de masse grasse si vous avez indiqué votre sexe, les
+  régions et leurs notes sous forme de mots et, si des scores sont revenus, le score par région et la
+  valeur globale (**Valeur corporelle**) : sous forme d’hexagone, sous forme de vos deux régions les
+  plus basses (**Tes retards**), sous forme de perspective pour les semaines suivantes, calculée sur
+  votre téléphone, et en comparaison avec votre bilan précédent. Avec des scores pour au moins trois
+  régions, Ranked tire les points forts et les zones prioritaires des scores sur votre téléphone : la
+  région la plus haute et les deux plus basses. Pendant la configuration, vous confirmez le niveau ou
+  en choisissez un autre. Si la réponse ne désigne pas clairement les régions ou les notes, Ranked
+  n’en affiche aucune.
+- Le résultat, y compris les scores et la valeur globale, est une estimation approximative faite par
+  une IA à partir d’une ou de deux photos. Ce n’est ni une mesure, ni une évaluation médicale, ni un
+  diagnostic, et les scores n’évaluent ni votre apparence ni votre santé.
 - Sur votre téléphone, Ranked enregistre le résultat du bilan corporel : la date, le pourcentage estimé
   et la fourchette, le niveau de masse grasse, les points forts et les zones prioritaires, les notes
-  d’entraînement par région, s’il y avait une photo de dos, ainsi que votre rang d’entraînement et votre Power Level à ce moment-là,
+  d’entraînement par région, les scores par région et la valeur globale, s’il y avait une photo de dos, ainsi que votre rang d’entraînement et votre Power Level à ce moment-là,
   afin que le bilan corporel suivant puisse y être comparé ; il enregistre en outre une entrée **Mesures corporelles**
   (§2). Un bilan corporel effectué pendant la configuration n’est enregistré que lorsque vous terminez
   la configuration. Les photos ne sont enregistrées que si vous choisissez **Conserver la photo** ; elles sont alors stockées comme vos photos de progression (§2). Si vous
@@ -492,7 +537,7 @@ Ce qui se passe avec les photos d’un bilan corporel :
 - La fonction serveur n’enregistre ni les photos, ni votre sexe, ni la réponse et ne les écrit pas
   dans son journal. Pour chaque appel, son journal ne contient que l’état du résultat, la durée et la
   quantité de traitement d’IA utilisée (jetons en entrée et en sortie). Il ne contient aucune photo,
-  aucun sexe, aucune estimation, aucune région et aucune note, et notre fonction n’y écrit aucun identifiant d’utilisateur. Indépendamment de ce journal, la plateforme de Supabase conserve son propre enregistrement de chaque requête, et cet enregistrement contient bien l’identifiant d’utilisateur anonyme, comme décrit au §3.6.
+  aucun sexe, aucune estimation, aucune région, aucun score et aucune note, et notre fonction n’y écrit aucun identifiant d’utilisateur. Indépendamment de ce journal, la plateforme de Supabase conserve son propre enregistrement de chaque requête, et cet enregistrement contient bien l’identifiant d’utilisateur anonyme, comme décrit au §3.6.
 - Pour une limite quotidienne par utilisateur et une autre pour l’ensemble des utilisateurs,
   Supabase stocke votre identifiant d’utilisateur aléatoire, la date et le nombre de bilans corporels
   envoyés ce jour-là ; une photo de face et une photo de dos comptent pour un seul bilan corporel. La
@@ -504,14 +549,14 @@ Ce qui se passe avec les photos d’un bilan corporel :
 Quatre semaines après votre bilan corporel le plus récent, Ranked peut vous rappeler le suivant par une
 notification locale, uniquement si vous avez déjà autorisé les notifications pour Ranked ; son
 texte ne mentionne aucune valeur corporelle (§4). Si vous partagez votre carte de bilan corporel, elle
-affiche votre rang d’entraînement, depuis combien de mois vous participez et votre série de bilans corporels — jamais une photo, une fourchette, un niveau de masse grasse ou une région — et elle ne
+affiche votre rang d’entraînement, depuis combien de mois vous participez et votre série de bilans corporels — jamais une photo, une fourchette, un niveau de masse grasse, un score ou une région — et elle ne
 quitte votre téléphone que par la feuille de partage d’iOS, vers la destination que vous choisissez.
 
-Les photos de corps, votre sexe envoyé avec elles, les estimations, les points forts et les zones
+Les photos de corps, votre sexe envoyé avec elles, les estimations, les scores et la valeur globale, les points forts et les zones
 prioritaires ainsi que les notes ne sont envoyés ni à PostHog ni à RevenueCat. Si vous partagez des statistiques
 d’utilisation, PostHog n’apprend au sujet du bilan corporel que ce que vous avez choisi sur la page de
 configuration, la manière dont vous avez fixé votre niveau de masse grasse, quand un bilan corporel est
-lancé ou terminé, n’a pas pu être mené à terme ou a été supprimé (§3.1) et, comme pour toute partie de l’application, ceux de ses
+lancé ou terminé (et s’il a donné des scores, pas les scores), n’a pas pu être mené à terme ou a été supprimé (§3.1) et, comme pour toute partie de l’application, ceux de ses
 écrans que vous ouvrez.
 
 ---
@@ -539,9 +584,12 @@ lancé ou terminé, n’a pas pu être mené à terme ou a été supprimé (§3.
 - **Aucun suivi entre applications ou sites web**, aucun identifiant publicitaire, aucune publicité
   dans l’application, aucune donnée vendue ou transmise à des courtiers en données.
 - **Aucun serveur de notifications.** Les rappels que Ranked peut envoyer, y compris le rappel du
-  prochain bilan corporel (§3.7), sont programmés localement sur votre téléphone ; rien à leur sujet ne
-  quitte l’appareil. On vous demande votre accord avant que le premier soit programmé, et vous
-  pouvez les désactiver à tout moment dans les réglages d’iOS.
+  prochain bilan corporel (§3.7), sont programmés localement sur votre téléphone, et la Live Activity de l’offre de 24 heures (§2) y est
+  elle aussi créée ; leurs textes ne quittent jamais l’appareil. Si vous partagez des statistiques
+  d’utilisation, PostHog apprend uniquement quel type fixe de rappel a été programmé ou ouvert, et les
+  informations sur l’essai énumérées au §3.1 ; le rappel du prochain bilan corporel n’est pas compté.
+  On vous demande votre accord avant que le premier rappel soit programmé, et vous pouvez les
+  désactiver à tout moment dans les réglages d’iOS.
 
 ---
 
@@ -555,7 +603,7 @@ lancé ou terminé, n’a pas pu être mené à terme ou a été supprimé (§3.
 | Données d’Apple Santé (§2.1) | Votre consentement, que vous donnez dans l’autorisation iOS et pouvez y retirer à tout moment. Les données ne sont traitées que sur votre appareil. |
 | Appareil photo (§2.2) | Votre demande : vous lancez vous-même l’appareil photo et l’autorisez dans iOS. Une image de code-barres n’est traitée que sur votre appareil. |
 | Photo de repas et description de repas (§3.6) | Votre consentement, que vous donnez avant la première photo et pouvez retirer à tout moment dans Réglages, voir §8 |
-| Bilan corporel : estimation de la masse grasse à partir de photos (§3.7) | Votre consentement explicite, que vous donnez avec **Envoyer les photos à Claude** avant l’envoi de toute photo : pendant la configuration, dans la question posée avant l’ouverture de l’appareil photo ou de votre photothèque ; dans l’application, sur la page avant votre premier bilan corporel (sauf si vous l’avez déjà donné pendant la configuration). Vous pouvez le retirer à tout moment dans les Réglages, voir §8. Comme les photos, l’estimation, les points forts et les zones prioritaires ainsi que les notes d’entraînement concernent votre corps, nous les traitons comme des données concernant la santé : art. 9, par. 2, let. a RGPD ; au regard de la nLPD, comme des données personnelles sensibles (art. 6 al. 7 let. a nLPD). |
+| Bilan corporel : estimation de la masse grasse à partir de photos (§3.7) | Votre consentement explicite, que vous donnez avec **Envoyer les photos à Claude** avant l’envoi de toute photo : pendant la configuration, dans la question posée avant l’ouverture de l’appareil photo ou de votre photothèque ; dans l’application, sur la page avant votre premier bilan corporel (sauf si vous l’avez déjà donné pendant la configuration). Vous pouvez le retirer à tout moment dans les Réglages, voir §8. Comme les photos, l’estimation, les scores, les points forts et les zones prioritaires ainsi que les notes d’entraînement concernent votre corps, nous les traitons comme des données concernant la santé : art. 9, par. 2, let. a RGPD ; au regard de la nLPD, comme des données personnelles sensibles (art. 6 al. 7 let. a nLPD). |
 
 **Deux droits s’appliquent ici, pas un.** Ranked est exploitée depuis la Suisse, de sorte que la loi
 fédérale révisée sur la protection des données (**nLPD**, en vigueur depuis septembre 2023) régit ce
@@ -609,7 +657,9 @@ Les enregistrements d’achat sont conservés par RevenueCat aussi longtemps que
 historique existent, ce qu’exige la vérification d’un abonnement.
 
 Les valeurs de sommeil et de fréquence cardiaque issues d’Apple Santé ne sont pas conservées : elles
-disparaissent à la fermeture de l’application.
+disparaissent à la fermeture de l’application. Les totaux journaliers de l’énergie active pour
+**Compter les calories brûlées** sont conservés sur votre appareil pour les 60 jours les plus récents qui
+en ont un (§2.1).
 
 Les photos de repas, les descriptions de repas, les photos de corps, le sexe envoyé avec elles et les
 réponses de l’IA ne sont pas conservés par les fonctions serveur de Ranked. Sur votre téléphone,

@@ -7,7 +7,7 @@ permalink: /privacy/cs/
 
 # Zásady ochrany osobních údajů · Calisthenics Skills – Ranked
 
-**Poslední aktualizace: 2026-12-02**
+**Poslední aktualizace: 2026-12-15**
 
 Tyto zásady popisují, jaké údaje Ranked shromažďuje, kam putují a co s tím můžete udělat.
 
@@ -68,7 +68,8 @@ Uloženo ve vlastní databázi aplikace ve vašem telefonu a nikdy se nepřená�
   například „Vyrýsovaná“, nikdy ne naměřené procento.
 - Vaše výživa, pokud oblast výživy zapnete: jídla a potraviny, které zaznamenáte, jídelníčky,
   potraviny, které uložíte nebo naskenujete (sken se vyhledává podle §3.5), a doplňky stravy, které
-  sledujete. Cíle kalorií a bílkovin se počítají ve vašem telefonu z vašeho profilu a cíle.
+  sledujete. Cíle kalorií a bílkovin se počítají ve vašem telefonu z vašeho profilu a cíle a, pokud
+  zapnete **Započítat spálené kalorie**, z aktivní energie z Apple Health (§2.1).
 - Vaše tréninkové poznámky
 
 Aplikace tuto databázi nevylučuje ze zálohy zařízení. Pokud používáte zálohu na iCloudu (iCloud Backup)
@@ -77,8 +78,8 @@ a po jejím obnovení se vrátí — za podmínek Applu, nikoli našich.
 
 Vaše jméno, profilová fotografie, úvodní fotografie (před) a fotografie pokroku, fotografie z kontroly
 postavy, které se rozhodnete ponechat, a výsledky vašich kontrol postavy (§3.7: odhadnuté procento
-a rozmezí, úroveň tělesného tuku, silné stránky a prioritní oblasti a vaše tréninková hodnost a Power
-Level v daném okamžiku) jsou uchovávány odděleně od této databáze, pouze v tomto zařízení: s nejsilnější
+a rozmezí, úroveň tělesného tuku, silné stránky a prioritní oblasti, skóre pro jednotlivé oblasti a
+celková hodnota a vaše tréninková hodnost a Power Level v daném okamžiku) jsou uchovávány odděleně od této databáze, pouze v tomto zařízení: s nejsilnější
 ochranou souborů v iOS (čitelné jen při odemčeném zařízení), vyloučené ze záloh na iCloudu i v počítači
 a nikdy se nesynchronizují ani nenahrávají. Každá fotografie se při uložení překóduje, takže se neuchová
 poloha ani jiná metadata originálu. Protože nejsou v záloze, tyto fotografie a výsledky se po obnovení
@@ -86,14 +87,21 @@ nebo přenesení do nového zařízení nevrátí.
 
 Widgety na domovské obrazovce a zamčené obrazovce zobrazují několik hodnot z aplikace, například vaši
 hodnost, tréninkový týden nebo dnešní kalorie a bílkoviny. Čtou je z krátkého souhrnu,
-který aplikace uchovává ve vašem zařízení. Tento souhrn neobsahuje nic z Apple Health, žádnou hmotnost,
-žádnou úroveň tělesného tuku a žádnou fotografii.
+který aplikace uchovává ve vašem zařízení. Tento souhrn neobsahuje žádnou hmotnost,
+žádnou úroveň tělesného tuku, žádnou fotografii a žádné hodnoty spánku ani srdce. Pokud zapnete
+**Započítat spálené kalorie** (§2.1), cíl kalorií v něm již zahrnuje aktivní energii, kterou
+Apple Health nahlásilo.
+
+Po dobu 24hodinové nabídky ji Ranked může navíc zobrazit jako živou aktivitu (Live Activity) na
+zamčené obrazovce a v Dynamic Island, se slevou a zbývajícím časem. Aplikace ji vytvoří ve vašem
+telefonu; nepoužívá žádnou službu push a nic o ní neopouští zařízení. Živé aktivity pro Ranked
+můžete vypnout v Nastavení iOS.
 
 Odstranění aplikace smaže to vše ze zařízení. Nemůžeme to obnovit, protože jsme to nikdy neměli.
 
 ### 2.1 Apple Health (pouze čtení)
 
-Ranked může z Apple Health číst dva druhy údajů. Nejprve požádá iOS o vaše svolení
+Ranked může z Apple Health číst tři druhy údajů. Nejprve požádá iOS o vaše svolení
 a do Apple Health nic nezapisuje.
 
 - **Vaše údaje, během úvodního nastavení.** Pokud na obrazovce pro vaše údaje klepnete na **Importovat z Apple Health**,
@@ -106,10 +114,18 @@ a do Apple Health nic nezapisuje.
   zhruba šest týdnů a zobrazí je spolu s odhadem regenerace, který se počítá ve vašem telefonu.
   Tyto hodnoty se uchovávají pouze v paměti aplikace, dokud běží: Ranked je neukládá
   a widgety je nezobrazují. Dokud je přepínač vypnutý, nic se nečte.
+- **Aktivní energie, pro váš cíl kalorií.** Pokud zapnete **Započítat spálené kalorie** — během
+  úvodního nastavení, na stránce výživy nebo v nastavení výživy —, Ranked požádá o přečtení vaší
+  aktivní energie. Přečte součet za každý den, který oblast výživy zobrazuje, a přičte jej k cíli
+  kalorií tohoto dne, který pak vychází z nejnižší úrovně aktivity. Ranked tyto denní součty
+  uchovává ve vašem telefonu, v nastavení aplikace, za 60 posledních dnů, které nějaký mají;
+  nastavení aplikace jsou součástí zálohy vašeho zařízení. Dokud je přepínač vypnutý, nic se nečte.
+  Vypnutí již uchované součty nesmaže; smažou je *Smazat místní tréninková data* a smazání aplikace.
 
 Ranked neodesílá žádná data z Apple Health nám, analytické službě ani nikomu jinému
 a neukládá je do iCloudu. Přístup můžete kdykoli odvolat v aplikaci Health
-(Profil ▸ Aplikace ▸ Ranked (Profile ▸ Apps ▸ Ranked)) a čtení můžete vypnout v Nastavení ▸ Aplikace Zdraví.
+(Profil ▸ Aplikace ▸ Ranked (Profile ▸ Apps ▸ Ranked)) a čtení můžete vypnout v Nastavení ▸ Aplikace Zdraví a, pro
+aktivní energii, pomocí **Započítat spálené kalorie**.
 
 ### 2.2 Fotoaparát
 
@@ -168,6 +184,10 @@ mu odesílá pevně stanovený seznam událostí:
 - kdy se změnila vaše hodnost a která dovednost ji spustila;
 - kdy jste splnili stupeň — která dovednost, který stupeň a zda pocházel ze zaznamenané série,
   doplněného tréninku nebo ručního nároku;
+- kdy potvrdíte **Test hodnosti**: která dovednost a který stupeň, zda číslo, které jste napsali,
+  udává opakování, nebo sekundy, toto číslo, z něj vyplývající hodnost, zda test stupeň splnil a
+  zda jste použili přidanou zátěž; a kdy začnete sdílet kartu testu hodnosti (pouze stupeň,
+  hodnost a formát karty);
 - kdy zvolíte tréninkový plán (pouze počet tréninkových dnů v týdnu a cviků) a
   kdy otevřete tréninkovou relaci (pouze zda se v ní pokračuje, odkud jste ji otevřeli a
   počet plánovaných cviků);
@@ -175,8 +195,14 @@ mu odesílá pevně stanovený seznam událostí:
   Tyto události tréninku zahrnují uplynulé sekundy, počet zaznamenaných sérií, počet různých
   použitých dovedností a zda šlo o váš první dokončený živý trénink. Nezahrnují
   názvy jednotlivých cviků, opakování, výdrže, přidanou zátěž ani poznámky;
-- jak používáte kontrolu postavy a oblast výživy, bez jakékoli hodnoty: kdy je kontrola postavy zahájena a dokončena (pouze zda s fotografiemi, nebo ručně, a jak dlouho trvala), nemohla být dokončena (pouze pevně daný druh důvodu, například chybějící síť, dnešní limit nebo selhání uložení) nebo je smazána — kontrola s fotografiemi se počítá až poté, co jste souhlasili s analýzou fotografií, a jejich odmítnutí neodešle nic o fotografiích; kdy je zaznamenáno jídlo, jakým způsobem (vyhledávání, čárový kód, fotografie, popis, napsaný text, ručně, z vašich nedávných, častých nebo vlastních potravin, nebo zopakováním ze včerejška) a kolik záznamů, nikdy které jídlo ani kolik; kdy vyhledávání, čárový kód nebo fotografie nic nenašly nebo selhaly (pouze pevně daný druh důvodu); kdy změníte, co jíte, nebo své zaměření výživy, v nastavení nebo v oblasti výživy (pouze to a kde, ne co); a kdy změníte svůj cíl (pouze druh cíle, druh tělesného cíle a název cílového obrázku);
-- kdy vám iOS zobrazí dotaz na oznámení nebo Apple Health, odkud v aplikaci byl položen (například z úvodního nastavení, z nastavení nebo z připomínky) a u oznámení zda jste je povolili (iOS aplikacím neříká, zda bylo čtení dat Apple Health povoleno), kdy zapnete nebo vypnete připomínku a kdy změníte jazyk aplikace (z kterého na který).
+- jak používáte kontrolu postavy a oblast výživy, bez jakékoli hodnoty: kdy je kontrola postavy zahájena a dokončena (pouze zda s fotografiemi, nebo ručně, jak dlouho trvala a zda přinesla skóre, nikdy samotná skóre), nemohla být dokončena (pouze pevně daný druh důvodu, například chybějící síť, dnešní limit nebo selhání uložení) nebo je smazána — kontrola s fotografiemi se počítá až poté, co jste souhlasili s analýzou fotografií, a jejich odmítnutí neodešle nic o fotografiích; kdy je zaznamenáno jídlo, jakým způsobem (vyhledávání, čárový kód, fotografie, popis, napsaný text, ručně, z vašich nedávných, častých nebo vlastních potravin, nebo zopakováním ze včerejška) a kolik záznamů, nikdy které jídlo ani kolik; kdy vyhledávání, čárový kód nebo fotografie nic nenašly nebo selhaly (pouze pevně daný druh důvodu); kdy změníte, co jíte, nebo své zaměření výživy, v nastavení nebo v oblasti výživy (pouze to a kde, ne co); a kdy změníte svůj cíl (pouze druh cíle, druh tělesného cíle a název cílového obrázku);
+- kdy vám iOS zobrazí dotaz na oznámení nebo Apple Health, odkud v aplikaci byl položen (například z úvodního nastavení, z nastavení nebo z připomínky) a u oznámení zda jste je povolili (iOS aplikacím neříká, zda bylo čtení dat Apple Health povoleno), kdy zapnete nebo vypnete připomínku a kdy změníte jazyk aplikace (z kterého na který);
+- který z pevně daných druhů připomínek aplikace byl ve vašem telefonu naplánován (například
+  připomínka nedokončeného nastavení, 24hodinové nabídky, vašeho prvního tréninku, vašich doplňků
+  stravy nebo konce zkušebního období) a kdy některou z nich otevřete klepnutím — pouze její druh,
+  nikdy její text; připomínka další kontroly postavy se nepočítá. Během zkušebního období také
+  kdy byla jedna z jeho dvou připomínek (první trénink, konec zkušebního období) naplánována nebo
+  otevřena a který den zkušebního období jste dokončili svůj první trénink.
 
 Software PostHog uvnitř aplikace k jednotlivým událostem také připojuje běžné technické informace —
 například model zařízení, verzi iOS, verzi aplikace, jazyk a časové pásmo. Aplikace přidává jazyk, který jste zvolili v Ranked, zda byla nainstalována z App Store nebo jde o testovací verzi, a k jaké verzi nastavení jste byli přiřazeni (test dvou pořadí nastavení). Software PostHog sám nic nezaznamenává: jeho automatické zaznamenávání klepnutí, obrazovek a spuštění aplikace, včetně rozpoznávání opakovaných klepnutí na stejné místo („rage clicks“), je vypnuto. Výše uvedené události odesílá sama aplikace, a pouze je.
@@ -194,8 +220,9 @@ nenastavuje jako vlastnost profilu. *Smazat místní tréninková data* (§8) ul
 
 **Co v nich není:** žádné jméno, žádné kontaktní údaje z formuláře zpětné vazby, žádný identifikátor
 účtu Apple, žádný věk, pohlaví, výška ani tělesná hmotnost, žádná data z Apple Health, žádné fotografie, žádný odhad
-tělesného tuku, žádné silné stránky, prioritní oblasti ani poznámky z kontroly postavy, žádné popisy jídel, žádné
-záznamy o výživě a žádné jednotlivé záznamy tréninků.
+tělesného tuku, žádná skóre, silné stránky, prioritní oblasti ani poznámky z kontroly postavy, žádné popisy jídel, žádné
+záznamy o výživě a žádné jednotlivé záznamy tréninků (potvrzený test hodnosti odešle jediné číslo,
+které jste pro něj napsali, jak je uvedeno výše).
 
 **Jak se události seskupují:** Poté, co se rozhodnete sdílet údaje o používání, PostHog ve vašem zařízení vytvoří
 trvalý náhodný identifikátor a pod ním události seskupuje. Pokud také souhlasíte s propojením používání
@@ -290,14 +317,17 @@ Fotografie se odešle, teprve když klepnete na **Odeslat fotku**. Pokud klepnet
 Bez tohoto souhlasu popis nikdy neopustí váš telefon: Ranked jej přečte pomocí vlastního seznamu
 potravin v zařízení. S tímto souhlasem se popis odešle, když klepnete na **Analyzovat**. V seznamu
 rozpoznaných potravin můžete také opravit větu, která popisuje, co bylo rozpoznáno, a odeslat ji
-znovu jako popis (**Analyzovat znovu**).
+znovu (**Analyzovat znovu**). Po popisu se opravená věta odešle jako popis. Po fotografii se
+táž fotografie odešle znovu společně s opravenou větou, aby se potraviny převzaly z vaší věty
+a množství z fotografie.
 
 Co se děje s fotografií jídla nebo popisem jídla:
 
 - Ranked fotografii ve vašem telefonu zmenší (nejvýše 1 024 pixelů na delší straně) a převede ji
   na nový obrázek bez polohy a jiných metadat. Ranked fotografii ve vašem telefonu neukládá.
   Z popisu Ranked odstraní řídicí znaky a odešle nejvýše prvních 500 znaků.
-- Aplikace odešle fotografii nebo popis společně s jazykem aplikace (například „de-CH“) serverové
+- Aplikace odešle fotografii, popis, nebo fotografii s vaší opravenou větou, společně s jazykem
+  aplikace (například „de-CH“) serverové
   funkci Ranked u služby **Supabase** (`food-scan`). Za tím účelem se aplikace
   u Supabase přihlásí anonymně, s náhodným ID uživatele, které Supabase vytvoří. Nejde o účet:
   neobsahuje žádné jméno, žádnou e-mailovou adresu ani žádný účet Apple. Přihlášení se uchovává
@@ -307,10 +337,11 @@ Co se děje s fotografií jídla nebo popisem jídla:
   podle Supabase se funkce pevně nastavená na region nepřesouvá do jiného regionu, ani během výpadku.
   Databáze Supabase, která uchovává počítadla a níže popsané anonymní ID uživatele, je rovněž
   ve Frankfurtu.
-- Z Frankfurtu serverová funkce předá fotografii nebo popis a jazyk společnosti **Anthropic** a jejímu
-  AI modelu Claude, s pevně danou instrukcí vypsat potraviny a nápoje a odhadnout jejich hmotnost
-  v gramech a jejich nutriční hodnoty. Anthropic obdrží fotografii nebo popis a jazyk, ale ne vaše ID
-  uživatele, vaši síťovou adresu ani žádná jiná data z Ranked.
+- Z Frankfurtu serverová funkce předá to, co aplikace odeslala (fotografii, popis, nebo obojí), a
+  jazyk společnosti **Anthropic** a jejímu AI modelu Claude, s pevně danou instrukcí vypsat
+  potraviny a nápoje a odhadnout jejich hmotnost v gramech a jejich nutriční hodnoty. Anthropic
+  obdrží fotografii, popis, nebo obojí a jazyk, ale ne vaše ID uživatele, vaši síťovou adresu ani
+  žádná jiná data z Ranked.
 - Anthropic odpoví názvy potravin ve vašem jazyce a v angličtině, odhadovanými gramy, hodnotou
   jistoty, odhadovanými nutričními hodnotami na 100 g, údajem, zda je potravina jídlo, součást jídla
   nebo balený produkt, a jednou větou popisující, co bylo rozpoznáno. Ve vašem telefonu Ranked přiřadí
@@ -343,8 +374,9 @@ zaznamenat i bez fotografie nebo popisu odeslaného společnosti Anthropic: vyhl
 ### 3.7 Kontrola postavy: odhad tělesného tuku z fotografií (Supabase a Anthropic)
 
 Kontrola postavy odhaduje váš tělesný tuk z fotografie vašeho těla zepředu a, pokud chcete, z druhé
-fotografie zezadu a určí dvě silné stránky a dvě prioritní oblasti mezi šesti tělesnými oblastmi
-(ramena, hrudník, záda, paže, břicho a nohy). Můžete ji provést během nastavení, než zvolíte svou
+fotografie zezadu, uvede pro každou ze šesti tělesných oblastí (ramena, hrudník, záda, paže,
+břicho a nohy), které fotografie ukazují dost dobře, odhadované skóre od 0 do 100 a určí mezi nimi
+silné stránky a prioritní oblasti. Můžete ji provést během nastavení, než zvolíte svou
 počáteční úroveň tělesného tuku, a později v aplikaci, kde Ranked každé čtyři týdny navrhne novou
 kontrolu. Nabízí se, pouze pokud je věk, který jste v nastavení uvedli, 18 let nebo více. Je
 nepovinná: během nastavení můžete klepnout na **Později**, **Ne** nebo **Pokračovat bez skenu**,
@@ -373,26 +405,34 @@ Co se děje s fotografiemi kontroly postavy:
 - Z Frankfurtu serverová funkce předá fotografie a vaše pohlaví společnosti **Anthropic** a jejímu AI
   modelu Claude, s pevně danou instrukcí posoudit pouze viditelné složení těla, odhadnout procento
   tělesného tuku a určit dvě nejrozvinutější oblasti a dvě oblasti, kde by trénink přinesl
-  nejviditelnější rozdíl, vždy ve srovnání se zbytkem téhož těla, bez hodnocení vzhledu a bez
-  srovnávání vás s jinými lidmi. Bez fotografie zezadu se záda neposuzují. Pokud jste pohlaví
+  nejviditelnější rozdíl, vždy ve srovnání se zbytkem téhož těla, a dát každé oblasti, kterou
+  dokáže posoudit, skóre od 0 do 100 za její viditelný svalový rozvoj jako tréninkový stav, bez
+  hodnocení vzhledu nebo zdraví a bez srovnávání vás s jinými lidmi. Bez fotografie zezadu se záda
+  neposuzují; nohy se posuzují, pouze pokud je fotografie ukazuje dostatečně odkryté. Pokud jste pohlaví
   neuvedli, serverová funkce sdělí Claude „male“, protože odhad byl testován pouze tímto způsobem;
   tato hodnota nepochází od vás. Anthropic obdrží fotografie a tento údaj, ale ne vaše ID uživatele,
   vaši síťovou adresu, váš věk, výšku ani hmotnost, ani žádná jiná data z Ranked. Fotografie se
   nepoužívají k vaší identifikaci.
 - Anthropic odpoví odhadovaným procentem tělesného tuku a rozmezím, dvěma silnými stránkami a dvěma
-  prioritními oblastmi a pro každou oblast, kterou mohl vidět, krátkou tréninkovou poznámkou
-  zvolenou z pevně daného seznamu (jak je oblast rozvinutá ve srovnání se zbytkem téhož těla a další
-  tréninkový důraz, například „zadní ramena“), nebo informací, že fotografie neukazují dost.
-  Serverová funkce předá dál pouze odpovědi, které se drží tohoto pevně daného seznamu; slova, která
+  prioritními oblastmi, skóre od 0 do 100 pro každou oblast, kterou mohl posoudit, a pro každou
+  oblast, kterou mohl vidět, krátkou tréninkovou poznámkou zvolenou z pevně daného seznamu (jak je
+  oblast rozvinutá ve srovnání se zbytkem téhož těla a další tréninkový důraz, například „zadní
+  ramena“), nebo informací, že fotografie neukazují dost. Serverová funkce předá dál pouze
+  poznámky, které se drží tohoto pevně daného seznamu, a pouze celočíselná skóre od 0 do 100 pro
+  oblasti, které smějí být posuzovány, a přidá celkovou hodnotu: průměr těchto skóre. Slova, která
   čtete, jsou vlastní slova aplikace. Ranked vám zobrazí rozmezí, úroveň tělesného tuku, pokud jste
-  uvedli své pohlaví, a oblasti a jejich poznámky slovy — nikdy skóre, známku ani číslo pro
-  jednotlivou oblast. Během nastavení úroveň potvrdíte, nebo zvolíte jinou. Pokud odpověď oblasti
-  nebo poznámky jednoznačně neurčí, Ranked nezobrazí žádnou.
-- Výsledek je hrubý odhad AI z jedné nebo dvou fotografií. Není to měření, lékařské posouzení ani
-  diagnóza.
+  uvedli své pohlaví, oblasti a jejich poznámky slovy a, pokud se skóre vrátila, skóre pro
+  jednotlivé oblasti a celkovou hodnotu (**Tělesná hodnota**): jako šestiúhelník, jako vaše dvě
+  nejnižší oblasti (**Tvoje mezery**), jako výhled na příštích několik týdnů, který se počítá ve
+  vašem telefonu, a ve srovnání s vaší předchozí kontrolou. Při skóre alespoň pro tři oblasti
+  Ranked odvodí silné stránky a prioritní oblasti ze skóre ve vašem telefonu: nejvyšší oblast a dvě
+  nejnižší. Během nastavení úroveň potvrdíte, nebo zvolíte jinou. Pokud odpověď oblasti nebo
+  poznámky jednoznačně neurčí, Ranked nezobrazí žádnou.
+- Výsledek, včetně skóre a celkové hodnoty, je hrubý odhad AI z jedné nebo dvou fotografií. Není
+  to měření, lékařské posouzení ani diagnóza a skóre neposuzují ani váš vzhled, ani vaše zdraví.
 - Ve vašem telefonu Ranked uloží výsledek kontroly: datum, odhadnuté procento a rozmezí, úroveň
   tělesného tuku, silné stránky a prioritní oblasti, tréninkové poznámky pro jednotlivé oblasti,
-  zda byla pořízena fotografie zezadu, a vaši tréninkovou hodnost a Power Level v daném okamžiku, aby s ním bylo možné porovnat příští kontrolu;
+  skóre pro jednotlivé oblasti a celkovou hodnotu, zda byla pořízena fotografie zezadu, a vaši tréninkovou hodnost a Power Level v daném okamžiku, aby s ním bylo možné porovnat příští kontrolu;
   navíc záznam **Tělesné hodnoty** (§2). Kontrola z nastavení se uloží, teprve když nastavení dokončíte.
   Fotografie se uloží, pouze pokud zvolíte **Ponechat fotku**; pak se uchovávají jako vaše fotografie
   pokroku (§2). Pokud zvolíte **Neponechávat**, fotografie se nikdy nezapíší do úložiště vašeho
@@ -407,7 +447,7 @@ Co se děje s fotografiemi kontroly postavy:
 - Serverová funkce fotografie, vaše pohlaví ani odpověď neukládá a nezapisuje je do svého logu.
   Její log pro každé volání obsahuje pouze stav výsledku, dobu trvání a množství použitého AI
   zpracování (tokeny pro vstup a výstup). Neobsahuje žádnou fotografii, žádné pohlaví, žádný odhad,
-  žádné oblasti ani žádné poznámky a naše funkce do něj nezapisuje žádné ID uživatele. Odděleně od tohoto logu vede platforma Supabase vlastní záznam o každé žádosti a tento záznam anonymní ID uživatele obsahuje, jak je popsáno v §3.6.
+  žádné oblasti, žádná skóre ani žádné poznámky a naše funkce do něj nezapisuje žádné ID uživatele. Odděleně od tohoto logu vede platforma Supabase vlastní záznam o každé žádosti a tento záznam anonymní ID uživatele obsahuje, jak je popsáno v §3.6.
 - Pro denní limit na uživatele a pro limit za všechny uživatele Supabase ukládá vaše náhodné ID
   uživatele, datum a počet kontrol postavy odeslaných v daný den; fotografie zepředu a fotografie
   zezadu se počítají jako jedna kontrola. Jak dlouho se tato počítadla uchovávají, je popsáno v §7.
@@ -418,13 +458,13 @@ Co se děje s fotografiemi kontroly postavy:
 Čtyři týdny po vaší nejnovější kontrole vám Ranked může místním oznámením připomenout další, pouze
 pokud jste již Ranked oznámení povolili; jeho text neuvádí žádnou tělesnou hodnotu (§4). Pokud
 sdílíte svou kartu kontroly postavy, zobrazuje vaši tréninkovou hodnost, kolik měsíců se účastníte, a
-vaši řadu kontrol — nikdy fotografii, rozmezí, úroveň tělesného tuku ani oblast — a váš telefon
+vaši řadu kontrol — nikdy fotografii, rozmezí, úroveň tělesného tuku, skóre ani oblast — a váš telefon
 opouští pouze přes nabídku sdílení iOS, tam, kam zvolíte.
 
-Fotografie těla, vaše pohlaví odeslané s nimi, odhady, silné stránky a prioritní oblasti a poznámky se
-neodesílají PostHogu ani RevenueCat. Pokud sdílíte statistiky používání, PostHog se o kontrole
+Fotografie těla, vaše pohlaví odeslané s nimi, odhady, skóre a celková hodnota, silné stránky a
+prioritní oblasti a poznámky se neodesílají PostHogu ani RevenueCat. Pokud sdílíte statistiky používání, PostHog se o kontrole
 postavy dozví pouze to, co jste zvolili na stránce nastavení, jak jste nastavili svou úroveň tělesného
-tuku, kdy je kontrola postavy zahájena, dokončena, nemohla být dokončena nebo je smazána (§3.1) a, stejně jako u každé
+tuku, kdy je kontrola postavy zahájena, dokončena (a zda přinesla skóre, nikoli samotná skóre), nemohla být dokončena nebo je smazána (§3.1) a, stejně jako u každé
 části aplikace, které její obrazovky otevíráte.
 
 ---
@@ -450,9 +490,12 @@ tuku, kdy je kontrola postavy zahájena, dokončena, nemohla být dokončena neb
 - **Žádné sledování napříč aplikacemi nebo webovými stránkami**, žádný reklamní identifikátor, žádná reklama
   v aplikaci, žádné údaje prodávané ani předávané obchodníkům s daty.
 - **Žádný push server.** Připomínky, které Ranked může odesílat, včetně připomínky další kontroly
-  postavy (§3.7), se plánují místně ve vašem telefonu; nic
-  o nich neopouští zařízení. Před naplánováním první připomínky se vás aplikace zeptá a můžete je
-  kdykoli vypnout v Nastavení iOS.
+  postavy (§3.7), se plánují místně ve vašem telefonu a živá aktivita 24hodinové
+  nabídky (§2) se tam vytváří také; jejich texty zařízení nikdy neopouštějí. Pokud sdílíte
+  statistiky používání, PostHog se dozví pouze to, který pevně daný druh připomínky byl naplánován
+  nebo otevřen, a údaje o zkušebním týdnu uvedené v §3.1; připomínka další kontroly postavy se
+  nepočítá. Před naplánováním první připomínky se vás aplikace zeptá a můžete je kdykoli vypnout v
+  Nastavení iOS.
 
 ---
 
@@ -466,7 +509,7 @@ tuku, kdy je kontrola postavy zahájena, dokončena, nemohla být dokončena neb
 | Data z Apple Health (§2.1) | Váš souhlas, který udělujete v oprávnění iOS a můžete jej tam kdykoli odvolat. Data se zpracovávají pouze ve vašem zařízení. |
 | Fotoaparát (§2.2) | Váš požadavek: fotoaparát spouštíte sami a povolujete jej v iOS. Obraz čárového kódu se zpracovává pouze ve vašem zařízení. |
 | Fotografie jídla a popis jídla (§3.6) | Váš souhlas, který udělujete před první fotografií a můžete jej kdykoli odvolat v Nastavení, viz §8 |
-| Kontrola postavy: odhad tělesného tuku z fotografií (§3.7) | Váš výslovný souhlas, který udělujete tlačítkem **Odeslat fotky do Claude** před odesláním jakýchkoli fotografií: během nastavení v otázce před otevřením fotoaparátu nebo vaší knihovny; v aplikaci na stránce před vaší první kontrolou (pokud jste jej již neudělili během nastavení). Můžete jej kdykoli odvolat v Nastavení, viz §8. Protože fotografie, odhad, silné stránky a prioritní oblasti a tréninkové poznámky se týkají vašeho těla, považujeme je za údaje o zdravotním stavu: čl. 9 odst. 2 písm. a) GDPR; podle revDSG za citlivé osobní údaje (čl. 6 odst. 7 písm. a) revDSG). |
+| Kontrola postavy: odhad tělesného tuku z fotografií (§3.7) | Váš výslovný souhlas, který udělujete tlačítkem **Odeslat fotky do Claude** před odesláním jakýchkoli fotografií: během nastavení v otázce před otevřením fotoaparátu nebo vaší knihovny; v aplikaci na stránce před vaší první kontrolou (pokud jste jej již neudělili během nastavení). Můžete jej kdykoli odvolat v Nastavení, viz §8. Protože fotografie, odhad, skóre, silné stránky a prioritní oblasti a tréninkové poznámky se týkají vašeho těla, považujeme je za údaje o zdravotním stavu: čl. 9 odst. 2 písm. a) GDPR; podle revDSG za citlivé osobní údaje (čl. 6 odst. 7 písm. a) revDSG). |
 
 **Zde se uplatňují dva právní předpisy, nikoli jeden.** Ranked se provozuje ze Švýcarska, takže se toto
 zpracování řídí revidovaným švýcarským federálním zákonem o ochraně osobních údajů
@@ -514,7 +557,9 @@ dodržet, je v zásadách ochrany osobních údajů horší než žádné.
 Záznamy o nákupech uchovává RevenueCat po dobu, po kterou existuje předplatné a jeho historie,
 což je to, co ověřování předplatného vyžaduje.
 
-Hodnoty spánku a srdce z Apple Health se neuchovávají: po zavření aplikace zmizí.
+Hodnoty spánku a srdce z Apple Health se neuchovávají: po zavření aplikace zmizí. Denní součty aktivní
+energie pro **Započítat spálené kalorie** se uchovávají ve vašem zařízení za 60 posledních dnů,
+které nějaký mají (§2.1).
 
 Fotografie jídel, popisy jídel, fotografie těla, pohlaví odeslané s nimi a odpovědi AI serverové
 funkce Ranked neuchovávají. Ve vašem telefonu Ranked uchovává pouze to, co popisují §2 a §3.7.

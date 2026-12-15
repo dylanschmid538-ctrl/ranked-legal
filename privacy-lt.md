@@ -8,7 +8,7 @@ permalink: /privacy/lt/
 
 # Privatumo politika · Calisthenics Skills – Ranked
 
-**Paskutinį kartą atnaujinta: 2026-12-02**
+**Paskutinį kartą atnaujinta: 2026-12-15**
 
 Ši politika aprašo, ką „Ranked“ renka, kur tai keliauja ir ką Jūs galite dėl to padaryti.
 
@@ -73,7 +73,8 @@ Saugoma pačios programėlės duomenų bazėje Jūsų telefone ir niekada neperd
 - Jūsų mityba, jei įjungiate mitybos sritį: užregistruoti valgiai ir maisto produktai, mitybos
   planai, išsaugoti ar nuskaityti maisto produktai (nuskaitymas ieškomas taip, kaip aprašyta
   §3.5) ir stebimi papildai. Kalorijų ir baltymų tikslai apskaičiuojami Jūsų telefone pagal Jūsų
-  profilį ir tikslą.
+  profilį ir tikslą ir, jei įjungiate **Count burned calories** (Įskaičiuoti sudegintas kalorijas), pagal aktyviąją
+  energiją iš „Apple Health“ (§2.1).
 - Jūsų treniruočių užrašai
 
 Programėlė neišskiria šios duomenų bazės iš Jūsų įrenginio atsarginės kopijos. Jei naudojate
@@ -82,7 +83,7 @@ jos dalis ir grįžta atkuriant — „Apple“ sąlygomis, ne mūsų.
 
 Jūsų vardas, profilio nuotrauka, pradinė (prieš) nuotrauka ir pažangos nuotraukos, kūno analizės
 nuotraukos, kurias nusprendžiate palikti, ir Jūsų kūno analizių rezultatai (§3.7: įvertintas
-procentas ir intervalas, kūno riebalų lygis, stipriosios pusės ir dėmesio sritys, taip pat Jūsų
+procentas ir intervalas, kūno riebalų lygis, stipriosios pusės ir dėmesio sritys, sričių balai ir bendra vertė, taip pat Jūsų
 treniruočių reitingas ir Power Level tuo metu) laikomi atskirai nuo tos duomenų bazės, tik šiame
 įrenginyje: su stipriausia „iOS“ failų apsauga (skaitomi tik kol įrenginys atrakintas), neįtraukti
 į „iCloud“ ir kompiuterio atsargines kopijas ir niekada nesinchronizuojami bei neįkeliami.
@@ -92,15 +93,20 @@ perkeliant į naują įrenginį.
 
 Valdikliai Jūsų pagrindiniame ir užrakinimo ekrane rodo kelias programėlės reikšmes, pavyzdžiui,
 Jūsų reitingą, treniruočių savaitę ar šiandienos kalorijas ir baltymus. Jie jas skaito iš trumpos
-santraukos, kurią programėlė laiko Jūsų įrenginyje. Šioje santraukoje nėra nieko iš „Apple
-Health“, nėra svorio, kūno riebalų lygio ar nuotraukos.
+santraukos, kurią programėlė laiko Jūsų įrenginyje. Šioje santraukoje nėra svorio, kūno
+riebalų lygio, nuotraukos ar miego arba širdies reikšmių. Jei įjungiate **Count burned calories** (§2.1), joje esantis
+kalorijų tikslas jau apima aktyviąją energiją, kurią pranešė „Apple Health“.
+
+Kol galioja 24 valandų pasiūlymas, „Ranked“ gali jį rodyti ir kaip „Live Activity“ (tiesioginę veiklą) užrakinimo ekrane ir
+„Dynamic Island“, su nuolaida ir likusiu laiku. Programėlė ją sukuria Jūsų telefone; ji nenaudoja jokios „push“ paslaugos ir
+nieko apie ją įrenginio nepalieka. „Live Activities“ skirtas „Ranked“ galite išjungti „iOS“ nustatymuose.
 
 Programėlės ištrynimas ištrina visa tai iš įrenginio. Mes to atkurti negalime, nes niekada to
 neturėjome.
 
 ### 2.1 „Apple Health“ (tik skaitymas)
 
-„Ranked“ gali skaityti dviejų rūšių „Apple Health“ duomenis. Pirmiausia ji paprašo „iOS“
+„Ranked“ gali skaityti trijų rūšių „Apple Health“ duomenis. Pirmiausia ji paprašo „iOS“
 leidimo ir nieko neįrašo į „Apple Health“.
 
 - **Jūsų skaičiai, sąrankos metu.** Jei Jūsų skaičių ekrane bakstelite **Import from Apple Health** (Importuoti iš „Apple Health“), „Ranked“ paprašo leidimo skaityti Jūsų gimimo datą, ūgį
@@ -116,10 +122,16 @@ leidimo ir nieko neįrašo į „Apple Health“.
   ir parodo jas kartu su atsigavimo įverčiu, kuris apskaičiuojamas Jūsų telefone. Šios reikšmės
   laikomos tik programėlės atmintyje, kol ji veikia: „Ranked“ jų neišsaugo, o valdikliai jų
   nerodo. Kol jungiklis išjungtas, nieko neskaitoma.
+- **Aktyvioji energija, Jūsų kalorijų tikslui.** Jei įjungiate **Count burned calories** — sąrankos metu, mitybos puslapyje
+  arba mitybos nustatymuose — „Ranked“ paprašo leidimo skaityti Jūsų aktyviąją energiją. Ji nuskaito kiekvienos dienos, kurią
+  rodo mitybos sritis, sumą ir prideda ją prie tos dienos kalorijų tikslo, kuris tada skaičiuojamas nuo žemiausio aktyvumo
+  lygio. „Ranked“ šias dienos sumas laiko Jūsų telefone, programėlės nustatymuose, paskutinių 60 dienų, kurios jas turi;
+  programėlės nustatymai yra Jūsų įrenginio atsarginės kopijos dalis. Kol jungiklis išjungtas, nieko neskaitoma. Išjungimas
+  neištrina jau laikomų sumų; *Delete local training data* ir programėlės ištrynimas jas pašalina.
 
 „Ranked“ nesiunčia jokių „Apple Health“ duomenų nei mums, nei analitikos paslaugai, nei kam nors
 kitam ir nelaiko jų „iCloud“. Prieigą galite bet kada atšaukti programėlėje „Health“ (Health app)
-(Profile ▸ Apps ▸ Ranked), o skaitymą galite išjungti Settings ▸ Apple Health.
+(Profile ▸ Apps ▸ Ranked), o skaitymą galite išjungti Settings ▸ Apple Health ir, kalbant apie aktyviąją energiją, per **Count burned calories**.
 
 ### 2.2 Kamera
 
@@ -179,6 +191,9 @@ Sąjungoje**. Programėlė siunčia jai nustatytą įvykių sąrašą:
 - kada pasikeitė Jūsų reitingas ir kuris įgūdis tai sukėlė;
 - kada įveikėte pakopą — kurį įgūdį, kurią pakopą ir ar ji atėjo iš užregistruotos serijos,
   atgaline data užpildytos treniruotės ar rankinio pareiškimo;
+- kada patvirtinate **Rank test** (Reitingo testas): kurį įgūdį ir kurią pakopą, ar Jūsų įvestas skaičius reiškia pakartojimus,
+  ar sekundes, tą skaičių, gautą reitingą, ar testas įveikė pakopą ir ar naudojote papildomą svorį; ir kada pradedate
+  bendrinti reitingo testo kortelę (tik pakopą, reitingą ir kortelės formatą);
 - kada pasirenkate treniruočių planą (tik treniruočių dienų per savaitę ir pratimų skaičių) ir
   kada atidarote treniruotės sesiją (tik ar ji tęsiama, iš kur ją atidarėte ir paskirtų pratimų
   skaičių);
@@ -186,9 +201,14 @@ Sąjungoje**. Programėlė siunčia jai nustatytą įvykių sąrašą:
   nutraukiama. Šie treniruotės įvykiai apima praėjusias sekundes, užregistruotų serijų skaičių,
   skirtingų panaudotų įgūdžių skaičių ir ar tai buvo Jūsų pirmoji baigta tiesioginė treniruotė.
   Juose nėra atskirų pratimų pavadinimų, pakartojimų, išlaikymų, papildomų svorių ar užrašų;
-- kaip naudojatės kūno analize ir mitybos sritimi, be jokios vertės: kada kūno analizė pradėta ir baigta (tik ar su nuotraukomis, ar rankiniu būdu, ir kiek laiko ji truko), negalėjo būti užbaigta (tik fiksuota priežasties rūšis, pavyzdžiui, nėra tinklo, šiandienos riba ar nepavykęs išsaugojimas) ar ištrinta — analizė su nuotraukomis skaičiuojama tik tada, kai sutikote su nuotraukų analize, o atsisakius nieko apie nuotraukas nesiunčiama; kada užregistruotas maistas, kokiu būdu (paieška, brūkšninis kodas, nuotrauka, aprašymas, įvestas tekstas, rankiniu būdu, iš Jūsų neseniai naudotų, dažnai naudojamų ar savų maisto produktų arba pakartotas nuo vakar) ir kiek įrašų, niekada kokio maisto ar kiek; kada paieška, brūkšninis kodas ar nuotrauka nieko nerado ar nepavyko (tik fiksuota priežasties rūšis); kada pakeičiate, ką valgote, arba savo mitybos akcentą, nustatymuose ar mitybos srityje (tik tai ir kur, ne ką); ir kada pakeičiate savo tikslą (tik tikslo rūšį, kūno tikslo rūšį ir tikslo vaizdo pavadinimą);
+- kaip naudojatės kūno analize ir mitybos sritimi, be jokios vertės: kada kūno analizė pradėta ir baigta (tik ar su nuotraukomis, ar rankiniu būdu, kiek laiko ji truko ir ar ji davė balus, niekada pačių balų), negalėjo būti užbaigta (tik fiksuota priežasties rūšis, pavyzdžiui, nėra tinklo, šiandienos riba ar nepavykęs išsaugojimas) ar ištrinta — analizė su nuotraukomis skaičiuojama tik tada, kai sutikote su nuotraukų analize, o atsisakius nieko apie nuotraukas nesiunčiama; kada užregistruotas maistas, kokiu būdu (paieška, brūkšninis kodas, nuotrauka, aprašymas, įvestas tekstas, rankiniu būdu, iš Jūsų neseniai naudotų, dažnai naudojamų ar savų maisto produktų arba pakartotas nuo vakar) ir kiek įrašų, niekada kokio maisto ar kiek; kada paieška, brūkšninis kodas ar nuotrauka nieko nerado ar nepavyko (tik fiksuota priežasties rūšis); kada pakeičiate, ką valgote, arba savo mitybos akcentą, nustatymuose ar mitybos srityje (tik tai ir kur, ne ką); ir kada pakeičiate savo tikslą (tik tikslo rūšį, kūno tikslo rūšį ir tikslo vaizdo pavadinimą);
 - kada „iOS“ parodo Jums klausimą dėl pranešimų ar „Apple Health“, iš kurios programėlės vietos jis buvo užduotas (pavyzdžiui, sąrankos, nustatymų ar priminimo) ir, dėl pranešimų, ar jį leidote („iOS“ nepasako programėlėms, ar skaityti „Apple Health“ duomenis leista), kada
-  įjungiate ar išjungiate priminimą ir kada pakeičiate programėlės kalbą (iš kurios į kurią).
+  įjungiate ar išjungiate priminimą ir kada pakeičiate programėlės kalbą (iš kurios į kurią);
+- kuris iš fiksuotų programėlės priminimų tipų buvo suplanuotas Jūsų telefone (pavyzdžiui, nebaigtos sąrankos, 24 valandų
+  pasiūlymo, Jūsų pirmosios treniruotės, Jūsų papildų ar nemokamo bandomojo laikotarpio pabaigos priminimas) ir kada vieną
+  iš jų atidarote bakstelėdami — tik jo tipas, niekada ne jo tekstas; kito kūno analizės priminimas neskaičiuojamas.
+  Nemokamo bandomojo laikotarpio metu taip pat kada vienas iš dviejų jo priminimų (pirmoji treniruotė, bandomojo
+  laikotarpio pabaiga) buvo suplanuotas ar atidarytas ir kurią bandomojo laikotarpio dieną baigėte pirmąją treniruotę.
 
 Programėlės viduje esanti „PostHog“ programinė įranga prie kiekvieno įvykio prideda ir įprastą
 techninę informaciją — pavyzdžiui, Jūsų įrenginio modelį, „iOS“ versiją, programėlės versiją,
@@ -208,8 +228,9 @@ siunčiamas tik kaip įvykių dalis: „Ranked“ nenustato jo kaip profilio sav
 
 **Ko ten nėra:** jokio vardo, jokių atsiliepimų formos kontaktinių duomenų, jokio „Apple“ paskyros
 identifikatoriaus, jokio amžiaus, lyties, ūgio ar kūno svorio, jokių „Apple Health“ duomenų,
-jokių nuotraukų, jokio kūno riebalų įvertinimo, jokių kūno analizės stipriųjų pusių, dėmesio
-sričių ar pastabų, jokių valgių aprašymų, jokių mitybos įrašų ir jokių atskirų treniruočių įrašų.
+jokių nuotraukų, jokio kūno riebalų įvertinimo, jokių balų, kūno analizės stipriųjų pusių, dėmesio
+sričių ar pastabų, jokių valgių aprašymų, jokių mitybos įrašų ir jokių atskirų treniruočių įrašų (patvirtintas reitingo
+testas siunčia vieną skaičių, kurį jam įvedėte, kaip išvardyta pirmiau).
 
 **Kaip įvykiai grupuojami:** Jums pasirinkus dalytis naudojimo duomenimis, „PostHog“ sukuria
 nuolatinį atsitiktinį identifikatorių Jūsų įrenginyje ir pagal jį grupuoja įvykius. Jei taip pat
@@ -323,7 +344,9 @@ nesiunčiama. Kaip atšaukti šį sutikimą, aprašyta §8.
 Be šio sutikimo aprašymas niekada nepalieka Jūsų telefono: „Ranked“ jį nuskaito savo maisto
 produktų sąrašu įrenginyje. Su šiuo sutikimu aprašymas siunčiamas, kai bakstelite **Analyze**
 (Analizuoti). Atpažintų maisto produktų sąraše taip pat galite pataisyti sakinį, apibūdinantį, kas
-buvo atpažinta, ir siųsti jį dar kartą kaip aprašymą (**Analyze again**; Analizuoti dar kartą).
+buvo atpažinta, ir siųsti jį dar kartą (**Analyze again**; Analizuoti dar kartą). Po aprašymo pataisytas sakinys siunčiamas kaip aprašymas.
+Po nuotraukos ta pati nuotrauka siunčiama dar kartą kartu su pataisytu sakiniu, kad maisto produktai būtų imami iš Jūsų
+sakinio, o kiekiai — iš nuotraukos.
 
 Kas vyksta su maisto nuotrauka ar valgio aprašymu:
 
@@ -331,8 +354,8 @@ Kas vyksta su maisto nuotrauka ar valgio aprašymu:
   paverčia ją nauju vaizdu be vietos ar kitų metaduomenų. „Ranked“ nuotraukos Jūsų telefone
   nesaugo. Iš aprašymo „Ranked“ pašalina valdymo simbolius ir siunčia ne daugiau kaip pirmuosius
   500 simbolių.
-- Programėlė nusiunčia nuotrauką ar aprašymą kartu su programėlės kalba (pavyzdžiui, „de-CH“)
-  „Ranked“ serverio funkcijai (`food-scan`), veikiančiai **„Supabase“**. Tam programėlė prisijungia prie „Supabase“ anonimiškai, naudodama atsitiktinį naudotojo identifikatorių,
+- Programėlė nusiunčia nuotrauką, aprašymą arba nuotrauką su Jūsų pataisytu sakiniu kartu su programėlės kalba
+  (pavyzdžiui, „de-CH“) „Ranked“ serverio funkcijai (`food-scan`), veikiančiai **„Supabase“**. Tam programėlė prisijungia prie „Supabase“ anonimiškai, naudodama atsitiktinį naudotojo identifikatorių,
   kurį sukuria „Supabase“. Tai nėra paskyra: joje nėra vardo, el. pašto adreso ir „Apple“ paskyros.
   Prisijungimas laikomas „iPhone“ raktų pakabuke („keychain“) ir gali ten likti ištrynus
   programėlę.
@@ -341,10 +364,10 @@ Kas vyksta su maisto nuotrauka ar valgio aprašymu:
   (ES)**; pasak „Supabase“, į regioną užfiksuota funkcija neperkeliama į kitą regioną, net
   sutrikimo metu. „Supabase“ duomenų bazė, kurioje laikomi toliau aprašyti skaitikliai ir
   anoniminis naudotojo identifikatorius, taip pat yra Frankfurte.
-- Iš Frankfurto serverio funkcija perduoda nuotrauką ar aprašymą ir kalbą **„Anthropic“** ir jos
-  dirbtinio intelekto modeliui „Claude“ su nustatyta instrukcija išvardyti maisto produktus ir
-  gėrimus bei įvertinti jų svorį gramais ir mitybines vertes. „Anthropic“ gauna nuotrauką ar
-  aprašymą ir kalbą, bet negauna nei Jūsų naudotojo identifikatoriaus, nei Jūsų tinklo adreso, nei
+- Iš Frankfurto serverio funkcija perduoda tai, ką nusiuntė programėlė (nuotrauką, aprašymą arba abu), ir kalbą
+  **„Anthropic“** ir jos dirbtinio intelekto modeliui „Claude“ su nustatyta instrukcija išvardyti maisto produktus ir
+  gėrimus bei įvertinti jų svorį gramais ir mitybines vertes. „Anthropic“ gauna nuotrauką, aprašymą arba abu ir kalbą,
+  bet negauna nei Jūsų naudotojo identifikatoriaus, nei Jūsų tinklo adreso, nei
   jokių kitų „Ranked“ duomenų.
 - „Anthropic“ atsako maisto produktų pavadinimais Jūsų kalba ir angliškai, apskaičiuotais gramais,
   patikimumo reikšme, apskaičiuotomis mitybinėmis vertėmis 100 g, nurodymu, ar maisto produktas yra
@@ -380,8 +403,8 @@ paieškoje, nuskaitykite brūkšninį kodą arba aprašykite juos neduodami pirm
 ### 3.7 Kūno analizė: kūno riebalų įvertinimas pagal nuotraukas („Supabase“ ir „Anthropic“)
 
 Kūno analizė („Body check“) įvertina Jūsų kūno riebalus pagal Jūsų kūno nuotrauką iš priekio ir,
-jei norite, antrąją iš nugaros, ir nurodo dvi stipriąsias puses ir dvi dėmesio sritis iš šešių kūno
-sričių (pečiai, krūtinė, nugara, rankos, pilvas ir kojos). Ją galite atlikti sąrankos metu, prieš
+jei norite, antrąją iš nugaros, kiekvienai iš šešių kūno sričių (pečiai, krūtinė, nugara, rankos, pilvas ir kojos), kurias nuotraukos rodo pakankamai
+gerai, nurodo apskaičiuotą balą nuo 0 iki 100 ir tarp jų nurodo stipriąsias puses ir dėmesio sritis. Ją galite atlikti sąrankos metu, prieš
 pasirinkdami pradinį kūno riebalų lygį, ir vėliau programėlėje, kur „Ranked“ kas keturias savaites
 siūlo naują analizę. Ji siūloma tik jei sąrankoje nurodytas amžius yra 18 metų ar daugiau. Tai
 neprivaloma: sąrankos metu galite bakstelėti **Later** (Vėliau), **No** (Ne) arba
@@ -436,26 +459,32 @@ Kas vyksta su kūno analizės nuotraukomis:
   dirbtinio intelekto modeliui „Claude“ su nustatyta instrukcija vertinti tik matomą kūno sudėtį,
   įvertinti kūno riebalų procentą ir nurodyti dvi labiausiai išsivysčiusias sritis bei dvi sritis,
   kuriose treniruotės duotų labiausiai matomą skirtumą, kiekvieną lyginant su likusia to paties
-  kūno dalimi, nevertinant išvaizdos ir nelyginant Jūsų su kitais žmonėmis. Be nuotraukos iš
-  nugaros nugara nevertinama. Jei lyties nenurodėte, serverio funkcija „Claude“ nurodo „male“, nes
+  kūno dalimi, ir kiekvienai sričiai, kurią ji gali įvertinti, skirti balą nuo 0 iki 100 už jos matomą raumenų išsivystymą
+  kaip treniruočių būklę, nevertinant išvaizdos ar sveikatos ir nelyginant Jūsų su kitais žmonėmis. Be nuotraukos iš
+  nugaros nugara nevertinama; kojos vertinamos tik tada, jei nuotrauka jas rodo pakankamai neuždengtas. Jei lyties nenurodėte, serverio funkcija „Claude“ nurodo „male“, nes
   įvertinimas buvo išbandytas tik taip; ši reikšmė nėra iš Jūsų. „Anthropic“ gauna nuotraukas ir
   šią informaciją, bet negauna nei Jūsų naudotojo identifikatoriaus, nei Jūsų tinklo adreso, nei
   Jūsų amžiaus, ūgio ar svorio, nei jokių kitų „Ranked“ duomenų. Nuotraukos nenaudojamos Jums
   atpažinti.
 - „Anthropic“ atsako apskaičiuotu kūno riebalų procentu ir intervalu, dviem stipriosiomis pusėmis
-  ir dviem dėmesio sritimis bei kiekvienai sričiai, kurią ji galėjo matyti, trumpa treniruočių
-  pastaba, pasirinkta iš fiksuoto sąrašo (kiek sritis išsivysčiusi, palyginti su likusia to paties
-  kūno dalimi, ir kitas treniruočių akcentas, pavyzdžiui, „užpakaliniai pečiai“), arba informacija,
-  kad nuotraukos neparodo pakankamai. Serverio funkcija perduoda tik tuos atsakymus, kurie laikosi
-  šio fiksuoto sąrašo; žodžiai, kuriuos skaitote, yra pačios programėlės. „Ranked“ parodo Jums
-  intervalą, kūno riebalų lygį, jei nurodėte lytį, ir sritis bei jų pastabas žodžiais — niekada ne
-  balą, įvertinimą ar skaičių kiekvienai sričiai. Sąrankos metu lygį patvirtinate arba pasirenkate
-  kitą. Jei atsakyme sritys ar pastabos nenurodytos aiškiai, „Ranked“ jų nerodo.
-- Rezultatas yra apytikslis dirbtinio intelekto įvertinimas pagal vieną ar dvi nuotraukas. Tai nėra
-  matavimas, medicininis vertinimas ar diagnozė.
+  ir dviem dėmesio sritimis, balu nuo 0 iki 100 kiekvienai sričiai, kurią ji galėjo įvertinti, ir kiekvienai sričiai,
+  kurią ji galėjo matyti, trumpa treniruočių pastaba, pasirinkta iš fiksuoto sąrašo (kiek sritis išsivysčiusi,
+  palyginti su likusia to paties kūno dalimi, ir kitas treniruočių akcentas, pavyzdžiui, „užpakaliniai pečiai“), arba
+  informacija, kad nuotraukos neparodo pakankamai. Serverio funkcija perduoda tik tas pastabas, kurios laikosi šio
+  fiksuoto sąrašo, ir tik sveikuosius balus nuo 0 iki 100 toms sritims, kurias leidžiama vertinti, ir prideda bendrą
+  vertę: šių balų vidurkį. Žodžiai, kuriuos skaitote, yra pačios programėlės. „Ranked“ parodo Jums intervalą, kūno
+  riebalų lygį, jei nurodėte lytį, sritis bei jų pastabas žodžiais ir, jei grįžo balai, balą kiekvienai sričiai ir
+  bendrą vertę (**Body score**; Kūno įvertis): kaip šešiakampį, kaip Jūsų dvi žemiausias sritis (**Your gaps**; Jūsų
+  spragos), kaip ateinančių savaičių prognozę, kuri apskaičiuojama Jūsų telefone, ir palyginti su ankstesne Jūsų
+  analize. Turint balus bent trims sritims, „Ranked“ stipriąsias puses ir dėmesio sritis Jūsų telefone paima iš balų:
+  aukščiausią sritį ir dvi žemiausias. Sąrankos metu lygį patvirtinate arba pasirenkate kitą. Jei atsakyme sritys ar
+  pastabos nenurodytos aiškiai, „Ranked“ jų nerodo.
+- Rezultatas, įskaitant balus ir bendrą vertę, yra apytikslis dirbtinio intelekto įvertinimas pagal vieną ar dvi
+  nuotraukas. Tai nėra matavimas, medicininis vertinimas ar diagnozė, o balai nevertina nei Jūsų išvaizdos, nei Jūsų
+  sveikatos.
 - Jūsų telefone „Ranked“ išsaugo analizės rezultatą: datą, įvertintą procentą ir intervalą, kūno
-  riebalų lygį, stipriąsias puses ir dėmesio sritis, kiekvienos srities treniruočių pastabas, ar
-  buvo nuotrauka iš nugaros, taip pat Jūsų
+  riebalų lygį, stipriąsias puses ir dėmesio sritis, kiekvienos srities treniruočių pastabas, kiekvienos srities balus
+  ir bendrą vertę, ar buvo nuotrauka iš nugaros, taip pat Jūsų
   treniruočių reitingą ir Power Level tuo metu, kad kitą analizę būtų galima su juo palyginti; be to, **Body values** (Kūno vertės) įrašą (§2). Sąrankos metu atlikta analizė išsaugoma tik tada, kai užbaigiate sąranką.
   Nuotraukos išsaugomos tik tada, kai pasirenkate **Keep photo** (Palikti nuotrauką); tada jos
   laikomos taip pat kaip Jūsų pažangos nuotraukos (§2). Jei pasirenkate **Don’t keep**
@@ -469,7 +498,7 @@ Kas vyksta su kūno analizės nuotraukomis:
   telefoną, vis tiek gali būti išanalizuotos, bet „Ranked“ atsakymą atmeta.
 - Serverio funkcija neišsaugo nuotraukų, Jūsų lyties ar atsakymo ir neįrašo jų į savo žurnalą.
   Kiekvienam iškvietimui jos žurnale yra tik rezultato būsena, trukmė ir sunaudotas dirbtinio
-  intelekto apdorojimo kiekis (įvesties ir išvesties žetonai). Jame nėra nuotraukos, lyties, įvertinimo, sričių ir pastabų, o mūsų funkcija į jį nerašo jokio naudotojo identifikatoriaus. Atskirai nuo šio žurnalo „Supabase“ platforma saugo savo kiekvienos užklausos įrašą, ir tame įraše yra anoniminis naudotojo identifikatorius, kaip aprašyta §3.6.
+  intelekto apdorojimo kiekis (įvesties ir išvesties žetonai). Jame nėra nuotraukos, lyties, įvertinimo, sričių, balų ir pastabų, o mūsų funkcija į jį nerašo jokio naudotojo identifikatoriaus. Atskirai nuo šio žurnalo „Supabase“ platforma saugo savo kiekvienos užklausos įrašą, ir tame įraše yra anoniminis naudotojo identifikatorius, kaip aprašyta §3.6.
 - Dienos ribai kiekvienam naudotojui ir bendrai ribai visiems naudotojams „Supabase“ saugo Jūsų
   atsitiktinį naudotojo identifikatorių, datą ir tą dieną išsiųstų kūno analizių skaičių; nuotrauka
   iš priekio ir nuotrauka iš nugaros skaičiuojamos kaip viena analizė. Kiek laiko šie skaitikliai
@@ -481,13 +510,13 @@ Kas vyksta su kūno analizės nuotraukomis:
 Praėjus keturioms savaitėms po naujausios Jūsų analizės, „Ranked“ gali vietiniu pranešimu priminti
 apie kitą, tik jei jau leidote „Ranked“ siųsti pranešimus; jo tekste neminima jokia kūno reikšmė
 (§4). Jei bendrinate savo kūno analizės kortelę, joje rodomas Jūsų treniruočių reitingas, kiek
-mėnesių dalyvaujate, ir Jūsų analizių serija — niekada ne nuotrauka, intervalas, kūno riebalų lygis
-ar sritis — ir ji palieka Jūsų telefoną tik per „iOS“ bendrinimo langą, ten, kur pasirenkate.
+mėnesių dalyvaujate, ir Jūsų analizių serija — niekada ne nuotrauka, intervalas, kūno riebalų lygis,
+balas ar sritis — ir ji palieka Jūsų telefoną tik per „iOS“ bendrinimo langą, ten, kur pasirenkate.
 
-Kūno nuotraukos, kartu su jomis siunčiama Jūsų lytis, įvertinimai, stipriosios pusės ir dėmesio
+Kūno nuotraukos, kartu su jomis siunčiama Jūsų lytis, įvertinimai, balai ir bendra vertė, stipriosios pusės ir dėmesio
 sritys bei pastabos nesiunčiami „PostHog“ ar „RevenueCat“. Jei dalijatės naudojimo statistika, „PostHog“ apie
 kūno analizę sužino tik tai, ką pasirinkote sąrankos puslapyje, kaip nustatėte savo kūno riebalų
-lygį, kada kūno analizė pradėta, baigta, negalėjo būti užbaigta ar ištrinta (§3.1) ir, kaip ir apie bet kurią programėlės dalį, kuriuos jos ekranus atidarote.
+lygį, kada kūno analizė pradėta, baigta (ir ar ji davė balus, ne pačius balus), negalėjo būti užbaigta ar ištrinta (§3.1) ir, kaip ir apie bet kurią programėlės dalį, kuriuos jos ekranus atidarote.
 
 ---
 
@@ -512,8 +541,10 @@ lygį, kada kūno analizė pradėta, baigta, negalėjo būti užbaigta ar ištri
 - **Jokio sekimo tarp programėlių ar svetainių**, jokio reklamos identifikatoriaus, jokios reklamos
   programėlėje, jokių duomenų, parduodamų ar perduodamų duomenų tarpininkams.
 - **Jokio pranešimų serverio.** Priminimai, kuriuos „Ranked“ gali siųsti, įskaitant priminimą apie
-  kitą kūno analizę (§3.7), planuojami vietoje, Jūsų telefone; niekas apie juos įrenginio
-  nepalieka. Prieš suplanuojant pirmąjį Jūsų paklausiama, o išjungti juos galite bet kada „iOS“
+  kitą kūno analizę (§3.7), planuojami vietoje, Jūsų telefone, ir ten pat sukuriama 24 valandų pasiūlymo „Live Activity“ (§2); jų tekstai
+  įrenginio niekada nepalieka. Jei dalijatės naudojimo statistika, „PostHog“ sužino tik tai, kuris fiksuotas priminimo tipas
+  buvo suplanuotas ar atidarytas, ir bandomojo laikotarpio duomenis, išvardytus §3.1; kito kūno analizės priminimas
+  neskaičiuojamas. Prieš suplanuojant pirmąjį priminimą Jūsų paklausiama, o išjungti juos galite bet kada „iOS“
   nustatymuose.
 
 ---
@@ -528,7 +559,7 @@ lygį, kada kūno analizė pradėta, baigta, negalėjo būti užbaigta ar ištri
 | „Apple Health“ duomenys (§2.1) | Jūsų sutikimas, kurį duodate „iOS“ leidime ir kurį ten galite bet kada atšaukti. Duomenys tvarkomi tik Jūsų įrenginyje. |
 | Kamera (§2.2) | Jūsų prašymas: kamerą paleidžiate patys ir leidžiate ją „iOS“. Brūkšninio kodo vaizdas apdorojamas tik Jūsų įrenginyje. |
 | Maisto nuotrauka ir valgio aprašymas (§3.6) | Jūsų sutikimas, kurį duodate prieš pirmąją nuotrauką ir kurį galite bet kada atšaukti Settings (Nustatymuose), žr. §8 |
-| Kūno analizė: kūno riebalų įvertinimas pagal nuotraukas (§3.7) | Jūsų aiškus sutikimas, kurį duodate bakstelėdami **Send photos to Claude** (Siųsti nuotraukas „Claude“) prieš išsiunčiant bet kokias nuotraukas: sąrankos metu — klausime, prieš atidarant kamerą ar Jūsų biblioteką; programėlėje — puslapyje prieš pirmąją analizę (nebent jį jau davėte sąrankos metu). Jį galite bet kada atšaukti Settings (Nustatymuose), žr. §8. Kadangi nuotraukos, įvertinimas, stipriosios pusės ir dėmesio sritys bei treniruočių pastabos susiję su Jūsų kūnu, juos traktuojame kaip duomenis apie sveikatą: BDAR 9 straipsnio 2 dalies a punktas; pagal revDSG — kaip neskelbtinus asmens duomenis (revDSG 6 straipsnio 7 dalies a punktas). |
+| Kūno analizė: kūno riebalų įvertinimas pagal nuotraukas (§3.7) | Jūsų aiškus sutikimas, kurį duodate bakstelėdami **Send photos to Claude** (Siųsti nuotraukas „Claude“) prieš išsiunčiant bet kokias nuotraukas: sąrankos metu — klausime, prieš atidarant kamerą ar Jūsų biblioteką; programėlėje — puslapyje prieš pirmąją analizę (nebent jį jau davėte sąrankos metu). Jį galite bet kada atšaukti Settings (Nustatymuose), žr. §8. Kadangi nuotraukos, įvertinimas, balai, stipriosios pusės ir dėmesio sritys bei treniruočių pastabos susiję su Jūsų kūnu, juos traktuojame kaip duomenis apie sveikatą: BDAR 9 straipsnio 2 dalies a punktas; pagal revDSG — kaip neskelbtinus asmens duomenis (revDSG 6 straipsnio 7 dalies a punktas). |
 
 **Čia taikomos dvi teisės sistemos, ne viena.** „Ranked“ valdoma iš Šveicarijos, todėl šį tvarkymą
 reglamentuoja peržiūrėtas Šveicarijos federalinis duomenų apsaugos įstatymas (**revDSG**, galiojantis
@@ -579,7 +610,8 @@ negali laikytis, privatumo politikoje yra blogiau nei jokio.
 Pirkimo įrašus „RevenueCat“ saugo tiek, kiek egzistuoja prenumerata ir jos istorija; kaip tik to ir
 reikalauja prenumeratos patikrinimas.
 
-Miego ir širdies reikšmės iš „Apple Health“ nesaugomos: jų nebelieka, kai programėlė uždaroma.
+Miego ir širdies reikšmės iš „Apple Health“ nesaugomos: jų nebelieka, kai programėlė uždaroma. Aktyviosios energijos dienos sumos, skirtos **Count burned calories**, laikomos Jūsų
+įrenginyje paskutinių 60 dienų, kurios jas turi (§2.1).
 
 Maisto nuotraukų, valgių aprašymų, kūno nuotraukų, kartu su jomis siunčiamos lyties ir dirbtinio
 intelekto atsakymų „Ranked“ serverio funkcijos nesaugo. Jūsų telefone „Ranked“ saugo tik tai, kas

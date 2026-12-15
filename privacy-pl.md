@@ -8,7 +8,7 @@ permalink: /privacy/pl/
 
 # Polityka prywatności · Calisthenics Skills – Ranked
 
-**Ostatnia aktualizacja: 2026-12-02**
+**Ostatnia aktualizacja: 2026-12-15**
 
 Niniejsza polityka opisuje, co Ranked zbiera, dokąd to trafia i co można z tym zrobić.
 
@@ -73,7 +73,8 @@ Zapisane we własnej bazie danych aplikacji w telefonie i nigdy nieprzesyłane:
 - Twoje żywienie, jeśli włączysz obszar żywienia: zapisywane posiłki i produkty, plany posiłków,
   produkty, które zapisujesz lub skanujesz (skan jest wyszukiwany tak, jak w §3.5), oraz
   suplementy, które śledzisz. Cele kalorii i białka są obliczane w telefonie na podstawie Twojego
-  profilu i celu.
+  profilu i celu oraz, jeśli włączysz **Wliczaj spalone kalorie**, aktywnej energii z Apple Health
+  (§2.1).
 - Twoje notatki treningowe
 
 Aplikacja nie wyklucza tej bazy danych z kopii zapasowej urządzenia. Jeżeli korzystasz z iCloud
@@ -82,8 +83,8 @@ kopii i wracają przy jej przywracaniu — na warunkach Apple, nie naszych.
 
 Imię, zdjęcie profilowe, zdjęcie początkowe (przed) i zdjęcia postępów, zdjęcia z oceny sylwetki,
 które zdecydujesz się zachować, oraz wyniki Twoich ocen sylwetki (§3.7: oszacowany procent i
-zakres, poziom tkanki tłuszczowej, mocne strony i obszary priorytetowe oraz Twoja ranga treningowa
-i Power Level w danym momencie) są przechowywane oddzielnie od tej bazy danych, wyłącznie na tym
+zakres, poziom tkanki tłuszczowej, mocne strony i obszary priorytetowe, wyniki punktowe dla regionów
+i wartość ogólna oraz Twoja ranga treningowa i Power Level w danym momencie) są przechowywane oddzielnie od tej bazy danych, wyłącznie na tym
 urządzeniu: z najsilniejszą ochroną plików w iOS (do odczytu tylko wtedy, gdy urządzenie jest
 odblokowane), wykluczone z kopii iCloud i kopii na komputerze, nigdy niesynchronizowane ani
 nieprzesyłane. Każde zdjęcie jest przy zapisie kodowane od nowa, dlatego lokalizacja i inne metadane
@@ -92,15 +93,22 @@ po przywróceniu ani po przeniesieniu na nowe urządzenie.
 
 Widżety na ekranie początkowym i ekranie blokady pokazują kilka wartości z aplikacji, na przykład
 Twoją rangę, tydzień treningowy albo dzisiejsze kalorie i białko. Odczytują je z krótkiego
-podsumowania, które aplikacja przechowuje na Twoim urządzeniu. Podsumowanie to nie zawiera niczego
-z Apple Health, żadnej masy ciała, żadnego poziomu tkanki tłuszczowej ani żadnego zdjęcia.
+podsumowania, które aplikacja przechowuje na Twoim urządzeniu. Podsumowanie to nie zawiera
+żadnej masy ciała, żadnego poziomu tkanki tłuszczowej, żadnego zdjęcia ani żadnych wartości snu
+lub tętna. Jeśli włączysz **Wliczaj spalone kalorie** (§2.1), zawarty w nim cel kalorii uwzględnia
+już aktywną energię zgłoszoną przez Apple Health.
+
+Gdy trwa oferta 24-godzinna, Ranked może ją dodatkowo pokazać jako aktywność na żywo (Live Activity) na ekranie
+blokady i w Dynamic Island, z rabatem i pozostałym czasem. Aplikacja tworzy ją w Twoim telefonie;
+nie korzysta z usługi powiadomień push, a nic na jej temat nie opuszcza urządzenia. Aktywności na żywo
+dla Ranked możesz wyłączyć w Ustawieniach iOS.
 
 Usunięcie aplikacji usuwa to wszystko z urządzenia. Nie możemy tego odzyskać, ponieważ nigdy tego
 nie mieliśmy.
 
 ### 2.1 Apple Health (tylko odczyt)
 
-Ranked może odczytywać dwa rodzaje danych z Apple Health. Najpierw prosi iOS o Twoją zgodę i
+Ranked może odczytywać trzy rodzaje danych z Apple Health. Najpierw prosi iOS o Twoją zgodę i
 niczego nie zapisuje w Apple Health.
 
 - **Twoje liczby, podczas konfiguracji.** Jeśli na ekranie z Twoimi liczbami dotkniesz
@@ -116,10 +124,19 @@ niczego nie zapisuje w Apple Health.
   regeneracji, która jest obliczana w telefonie. Wartości te są przechowywane tylko w pamięci
   aplikacji, gdy ta działa: Ranked ich nie zapisuje, a widżety ich nie pokazują. Gdy przełącznik
   jest wyłączony, nic nie jest odczytywane.
+- **Aktywna energia, dla Twojego celu kalorii.** Jeśli włączysz **Wliczaj spalone kalorie** — podczas
+  konfiguracji, na stronie żywienia lub w ustawieniach żywienia — Ranked prosi o odczyt Twojej
+  aktywnej energii. Odczytuje sumę dla każdego dnia, który pokazuje obszar żywienia, i dodaje ją do
+  celu kalorii na ten dzień, który wtedy wychodzi od najniższego poziomu aktywności. Ranked
+  przechowuje te sumy dzienne w Twoim telefonie, w ustawieniach aplikacji, dla 60 ostatnich dni,
+  które je mają; ustawienia aplikacji są częścią kopii zapasowej urządzenia. Gdy przełącznik jest
+  wyłączony, nic nie jest odczytywane. Wyłączenie go nie usuwa już przechowywanych sum; usuwają je
+  *Usuń lokalne dane treningowe* oraz usunięcie aplikacji.
 
 Ranked nie wysyła żadnych danych z Apple Health do nas, do usługi analitycznej ani do nikogo innego
 i nie zapisuje ich w iCloud. Dostęp możesz w każdej chwili wycofać w aplikacji Zdrowie (Profil ▸
-Aplikacje ▸ Ranked), a odczyt możesz wyłączyć w Ustawienia ▸ Apple Health.
+Aplikacje ▸ Ranked), a odczyt możesz wyłączyć w Ustawienia ▸ Apple Health oraz, dla
+aktywnej energii, przełącznikiem **Wliczaj spalone kalorie**.
 
 ### 2.2 Aparat
 
@@ -177,6 +194,10 @@ używana. Aplikacja wysyła do niego ustaloną listę zdarzeń:
 - kiedy zmieniła się Twoja ranga i która umiejętność ją wywołała;
 - kiedy zaliczyłeś(-aś) etap — jaka umiejętność, jaki etap oraz to, czy wynikało to z zapisanej
   serii, uzupełnionego wstecznie treningu czy ręcznego zgłoszenia;
+- kiedy potwierdzasz **Test rangi**: jaka umiejętność i jaki etap, czy wpisana przez Ciebie liczba
+  oznacza powtórzenia czy sekundy, ta liczba, wynikająca z niej ranga, czy test zaliczył etap oraz
+  czy użyłeś(-aś) dodatkowego obciążenia; oraz kiedy zaczynasz udostępniać kartę testu rangi (tylko
+  etap, ranga i format karty);
 - kiedy wybierasz plan treningowy (tylko liczba dni treningowych w tygodniu i ćwiczeń) oraz kiedy
   otwierasz sesję treningową (tylko to, czy jest wznawiana, skąd ją otworzyłeś(-aś) i liczba
   zaplanowanych ćwiczeń);
@@ -184,9 +205,16 @@ używana. Aplikacja wysyła do niego ustaloną listę zdarzeń:
   przerwany. Te zdarzenia treningu zawierają upłynione sekundy, liczbę zapisanych serii, liczbę
   różnych użytych umiejętności oraz to, czy był to Twój pierwszy ukończony trening na żywo. Nie
   zawierają nazw poszczególnych ćwiczeń, powtórzeń, zwisów, obciążeń dodatkowych ani notatek;
-- jak korzystasz z oceny sylwetki i obszaru żywienia, bez żadnych wartości: kiedy ocena sylwetki zostaje rozpoczęta i ukończona (tylko to, czy ze zdjęciami, czy ręcznie, oraz czas jej trwania), nie mogła zostać dokończona (tylko ustalony rodzaj przyczyny, na przykład brak sieci, dzisiejszy limit lub nieudany zapis) lub zostaje usunięta — ocena ze zdjęciami liczy się dopiero po tym, jak wyraziłeś(-aś) zgodę na analizę zdjęć, a odmowa nie wysyła niczego o zdjęciach; kiedy zapisywane jest jedzenie, w jaki sposób (wyszukiwanie, kod kreskowy, zdjęcie, opis, wpisany tekst, ręcznie, z ostatnio używanych, często używanych lub własnych produktów albo powtórzone z wczoraj) i ile wpisów, nigdy jakie jedzenie ani ile; kiedy wyszukiwanie, kod kreskowy lub zdjęcie niczego nie znalazło lub się nie powiodło (tylko ustalony rodzaj przyczyny); kiedy zmieniasz to, co jesz, lub swoje ukierunkowanie żywieniowe, w ustawieniach lub w obszarze żywienia (tylko to i gdzie, nie co); oraz kiedy zmieniasz swój cel (tylko rodzaj celu, rodzaj celu sylwetkowego i nazwę obrazu docelowego);
+- jak korzystasz z oceny sylwetki i obszaru żywienia, bez żadnych wartości: kiedy ocena sylwetki zostaje rozpoczęta i ukończona (tylko to, czy ze zdjęciami, czy ręcznie, jak długo trwała i czy dała wyniki punktowe, nigdy same wyniki punktowe), nie mogła zostać dokończona (tylko ustalony rodzaj przyczyny, na przykład brak sieci, dzisiejszy limit lub nieudany zapis) lub zostaje usunięta — ocena ze zdjęciami liczy się dopiero po tym, jak wyraziłeś(-aś) zgodę na analizę zdjęć, a odmowa nie wysyła niczego o zdjęciach; kiedy zapisywane jest jedzenie, w jaki sposób (wyszukiwanie, kod kreskowy, zdjęcie, opis, wpisany tekst, ręcznie, z ostatnio używanych, często używanych lub własnych produktów albo powtórzone z wczoraj) i ile wpisów, nigdy jakie jedzenie ani ile; kiedy wyszukiwanie, kod kreskowy lub zdjęcie niczego nie znalazło lub się nie powiodło (tylko ustalony rodzaj przyczyny); kiedy zmieniasz to, co jesz, lub swoje ukierunkowanie żywieniowe, w ustawieniach lub w obszarze żywienia (tylko to i gdzie, nie co); oraz kiedy zmieniasz swój cel (tylko rodzaj celu, rodzaj celu sylwetkowego i nazwę obrazu docelowego);
 - kiedy iOS pokazuje Ci pytanie o powiadomienia lub Apple Health, skąd w aplikacji zostało zadane (na przykład z konfiguracji, ustawień lub przypomnienia) i, w przypadku powiadomień, czy na nie zezwoliłeś(-aś) (iOS nie informuje aplikacji, czy odczyt danych Apple Health został dozwolony), kiedy włączasz lub wyłączasz przypomnienie oraz kiedy zmieniasz język aplikacji
-  (z którego na który).
+  (z którego na który);
+- który z ustalonych rodzajów przypomnień aplikacji został zaplanowany w Twoim telefonie (na
+  przykład przypomnienie o nieukończonej konfiguracji, o ofercie 24-godzinnej, o pierwszym
+  treningu, o suplementach lub o końcu okresu próbnego) oraz kiedy otwierasz któreś z nich,
+  dotykając go — tylko jego rodzaj, nigdy jego treść; przypomnienie o następnej ocenie sylwetki
+  nie jest liczone. W okresie próbnym także to, kiedy jedno z jego dwóch przypomnień (pierwszy
+  trening, koniec okresu próbnego) zostało zaplanowane lub otwarte, oraz którego dnia okresu
+  próbnego ukończyłeś(-aś) pierwszy trening.
 
 Oprogramowanie PostHog wewnątrz aplikacji dołącza też do każdego zdarzenia standardowe informacje
 techniczne — takie jak model urządzenia, wersja iOS, wersja aplikacji, język i strefa czasowa.
@@ -206,9 +234,10 @@ treningowe* (§8) usuwa zapisaną odpowiedź.
 
 **Czego tam nie ma:** żadnego imienia i nazwiska, żadnych danych kontaktowych z formularza opinii,
 żadnego identyfikatora konta Apple, żadnego wieku, płci, wzrostu ani masy ciała, żadnych danych z
-Apple Health, żadnych zdjęć, żadnego oszacowania tkanki tłuszczowej, żadnych mocnych stron,
-obszarów priorytetowych ani uwag z oceny sylwetki, żadnych opisów posiłków, żadnych wpisów o żywieniu i
-żadnych pojedynczych wpisów treningowych.
+Apple Health, żadnych zdjęć, żadnego oszacowania tkanki tłuszczowej, żadnych wyników punktowych, mocnych stron,
+obszarów priorytetowych ani uwag z oceny sylwetki, żadnych opisów posiłków, żadnych wpisów o
+żywieniu i żadnych pojedynczych wpisów treningowych (potwierdzony test rangi wysyła jedną liczbę,
+którą dla niego wpisałeś(-aś), jak wymieniono powyżej).
 
 **Jak zdarzenia są grupowane:** Po tym, jak zdecydujesz się udostępniać dane o użyciu, PostHog
 generuje na Twoim urządzeniu trwały, losowy identyfikator i grupuje pod nim zdarzenia. Jeśli
@@ -320,15 +349,17 @@ wycofać tę zgodę, opisano w §8.
 Bez tej zgody opis nigdy nie opuszcza Twojego telefonu: Ranked odczytuje go za pomocą własnej listy
 produktów spożywczych na urządzeniu. Za tą zgodą opis jest wysyłany po dotknięciu **Analizuj**. Na
 liście rozpoznanych produktów możesz też poprawić zdanie opisujące to, co zostało rozpoznane, i
-wysłać je ponownie jako opis (**Analizuj ponownie**).
+wysłać je ponownie (**Analizuj ponownie**). Po opisie poprawione zdanie jest wysyłane jako opis. Po
+zdjęciu to samo zdjęcie jest wysyłane ponownie razem z poprawionym zdaniem, tak aby produkty
+spożywcze zostały wzięte z Twojego zdania, a ilości ze zdjęcia.
 
 Co dzieje się ze zdjęciem posiłku lub opisem posiłku:
 
 - Ranked zmniejsza zdjęcie w telefonie (najwyżej 1 024 piksele na dłuższym boku) i zamienia je w
   nowy obraz bez lokalizacji i innych metadanych. Ranked nie przechowuje zdjęcia w Twoim telefonie.
   Z opisu Ranked usuwa znaki sterujące i wysyła najwyżej pierwszych 500 znaków.
-- Aplikacja wysyła zdjęcie lub opis, razem z językiem aplikacji (na przykład „de-CH”), do funkcji
-  serwerowej Ranked w **Supabase** (`food-scan`). W tym celu aplikacja loguje
+- Aplikacja wysyła zdjęcie, opis albo zdjęcie z Twoim poprawionym zdaniem, razem z językiem
+  aplikacji (na przykład „de-CH”), do funkcji serwerowej Ranked w **Supabase** (`food-scan`). W tym celu aplikacja loguje
   się do Supabase anonimowo, z losowym identyfikatorem użytkownika, który tworzy Supabase. To nie
   jest konto: nie zawiera imienia i nazwiska, adresu e-mail ani konta Apple. Logowanie jest
   zachowywane w pęku kluczy iPhone’a i może tam pozostać po usunięciu aplikacji.
@@ -337,10 +368,11 @@ Co dzieje się ze zdjęciem posiłku lub opisem posiłku:
   Niemcy (UE)**; według Supabase funkcja przypisana do regionu nie jest przenoszona do innego
   regionu, nawet podczas awarii. Baza danych Supabase, w której znajdują się liczniki i opisany
   poniżej anonimowy identyfikator użytkownika, również znajduje się we Frankfurcie.
-- Z Frankfurtu funkcja serwerowa przekazuje zdjęcie lub opis oraz język do **Anthropic** i jego
-  modelu AI Claude, ze stałym poleceniem wymienienia produktów spożywczych i napojów oraz
-  oszacowania ich wagi w gramach i wartości odżywczych. Anthropic otrzymuje zdjęcie lub opis oraz
-  język, ale nie Twój identyfikator użytkownika, Twój adres sieciowy ani żadne inne dane z Ranked.
+- Z Frankfurtu funkcja serwerowa przekazuje to, co wysłała aplikacja (zdjęcie, opis albo jedno i
+  drugie), oraz język do **Anthropic** i jego modelu AI Claude, ze stałym poleceniem wymienienia
+  produktów spożywczych i napojów oraz oszacowania ich wagi w gramach i wartości odżywczych.
+  Anthropic otrzymuje zdjęcie, opis albo jedno i drugie oraz język, ale nie Twój identyfikator
+  użytkownika, Twój adres sieciowy ani żadne inne dane z Ranked.
 - Anthropic odpowiada nazwami produktów w Twoim języku i po angielsku, szacowanymi gramami,
   wartością pewności, szacowanymi wartościami odżywczymi na 100 g, informacją, czy dany produkt jest
   daniem, częścią dania czy produktem paczkowanym, oraz jednym zdaniem opisującym to, co zostało
@@ -374,8 +406,9 @@ albo opisz je bez powyższej zgody.
 ### 3.7 Ocena sylwetki: oszacowanie tkanki tłuszczowej na podstawie zdjęć (Supabase i Anthropic)
 
 Ocena sylwetki szacuje Twoją tkankę tłuszczową na podstawie zdjęcia ciała z przodu i, jeśli
-chcesz, drugiego zdjęcia z tyłu oraz wskazuje dwie mocne strony i dwa obszary priorytetowe spośród
-sześciu regionów ciała (barki, klatka piersiowa, plecy, ręce, brzuch i nogi). Możesz ją wykonać
+chcesz, drugiego zdjęcia z tyłu, podaje dla każdego z sześciu regionów ciała (barki, klatka
+piersiowa, plecy, ręce, brzuch i nogi), które zdjęcia pokazują dostatecznie dobrze, szacowany wynik
+punktowy od 0 do 100 oraz wskazuje wśród nich mocne strony i obszary priorytetowe. Możesz ją wykonać
 podczas konfiguracji, zanim wybierzesz swój początkowy poziom tkanki tłuszczowej, a później w
 aplikacji, gdzie Ranked co cztery tygodnie proponuje nową ocenę sylwetki. Jest oferowana tylko wtedy, gdy
 wiek podany w konfiguracji wynosi 18 lat lub więcej. Jest dobrowolna: podczas konfiguracji możesz
@@ -419,27 +452,37 @@ Co dzieje się ze zdjęciami z oceny sylwetki:
   Claude, ze stałym poleceniem oceny wyłącznie widocznej budowy ciała, oszacowania procentowej
   zawartości tkanki tłuszczowej oraz wskazania dwóch najlepiej rozwiniętych regionów i dwóch
   regionów, w których trening dałby najbardziej widoczną różnicę, każdy w porównaniu z resztą tego
-  samego ciała, bez oceniania wyglądu i bez porównywania Cię z innymi ludźmi. Bez zdjęcia z tyłu
-  plecy nie są oceniane. Jeśli nie podałeś(-aś) płci, funkcja serwerowa przekazuje Claude „male”,
+  samego ciała, oraz nadania każdemu regionowi, który może ocenić, wyniku punktowego od 0 do 100 za
+  jego widoczny rozwój mięśniowy jako stan wytrenowania, bez oceniania wyglądu ani zdrowia i bez
+  porównywania Cię z innymi ludźmi. Bez zdjęcia z tyłu plecy nie są oceniane; nogi są oceniane
+  tylko wtedy, gdy zdjęcie pokazuje je dostatecznie odkryte. Jeśli nie podałeś(-aś) płci, funkcja serwerowa przekazuje Claude „male”,
   ponieważ oszacowanie przetestowano tylko w ten sposób; ta wartość nie pochodzi od Ciebie.
   Anthropic otrzymuje zdjęcia i tę informację, ale nie Twój identyfikator użytkownika, Twój adres
   sieciowy, Twój wiek, wzrost ani wagę, ani żadne inne dane z Ranked. Zdjęcia nie służą do
   identyfikacji Twojej osoby.
 - Anthropic odpowiada szacowanym procentem tkanki tłuszczowej i zakresem, dwiema mocnymi stronami i
-  dwoma obszarami priorytetowymi oraz, dla każdego regionu, który mógł zobaczyć, krótką uwagą
-  treningową wybraną z ustalonej listy (jak rozwinięty jest dany region w porównaniu z resztą tego
-  samego ciała i jaki jest następny akcent treningowy, na przykład „tylne barki”), albo informacją,
-  że zdjęcia nie pokazują wystarczająco dużo. Funkcja serwerowa przekazuje dalej tylko odpowiedzi,
-  które trzymają się tej ustalonej listy; słowa, które czytasz, pochodzą od samej aplikacji. Ranked
-  pokazuje Ci zakres, poziom tkanki tłuszczowej, jeśli podałeś(-aś) płeć, oraz regiony i ich uwagi
-  opisane słowami — nigdy wynik punktowy, ocenę ani liczbę dla regionu. Podczas konfiguracji
-  potwierdzasz poziom albo wybierasz inny. Jeśli odpowiedź nie wskazuje regionów lub uwag
-  jednoznacznie, Ranked nie pokazuje żadnego.
-- Wynik jest zgrubnym oszacowaniem wykonanym przez AI na podstawie jednego lub dwóch zdjęć. Nie jest
-  pomiarem, oceną medyczną ani diagnozą.
+  dwoma obszarami priorytetowymi, wynikiem punktowym od 0 do 100 dla każdego regionu, który mógł
+  ocenić, oraz, dla każdego regionu, który mógł zobaczyć, krótką uwagą treningową wybraną z
+  ustalonej listy (jak rozwinięty jest dany region w porównaniu z resztą tego samego ciała i jaki
+  jest następny akcent treningowy, na przykład „tylne barki”), albo informacją, że zdjęcia nie
+  pokazują wystarczająco dużo. Funkcja serwerowa przekazuje dalej tylko uwagi, które trzymają się
+  tej ustalonej listy, oraz tylko całkowite wyniki punktowe od 0 do 100 dla regionów, które wolno
+  oceniać, i dodaje wartość ogólną: średnią tych wyników punktowych. Słowa, które czytasz, pochodzą
+  od samej aplikacji. Ranked pokazuje Ci zakres, poziom tkanki tłuszczowej, jeśli podałeś(-aś)
+  płeć, regiony i ich uwagi opisane słowami oraz, jeśli wróciły wyniki punktowe, wynik punktowy dla
+  każdego regionu i wartość ogólną (**Wartość ciała**): jako sześciokąt, jako Twoje dwa najniższe
+  regiony (**Twoje braki**), jako prognozę na kolejne tygodnie, która jest obliczana w Twoim
+  telefonie, oraz w porównaniu z Twoją poprzednią oceną. Przy wynikach punktowych dla co najmniej
+  trzech regionów Ranked wyprowadza mocne strony i obszary priorytetowe z wyników punktowych w
+  Twoim telefonie: najwyższy region i dwa najniższe. Podczas konfiguracji potwierdzasz poziom albo
+  wybierasz inny. Jeśli odpowiedź nie wskazuje regionów lub uwag jednoznacznie, Ranked nie pokazuje
+  żadnego.
+- Wynik, także wyniki punktowe i wartość ogólna, jest zgrubnym oszacowaniem wykonanym przez AI na
+  podstawie jednego lub dwóch zdjęć. Nie jest pomiarem, oceną medyczną ani diagnozą, a wyniki
+  punktowe nie oceniają ani Twojego wyglądu, ani Twojego zdrowia.
 - W Twoim telefonie Ranked zapisuje wynik oceny sylwetki: datę, oszacowany procent i zakres, poziom tkanki
   tłuszczowej, mocne strony i obszary priorytetowe, uwagi treningowe dla poszczególnych regionów,
-  informację, czy było zdjęcie z tyłu, oraz Twoją rangę treningową i Power Level w tym momencie, aby można było porównać z nim następną ocenę sylwetki; a także wpis **Wartości ciała** (§2). Ocena sylwetki z konfiguracji jest zapisywana dopiero wtedy, gdy ukończysz
+  wyniki punktowe dla regionów i wartość ogólną, informację, czy było zdjęcie z tyłu, oraz Twoją rangę treningową i Power Level w tym momencie, aby można było porównać z nim następną ocenę sylwetki; a także wpis **Wartości ciała** (§2). Ocena sylwetki z konfiguracji jest zapisywana dopiero wtedy, gdy ukończysz
   konfigurację. Zdjęcia są zapisywane tylko wtedy, gdy wybierzesz **Zachowaj zdjęcie**; są wtedy
   przechowywane tak jak Twoje zdjęcia postępów (§2). Jeśli wybierzesz **Nie zachowuj**, zdjęcia nigdy
   nie są zapisywane w pamięci masowej Twojego telefonu: Ranked trzyma je tylko w pamięci aplikacji,
@@ -453,7 +496,7 @@ Co dzieje się ze zdjęciami z oceny sylwetki:
 - Funkcja serwerowa nie zapisuje zdjęć, Twojej płci ani odpowiedzi i nie zapisuje ich w swoim
   dzienniku. Jej dziennik zawiera dla każdego wywołania tylko status wyniku, czas trwania oraz
   ilość zużytego przetwarzania AI (tokeny wejściowe i wyjściowe). Nie zawiera żadnego zdjęcia,
-  żadnej płci, żadnego oszacowania, żadnych regionów i żadnych uwag, a nasza funkcja nie zapisuje w nim żadnego identyfikatora użytkownika. Niezależnie od tego dziennika platforma Supabase prowadzi własny zapis każdego żądania, a ten zapis zawiera anonimowy identyfikator użytkownika, tak jak opisano w §3.6.
+  żadnej płci, żadnego oszacowania, żadnych regionów, żadnych wyników punktowych i żadnych uwag, a nasza funkcja nie zapisuje w nim żadnego identyfikatora użytkownika. Niezależnie od tego dziennika platforma Supabase prowadzi własny zapis każdego żądania, a ten zapis zawiera anonimowy identyfikator użytkownika, tak jak opisano w §3.6.
 - Na potrzeby dziennego limitu na użytkownika i jednego łącznego dla wszystkich użytkowników
   Supabase przechowuje Twój losowy identyfikator użytkownika, datę i liczbę ocen sylwetki
   wysłanych w danym dniu; zdjęcie z przodu i zdjęcie z tyłu liczą się jako jedna ocena sylwetki. Jak długo
@@ -466,13 +509,13 @@ Cztery tygodnie po Twojej najnowszej ocenie sylwetki Ranked może przypomnieć C
 powiadomieniem, tylko jeśli już zezwoliłeś(-aś) Ranked na powiadomienia; jego treść nie podaje
 żadnej wartości dotyczącej ciała (§4). Jeśli udostępnisz swoją kartę oceny sylwetki, pokazuje ona
 Twoją rangę treningową, od ilu miesięcy bierzesz udział i Twoją serię ocen — nigdy zdjęcia,
-zakresu, poziomu tkanki tłuszczowej ani regionu — i opuszcza Twój telefon wyłącznie przez arkusz
+zakresu, poziomu tkanki tłuszczowej, wyniku punktowego ani regionu — i opuszcza Twój telefon wyłącznie przez arkusz
 udostępniania iOS, tam, gdzie wybierzesz.
 
-Zdjęcia ciała, wysyłana z nimi płeć, oszacowania, mocne strony i obszary priorytetowe oraz uwagi nie są
-wysyłane do PostHog ani RevenueCat. Jeśli udostępniasz statystyki użycia, PostHog dowiaduje się o
+Zdjęcia ciała, wysyłana z nimi płeć, oszacowania, wyniki punktowe i wartość ogólna, mocne strony i
+obszary priorytetowe oraz uwagi nie są wysyłane do PostHog ani RevenueCat. Jeśli udostępniasz statystyki użycia, PostHog dowiaduje się o
 ocenie sylwetki tylko, co wybrałeś(-aś) na stronie konfiguracji, jak ustawiłeś(-aś) swój poziom
-tkanki tłuszczowej, kiedy ocena sylwetki zostaje rozpoczęta, ukończona, nie może zostać ukończona lub zostaje usunięta (§3.1) oraz, jak w przypadku każdej części aplikacji, które z jej ekranów
+tkanki tłuszczowej, kiedy ocena sylwetki zostaje rozpoczęta, ukończona (i czy dała wyniki punktowe, nie same wyniki punktowe), nie może zostać ukończona lub zostaje usunięta (§3.1) oraz, jak w przypadku każdej części aplikacji, które z jej ekranów
 otwierasz.
 
 ---
@@ -499,8 +542,11 @@ otwierasz.
 - **Żadnego śledzenia między aplikacjami ani stronami**, żadnego identyfikatora reklamowego, żadnych
   reklam w aplikacji, żadnych danych sprzedawanych ani przekazywanych brokerom danych.
 - **Żadnego serwera powiadomień.** Przypomnienia, które Ranked może wysyłać, w tym przypomnienie o
-  następnej ocenie sylwetki (§3.7), są planowane lokalnie w telefonie; nic na ich temat nie
-  opuszcza urządzenia. Przed zaplanowaniem pierwszego z nich jesteś pytany o zgodę i możesz je w
+  następnej ocenie sylwetki (§3.7), są planowane lokalnie w telefonie, a aktywność na żywo oferty 24-godzinnej (§2) jest tworzona
+  również tam; ich teksty nigdy nie opuszczają urządzenia. Jeśli udostępniasz statystyki użycia,
+  PostHog dowiaduje się tylko, jaki ustalony rodzaj przypomnienia został zaplanowany lub otwarty,
+  oraz o szczegółach okresu próbnego wymienionych w §3.1; przypomnienie o następnej ocenie sylwetki
+  nie jest liczone. Przed zaplanowaniem pierwszego przypomnienia jesteś pytany o zgodę i możesz je w
   każdej chwili wyłączyć w Ustawieniach iOS.
 
 ---
@@ -515,7 +561,7 @@ otwierasz.
 | Dane z Apple Health (§2.1) | Twoja zgoda, której udzielasz w zezwoleniu iOS i którą możesz tam w każdej chwili wycofać. Dane są przetwarzane wyłącznie na Twoim urządzeniu. |
 | Aparat (§2.2) | Twoja prośba: sam uruchamiasz aparat i zezwalasz na niego w iOS. Obraz kodu kreskowego jest przetwarzany wyłącznie na Twoim urządzeniu. |
 | Zdjęcie posiłku i opis posiłku (§3.6) | Twoja zgoda, której udzielasz przed pierwszym zdjęciem i którą możesz w każdej chwili wycofać w Ustawieniach, zob. §8 |
-| Ocena sylwetki: oszacowanie tkanki tłuszczowej na podstawie zdjęć (§3.7) | Twoja wyraźna zgoda, której udzielasz przyciskiem **Wyślij zdjęcia do Claude**, zanim jakiekolwiek zdjęcia zostaną wysłane: podczas konfiguracji w pytaniu, zanim otworzy się aparat lub Twoja biblioteka; w aplikacji na stronie przed Twoją pierwszą oceną sylwetki (chyba że udzieliłeś(-aś) jej już podczas konfiguracji). Możesz ją wycofać w każdej chwili w Ustawieniach, zob. §8. Ponieważ zdjęcia, oszacowanie, mocne strony i obszary priorytetowe oraz uwagi treningowe dotyczą Twojego ciała, traktujemy je jako dane dotyczące zdrowia: art. 9 ust. 2 lit. a RODO; według revDSG jako wrażliwe dane osobowe (art. 6 ust. 7 lit. a revDSG). |
+| Ocena sylwetki: oszacowanie tkanki tłuszczowej na podstawie zdjęć (§3.7) | Twoja wyraźna zgoda, której udzielasz przyciskiem **Wyślij zdjęcia do Claude**, zanim jakiekolwiek zdjęcia zostaną wysłane: podczas konfiguracji w pytaniu, zanim otworzy się aparat lub Twoja biblioteka; w aplikacji na stronie przed Twoją pierwszą oceną sylwetki (chyba że udzieliłeś(-aś) jej już podczas konfiguracji). Możesz ją wycofać w każdej chwili w Ustawieniach, zob. §8. Ponieważ zdjęcia, oszacowanie, wyniki punktowe, mocne strony i obszary priorytetowe oraz uwagi treningowe dotyczą Twojego ciała, traktujemy je jako dane dotyczące zdrowia: art. 9 ust. 2 lit. a RODO; według revDSG jako wrażliwe dane osobowe (art. 6 ust. 7 lit. a revDSG). |
 
 **Obowiązują tu dwa porządki prawne, nie jeden.** Ranked jest prowadzony ze Szwajcarii, więc to
 zrewidowana szwajcarska federalna ustawa o ochronie danych (**revDSG**, obowiązująca od września
@@ -566,7 +612,8 @@ a liczba, której nikt nie jest w stanie dotrzymać, jest w polityce prywatnośc
 Zapisy zakupów RevenueCat przechowuje tak długo, jak istnieje subskrypcja i jej historia; właśnie
 tego wymaga weryfikacja subskrypcji.
 
-Wartości snu i tętna z Apple Health nie są przechowywane: znikają, gdy aplikacja zostaje zamknięta.
+Wartości snu i tętna z Apple Health nie są przechowywane: znikają, gdy aplikacja zostaje zamknięta. Sumy dzienne aktywnej energii dla **Wliczaj spalone
+kalorie** są przechowywane na Twoim urządzeniu dla 60 ostatnich dni, które je mają (§2.1).
 
 Zdjęć posiłków, opisów posiłków, zdjęć ciała, płci wysyłanej z nimi ani odpowiedzi AI nie
 przechowują funkcje serwerowe Ranked. W Twoim telefonie Ranked przechowuje tylko to, co opisują §2 i

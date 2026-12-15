@@ -8,7 +8,7 @@ permalink: /privacy/sl/
 
 # Politika zasebnosti · Calisthenics Skills – Ranked
 
-**Zadnja posodobitev: 2026-12-02**
+**Zadnja posodobitev: 2026-12-15**
 
 Ta politika opisuje, kaj Ranked zbira, kam to gre in kaj lahko glede tega storite.
 
@@ -73,7 +73,8 @@ Shranjeno v lastni podatkovni zbirki aplikacije v vašem telefonu in nikoli pren
 - Vaša prehrana, če vklopite področje prehrane: obroki in živila, ki jih zabeležite, jedilniki,
   živila, ki jih shranite ali skenirate (skeniranje se poišče, kot je opisano v §3.5), in
   prehranska dopolnila, ki jih spremljate. Cilja za kalorije in beljakovine se izračunata v vašem
-  telefonu iz vašega profila in cilja.
+  telefonu iz vašega profila in cilja ter, če vklopite **Count burned calories** (Upoštevaj porabljene kalorije),
+  iz aktivne energije iz aplikacije Apple Health (§2.1).
 - Vaši zapiski o vadbi
 
 Aplikacija te podatkovne zbirke ne izloči iz varnostne kopije vaše naprave. Če uporabljate varnostno
@@ -81,8 +82,8 @@ kopiranje v iCloud (iCloud Backup) ali varnostno kopijo prek računalnika, so va
 
 Vaše ime, profilna fotografija, začetna fotografija (pred vadbo) in fotografije napredka, fotografije
 analize telesa, ki se jih odločite obdržati, ter rezultati vaših analiz telesa (§3.7: ocenjeni
-odstotek in razpon, raven telesne maščobe, močne točke in področja za napredek ter vaš vadbeni rang
-in Power Level v tistem trenutku) se hranijo ločeno od te podatkovne zbirke, samo v tej napravi: z
+odstotek in razpon, raven telesne maščobe, močne točke in področja za napredek, točkovne ocene za posamezne regije in skupna vrednost ter vaš
+vadbeni rang in Power Level v tistem trenutku) se hranijo ločeno od te podatkovne zbirke, samo v tej napravi: z
 najmočnejšo zaščito datotek v sistemu iOS (berljive samo, dokler je naprava odklenjena), izključene iz varnostnih kopij v iCloud in prek
 računalnika ter nikoli sinhronizirane ali naložene. Vsaka fotografija se ob shranjevanju znova
 kodira, zato lokacija in drugi metapodatki izvirnika niso ohranjeni. Ker niso v varnostni kopiji, se
@@ -90,14 +91,21 @@ te fotografije in rezultati ob obnovitvi ali selitvi v novo napravo ne vrnejo.
 
 Pripomočki na vašem domačem zaslonu in zaklenjenem zaslonu prikazujejo nekaj vrednosti iz
 aplikacije, na primer vaš rang, vaš teden vadbe ali današnje kalorije in beljakovine. Preberejo jih
-iz kratkega povzetka, ki ga aplikacija hrani v vaši napravi. Ta povzetek ne vsebuje ničesar iz
-aplikacije Apple Health, nobene teže, nobene ravni telesne maščobe in nobene fotografije.
+iz kratkega povzetka, ki ga aplikacija hrani v vaši napravi. Ta povzetek ne vsebuje
+nobene teže, nobene ravni telesne maščobe, nobene fotografije in nobenih vrednosti spanja ali
+srčnega utripa. Če vklopite **Count burned calories** (Upoštevaj porabljene kalorije) (§2.1), cilj za kalorije v njem že vključuje
+aktivno energijo, ki jo je sporočil Apple Health.
+
+Dokler poteka 24-urna ponudba, jo Ranked lahko dodatno prikaže kot živo aktivnost (Live Activity)
+na zaklenjenem zaslonu in v Dynamic Island, s popustom in preostalim časom. Aplikacija jo ustvari v
+vašem telefonu; ne uporablja nobene storitve potisnih obvestil in nič o njej ne zapusti naprave.
+Žive aktivnosti za Ranked lahko izklopite v nastavitvah sistema iOS.
 
 Izbris aplikacije izbriše vse to iz naprave. Obnoviti tega ne moremo, ker tega nikoli nismo imeli.
 
 ### 2.1 Apple Health (samo branje)
 
-Ranked lahko iz aplikacije Apple Health bere dve vrsti podatkov. Pred tem od sistema iOS zahteva
+Ranked lahko iz aplikacije Apple Health bere tri vrste podatkov. Pred tem od sistema iOS zahteva
 vaše dovoljenje in v Apple Health ničesar ne zapisuje.
 
 - **Vaše številke, med nastavitvijo.** Če se na zaslonu za vaše številke dotaknete **Import from Apple Health** (Uvozi iz Apple Health), Ranked zahteva dovoljenje za branje vašega datuma rojstva,
@@ -110,10 +118,18 @@ vaše dovoljenje in v Apple Health ničesar ne zapisuje.
   skupaj z oceno regeneracije, ki se izračuna v vašem telefonu. Te vrednosti se hranijo samo v
   pomnilniku aplikacije, medtem ko teče: Ranked jih ne shranjuje, pripomočki pa jih ne prikazujejo.
   Dokler je stikalo izklopljeno, se ne bere nič.
+- **Aktivna energija, za vaš cilj za kalorije.** Če vklopite **Count burned calories** (Upoštevaj porabljene kalorije) — med nastavitvijo,
+  na strani prehrane ali v nastavitvah prehrane —, Ranked zahteva dovoljenje za branje vaše aktivne
+  energije. Prebere vsoto za vsak dan, ki ga prikazuje področje prehrane, in jo prišteje cilju za
+  kalorije tistega dne, ki nato izhaja iz najnižje ravni aktivnosti. Ranked te dnevne vsote hrani v
+  vašem telefonu, v nastavitvah aplikacije, za zadnjih 60 dni, ki jo imajo; nastavitve aplikacije so
+  del varnostne kopije vaše naprave. Dokler je stikalo izklopljeno, se ne bere nič. Izklop že
+  shranjenih vsot ne izbriše; izbrišeta jih *Delete local training data* in izbris aplikacije.
 
 Ranked podatkov iz aplikacije Apple Health ne pošilja ne nam, ne analitični storitvi, ne nikomur
 drugemu in jih ne shranjuje v iCloud. Dostop lahko kadar koli umaknete v aplikaciji Zdravje (Health)
-(Profil ▸ Aplikacije ▸ Ranked; Profile ▸ Apps ▸ Ranked), branje pa lahko izklopite v Settings ▸ Apple Health.
+(Profil ▸ Aplikacije ▸ Ranked; Profile ▸ Apps ▸ Ranked), branje pa lahko izklopite v Settings ▸ Apple Health in, za aktivno
+energijo, s stikalom **Count burned calories** (Upoštevaj porabljene kalorije).
 
 ### 2.2 Kamera
 
@@ -171,14 +187,25 @@ Aplikacija mu pošilja stalen seznam dogodkov:
 - kdaj se je vaš rang spremenil in katera spretnost ga je sprožila;
 - kdaj ste zaključili stopnjo — katera spretnost, katera stopnja in ali je izhajala iz zabeleženega
   niza, naknadno vnesene vadbe ali ročne uveljavitve;
+- kdaj potrdite **Rank test** (Test ranga): katera spretnost in katera stopnja, ali število, ki ste
+  ga vnesli, šteje ponovitve ali sekunde, to število, iz tega izhajajoči rang, ali je test stopnjo
+  zaključil in ali ste uporabili dodatno obremenitev; in kdaj začnete deliti kartico testa ranga
+  (samo stopnjo, rang in obliko kartice);
 - kdaj izberete načrt vadbe (samo število vadbenih dni na teden in vaj) in kdaj odprete vadbeno sejo
   (samo ali se nadaljuje, od kod ste jo odprli in število predpisanih vaj);
 - katere zaslone in funkcije odprete ter kdaj se vadba v živo začne, konča ali prekine. Ti dogodki
   vadbe vključujejo pretečene sekunde, število zabeleženih nizov, število različnih uporabljenih
   spretnosti in ali je šlo za vašo prvo zaključeno vadbo v živo. Ne vključujejo posameznih imen vaj,
   ponovitev, izdrž, dodatnih obremenitev ali zapiskov;
-- kako uporabljate analizo telesa in področje prehrane, brez kakršne koli vrednosti: kdaj se analiza telesa začne in zaključi (samo ali s fotografijami ali ročno ter koliko časa je trajala), ni mogla biti dokončana (samo stalna vrsta razloga, na primer brez omrežja, današnja omejitev ali neuspešno shranjevanje) ali se izbriše — analiza s fotografijami se šteje šele, ko ste privolili v analizo fotografij, zavrnitev pa o fotografijah ne pošlje ničesar; kdaj se zabeleži hrana, na kakšen način (iskanje, črtna koda, fotografija, opis, vneseno besedilo, ročno, iz vaših nedavnih, pogostih ali lastnih živil ali ponovljeno od včeraj) in koliko vnosov, nikoli katera hrana ali koliko; kdaj iskanje, črtna koda ali fotografija ni ničesar našla ali ni uspela (samo stalna vrsta razloga); kdaj spremenite, kaj jeste, ali svoj prehranski poudarek, v nastavitvah ali na področju prehrane (samo to in kje, ne kaj); in kdaj spremenite svoj cilj (samo vrsta cilja, vrsta telesnega cilja in ime ciljne podobe);
-- kdaj iOS prikaže vprašanje za obvestila ali Apple Health, od kod v aplikaciji je bilo zastavljeno (na primer iz nastavitve, iz nastavitev ali iz opomnika) in, pri obvestilih, ali ste jih dovolili (iOS aplikacijam ne pove, ali je bilo branje podatkov Apple Health dovoljeno), kdaj vklopite ali izklopite opomnik in kdaj spremenite jezik aplikacije (iz katerega v katerega).
+- kako uporabljate analizo telesa in področje prehrane, brez kakršne koli vrednosti: kdaj se analiza telesa začne in zaključi (samo ali s fotografijami ali ročno, koliko časa je trajala in ali je prinesla točkovne ocene, nikoli samih točkovnih ocen), ni mogla biti dokončana (samo stalna vrsta razloga, na primer brez omrežja, današnja omejitev ali neuspešno shranjevanje) ali se izbriše — analiza s fotografijami se šteje šele, ko ste privolili v analizo fotografij, zavrnitev pa o fotografijah ne pošlje ničesar; kdaj se zabeleži hrana, na kakšen način (iskanje, črtna koda, fotografija, opis, vneseno besedilo, ročno, iz vaših nedavnih, pogostih ali lastnih živil ali ponovljeno od včeraj) in koliko vnosov, nikoli katera hrana ali koliko; kdaj iskanje, črtna koda ali fotografija ni ničesar našla ali ni uspela (samo stalna vrsta razloga); kdaj spremenite, kaj jeste, ali svoj prehranski poudarek, v nastavitvah ali na področju prehrane (samo to in kje, ne kaj); in kdaj spremenite svoj cilj (samo vrsta cilja, vrsta telesnega cilja in ime ciljne podobe);
+- kdaj iOS prikaže vprašanje za obvestila ali Apple Health, od kod v aplikaciji je bilo zastavljeno (na primer iz nastavitve, iz nastavitev ali iz opomnika) in, pri obvestilih, ali ste jih dovolili (iOS aplikacijam ne pove, ali je bilo branje podatkov Apple Health dovoljeno), kdaj vklopite ali izklopite opomnik in kdaj spremenite jezik aplikacije (iz katerega v katerega);
+- katera od stalnih vrst opomnikov aplikacije je bila načrtovana v vašem telefonu (na primer
+  opomnik na nedokončano nastavitev, na 24-urno ponudbo, na vašo prvo vadbo, na vaša prehranska
+  dopolnila ali na konec preizkusnega obdobja) in kdaj enega od njih odprete z dotikom — samo
+  njegova vrsta, nikoli njegovo besedilo; opomnik na naslednjo analizo telesa se ne šteje. Med
+  preizkusnim obdobjem tudi kdaj je bil eden od njegovih dveh opomnikov (prva vadba, konec
+  preizkusnega obdobja) načrtovan ali odprt in kateri dan preizkusnega obdobja ste zaključili svojo
+  prvo vadbo.
 
 Programska oprema PostHog v aplikaciji vsakemu dogodku doda tudi običajne tehnične podatke — na
 primer model vaše naprave, različico sistema iOS, različico aplikacije, jezik in časovni pas.
@@ -199,8 +226,9 @@ dogodkov: Ranked ga pri PostHogu ne nastavi kot lastnost profila. *Delete local 
 **Česa ni zraven:** nobenega imena, nobenih kontaktnih podatkov iz obrazca za povratne informacije,
 nobenega identifikatorja računa Apple, nobene starosti, spola, višine ali telesne teže, nobenih
 podatkov iz aplikacije Apple Health, nobenih fotografij, nobene ocene telesne maščobe, nobenih
-močnih točk, področij za napredek ali opomb iz analize telesa, nobenih opisov obrokov, nobenih vnosov o
-prehrani in nobenih posameznih vnosov vadbe.
+točkovnih ocen, močnih točk, področij za napredek ali opomb iz analize telesa, nobenih opisov obrokov,
+nobenih vnosov o prehrani in nobenih posameznih vnosov vadbe (potrjen test ranga pošlje eno število,
+ki ste ga vnesli zanj, kot je navedeno zgoraj).
 
 **Kako se dogodki združujejo:** Potem ko se odločite deliti podatke o uporabi, PostHog v vaši
 napravi ustvari trajen naključen identifikator in dogodke združuje pod njim. Če se strinjate tudi s
@@ -306,14 +334,17 @@ pošlje šele, ko se dotaknete **Send photo** (Pošlji fotografijo). Če se dota
 Brez te privolitve opis nikoli ne zapusti vašega telefona: Ranked ga prebere z lastnim seznamom
 živil v napravi. S to privolitvijo se opis pošlje, ko se dotaknete **Analyze** (Analiziraj). Na
 seznamu prepoznanih živil lahko tudi popravite stavek, ki opisuje, kaj je bilo prepoznano, in ga
-znova pošljete kot opis (**Analyze again**, Znova analiziraj).
+znova pošljete (**Analyze again**, Znova analiziraj). Po opisu se popravljeni stavek pošlje kot opis.
+Po fotografiji se ista fotografija znova pošlje skupaj s popravljenim stavkom, tako da se živila
+vzamejo iz vašega stavka, količine pa iz fotografije.
 
 Kaj se zgodi s fotografijo obroka ali opisom obroka:
 
 - Ranked fotografijo v vašem telefonu pomanjša (največ 1.024 slikovnih pik na daljši stranici) in jo
   pretvori v novo sliko brez lokacije in drugih metapodatkov. Ranked fotografije v vašem telefonu ne
   shranjuje. Iz opisa Ranked odstrani nadzorne znake in pošlje največ prvih 500 znakov.
-- Aplikacija fotografijo ali opis skupaj z jezikom aplikacije (na primer „de-CH") pošlje strežniški
+- Aplikacija pošlje fotografijo, opis ali fotografijo z vašim popravljenim stavkom skupaj z jezikom
+  aplikacije (na primer „de-CH") strežniški
   funkciji aplikacije Ranked pri storitvi **Supabase** (`food-scan`). Za to se aplikacija v
   Supabase prijavi anonimno, z naključnim ID-jem uporabnika, ki ga ustvari
   Supabase. To ni račun: ne vsebuje imena, e-poštnega naslova ali računa Apple. Prijava je shranjena
@@ -323,10 +354,10 @@ Kaj se zgodi s fotografijo obroka ali opisom obroka:
   po navedbah Supabase se funkcija, vezana na regijo, ne premakne v drugo regijo, niti med izpadom.
   Tudi podatkovna zbirka Supabase, v kateri so spodaj opisani števci in anonimni ID uporabnika, je
   v Frankfurtu.
-- Strežniška funkcija iz Frankfurta fotografijo ali opis in jezik posreduje družbi **Anthropic** in
-  njenemu modelu umetne inteligence Claude, s stalnim navodilom, naj našteje živila in pijače ter
-  oceni njihovo težo v gramih in njihove hranilne vrednosti. Anthropic prejme fotografijo ali opis in
-  jezik, ne pa vašega ID-ja uporabnika, vašega omrežnega naslova ali drugih podatkov iz aplikacije
+- Strežniška funkcija iz Frankfurta posreduje to, kar je poslala aplikacija (fotografijo, opis ali
+  oboje), in jezik družbi **Anthropic** in njenemu modelu umetne inteligence Claude, s stalnim
+  navodilom, naj našteje živila in pijače ter oceni njihovo težo v gramih in njihove hranilne
+  vrednosti. Anthropic prejme fotografijo, opis ali oboje in jezik, ne pa vašega ID-ja uporabnika, vašega omrežnega naslova ali drugih podatkov iz aplikacije
   Ranked.
 - Anthropic odgovori z imeni živil v vašem jeziku in v angleščini, ocenjenimi grami, vrednostjo
   zaupanja, ocenjenimi hranilnimi vrednostmi na 100 g, podatkom, ali je živilo jed, del jedi ali
@@ -360,8 +391,9 @@ skenirajte črtno kodo ali jo opišite brez zgornje privolitve.
 ### 3.7 Analiza telesa: ocena telesne maščobe iz fotografij (Supabase in Anthropic)
 
 Analiza telesa („Body check") oceni vašo telesno maščobo iz fotografije vašega telesa od spredaj in, če želite,
-druge fotografije od zadaj ter med šestimi telesnimi regijami (ramena, prsi, hrbet, roke, trebuh in
-noge) navede dve močni točki in dve področji za napredek. Opravite jo lahko med nastavitvijo, preden
+druge fotografije od zadaj, za vsako od šestih telesnih regij (ramena, prsi, hrbet, roke, trebuh in
+noge), ki jih fotografije dovolj dobro kažejo, poda ocenjeno točkovno oceno od 0 do 100 ter med njimi
+navede močne točke in področja za napredek. Opravite jo lahko med nastavitvijo, preden
 izberete svojo začetno raven telesne maščobe, in pozneje v aplikaciji, kjer Ranked vsake štiri tedne
 predlaga novo analizo. Ponudi se samo, če je starost, ki ste jo navedli med nastavitvijo, 18 let ali
 več. Je neobvezna: med nastavitvijo se lahko dotaknete **Later** (Pozneje), **No** (Ne) ali
@@ -414,25 +446,34 @@ Kaj se zgodi s fotografijami analize telesa:
   njenemu modelu umetne inteligence Claude, s stalnim navodilom, naj presodi samo vidno sestavo
   telesa, oceni odstotek telesne maščobe ter navede dve najbolj razviti regiji in dve regiji, v
   katerih bi vadba prinesla najbolj vidno razliko, vsako v primerjavi s preostankom istega telesa,
-  ne da bi presojala videz in ne da bi vas primerjala z drugimi ljudmi. Brez fotografije od zadaj se
-  hrbet ne presoja. Če spola niste navedli, strežniška funkcija storitvi Claude sporoči „male", ker
+  in vsaki regiji, ki jo lahko presodi, dodeli točkovno oceno od 0 do 100 za njen vidni mišični
+  razvoj kot stanje vadbe, ne da bi presojala videz ali zdravje in ne da bi vas primerjala z drugimi
+  ljudmi. Brez fotografije od zadaj se hrbet ne presoja; noge se presojajo samo, če jih fotografija
+  kaže dovolj nepokrite. Če spola niste navedli, strežniška funkcija storitvi Claude sporoči „male", ker
   je bila ocena preizkušena samo tako; ta vrednost ne izvira od vas. Anthropic prejme fotografije in
   ta podatek, ne pa vašega ID-ja uporabnika, vašega omrežnega naslova, vaše starosti, višine ali teže
   ali drugih podatkov iz aplikacije Ranked. Fotografije se ne uporabljajo za vašo identifikacijo.
 - Anthropic odgovori z ocenjenim odstotkom telesne maščobe in razponom, dvema močnima točkama in
-  dvema področjema za napredek ter za vsako regijo, ki jo je lahko videl, s kratko vadbeno opombo,
-  izbrano s stalnega seznama (kako razvita je regija v primerjavi s preostankom istega telesa in
-  naslednji vadbeni poudarek, na primer „zadnje rame"), ali s podatkom, da fotografije ne kažejo
-  dovolj. Strežniška funkcija posreduje naprej samo odgovore, ki se držijo tega stalnega seznama;
-  besede, ki jih berete, so besede same aplikacije. Ranked vam prikaže razpon, raven telesne
-  maščobe, če ste navedli spol, ter regije in njihove opombe z besedami — nikoli ocene v točkah,
-  stopnje ali števila za posamezno regijo. Med nastavitvijo raven potrdite ali izberete drugo. Če
-  odgovor regij ali opomb ne navede jasno, Ranked ne prikaže nobene.
-- Rezultat je groba ocena umetne inteligence iz ene ali dveh fotografij. Ni meritev, ni zdravstvena
-  ocena in ni diagnoza.
+  dvema področjema za napredek, točkovno oceno od 0 do 100 za vsako regijo, ki jo je lahko presodil,
+  ter za vsako regijo, ki jo je lahko videl, s kratko vadbeno opombo, izbrano s stalnega seznama
+  (kako razvita je regija v primerjavi s preostankom istega telesa in naslednji vadbeni poudarek, na
+  primer „zadnje rame"), ali s podatkom, da fotografije ne kažejo dovolj. Strežniška funkcija
+  posreduje naprej samo opombe, ki se držijo tega stalnega seznama, in samo cele točkovne ocene od 0
+  do 100 za regije, ki se smejo presojati, ter doda skupno vrednost: povprečje teh točkovnih ocen.
+  Besede, ki jih berete, so besede same aplikacije. Ranked vam prikaže razpon, raven telesne
+  maščobe, če ste navedli spol, regije in njihove opombe z besedami ter, če so se točkovne ocene
+  vrnile, točkovno oceno za posamezno regijo in skupno vrednost (**Body score** (Telesna ocena)):
+  kot šestkotnik, kot vaši dve najnižji regiji (**Your gaps** (Vaše vrzeli)), kot napoved za
+  naslednje tedne, ki se izračuna v vašem telefonu, in v primerjavi z vašo prejšnjo analizo. Pri
+  točkovnih ocenah za vsaj tri regije Ranked močne točke in področja za napredek izpelje iz točkovnih
+  ocen v vašem telefonu: najvišja regija in dve najnižji. Med nastavitvijo raven potrdite ali
+  izberete drugo. Če odgovor regij ali opomb ne navede jasno, Ranked ne prikaže nobene.
+- Rezultat, vključno s točkovnimi ocenami in skupno vrednostjo, je groba ocena umetne inteligence iz
+  ene ali dveh fotografij. Ni meritev, ni zdravstvena ocena in ni diagnoza, točkovne ocene pa ne
+  ocenjujejo ne vašega videza ne vašega zdravja.
 - Ranked v vašem telefonu shrani rezultat analize: datum, ocenjeni odstotek in razpon, raven
   telesne maščobe, močne točke in področja za napredek, vadbene opombe za posamezne regije,
-  podatek, ali je bila fotografija od zadaj, ter vaš vadbeni rang in Power Level v tistem trenutku, da je mogoče naslednjo analizo primerjati z
+  točkovne ocene za posamezne regije in skupno vrednost, podatek, ali je bila fotografija od zadaj, ter vaš vadbeni rang in Power Level v tistem trenutku, da je mogoče naslednjo analizo primerjati z
   njim; poleg tega še vnos **Body values** (Telesne vrednosti) (§2). Analiza iz nastavitve se shrani šele, ko nastavitev
   zaključite. Fotografije se shranijo samo, če izberete **Keep photo** (Obdrži fotografijo); takrat
   se hranijo enako kot vaše fotografije napredka (§2). Če izberete **Don’t keep** (Ne obdrži), se
@@ -445,7 +486,7 @@ Kaj se zgodi s fotografijami analize telesa:
   zapustile, se lahko še vedno analizirajo, vendar Ranked odgovor zavrže.
 - Strežniška funkcija fotografij, vašega spola ali odgovora ne shranjuje in jih ne zapisuje v svoj
   dnevnik. Njen dnevnik za vsak klic vsebuje samo stanje rezultata, trajanje in porabljeno količino
-  obdelave z umetno inteligenco (žetone za vnos in izpis). Ne vsebuje fotografije, spola, ocene, regij in opomb, naša funkcija pa vanj ne zapisuje ID-ja uporabnika. Ločeno od tega dnevnika platforma Supabase hrani lasten zapis vsake zahteve in ta zapis vsebuje anonimni ID uporabnika, kot je opisano v §3.6.
+  obdelave z umetno inteligenco (žetone za vnos in izpis). Ne vsebuje fotografije, spola, ocene, regij, točkovnih ocen in opomb, naša funkcija pa vanj ne zapisuje ID-ja uporabnika. Ločeno od tega dnevnika platforma Supabase hrani lasten zapis vsake zahteve in ta zapis vsebuje anonimni ID uporabnika, kot je opisano v §3.6.
 - Za dnevno omejitev na uporabnika in eno za vse uporabnike Supabase shrani vaš naključni ID
   uporabnika, datum in število analiz telesa, poslanih tisti dan; fotografija od spredaj in
   fotografija od zadaj štejeta kot ena analiza. Kako dolgo se ti števci hranijo, je opisano v §7.
@@ -456,12 +497,12 @@ Kaj se zgodi s fotografijami analize telesa:
 vendar samo, če ste aplikaciji Ranked obvestila že dovolili; njegovo besedilo ne navaja nobene
 telesne vrednosti (§4). Če delite svojo kartico analize telesa, ta prikazuje vaš vadbeni rang,
 koliko mesecev že sodelujete, in vaš niz analiz — nikoli fotografije, razpona, ravni telesne
-maščobe ali regije — in vaš telefon zapusti samo prek lista za deljenje sistema iOS, tja, kamor
+maščobe, točkovne ocene ali regije — in vaš telefon zapusti samo prek lista za deljenje sistema iOS, tja, kamor
 izberete.
 
-Fotografije telesa, vaš spol, poslan z njimi, ocene, močne točke in področja za napredek ter opombe se ne
-pošiljajo družbama PostHog ali RevenueCat. Če delite statistiko uporabe, PostHog o analizi telesa izve
-samo, kaj ste izbrali na strani nastavitve, kako ste določili svojo raven telesne maščobe, kdaj se analiza začne, zaključi, ni mogla biti dokončana ali izbriše (§3.1)
+Fotografije telesa, vaš spol, poslan z njimi, ocene, točkovne ocene in skupna vrednost, močne točke
+in področja za napredek ter opombe se ne pošiljajo družbama PostHog ali RevenueCat. Če delite statistiko uporabe, PostHog o analizi telesa izve
+samo, kaj ste izbrali na strani nastavitve, kako ste določili svojo raven telesne maščobe, kdaj se analiza začne, zaključi (in ali je prinesla točkovne ocene, ne točkovnih ocen), ni mogla biti dokončana ali izbriše (§3.1)
 in, tako kot za vsak del aplikacije, katere njene zaslone odprete.
 
 ---
@@ -487,9 +528,11 @@ in, tako kot za vsak del aplikacije, katere njene zaslone odprete.
 - **Brez sledenja po aplikacijah ali spletnih straneh**, brez oglaševalskega identifikatorja, brez
   oglaševanja v aplikaciji, brez podatkov, prodanih ali izročenih posrednikom s podatki.
 - **Brez strežnika za potisna obvestila.** Opomniki, ki jih Ranked lahko pošlje, vključno z
-  opomnikom na naslednjo analizo telesa (§3.7), se načrtujejo lokalno v vašem telefonu; nič o njih
-  ne zapusti naprave. Pred prvim vas aplikacija vpraša, izklopite
-  pa jih lahko kadar koli v Nastavitvah sistema iOS.
+  opomnikom na naslednjo analizo telesa (§3.7), se načrtujejo lokalno v vašem telefonu, tam pa se ustvari tudi živa aktivnost
+  24-urne ponudbe (§2); njihova besedila naprave nikoli ne zapustijo. Če delite statistiko uporabe,
+  PostHog izve samo, katera stalna vrsta opomnika je bila načrtovana ali odprta, in podrobnosti o
+  preizkusnem tednu, navedene v §3.1; opomnik na naslednjo analizo telesa se ne šteje. Pred prvim
+  opomnikom vas aplikacija vpraša, izklopite pa jih lahko kadar koli v Nastavitvah sistema iOS.
 
 ---
 
@@ -503,7 +546,7 @@ in, tako kot za vsak del aplikacije, katere njene zaslone odprete.
 | Podatki iz aplikacije Apple Health (§2.1) | Vaša privolitev, ki jo date v dovoljenju sistema iOS in jo tam lahko kadar koli umaknete. Podatki se obdelujejo samo v vaši napravi. |
 | Kamera (§2.2) | Vaša zahteva: kamero zaženete sami in jo dovolite v sistemu iOS. Slika črtne kode se obdela samo v vaši napravi. |
 | Fotografija obroka in opis obroka (§3.6) | Vaša privolitev, ki jo date pred prvo fotografijo in jo lahko kadar koli umaknete v Settings (Nastavitvah), glejte §8 |
-| Analiza telesa: ocena telesne maščobe iz fotografij (§3.7) | Vaša izrecna privolitev, ki jo date s **Send photos to Claude** (Pošlji fotografije storitvi Claude), preden se pošlje katera koli fotografija: med nastavitvijo v vprašanju, preden se odpre kamera ali vaša knjižnica; v aplikaciji na strani pred vašo prvo analizo (razen če ste jo že dali med nastavitvijo). Umaknete jo lahko kadar koli v Settings (Nastavitvah), glej §8. Ker se fotografije, ocena, močne točke in področja za napredek ter vadbene opombe nanašajo na vaše telo, jih obravnavamo kot podatke o zdravju: člen 9(2)(a) GDPR; po revDSG kot občutljive osebne podatke (člen 6(7)(a) revDSG). |
+| Analiza telesa: ocena telesne maščobe iz fotografij (§3.7) | Vaša izrecna privolitev, ki jo date s **Send photos to Claude** (Pošlji fotografije storitvi Claude), preden se pošlje katera koli fotografija: med nastavitvijo v vprašanju, preden se odpre kamera ali vaša knjižnica; v aplikaciji na strani pred vašo prvo analizo (razen če ste jo že dali med nastavitvijo). Umaknete jo lahko kadar koli v Settings (Nastavitvah), glej §8. Ker se fotografije, ocena, točkovne ocene, močne točke in področja za napredek ter vadbene opombe nanašajo na vaše telo, jih obravnavamo kot podatke o zdravju: člen 9(2)(a) GDPR; po revDSG kot občutljive osebne podatke (člen 6(7)(a) revDSG). |
 
 **Tu veljata dva pravna reda, ne eden.** Ranked se upravlja iz Švice, zato to obdelavo ureja
 prenovljeni švicarski zvezni zakon o varstvu podatkov (**revDSG**, v veljavi od septembra 2023).
@@ -552,7 +595,8 @@ Zapise o nakupih RevenueCat hrani toliko časa, kolikor obstajata naročnina in 
 prav to zahteva preverjanje naročnine.
 
 Vrednosti spanja in srčnega utripa iz aplikacije Apple Health se ne hranijo: izginejo, ko se
-aplikacija zapre.
+aplikacija zapre. Dnevne vsote aktivne energije za **Count burned calories** (Upoštevaj porabljene kalorije) se hranijo v vaši
+napravi za zadnjih 60 dni, ki jo imajo (§2.1).
 
 Fotografij obrokov, opisov obrokov, fotografij telesa, spola, poslanega z njimi, in odgovorov
 umetne inteligence ne hranijo strežniške funkcije aplikacije Ranked. V vašem telefonu Ranked hrani

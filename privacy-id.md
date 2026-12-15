@@ -7,7 +7,7 @@ permalink: /privacy/id/
 
 # Kebijakan Privasi · Calisthenics Skills – Ranked
 
-**Terakhir diperbarui: 2026-12-02**
+**Terakhir diperbarui: 2026-12-15**
 
 Kebijakan ini menjelaskan data apa yang dikumpulkan Ranked, ke mana data tersebut dikirim, dan apa yang dapat Anda lakukan.
 
@@ -66,7 +66,8 @@ Disimpan di basis data aplikasi pada ponsel Anda dan tidak pernah dikirim:
   seperti "Terdefinisi", bukan persentase hasil pengukuran.
 - Nutrisi Anda, jika Anda mengaktifkan bagian nutrisi: makanan dan hidangan yang Anda catat, rencana makan, makanan
   yang Anda simpan atau pindai (pemindaian dicari seperti pada §3.5), dan suplemen yang Anda lacak. Target kalori dan
-  protein dihitung di ponsel Anda dari profil dan tujuan Anda.
+  protein dihitung di ponsel Anda dari profil dan tujuan Anda dan, jika Anda mengaktifkan
+  **Hitung kalori terbakar**, dari energi aktif dari Apple Health (§2.1).
 - Catatan latihan Anda
 
 Aplikasi tidak mengecualikan basis data ini dari cadangan perangkat Anda. Jika Anda memakai iCloud Backup atau
@@ -75,7 +76,7 @@ kembali saat Anda memulihkannya — sesuai ketentuan Apple, bukan ketentuan kami
 
 Nama, foto profil, foto awal (sebelum) dan foto progres Anda, foto cek tubuh yang Anda pilih untuk disimpan,
 dan hasil cek tubuh Anda (§3.7: perkiraan persentase dan rentangnya, tingkat lemak tubuh, keunggulan dan
-area fokus, serta peringkat latihan dan Power Level Anda pada saat itu) disimpan terpisah dari basis data tersebut,
+area fokus, skor per wilayah dan nilai keseluruhan, serta peringkat latihan dan Power Level Anda pada saat itu) disimpan terpisah dari basis data tersebut,
 hanya di perangkat ini: dengan perlindungan berkas terkuat iOS (hanya dapat dibaca saat
 perangkat tidak terkunci), dikecualikan dari cadangan iCloud dan komputer, serta tidak pernah disinkronkan atau diunggah.
 Setiap foto dienkode ulang saat disimpan, sehingga lokasi dan metadata lain dari foto asli tidak
@@ -84,15 +85,21 @@ ke perangkat baru.
 
 Widget di Layar Utama dan Layar Kunci menampilkan beberapa nilai dari aplikasi, misalnya
 peringkat, minggu latihan, atau kalori dan protein hari ini. Widget membacanya dari ringkasan singkat
-yang disimpan aplikasi di perangkat Anda. Ringkasan ini tidak berisi apa pun dari Apple Health, tidak ada berat badan,
-tidak ada tingkat lemak tubuh, dan tidak ada foto.
+yang disimpan aplikasi di perangkat Anda. Ringkasan ini tidak berisi berat badan, tingkat lemak tubuh,
+foto, maupun nilai tidur atau detak jantung. Jika Anda mengaktifkan **Hitung kalori terbakar** (§2.1), target
+kalori di dalamnya sudah mencakup energi aktif yang dilaporkan Apple Health.
+
+Selama penawaran 24 jam berlangsung, Ranked juga dapat menampilkannya sebagai Aktivitas Langsung di Layar
+Kunci dan di Dynamic Island, dengan diskon dan sisa waktunya. Aplikasi membuatnya di ponsel Anda; aplikasi
+tidak menggunakan layanan push, dan tidak ada informasi tentangnya yang meninggalkan perangkat. Anda dapat
+mematikan Aktivitas Langsung untuk Ranked di Pengaturan iOS.
 
 Menghapus aplikasi akan menghapus semua data ini dari perangkat. Kami tidak dapat memulihkannya, karena kami tidak pernah
 memilikinya.
 
 ### 2.1 Apple Health (hanya baca)
 
-Ranked dapat membaca dua jenis data dari Apple Health. Ranked meminta izin Anda terlebih dahulu melalui iOS, dan
+Ranked dapat membaca tiga jenis data dari Apple Health. Ranked meminta izin Anda terlebih dahulu melalui iOS, dan
 tidak menulis apa pun ke Apple Health.
 
 - **Angka Anda, saat penyiapan.** Jika Anda mengetuk **Impor dari app Kesehatan** pada layar untuk angka Anda,
@@ -104,10 +111,19 @@ tidak menulis apa pun ke Apple Health.
   minggu terakhir dan menampilkannya, bersama perkiraan pemulihan yang dihitung di ponsel Anda.
   Nilai-nilai ini hanya disimpan di memori aplikasi selama aplikasi berjalan: Ranked tidak menyimpannya, dan
   widget tidak menampilkannya. Selama sakelar nonaktif, tidak ada yang dibaca.
+- **Energi aktif, untuk target kalori Anda.** Jika Anda mengaktifkan **Hitung kalori terbakar** — saat
+  penyiapan, di halaman nutrisi, atau di pengaturan nutrisi — Ranked meminta untuk membaca energi aktif
+  Anda. Ranked membaca total untuk setiap hari yang ditampilkan bagian nutrisi dan menambahkannya ke target
+  kalori hari itu, yang kemudian dimulai dari tingkat aktivitas terendah. Ranked menyimpan total harian ini
+  di ponsel Anda, di pengaturan aplikasi, untuk 60 hari terbaru yang memilikinya; pengaturan aplikasi
+  menjadi bagian dari cadangan perangkat Anda. Selama sakelar nonaktif, tidak ada yang dibaca.
+  Menonaktifkannya tidak menghapus total yang sudah tersimpan; *Hapus data latihan lokal* dan menghapus
+  aplikasi akan menghapusnya.
 
 Ranked tidak mengirim data Apple Health apa pun kepada kami, ke layanan analitik, atau kepada pihak lain,
 dan tidak menyimpannya di iCloud. Anda dapat mencabut akses kapan saja di aplikasi Kesehatan
-(Profil ▸ Aplikasi ▸ Ranked) (Profile ▸ Apps ▸ Ranked), dan Anda dapat menonaktifkan pembacaan di Pengaturan ▸ App Kesehatan.
+(Profil ▸ Aplikasi ▸ Ranked) (Profile ▸ Apps ▸ Ranked), dan Anda dapat menonaktifkan pembacaan di Pengaturan ▸ App Kesehatan dan, untuk energi aktif, dengan
+**Hitung kalori terbakar**.
 
 ### 2.2 Kamera
 
@@ -163,6 +179,10 @@ mengirimkan daftar peristiwa yang tetap kepadanya:
 - saat peringkat Anda berubah, dan keterampilan mana yang memicunya;
 - saat Anda menyelesaikan suatu tahap — keterampilan mana, tahap mana, dan apakah berasal dari set yang dicatat, latihan
   yang diisi belakangan, atau klaim manual;
+- saat Anda mengonfirmasi **Tes peringkat**: keterampilan dan tahap mana, apakah angka yang Anda ketik
+  menghitung repetisi atau detik, angka itu, peringkat yang dihasilkan, apakah tes itu menyelesaikan tahap
+  dan apakah Anda memakai beban tambahan; dan saat Anda mulai membagikan kartu tes peringkat (hanya tahap,
+  peringkat, dan format kartu);
 - saat Anda memilih rencana latihan (hanya jumlah hari latihan per minggu dan latihan) dan
   saat Anda membuka sesi latihan (hanya apakah dilanjutkan, dari mana Anda membukanya, dan
   jumlah latihan yang direncanakan);
@@ -170,10 +190,16 @@ mengirimkan daftar peristiwa yang tetap kepadanya:
   Peristiwa latihan ini mencakup detik yang berlalu, jumlah set yang dicatat, jumlah
   keterampilan berbeda yang digunakan, dan apakah ini latihan langsung pertama Anda yang selesai. Peristiwa ini tidak mencakup
   nama latihan individual, repetisi, durasi tahan, beban tambahan, atau catatan;
-- cara Anda menggunakan cek tubuh dan bagian nutrisi, tanpa nilai apa pun: saat cek tubuh dimulai dan selesai (hanya apakah dengan foto atau secara manual, dan berapa lama prosesnya), tidak dapat diselesaikan (hanya jenis alasan yang tetap, seperti tidak ada jaringan, batas hari ini, atau penyimpanan yang gagal), atau dihapus — cek dengan foto hanya dihitung setelah Anda menyetujui analisis foto, dan penolakan tidak mengirim apa pun tentang foto; saat makanan dicatat, dengan cara apa (pencarian, barcode, foto, deskripsi, teks yang diketik, secara manual, dari makanan terbaru, sering, atau milik Anda sendiri, atau diulang dari kemarin) dan berapa banyak entri, tidak pernah makanan apa atau berapa banyak; saat pencarian, barcode, atau foto tidak menemukan apa pun atau gagal (hanya jenis alasan yang tetap); saat Anda mengubah apa yang Anda makan atau fokus nutrisi Anda, di pengaturan atau di bagian nutrisi (hanya itu dan di mana, bukan apa); dan saat Anda mengubah tujuan Anda (hanya jenis tujuan, jenis tujuan tubuh, dan nama gambaran target);
+- cara Anda menggunakan cek tubuh dan bagian nutrisi, tanpa nilai apa pun: saat cek tubuh dimulai dan selesai (hanya apakah dengan foto atau secara manual, berapa lama prosesnya, dan apakah menghasilkan skor, tidak pernah skornya), tidak dapat diselesaikan (hanya jenis alasan yang tetap, seperti tidak ada jaringan, batas hari ini, atau penyimpanan yang gagal), atau dihapus — cek dengan foto hanya dihitung setelah Anda menyetujui analisis foto, dan penolakan tidak mengirim apa pun tentang foto; saat makanan dicatat, dengan cara apa (pencarian, barcode, foto, deskripsi, teks yang diketik, secara manual, dari makanan terbaru, sering, atau milik Anda sendiri, atau diulang dari kemarin) dan berapa banyak entri, tidak pernah makanan apa atau berapa banyak; saat pencarian, barcode, atau foto tidak menemukan apa pun atau gagal (hanya jenis alasan yang tetap); saat Anda mengubah apa yang Anda makan atau fokus nutrisi Anda, di pengaturan atau di bagian nutrisi (hanya itu dan di mana, bukan apa); dan saat Anda mengubah tujuan Anda (hanya jenis tujuan, jenis tujuan tubuh, dan nama gambaran target);
 - saat iOS menampilkan pertanyaan untuk notifikasi atau Apple Health, dari mana di aplikasi pertanyaan itu diajukan (misalnya penyiapan, pengaturan, atau suatu pengingat) dan, untuk notifikasi, apakah Anda mengizinkannya (iOS tidak memberi tahu aplikasi apakah pembacaan data Apple Health diizinkan), saat Anda
   mengaktifkan atau menonaktifkan pengingat, dan saat Anda mengganti bahasa aplikasi (dari bahasa apa ke bahasa
-  apa).
+  apa);
+- jenis pengingat tetap dari aplikasi yang mana yang dijadwalkan di ponsel Anda (misalnya pengingat
+  penyiapan yang belum selesai, penawaran 24 jam, latihan pertama Anda, suplemen Anda, atau akhir masa uji
+  coba gratis) dan saat Anda membukanya dengan mengetuknya — hanya jenisnya, tidak pernah teksnya; pengingat
+  cek tubuh berikutnya tidak dihitung. Selama masa uji coba gratis, juga saat salah satu dari dua
+  pengingatnya (latihan pertama, akhir masa uji coba) dijadwalkan atau dibuka, dan pada hari ke berapa masa
+  uji coba Anda menyelesaikan latihan pertama.
 
 Perangkat lunak PostHog di dalam aplikasi juga menyertakan informasi teknis standar pada setiap peristiwa —
 seperti model perangkat, versi iOS, versi aplikasi, bahasa, dan zona waktu Anda. Aplikasi menambahkan bahasa yang Anda pilih di Ranked, apakah aplikasi dipasang dari App Store atau versi uji coba, dan versi penyiapan mana yang ditetapkan untuk Anda (uji coba dua urutan penyiapan). Perangkat lunak PostHog tidak merekam apa pun dengan sendirinya: perekaman otomatis ketukan, layar, dan peluncuran aplikasi, termasuk deteksi ketukan berulang di tempat yang sama ("rage clicks"), dinonaktifkan. Aplikasi sendiri yang mengirim peristiwa yang tercantum di atas, dan hanya itu.
@@ -192,8 +218,9 @@ bagian dari peristiwa: Ranked tidak menetapkannya sebagai properti profil di Pos
 
 **Yang tidak ada di dalamnya:** tidak ada nama, tidak ada informasi kontak dari formulir masukan, tidak ada pengenal Akun Apple,
 tidak ada usia, jenis kelamin, tinggi badan, atau berat badan, tidak ada data Apple Health, tidak ada foto, tidak ada perkiraan
-lemak tubuh, tidak ada keunggulan, area fokus, atau catatan dari cek tubuh, tidak ada deskripsi makanan,
-tidak ada catatan nutrisi, dan tidak ada catatan latihan individual.
+lemak tubuh, tidak ada skor, keunggulan, area fokus, atau catatan dari cek tubuh, tidak ada deskripsi makanan,
+tidak ada catatan nutrisi, dan tidak ada catatan latihan individual (tes peringkat yang dikonfirmasi mengirim
+satu angka yang Anda ketik untuknya, seperti tercantum di atas).
 
 **Cara peristiwa dikelompokkan:** Setelah Anda memilih untuk membagikan data penggunaan, PostHog membuat pengenal
 acak yang tetap di perangkat Anda dan mengelompokkan peristiwa di bawahnya. Jika Anda juga menyetujui pengaitan penggunaan
@@ -288,7 +315,7 @@ persetujuan ini dijelaskan pada §8.
 Tanpa persetujuan ini, deskripsi tidak pernah meninggalkan ponsel Anda: Ranked membacanya dengan daftar
 makanannya sendiri di perangkat. Dengan persetujuan ini, deskripsi dikirim saat Anda mengetuk **Analisis**.
 Dalam daftar makanan yang dikenali, Anda juga dapat mengoreksi kalimat yang menjelaskan apa yang dikenali
-dan mengirimkannya lagi sebagai deskripsi (**Analisis ulang**).
+dan mengirimkannya lagi (**Analisis ulang**). Setelah deskripsi, kalimat yang dikoreksi dikirim sebagai deskripsi. Setelah foto, foto yang sama dikirim lagi bersama kalimat yang dikoreksi, sehingga makanan diambil dari kalimat Anda dan jumlahnya dari foto.
 
 Yang terjadi pada foto makanan atau deskripsi makanan:
 
@@ -296,7 +323,7 @@ Yang terjadi pada foto makanan atau deskripsi makanan:
   menjadi gambar baru tanpa lokasi atau metadata lain. Ranked tidak menyimpan foto itu di
   ponsel Anda. Dari deskripsi, Ranked menghapus karakter kontrol dan mengirim paling banyak 500 karakter
   pertama.
-- Aplikasi mengirim foto atau deskripsi, bersama bahasa aplikasi (misalnya "de-CH"), ke fungsi server milik
+- Aplikasi mengirim foto, deskripsi, atau foto dengan kalimat Anda yang dikoreksi, bersama bahasa aplikasi (misalnya "de-CH"), ke fungsi server milik
   Ranked di **Supabase** (`food-scan`). Untuk itu, aplikasi masuk
   ke Supabase secara anonim, dengan ID pengguna acak yang dibuat oleh Supabase. Ini bukan akun:
   tidak berisi nama, alamat email, maupun Akun Apple. Status masuk itu disimpan di keychain
@@ -306,9 +333,9 @@ Yang terjadi pada foto makanan atau deskripsi makanan:
   Jerman (UE)**; menurut Supabase, fungsi yang ditetapkan pada suatu wilayah tidak dipindahkan ke
   wilayah lain, bahkan saat terjadi gangguan. Basis data Supabase, yang menyimpan penghitung dan
   ID pengguna anonim yang dijelaskan di bawah, juga berada di Frankfurt.
-- Dari Frankfurt, fungsi server meneruskan foto atau deskripsi dan bahasa ke **Anthropic** dan model
+- Dari Frankfurt, fungsi server meneruskan apa yang dikirim aplikasi (foto, deskripsi, atau keduanya) dan bahasa ke **Anthropic** dan model
   AI-nya, Claude, dengan instruksi tetap untuk mendaftar makanan dan minuman serta memperkirakan berat
-  dalam gram dan nilai gizinya. Anthropic menerima foto atau deskripsi dan bahasa, tetapi tidak menerima
+  dalam gram dan nilai gizinya. Anthropic menerima foto, deskripsi, atau keduanya dan bahasa, tetapi tidak menerima
   ID pengguna Anda, alamat jaringan Anda, atau data lain dari Ranked.
 - Anthropic menjawab dengan nama makanan dalam bahasa Anda dan dalam bahasa Inggris, perkiraan gram,
   nilai tingkat keyakinan, perkiraan nilai gizi per 100 g, apakah suatu makanan adalah hidangan,
@@ -342,8 +369,8 @@ deskripsikan tanpa persetujuan di atas.
 ### 3.7 Cek tubuh: perkiraan lemak tubuh dari foto (Supabase dan Anthropic)
 
 Cek tubuh memperkirakan lemak tubuh Anda dari foto tubuh Anda dari depan dan, jika Anda mau, foto kedua
-dari belakang, serta menyebutkan dua keunggulan dan dua area fokus di antara enam wilayah tubuh (bahu, dada,
-punggung, lengan, perut, dan kaki). Anda dapat melakukannya saat penyiapan, sebelum Anda memilih tingkat lemak
+dari belakang, memberikan perkiraan skor dari 0 sampai 100 untuk setiap dari enam wilayah tubuh (bahu, dada,
+punggung, lengan, perut, dan kaki) yang terlihat cukup jelas pada foto, serta menyebutkan keunggulan dan area fokus di antaranya. Anda dapat melakukannya saat penyiapan, sebelum Anda memilih tingkat lemak
 tubuh awal, dan kemudian di aplikasi, tempat Ranked menyarankan cek baru setiap empat minggu. Cek ini hanya
 ditawarkan jika usia yang Anda berikan saat penyiapan adalah 18 tahun atau lebih. Ini opsional: saat penyiapan,
 Anda dapat mengetuk **Nanti**, **Tidak**, atau **Lanjut tanpa pemindaian**, atau
@@ -386,25 +413,33 @@ Yang terjadi pada foto-foto cek tubuh:
 - Dari Frankfurt, fungsi server meneruskan foto-foto dan jenis kelamin Anda ke **Anthropic** dan model AI-nya,
   Claude, dengan instruksi tetap untuk menilai hanya komposisi tubuh yang terlihat, memperkirakan persentase lemak
   tubuh, dan menyebutkan dua wilayah yang paling berkembang serta dua wilayah tempat latihan akan memberikan
-  perbedaan yang paling terlihat, masing-masing dibandingkan dengan bagian lain dari tubuh yang sama, tanpa menilai
-  penampilan dan tanpa membandingkan Anda dengan orang lain. Tanpa foto dari belakang, punggung tidak dinilai. Jika
+  perbedaan yang paling terlihat, masing-masing dibandingkan dengan bagian lain dari tubuh yang sama, dan memberi setiap wilayah yang dapat
+  dinilainya skor dari 0 sampai 100 untuk perkembangan ototnya yang terlihat sebagai kondisi latihan, tanpa menilai
+  penampilan atau kesehatan dan tanpa membandingkan Anda dengan orang lain. Tanpa foto dari belakang, punggung tidak dinilai;
+  kaki hanya dinilai jika foto menunjukkannya cukup terbuka. Jika
   Anda tidak memberikan jenis kelamin, fungsi server memberi tahu Claude "male", karena perkiraan ini hanya diuji
   dengan cara itu; nilai ini tidak berasal dari Anda. Anthropic menerima foto-foto dan informasi ini, tetapi tidak
   menerima ID pengguna Anda, alamat jaringan Anda, usia, tinggi badan, atau berat badan Anda, maupun data lain dari
   Ranked. Foto-foto itu tidak digunakan untuk mengidentifikasi Anda.
-- Anthropic menjawab dengan perkiraan persentase lemak tubuh dan suatu rentang, dua keunggulan dan dua area fokus
-  serta, untuk setiap wilayah yang dapat dilihatnya, catatan latihan singkat yang dipilih dari daftar tetap (seberapa
-  berkembang wilayah itu dibandingkan dengan bagian lain dari tubuh yang sama, dan penekanan latihan berikutnya,
-  misalnya "bahu belakang"), atau dengan informasi bahwa foto-foto tidak cukup menunjukkan. Fungsi server hanya
-  meneruskan jawaban yang mematuhi daftar tetap ini; kata-kata yang Anda baca berasal dari aplikasi itu sendiri.
-  Ranked menampilkan kepada Anda suatu rentang, suatu tingkat lemak tubuh jika Anda memberikan jenis kelamin, dan
-  wilayah-wilayah itu beserta catatannya dalam kata-kata — tidak pernah skor, nilai, atau angka per wilayah. Saat
-  penyiapan, Anda mengonfirmasi tingkat itu atau memilih tingkat lain. Jika jawaban tidak menyebutkan wilayah atau
-  catatannya dengan jelas, Ranked tidak menampilkan keduanya.
-- Hasilnya adalah perkiraan kasar oleh AI dari satu atau dua foto. Ini bukan pengukuran, bukan penilaian medis,
-  dan bukan diagnosis.
+- Anthropic menjawab dengan perkiraan persentase lemak tubuh dan suatu rentang, dua keunggulan dan dua area
+  fokus, skor dari 0 sampai 100 untuk setiap wilayah yang dapat dinilainya serta, untuk setiap wilayah yang
+  dapat dilihatnya, catatan latihan singkat yang dipilih dari daftar tetap (seberapa berkembang wilayah itu
+  dibandingkan dengan bagian lain dari tubuh yang sama, dan penekanan latihan berikutnya, misalnya "bahu
+  belakang"), atau dengan informasi bahwa foto-foto tidak cukup menunjukkan. Fungsi server hanya meneruskan
+  catatan yang mematuhi daftar tetap ini dan hanya skor bilangan bulat dari 0 sampai 100 untuk wilayah yang
+  boleh dinilai, dan menambahkan nilai keseluruhan: rata-rata skor tersebut. Kata-kata yang Anda baca
+  berasal dari aplikasi itu sendiri. Ranked menampilkan kepada Anda suatu rentang, suatu tingkat lemak tubuh
+  jika Anda memberikan jenis kelamin, wilayah-wilayah itu beserta catatannya dalam kata-kata dan, jika skor
+  dikembalikan, skor per wilayah dan nilai keseluruhan (**Nilai tubuh**): sebagai segi enam, sebagai dua
+  wilayah terendah Anda (**Kekuranganmu**), sebagai prospek untuk beberapa minggu ke depan yang dihitung di
+  ponsel Anda, dan dibandingkan dengan cek Anda sebelumnya. Dengan skor untuk sedikitnya tiga wilayah,
+  Ranked mengambil keunggulan dan area fokus dari skor itu di ponsel Anda: wilayah tertinggi dan dua wilayah
+  terendah. Saat penyiapan, Anda mengonfirmasi tingkat itu atau memilih tingkat lain. Jika jawaban tidak
+  menyebutkan wilayah atau catatannya dengan jelas, Ranked tidak menampilkan keduanya.
+- Hasilnya, termasuk skor dan nilai keseluruhan, adalah perkiraan kasar oleh AI dari satu atau dua foto. Ini bukan
+  pengukuran, bukan penilaian medis, dan bukan diagnosis, dan skor tidak menilai penampilan maupun kesehatan Anda.
 - Di ponsel Anda, Ranked menyimpan hasil cek: tanggal, perkiraan persentase dan rentangnya, tingkat lemak tubuh,
-  keunggulan dan area fokus, catatan latihan per wilayah, apakah ada foto dari belakang, serta peringkat latihan
+  keunggulan dan area fokus, catatan latihan per wilayah, skor per wilayah dan nilai keseluruhan, apakah ada foto dari belakang, serta peringkat latihan
   dan Power Level Anda pada saat
   itu, agar cek berikutnya dapat dibandingkan dengannya; ditambah satu catatan **Nilai tubuh** (§2). Cek dari penyiapan
   baru disimpan saat Anda menyelesaikan penyiapan. Foto-foto hanya disimpan jika Anda memilih **Simpan foto**;
@@ -419,7 +454,7 @@ Yang terjadi pada foto-foto cek tubuh:
   jawabannya.
 - Fungsi server tidak menyimpan foto-foto, jenis kelamin Anda, maupun jawabannya dan tidak menuliskannya ke
   lognya. Untuk setiap panggilan, lognya hanya berisi status hasil, durasi, dan jumlah pemrosesan AI yang
-  digunakan (token untuk masukan dan keluaran). Log itu tidak berisi foto, jenis kelamin, perkiraan, wilayah, maupun catatan, dan fungsi kami tidak menuliskan ID pengguna ke dalamnya. Terpisah dari log ini, platform Supabase menyimpan catatannya sendiri atas setiap permintaan, dan catatan itu memang berisi ID pengguna anonim, seperti dijelaskan pada §3.6.
+  digunakan (token untuk masukan dan keluaran). Log itu tidak berisi foto, jenis kelamin, perkiraan, wilayah, skor, maupun catatan, dan fungsi kami tidak menuliskan ID pengguna ke dalamnya. Terpisah dari log ini, platform Supabase menyimpan catatannya sendiri atas setiap permintaan, dan catatan itu memang berisi ID pengguna anonim, seperti dijelaskan pada §3.6.
 - Untuk batas harian per pengguna dan satu batas untuk semua pengguna, Supabase menyimpan ID pengguna acak Anda,
   tanggal, dan jumlah cek tubuh yang dikirim pada hari itu; foto dari depan dan foto dari belakang dihitung
   sebagai satu cek. Berapa lama penghitung ini disimpan dijelaskan pada §7.
@@ -430,12 +465,12 @@ Yang terjadi pada foto-foto cek tubuh:
 Empat minggu setelah cek terbaru Anda, Ranked dapat mengingatkan Anda tentang cek berikutnya dengan notifikasi
 lokal, hanya jika Anda sudah mengizinkan notifikasi untuk Ranked; teksnya tidak menyebutkan nilai tubuh apa pun
 (§4). Jika Anda membagikan kartu cek tubuh Anda, kartu itu menampilkan peringkat latihan Anda, berapa bulan
-Anda telah ikut serta, dan rangkaian cek Anda — tidak pernah foto, rentang, tingkat lemak tubuh, atau wilayah — dan
+Anda telah ikut serta, dan rangkaian cek Anda — tidak pernah foto, rentang, tingkat lemak tubuh, skor, atau wilayah — dan
 kartu itu meninggalkan ponsel Anda hanya melalui lembar berbagi iOS, ke tujuan yang Anda pilih.
 
-Foto tubuh, jenis kelamin Anda yang dikirim bersamanya, perkiraannya, keunggulan dan area fokus, serta catatannya
+Foto tubuh, jenis kelamin Anda yang dikirim bersamanya, perkiraannya, skor dan nilai keseluruhan, keunggulan dan area fokus, serta catatannya
 tidak dikirim ke PostHog atau RevenueCat. Jika Anda membagikan statistik penggunaan, tentang cek tubuh PostHog hanya
-mengetahui apa yang Anda pilih di halaman penyiapan, bagaimana Anda menetapkan tingkat lemak tubuh Anda, saat cek dimulai, selesai, tidak dapat diselesaikan, atau dihapus (§3.1), dan,
+mengetahui apa yang Anda pilih di halaman penyiapan, bagaimana Anda menetapkan tingkat lemak tubuh Anda, saat cek dimulai, selesai (dan apakah menghasilkan skor, bukan skornya), tidak dapat diselesaikan, atau dihapus (§3.1), dan,
 seperti untuk setiap bagian aplikasi, layar mana darinya yang Anda buka.
 
 ---
@@ -458,8 +493,10 @@ seperti untuk setiap bagian aplikasi, layar mana darinya yang Anda buka.
 - **Tidak ada pelacakan lintas aplikasi atau situs web**, tidak ada pengenal iklan, tidak ada iklan di dalam
   aplikasi, tidak ada data yang dijual atau diberikan kepada pialang data.
 - **Tidak ada server push.** Pengingat yang dapat dikirim Ranked, termasuk pengingat untuk cek tubuh
-  berikutnya (§3.7), dijadwalkan secara lokal di ponsel Anda; tidak ada informasi tentangnya yang meninggalkan
-  perangkat. Anda ditanya sebelum pengingat pertama dijadwalkan, dan Anda dapat mematikannya di Pengaturan iOS
+  berikutnya (§3.7), dijadwalkan secara lokal di ponsel Anda, dan Aktivitas Langsung dari penawaran 24 jam (§2) juga dibuat di sana;
+  teks keduanya tidak pernah meninggalkan perangkat. Jika Anda membagikan statistik penggunaan, PostHog hanya
+  mengetahui jenis pengingat tetap yang mana yang dijadwalkan atau dibuka, dan rincian masa uji coba yang
+  tercantum di §3.1; pengingat cek tubuh berikutnya tidak dihitung. Anda ditanya sebelum pengingat pertama dijadwalkan, dan Anda dapat mematikannya di Pengaturan iOS
   kapan saja.
 
 ---
@@ -474,7 +511,7 @@ seperti untuk setiap bagian aplikasi, layar mana darinya yang Anda buka.
 | Data Apple Health (§2.1) | Persetujuan Anda, yang Anda berikan pada izin iOS dan dapat Anda tarik di sana kapan saja. Data hanya diproses di perangkat Anda. |
 | Kamera (§2.2) | Permintaan Anda: Anda sendiri memulai kamera dan mengizinkannya di iOS. Gambar barcode hanya diproses di perangkat Anda. |
 | Foto makanan dan deskripsi makanan (§3.6) | Persetujuan Anda, yang Anda berikan sebelum foto pertama dan dapat Anda tarik kapan saja di Pengaturan, lihat §8 |
-| Cek tubuh: perkiraan lemak tubuh dari foto (§3.7) | Persetujuan eksplisit Anda, yang Anda berikan dengan **Kirim foto ke Claude** sebelum foto apa pun dikirim: saat penyiapan pada pertanyaan sebelum kamera atau pustaka Anda terbuka; di aplikasi pada halaman sebelum cek pertama Anda (kecuali Anda sudah memberikannya saat penyiapan). Anda dapat menariknya kapan saja di Pengaturan, lihat §8. Karena foto-foto, perkiraannya, keunggulan dan area fokus, serta catatan latihan menyangkut tubuh Anda, kami memperlakukannya sebagai data terkait kesehatan: Pasal 9 ayat (2) huruf a GDPR; menurut revDSG sebagai data pribadi yang sensitif (Pasal 6 ayat 7 huruf a revDSG). |
+| Cek tubuh: perkiraan lemak tubuh dari foto (§3.7) | Persetujuan eksplisit Anda, yang Anda berikan dengan **Kirim foto ke Claude** sebelum foto apa pun dikirim: saat penyiapan pada pertanyaan sebelum kamera atau pustaka Anda terbuka; di aplikasi pada halaman sebelum cek pertama Anda (kecuali Anda sudah memberikannya saat penyiapan). Anda dapat menariknya kapan saja di Pengaturan, lihat §8. Karena foto-foto, perkiraannya, skor, keunggulan dan area fokus, serta catatan latihan menyangkut tubuh Anda, kami memperlakukannya sebagai data terkait kesehatan: Pasal 9 ayat (2) huruf a GDPR; menurut revDSG sebagai data pribadi yang sensitif (Pasal 6 ayat 7 huruf a revDSG). |
 
 **Dua hukum berlaku di sini, bukan satu.** Ranked dioperasikan dari Swiss, sehingga Undang-Undang
 Federal Swiss tentang Perlindungan Data yang direvisi (**revDSG**, berlaku sejak September 2023) mengatur
@@ -520,7 +557,7 @@ dapat penuhi lebih buruk dalam kebijakan privasi daripada tidak menyebutkan angk
 Catatan pembelian disimpan oleh RevenueCat selama langganan dan riwayatnya ada,
 sebagaimana diperlukan untuk memverifikasi langganan.
 
-Nilai tidur dan detak jantung dari Apple Health tidak disimpan: nilai tersebut hilang saat aplikasi ditutup.
+Nilai tidur dan detak jantung dari Apple Health tidak disimpan: nilai tersebut hilang saat aplikasi ditutup. Total harian energi aktif untuk **Hitung kalori terbakar** disimpan di perangkat Anda selama 60 hari terbaru yang memilikinya (§2.1).
 
 Foto makanan, deskripsi makanan, foto tubuh, jenis kelamin yang dikirim bersamanya, dan jawaban dari AI
 tidak disimpan oleh fungsi server Ranked. Di ponsel Anda, Ranked hanya menyimpan apa yang dijelaskan pada §2 dan
