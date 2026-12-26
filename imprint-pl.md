@@ -22,14 +22,12 @@ Odpowiedzialna za treść / Responsible for content: Monica Dede Schmid, adres j
 
 ## Oferta / Service
 
-„Ranked" — aplikacja na iOS do treningu kalisteniki, dystrybuowana za pośrednictwem Apple App Store.
+„Ranked" — aplikacja na iOS do treningu kalisteniki i treningu siłowego, dystrybuowana za pośrednictwem Apple App Store.
 
 - [Polityka prywatności / Privacy Policy](../privacy/)
 - [Warunki korzystania / Terms of Use](../terms/)
 
 ## Rozstrzyganie sporów / Dispute resolution
 
-Komisja Europejska udostępnia platformę internetowego rozstrzygania sporów (ODR):
-[https://ec.europa.eu/consumers/odr/](https://ec.europa.eu/consumers/odr/).
 Nie jesteśmy gotowi ani zobowiązani do udziału w postępowaniach w sprawie rozstrzygania sporów
 przed podmiotem zajmującym się pozasądowym rozwiązywaniem sporów konsumenckich.

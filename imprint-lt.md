@@ -22,14 +22,12 @@ Atsakinga už turinį / Verantwortlich für den Inhalt: Monica Dede Schmid, adre
 
 ## Paslauga / Angebot
 
-„Ranked“ — iOS programėlė kalistenikos treniruotėms, platinama per Apple App Store.
+„Ranked“ — iOS programėlė kalistenikos ir jėgos treniruotėms, platinama per Apple App Store.
 
 - [Privatumo politika / Datenschutzerklärung](../privacy/)
 - [Naudojimo sąlygos / Nutzungsbedingungen](../terms/)
 
 ## Ginčų sprendimas / Streitbeilegung
 
-Europos Komisija teikia elektroninio ginčų sprendimo (EGS) platformą:
-[https://ec.europa.eu/consumers/odr/](https://ec.europa.eu/consumers/odr/).
 Mes nesame pasirengę ir neprivalome dalyvauti ginčų sprendimo procedūrose vartotojų ginčų
 sprendimo institucijoje.

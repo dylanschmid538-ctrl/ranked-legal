@@ -22,14 +22,12 @@ Atbildīgā par saturu / Verantwortlich für den Inhalt: Monica Dede Schmid, adr
 
 ## Piedāvājums / Angebot
 
-„Ranked” — iOS lietotne kalistēnikas treniņiem, ko izplata Apple App Store.
+„Ranked” — iOS lietotne kalistēnikas un spēka treniņiem, ko izplata Apple App Store.
 
 - [Privātuma politika / Datenschutzerklärung](../privacy/)
 - [Lietošanas noteikumi / Nutzungsbedingungen](../terms/)
 
 ## Strīdu izšķiršana / Streitbeilegung
 
-Eiropas Komisija nodrošina strīdu izšķiršanas tiešsaistē (SIT) platformu:
-[https://ec.europa.eu/consumers/odr/](https://ec.europa.eu/consumers/odr/).
 Mēs neesam gatavi un mums nav pienākuma piedalīties strīdu izšķiršanas procedūrās patērētāju
 strīdu izšķiršanas iestādē.

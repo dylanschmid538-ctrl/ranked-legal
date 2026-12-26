@@ -5,12 +5,11 @@ permalink: /terms/sl/
 
 *To je prevod. V primeru odstopanj velja angleška različica, dostopna na naslovu https://dylanschmid538-ctrl.github.io/ranked-legal/terms/.*
 
-# Pogoji uporabe · Calisthenics Skills – Ranked
+# Pogoji uporabe · Calisthenics & Gym – Ranked
 
-**Zadnja posodobitev: 4. september 2026**
+**Zadnja posodobitev: 26. december 2026**
 
 Aplikacijo Ranked upravlja **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Švica**, kontakt **dylan.schmid538@gmail.com**.
-*(Izpolnite pred objavo.)*
 
 Z uporabo aplikacije Ranked soglašate s temi pogoji. Če z njimi ne soglašate, aplikacije ne uporabljajte.
 
@@ -18,54 +17,72 @@ Z uporabo aplikacije Ranked soglašate s temi pogoji. Če z njimi ne soglašate,
 
 ## 1. Kaj je Ranked
 
-Ranked je aplikacija za vadbo kalistenike. Vašo moč z lastno telesno težo oceni na devetstopenjski
-lestvici, spremlja vaš napredek skozi progresije veščin in vam pokaže, kje je vsako področje vašega
-telesa. Vse, kar aplikacija ve o vaši vadbi, ostane na vašem telefonu — ni računa, ni profila na
-strežniku in ni primerjave z drugimi uporabniki.
+Ranked je aplikacija za vadbo kalistenike in za vadbo z utežmi v fitnesu. Načrtuje vašo vadbo,
+oceni vašo moč na devetstopenjski lestvici od F do SSS, spremlja vaš napredek skozi progresije veščin
+in dvige ter vam pokaže, kje je vsako področje vašega telesa. Omogoča vam tudi, da beležite, kaj
+jeste, glede na smernico za kalorije in beljakovine, in če ste stari 18 let ali več ter se za to
+odločite, iz fotografij oceni vašo telesno maščobo in področja telesa (analiza telesa, „body check“).
 
-**Ranked ni trener, ni fizioterapevt in ni zdravnik**, nič v njem pa ni zdravstveni nasvet.
-Kalistenika prinaša resnično tveganje poškodb. Veščine, kot so planche, front lever in human
-flag, močno obremenjujejo sklepe in vezivno tkivo. Vadite na lastno odgovornost, sami ste
-odgovorni za presojo, ali je posamezna vaja za vas varna, in če imate kakršen koli razlog za dvom,
-si pridobite zdravniško dovoljenje. Če vas kaj boli, prenehajte.
+Ranked nima računa in ne zahteva prijave ter vas ne primerja z drugimi uporabniki. Vaša zgodovina
+vadbe ostane na vašem telefonu. Kaj lahko zapusti vašo napravo in kdaj, je določeno v
+[Politiki zasebnosti](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/sl/).
+
+**Ranked ni trener, ni fizioterapevt, ni dietetik in ni zdravnik**, nič v njem pa ni zdravstveni
+ali prehranski nasvet. Vadba prinaša resnično tveganje poškodb, z lastno telesno težo in z utežmi.
+Veščine, kot so planche, front lever in human flag, močno obremenjujejo sklepe in vezivno tkivo,
+prav tako težki dvigi. Vadite na lastno odgovornost, sami ste odgovorni za presojo, ali je
+posamezna vaja ali obremenitev za vas varna, in če imate kakršen koli razlog za dvom, si pridobite
+zdravniško dovoljenje. Če vas kaj boli, prenehajte.
+
+Smernica za kalorije in beljakovine, analiza telesa, vrednosti okrevanja in vsaka napoved, ki jo
+prikaže Ranked, so ocene. Analiza telesa je ocena, ki jo storitev umetne inteligence naredi iz ene
+ali dveh fotografij: ni meritev, ni zdravniška ocena in ni diagnoza. Napoved, na primer cilj v
+določenem številu tednov, je ocena, ki predpostavlja redno vadbo, in ni obljuba rezultata. Preden
+sledite cilju za kalorije, se posvetujte z zdravnikom, če imate zdravstveno težavo, če ste noseči
+ali če imate oziroma ste imeli motnjo hranjenja.
 
 ## 2. Kdo lahko uporablja Ranked
 
 Za uporabo aplikacije Ranked morate biti stari **najmanj 16 let**. Aplikacija vas ob nastavitvi
 vpraša za starost, ker je od nje odvisna formula ranga; če ste mlajši od 16 let, aplikacije ne
-uporabljajte.
+uporabljajte. Analiza telesa s fotografijami in cilj za kalorije pod vašimi potrebami sta na voljo
+šele od **18.** leta starosti.
 
-Ranked nima uporabniških računov. Ne prijavljate se in nič, kar vnesete, ni vezano na ime ali
-e-poštni naslov. Odgovorni ste za napravo, na kateri aplikacija teče, in za to, kar se vanjo
-vnese.
+Ranked nima uporabniških računov in se ne prijavljate. Ime ali profilna fotografija, ki ju dodate,
+ostaneta v vaši napravi. Odgovorni ste za napravo, na kateri aplikacija teče, in za to, kar se
+vanjo vnese.
 
 ## 3. Naročnine in nakupi
 
-Za uporabo aplikacije Ranked je potrebna veljavna naročnina. Začetno oceno lahko opravite še pred
-sklenitvijo; funkcije za vadbo naročnino zahtevajo.
+Za uporabo aplikacije Ranked je potrebna veljavna naročnina. Nastavitev, vključno z začetno oceno,
+lahko opravite še pred sklenitvijo; za vse, kar sledi, je potrebna naročnina.
 
 Nakupi se izvedejo prek trgovine App Store in zanje veljajo poleg teh pogojev tudi Applovi pogoji.
 Naročnina se samodejno podaljša, razen če jo prekličete najpozneje 24 ur pred iztekom tekočega
 obdobja. Če je ponujeno brezplačno preizkusno obdobje, nakupni zaslon to pove pred nakupom, in
 preizkusno obdobje preide v plačljivo naročnino, razen če jo prekličete najpozneje 24 ur pred
 njegovim iztekom. **Naročnino upravljajte ali prekličite v nastavitvah svojega računa Apple — mi je
-namesto vas ne moremo preklicati.** Cene so v aplikaciji prikazane pred nakupom.
+namesto vas ne moremo preklicati.** Cene, vključno z morebitno znižano ceno za prvo obdobje, so
+v aplikaciji prikazane pred nakupom.
 
 Vračila kupnine ureja Apple, ne mi.
 
-Če prekličete, ohranite dostop do konca plačanega obdobja. Nato aplikacija svoje funkcije za vadbo
-zaklene, dokler se znova ne naročite. Vaši podatki o vadbi se ob koncu naročnine ne izbrišejo —
-ostanejo v vaši napravi in so spet tam, če se znova naročite.
+Če prekličete, ohranite dostop do konca plačanega obdobja. Nato aplikacija prikazuje nakupni
+zaslon, dokler se znova ne naročite; od tam lahko še vedno odprete Nastavitve, da obnovite nakupe,
+prosite za pomoč, preberete te strani in izbrišete svoje podatke. Vaši podatki se ob koncu
+naročnine ne izbrišejo — ostanejo v vaši napravi in so spet tam, če se znova naročite.
 
 Nakupi pripadajo računu Apple, s katerim so bili opravljeni. Na novi napravi ali po ponovni
-namestitvi jih povrnete z ukazom **Obnovi nakupe** v aplikaciji.
+namestitvi jih povrnete z ukazom **Restore purchases** (Obnovi nakupe) v aplikaciji.
 
 ## 4. Vaš rang in vaši podatki
 
 Rang, ki vam ga dodeli Ranked, je izračun iz tega, kar aplikaciji poveste, in tega, kar vanjo
-vnesete. Je ocena relativne moči po naši lastni formuli, to formulo pa lahko ob umerjanju
-aplikacije spremenimo — **vaš rang in vaš Power Level se lahko znižata tudi zaradi ponovnega
-izračuna, ne le zaradi vaše vadbe.** Kadar se to zgodi, vas bomo o tem obvestili v aplikaciji.
+vnesete. Je ocena relativne moči po naši lastni formuli in pragovih, te pa lahko ob umerjanju
+aplikacije spremenimo — **vaš rang in vaš Power Level se lahko spremenita zaradi ponovnega
+izračuna, ne le zaradi vaše vadbe, in se lahko tudi znižata.** Kadar ponovni izračun zviša vaš
+rang, vam aplikacija to sporoči; druge spremembe zaradi ponovnega izračuna lahko nastanejo brez
+obvestila.
 
 Ocene aplikacije Ranked so naše lastne. Niso certificirane, niso standardizirane in zunaj te
 aplikacije nimajo nobenega pomena.
@@ -81,7 +98,6 @@ da vam laže. Vnesite tisto, kar ste v resnici naredili.
 - Izvajati obratnega inženiringa, dekompilirati ali posegati v aplikacijo
 - Jo avtomatizirati ali skriptno upravljati
 - Pridobivati našega kataloga vaj, progresij ali formule za rang za drug izdelek
-- Uporabljati je za nadlegovanje kogar koli
 - Zaobiti plačila
 
 ## 7. Vsebina in lastništvo
@@ -93,9 +109,12 @@ pravic.
 ## 8. Razpoložljivost
 
 Ne obljubljamo, da bo Ranked vedno na voljo ali brez napak. Funkcije se lahko spremenijo ali
-ukinejo. Storitev lahko z razumnim odpovednim rokom ukinemo. Ker so vaši podatki o vadbi shranjeni
-samo v vaši napravi, vam jih konec storitve ne vzame — različica aplikacije, ki se ne vzdržuje več,
-pa lahko z bodočo različico sistema iOS preneha delovati.
+ukinejo. Funkcije, ki se opirajo na spletno storitev — prepoznavanje hrane iz fotografije ali
+opisa, iskanje izdelkov in črtnih kod ter analiza telesa s fotografijami — potrebujejo internetno
+povezavo in včasih morda niso na voljo; za prepoznavanje hrane in analizo telesa veljajo tudi
+dnevne omejitve. Storitev lahko z razumnim odpovednim rokom ukinemo. Ker so vaši podatki o vadbi
+shranjeni samo v vaši napravi, vam jih konec storitve ne vzame — različica aplikacije, ki se ne
+vzdržuje več, pa lahko z bodočo različico sistema iOS preneha delovati.
 
 ## 9. Odgovornost
 
@@ -123,10 +142,3 @@ Ranked se distribuira prek trgovine Apple App Store. Ti pogoji veljajo med vami 
 vami in družbo Apple. Apple ni odgovoren za aplikacijo ali njeno vsebino in nima obveznosti
 zagotavljati vzdrževanja ali podpore zanjo. Apple in njegove hčerinske družbe lahko te pogoje
 uveljavljajo proti vam kot upravičene tretje osebe.
-
----
-
-> **⚠️ Ni pravni nasvet.** Besedilo je na podlagi dejanskega delovanja aplikacije sestavil
-> inženir, ne odvetnik, in ni bilo pregledano za nobeno jurisdikcijo. Vsa polja o upravljavcu in
-> jurisdikciji so izpolnjena na dan 4. september 2026. Objava tega besedila zadosti Applu; skladnosti
-> vam ne zagotovi. Ko bo aplikacija začela prinašati prihodek, naj jo prebere odvetnik.

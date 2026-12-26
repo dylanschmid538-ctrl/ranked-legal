@@ -5,12 +5,11 @@ permalink: /terms/fr/
 
 *Ceci est une traduction. En cas de divergence, la version anglaise disponible à l'adresse https://dylanschmid538-ctrl.github.io/ranked-legal/terms/ fait foi.*
 
-# Conditions d'utilisation · Calisthenics Skills – Ranked
+# Conditions d'utilisation · Calisthenics & Gym – Ranked
 
-**Dernière mise à jour : 4 septembre 2026**
+**Dernière mise à jour : 26 décembre 2026**
 
 Ranked est exploitée par **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Suisse**, contact **dylan.schmid538@gmail.com**.
-*(À compléter avant publication.)*
 
 En utilisant Ranked, vous acceptez les présentes conditions. Si vous ne les acceptez pas, n'utilisez
 pas l'application.
@@ -19,47 +18,66 @@ pas l'application.
 
 ## 1. Ce qu'est Ranked
 
-Ranked est une application d'entraînement de callisthénie. Elle évalue votre force au poids du corps
-sur une échelle de neuf niveaux, suit votre progression au fil des progressions de compétences et
-vous montre où en est chaque région de votre corps. Tout ce qu'elle sait de votre entraînement reste
-sur votre téléphone — il n'y a ni compte, ni profil sur un serveur, ni comparaison avec d'autres
-utilisateurs.
+Ranked est une application d'entraînement pour la callisthénie et pour la musculation en salle avec des
+charges. Elle planifie votre entraînement, évalue votre force sur une échelle de neuf niveaux allant
+de F à SSS, suit votre avancement au fil des progressions de compétences et des mouvements avec
+charges, et vous montre où en est chaque région de votre corps. Elle vous permet également
+d'enregistrer ce que vous mangez au regard d'un repère de calories et de protéines et, si vous avez
+18 ans ou plus et que vous le choisissez, d'estimer votre masse grasse et les zones de votre corps à
+partir de photos (le « bilan corporel »).
 
-**Ranked n'est ni un entraîneur, ni un physiothérapeute, ni un médecin**, et rien de ce qu'elle
-contient ne constitue un avis médical. La callisthénie comporte un risque réel de blessure. Des
-figures telles que la planche, le front lever et le drapeau sollicitent fortement les articulations
-et les tissus conjonctifs. Vous vous entraînez à vos propres risques, il vous appartient d'apprécier
-si un exercice est sans danger pour vous, et vous devriez obtenir un avis médical favorable si vous
-avez la moindre raison d'en douter. Si vous ressentez une douleur, arrêtez.
+Ranked n'a ni compte ni connexion, et ne vous compare pas à d'autres utilisateurs. Votre historique
+d'entraînement reste sur votre téléphone. Ce qui peut quitter votre appareil, et à quel moment, est
+exposé dans la
+[Politique de confidentialité](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/fr/).
+
+**Ranked n'est ni un entraîneur, ni un physiothérapeute, ni un diététicien, ni un médecin**, et rien
+de ce qu'elle contient ne constitue un avis médical ou nutritionnel. L'entraînement comporte un
+risque réel de blessure, au poids du corps comme avec des charges. Des figures telles que la planche,
+le front lever et le drapeau sollicitent fortement les articulations et les tissus conjonctifs, tout
+comme les charges lourdes. Vous vous entraînez à vos propres risques, il vous appartient d'apprécier
+si un exercice ou une charge est sans danger pour vous, et vous devriez obtenir un avis médical
+favorable si vous avez la moindre raison d'en douter. Si vous ressentez une douleur, arrêtez.
+
+Le repère de calories et de protéines, le bilan corporel, les valeurs de récupération et toute
+perspective affichée par Ranked sont des estimations. Le bilan corporel est une estimation réalisée
+par un service d'IA à partir d'une ou deux photos : il ne s'agit ni d'une mesure, ni d'une évaluation
+médicale, ni d'un diagnostic. Une perspective, telle qu'un objectif en un nombre de semaines, est une
+estimation qui suppose un entraînement régulier, et non la promesse d'un résultat. Consultez un
+médecin avant de suivre un objectif calorique si vous souffrez d'un problème de santé, si vous êtes
+enceinte, ou si vous avez ou avez eu un trouble du comportement alimentaire.
 
 ## 2. Qui peut utiliser Ranked
 
 Vous devez avoir **au moins 16 ans** pour utiliser Ranked. L'application demande votre âge lors de
 la configuration parce que la formule de rang en dépend ; si vous avez moins de 16 ans, n'utilisez
-pas l'application.
+pas l'application. Le bilan corporel avec photos et un objectif calorique inférieur à vos besoins ne
+sont disponibles qu'à partir de **18** ans.
 
-Ranked n'a pas de comptes utilisateur. Vous ne vous connectez pas, et rien de ce que vous saisissez
-n'est rattaché à un nom ou à une adresse e-mail. Vous êtes responsable de l'appareil sur lequel
+Ranked n'a pas de comptes utilisateur et vous ne vous connectez pas. Un prénom ou une photo de profil
+que vous ajoutez reste sur votre appareil. Vous êtes responsable de l'appareil sur lequel
 l'application fonctionne et de ce qui y est saisi.
 
 ## 3. Abonnements et achats
 
-L'utilisation de Ranked requiert un abonnement actif. Vous pouvez effectuer l'évaluation initiale
-avant de vous abonner ; les fonctionnalités d'entraînement nécessitent un abonnement.
+L'utilisation de Ranked requiert un abonnement actif. Vous pouvez effectuer la configuration, y
+compris l'évaluation initiale, avant de vous abonner ; tout ce qui suit nécessite un abonnement.
 
 Les achats sont effectués via l'App Store et sont régis par les conditions d'Apple ainsi que par les
 présentes. Un abonnement se renouvelle automatiquement, sauf résiliation au plus tard 24 heures
 avant la fin de la période en cours. Lorsqu'un essai gratuit est proposé, l'écran d'achat l'indique
 avant l'achat, et l'essai se transforme en abonnement payant sauf résiliation au plus tard 24 heures
 avant sa fin. **Gérez ou résiliez votre abonnement dans les réglages de votre compte Apple — nous ne
-pouvons pas le résilier à votre place.** Les prix sont affichés dans l'application avant l'achat.
+pouvons pas le résilier à votre place.** Les prix, y compris tout prix réduit pour une première
+période, sont affichés dans l'application avant l'achat.
 
 Les remboursements sont traités par Apple, et non par nous.
 
 En cas de résiliation, vous conservez l'accès jusqu'à la fin de la période payée. Ensuite,
-l'application verrouille ses fonctionnalités d'entraînement jusqu'à ce que vous vous réabonniez. Vos
-données d'entraînement ne sont pas supprimées à la fin d'un abonnement — elles restent sur votre
-appareil et sont de nouveau là si vous vous réabonnez.
+l'application affiche l'écran d'achat jusqu'à ce que vous vous réabonniez ; à partir de cet écran,
+vous pouvez toujours ouvrir les Réglages pour restaurer les achats, demander de l'aide, lire les
+présentes pages et supprimer vos données. Vos données ne sont pas supprimées à la fin d'un
+abonnement — elles restent sur votre appareil et sont de nouveau là si vous vous réabonnez.
 
 Les achats appartiennent au compte Apple qui les a effectués. Sur un nouvel appareil, ou après une
 réinstallation, utilisez **Restaurer les achats** dans l'application pour les récupérer.
@@ -68,9 +86,11 @@ réinstallation, utilisez **Restaurer les achats** dans l'application pour les r
 
 Le rang que Ranked vous attribue résulte d'un calcul fondé sur ce que vous lui indiquez et sur ce
 que vous enregistrez. Il s'agit d'une estimation de force relative établie au moyen de notre propre
-formule, et nous pouvons modifier cette formule au fur et à mesure du calibrage de l'application —
-**votre rang et votre Power Level peuvent baisser à la suite d'un recalcul, et pas uniquement en
-raison de votre entraînement.** Nous vous l'indiquerons dans l'application lorsque cela se produira.
+formule et de nos propres seuils, et nous pouvons les modifier au fur et à mesure du calibrage de
+l'application — **votre rang et votre Power Level peuvent changer à la suite d'un recalcul, et pas
+uniquement en raison de votre entraînement, et ils peuvent baisser.** Lorsqu'un recalcul augmente
+votre rang, l'application vous l'indique ; les autres changements résultant d'un recalcul peuvent
+intervenir sans notification.
 
 Les évaluations de Ranked nous sont propres. Elles ne sont ni certifiées, ni normalisées, et n'ont
 aucune signification en dehors de cette application.
@@ -87,7 +107,6 @@ pas méritée ne fait que le rendre mensonger. Saisissez ce que vous avez réell
 - L'automatiser ou la scripter
 - Extraire notre catalogue d'exercices, nos progressions ou notre formule de rang au profit d'un
   autre produit
-- L'utiliser pour harceler qui que ce soit
 - Contourner le paiement
 
 ## 7. Contenus et propriété
@@ -99,7 +118,11 @@ ne revendiquons aucun droit sur elles.
 ## 8. Disponibilité
 
 Nous ne garantissons pas que Ranked sera toujours disponible ni exempte d'erreurs. Des
-fonctionnalités peuvent être modifiées ou retirées. Nous pouvons mettre fin au service moyennant un
+fonctionnalités peuvent être modifiées ou retirées. Les fonctionnalités qui reposent sur un service
+en ligne — la reconnaissance d'aliments à partir d'une photo ou d'une description, la recherche de
+produits et de codes-barres, et le bilan corporel avec photos — nécessitent une connexion à Internet
+et peuvent être parfois indisponibles ; la reconnaissance d'aliments et le bilan corporel sont en
+outre soumis à des limites quotidiennes. Nous pouvons mettre fin au service moyennant un
 préavis raisonnable. Comme vos données d'entraînement ne sont stockées que sur votre appareil, la
 fin du service ne vous les enlève pas — mais une version de l'application qui n'est plus maintenue
 peut cesser de fonctionner avec une future version d'iOS.
@@ -132,11 +155,3 @@ Ranked est distribuée via l'App Store d'Apple. Les présentes conditions vous l
 Apple. Apple n'est pas responsable de l'application ni de son contenu et n'a aucune obligation d'en
 assurer la maintenance ou le support. Apple et ses filiales peuvent faire valoir les présentes
 conditions à votre encontre en qualité de tiers bénéficiaires.
-
----
-
-> **⚠️ Ne constitue pas un conseil juridique.** Rédigé par un ingénieur à partir du comportement
-> réel de l'application, et non par un juriste, et n'a fait l'objet d'aucun examen pour quelque
-> juridiction que ce soit. Chaque mention relative à l'exploitant et à la juridiction est renseignée
-> au 4 septembre 2026. La publication du présent document satisfait Apple ; elle ne vous rend pas
-> conforme. Faites-le relire par un juriste dès lors que l'application génère des revenus.

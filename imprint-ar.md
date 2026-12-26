@@ -23,15 +23,13 @@ Fluhmattstrasse 40
 
 ## الخدمة / Service
 
-„Ranked" — تطبيق iOS لتدريب رياضة الكاليسثنكس (Calisthenics)، يُوزَّع عبر متجر Apple App Store.
+„Ranked" — تطبيق iOS لتدريب رياضة الكاليسثنكس (Calisthenics) وتدريبات القوة، يُوزَّع عبر متجر Apple App Store.
 
 - [سياسة الخصوصية / Privacy Policy](../privacy/)
 - [شروط الاستخدام / Terms of Use](../terms/)
 
 ## تسوية النزاعات / Dispute resolution
 
-توفّر المفوضية الأوروبية منصةً لتسوية النزاعات عبر الإنترنت (OS):
-[https://ec.europa.eu/consumers/odr/](https://ec.europa.eu/consumers/odr/).
 نحن غير مستعدّين وغير ملزَمين بالمشاركة في إجراءات تسوية النزاعات أمام هيئة تحكيم استهلاكية.
 
 </div>

@@ -20,14 +20,12 @@ Verantwortlich für den Inhalt / Responsible for content: Monica Dede Schmid, An
 
 ## Angebot / Service
 
-„Ranked“ — eine iOS-App für Calisthenics-Training, vertrieben über den Apple App Store.
+„Ranked“ — eine iOS-App für Calisthenics- und Krafttraining, vertrieben über den Apple App Store.
 
 - [Datenschutzerklärung / Privacy Policy](../privacy/)
 - [Nutzungsbedingungen / Terms of Use](../terms/)
 
 ## Streitbeilegung / Dispute resolution
 
-Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:
-[https://ec.europa.eu/consumers/odr/](https://ec.europa.eu/consumers/odr/).
 Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer
 Verbraucherschlichtungsstelle teilzunehmen.

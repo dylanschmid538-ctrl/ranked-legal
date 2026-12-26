@@ -22,14 +22,12 @@ Odgovorna za vsebino / Verantwortlich für den Inhalt: Monica Dede Schmid, naslo
 
 ## Ponudba / Angebot
 
-„Ranked“ — aplikacija za iOS za vadbo kalistenike, ki se distribuira prek trgovine Apple App Store.
+„Ranked“ — aplikacija za iOS za vadbo kalistenike in moči, ki se distribuira prek trgovine Apple App Store.
 
 - [Politika zasebnosti / Datenschutzerklärung](../privacy/)
 - [Pogoji uporabe / Nutzungsbedingungen](../terms/)
 
 ## Reševanje sporov / Streitbeilegung
 
-Evropska komisija zagotavlja platformo za spletno reševanje potrošniških sporov (SRPS):
-[https://ec.europa.eu/consumers/odr/](https://ec.europa.eu/consumers/odr/).
 Nismo pripravljeni in nismo dolžni sodelovati v postopkih reševanja sporov pred izvajalcem
 izvensodnega reševanja potrošniških sporov.
