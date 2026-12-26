@@ -1,11 +1,11 @@
 ---
-title: Política de Privacidade · Calisthenics Skills – Ranked
+title: Política de Privacidade · Calisthenics & Gym – Ranked
 permalink: /privacy/pt/
 ---
 
 > *Esta é uma tradução. Em caso de divergência, prevalece a [versão inglesa](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/).*
 
-# Política de Privacidade · Calisthenics Skills – Ranked
+# Política de Privacidade · Calisthenics & Gym – Ranked
 
 **Última atualização: 2026-12-26**
 

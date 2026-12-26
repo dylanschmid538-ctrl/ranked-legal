@@ -5,7 +5,7 @@ permalink: /privacy/no/
 
 > *Dette er en oversettelse. Ved avvik gjelder den [engelske versjonen](../).*
 
-# Personvernerklæring · Calisthenics Skills – Ranked
+# Personvernerklæring · Calisthenics & Gym – Ranked
 
 **Sist oppdatert: 2026-12-26**
 

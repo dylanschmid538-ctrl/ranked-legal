@@ -5,7 +5,7 @@ permalink: /privacy/hu/
 
 > *Ez fordítás. Eltérés esetén az [angol változat](../) az irányadó.*
 
-# Adatvédelmi tájékoztató · Calisthenics Skills – Ranked
+# Adatvédelmi tájékoztató · Calisthenics & Gym – Ranked
 
 **Utolsó frissítés: 2026-12-26**
 

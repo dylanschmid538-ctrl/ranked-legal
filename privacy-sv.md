@@ -1,11 +1,11 @@
 ---
-title: Integritetspolicy · Calisthenics Skills – Ranked
+title: Integritetspolicy · Calisthenics & Gym – Ranked
 permalink: /privacy/sv/
 ---
 
 > Detta är en översättning. Vid avvikelser gäller [den engelska versionen](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/).
 
-# Integritetspolicy · Calisthenics Skills – Ranked
+# Integritetspolicy · Calisthenics & Gym – Ranked
 
 **Senast uppdaterad: 2026-12-26**
 

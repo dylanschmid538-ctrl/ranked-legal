@@ -1,11 +1,11 @@
 ---
-title: 私隱政策 · Calisthenics Skills – Ranked
+title: 私隱政策 · Calisthenics & Gym – Ranked
 permalink: /privacy/zh-Hant/
 ---
 
 > 本頁為譯本。如有歧異，以[英文原文](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/)為準。
 
-# 私隱政策 · Calisthenics Skills – Ranked
+# 私隱政策 · Calisthenics & Gym – Ranked
 
 **最後更新：2026-12-26**
 

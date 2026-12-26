@@ -1,11 +1,11 @@
 ---
-title: Gizlilik Politikası · Calisthenics Skills – Ranked
+title: Gizlilik Politikası · Calisthenics & Gym – Ranked
 permalink: /privacy/tr/
 ---
 
 > Bu metin bir çeviridir. Farklılık olması hâlinde [İngilizce sürüm](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/) esas alınır.
 
-# Gizlilik Politikası · Calisthenics Skills – Ranked
+# Gizlilik Politikası · Calisthenics & Gym – Ranked
 
 **Son güncelleme: 2026-12-26**
 

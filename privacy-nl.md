@@ -1,11 +1,11 @@
 ---
-title: Privacyverklaring · Calisthenics Skills – Ranked
+title: Privacyverklaring · Calisthenics & Gym – Ranked
 permalink: /privacy/nl/
 ---
 
 > *Dit is een vertaling. Bij verschillen is de [Engelse versie](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/) leidend.*
 
-# Privacyverklaring · Calisthenics Skills – Ranked
+# Privacyverklaring · Calisthenics & Gym – Ranked
 
 **Laatst bijgewerkt: 2026-12-26**
 

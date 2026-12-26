@@ -5,7 +5,7 @@ permalink: /privacy/it/
 
 > *Questa è una traduzione. In caso di divergenze, prevale la [versione inglese](../).*
 
-# Informativa sulla privacy · Calisthenics Skills – Ranked
+# Informativa sulla privacy · Calisthenics & Gym – Ranked
 
 **Ultimo aggiornamento: 2026-12-26**
 

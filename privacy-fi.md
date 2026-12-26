@@ -1,11 +1,11 @@
 ---
-title: Tietosuojaseloste · Calisthenics Skills – Ranked
+title: Tietosuojaseloste · Calisthenics & Gym – Ranked
 permalink: /privacy/fi/
 ---
 
 > *Tämä on käännös. Jos versiot eroavat toisistaan, [englanninkielinen versio](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/) on määräävä.*
 
-# Tietosuojaseloste · Calisthenics Skills – Ranked
+# Tietosuojaseloste · Calisthenics & Gym – Ranked
 
 **Päivitetty viimeksi: 2026-12-26**
 

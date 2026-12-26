@@ -1,11 +1,11 @@
 ---
-title: Chính sách quyền riêng tư · Calisthenics Skills – Ranked
+title: Chính sách quyền riêng tư · Calisthenics & Gym – Ranked
 permalink: /privacy/vi/
 ---
 
 > Đây là bản dịch. Nếu có khác biệt, [bản tiếng Anh](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/) được ưu tiên áp dụng.
 
-# Chính sách quyền riêng tư · Calisthenics Skills – Ranked
+# Chính sách quyền riêng tư · Calisthenics & Gym – Ranked
 
 **Cập nhật lần cuối: 2026-12-26**
 

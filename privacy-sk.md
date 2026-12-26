@@ -1,12 +1,12 @@
 ---
-title: Zásady ochrany osobných údajov · Calisthenics Skills – Ranked
+title: Zásady ochrany osobných údajov · Calisthenics & Gym – Ranked
 permalink: /privacy/sk/
 ---
 
 > *Toto je preklad. V prípade rozporu je rozhodujúca anglická verzia na adrese
 > https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/.*
 
-# Zásady ochrany osobných údajov · Calisthenics Skills – Ranked
+# Zásady ochrany osobných údajov · Calisthenics & Gym – Ranked
 
 **Posledná aktualizácia: 2026-12-26**
 

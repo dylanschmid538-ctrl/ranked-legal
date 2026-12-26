@@ -6,7 +6,7 @@ permalink: /privacy/ar/
 <div dir="rtl" markdown="1">
 *هذه ترجمة. في حال وجود أي اختلاف، تكون النسخة الإنجليزية المتاحة على https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/ هي المرجع المعتمد.*
 
-# سياسة الخصوصية · Calisthenics Skills – Ranked
+# سياسة الخصوصية · Calisthenics & Gym – Ranked
 
 **آخر تحديث: 2026-12-26**
 

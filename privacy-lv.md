@@ -1,12 +1,12 @@
 ---
-title: Privātuma politika · Calisthenics Skills – Ranked
+title: Privātuma politika · Calisthenics & Gym – Ranked
 permalink: /privacy/lv/
 ---
 
 > *Šis ir tulkojums. Neatbilstību gadījumā noteicošā ir angļu valodas versija adresē
 > https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/.*
 
-# Privātuma politika · Calisthenics Skills – Ranked
+# Privātuma politika · Calisthenics & Gym – Ranked
 
 **Pēdējoreiz atjaunināts: 2026-12-26**
 

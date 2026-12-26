@@ -5,7 +5,7 @@ permalink: /privacy/zh-Hans/
 
 > *本文为译文。如有出入，以[英文版本](../)为准。*
 
-# 隐私政策 · Calisthenics Skills – Ranked
+# 隐私政策 · Calisthenics & Gym – Ranked
 
 **最后更新：2026-12-26**
 

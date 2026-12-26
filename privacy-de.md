@@ -1,12 +1,12 @@
 ---
-title: Datenschutzerklärung · Calisthenics Skills – Ranked
+title: Datenschutzerklärung · Calisthenics & Gym – Ranked
 permalink: /privacy/de/
 ---
 
 > *Dies ist eine Übersetzung. Im Falle von Abweichungen ist die englische Fassung unter
 > https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/ massgebend.*
 
-# Datenschutzerklärung · Calisthenics Skills – Ranked
+# Datenschutzerklärung · Calisthenics & Gym – Ranked
 
 **Zuletzt aktualisiert: 2026-12-26**
 

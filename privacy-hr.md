@@ -1,11 +1,11 @@
 ---
-title: Pravila o privatnosti · Calisthenics Skills – Ranked
+title: Pravila o privatnosti · Calisthenics & Gym – Ranked
 permalink: /privacy/hr/
 ---
 
 > Ovo je prijevod. U slučaju odstupanja mjerodavna je [engleska verzija](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/).
 
-# Pravila o privatnosti · Calisthenics Skills – Ranked
+# Pravila o privatnosti · Calisthenics & Gym – Ranked
 
 **Posljednje ažuriranje: 2026-12-26**
 

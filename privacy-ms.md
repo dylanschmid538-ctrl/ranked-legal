@@ -1,11 +1,11 @@
 ---
-title: Dasar Privasi · Calisthenics Skills – Ranked
+title: Dasar Privasi · Calisthenics & Gym – Ranked
 permalink: /privacy/ms/
 ---
 
 > Ini ialah terjemahan. Jika terdapat percanggahan, [versi bahasa Inggeris](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/) yang terpakai.
 
-# Dasar Privasi · Calisthenics Skills – Ranked
+# Dasar Privasi · Calisthenics & Gym – Ranked
 
 **Kemas kini terakhir: 2026-12-26**
 

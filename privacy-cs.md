@@ -5,7 +5,7 @@ permalink: /privacy/cs/
 
 > *Toto je překlad. V případě rozdílů je rozhodující [anglická verze](../).*
 
-# Zásady ochrany osobních údajů · Calisthenics Skills – Ranked
+# Zásady ochrany osobních údajů · Calisthenics & Gym – Ranked
 
 **Poslední aktualizace: 2026-12-26**
 

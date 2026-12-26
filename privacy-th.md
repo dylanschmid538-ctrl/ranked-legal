@@ -1,11 +1,11 @@
 ---
-title: นโยบายความเป็นส่วนตัว · Calisthenics Skills – Ranked
+title: นโยบายความเป็นส่วนตัว · Calisthenics & Gym – Ranked
 permalink: /privacy/th/
 ---
 
 > เอกสารนี้เป็นคำแปล หากมีข้อความแตกต่างกัน ให้ยึด[ฉบับภาษาอังกฤษ](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/)เป็นหลัก
 
-# นโยบายความเป็นส่วนตัว · Calisthenics Skills – Ranked
+# นโยบายความเป็นส่วนตัว · Calisthenics & Gym – Ranked
 
 **อัปเดตล่าสุด: 2026-12-26**
 

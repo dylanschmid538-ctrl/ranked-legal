@@ -1,11 +1,11 @@
 ---
-title: Politica de confidențialitate · Calisthenics Skills – Ranked
+title: Politica de confidențialitate · Calisthenics & Gym – Ranked
 permalink: /privacy/ro/
 ---
 
 > Aceasta este o traducere. În caz de diferențe, prevalează [versiunea în limba engleză](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/).
 
-# Politica de confidențialitate · Calisthenics Skills – Ranked
+# Politica de confidențialitate · Calisthenics & Gym – Ranked
 
 **Ultima actualizare: 2026-12-26**
 

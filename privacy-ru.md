@@ -1,11 +1,11 @@
 ---
-title: Политика конфиденциальности · Calisthenics Skills – Ranked
+title: Политика конфиденциальности · Calisthenics & Gym – Ranked
 permalink: /privacy/ru/
 ---
 
 > Это перевод. При расхождениях преимущественную силу имеет [английская версия](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/).
 
-# Политика конфиденциальности · Calisthenics Skills – Ranked
+# Политика конфиденциальности · Calisthenics & Gym – Ranked
 
 **Последнее обновление: 2026-12-26**
 

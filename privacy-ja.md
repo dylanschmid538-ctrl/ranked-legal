@@ -1,11 +1,11 @@
 ---
-title: プライバシーポリシー · Calisthenics Skills – Ranked
+title: プライバシーポリシー · Calisthenics & Gym – Ranked
 permalink: /privacy/ja/
 ---
 
 > *これは翻訳版です。内容に相違がある場合は、[英語版](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/)が優先されます。*
 
-# プライバシーポリシー · Calisthenics Skills – Ranked
+# プライバシーポリシー · Calisthenics & Gym – Ranked
 
 **最終更新日： 2026-12-26**
 

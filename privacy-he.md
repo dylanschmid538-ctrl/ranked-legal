@@ -1,12 +1,12 @@
 ---
-title: מדיניות פרטיות · Calisthenics Skills – Ranked
+title: מדיניות פרטיות · Calisthenics & Gym – Ranked
 permalink: /privacy/he/
 ---
 
 <div dir="rtl" markdown="1">
 > *זהו תרגום. במקרה של סתירה, הגרסה האנגלית בכתובת <https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/> גוברת.*
 
-# מדיניות פרטיות · Calisthenics Skills – Ranked
+# מדיניות פרטיות · Calisthenics & Gym – Ranked
 
 **עודכן לאחרונה: 2026-12-26**
 

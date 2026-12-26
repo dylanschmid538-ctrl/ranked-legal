@@ -1,11 +1,11 @@
 ---
-title: 개인정보 처리방침 · Calisthenics Skills – Ranked
+title: 개인정보 처리방침 · Calisthenics & Gym – Ranked
 permalink: /privacy/ko/
 ---
 
 > 이 문서는 번역본입니다. 내용이 다를 경우 [영문 원본](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/)이 우선합니다.
 
-# 개인정보 처리방침 · Calisthenics Skills – Ranked
+# 개인정보 처리방침 · Calisthenics & Gym – Ranked
 
 **최종 업데이트: 2026-12-26**
 
