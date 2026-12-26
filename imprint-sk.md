@@ -22,14 +22,12 @@ Zodpovedná za obsah / Responsible for content: Monica Dede Schmid, adresa ako j
 
 ## Služba / Service
 
-„Ranked“ — iOS aplikácia na tréning calisthenics, distribuovaná prostredníctvom Apple App Store.
+„Ranked“ — iOS aplikácia na calisthenics a silový tréning, distribuovaná prostredníctvom Apple App Store.
 
 - [Zásady ochrany osobných údajov / Privacy Policy](../privacy/)
 - [Podmienky používania / Terms of Use](../terms/)
 
 ## Riešenie sporov / Dispute resolution
 
-Európska komisia poskytuje platformu na riešenie sporov online (RSO):
-[https://ec.europa.eu/consumers/odr/](https://ec.europa.eu/consumers/odr/).
 Nie sme ochotní ani povinní zúčastňovať sa na konaniach o riešení sporov pred orgánom
 alternatívneho riešenia spotrebiteľských sporov.

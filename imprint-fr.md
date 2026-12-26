@@ -23,14 +23,12 @@ Responsable du contenu / Verantwortlich für den Inhalt : Monica Dede Schmid, ad
 
 ## Offre / Angebot
 
-« Ranked » — une application iOS d'entraînement de callisthénie, distribuée via l'Apple App Store.
+« Ranked » — une application iOS d'entraînement de callisthénie et de musculation, distribuée via l'Apple App Store.
 
 - [Politique de confidentialité / Datenschutzerklärung](../privacy/)
 - [Conditions d'utilisation / Nutzungsbedingungen](../terms/)
 
 ## Règlement des litiges / Streitbeilegung
 
-La Commission européenne met à disposition une plateforme de règlement en ligne des litiges (RLL) :
-[https://ec.europa.eu/consumers/odr/](https://ec.europa.eu/consumers/odr/).
 Nous ne sommes ni disposés ni tenus de participer à une procédure de règlement des litiges devant un
 organisme de médiation de la consommation.

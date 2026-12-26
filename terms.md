@@ -5,9 +5,9 @@ permalink: /terms/
 
 > **Other languages:** [Deutsch](de/) · [Français](fr/) · [Polski](pl/) · [Slovenčina](sk/) · [Slovenščina](sl/) · [Lietuvių](lt/) · [Latviešu](lv/) · [العربية](ar/) · [עברית](he/)
 
-# Terms of Use · Calisthenics Skills – Ranked
+# Terms of Use · Calisthenics & Gym – Ranked
 
-**Last updated: 4 September 2026**
+**Last updated: 26 December 2026**
 
 Ranked is operated by **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Switzerland**,
 contact **dylan.schmid538@gmail.com**.
@@ -18,52 +18,68 @@ By using Ranked you agree to these terms. If you do not, do not use the app.
 
 ## 1. What Ranked is
 
-Ranked is a calisthenics training app. It rates your bodyweight strength on a nine-tier ladder,
-tracks your progress through skill progressions, and shows you where each region of your body
-stands. Everything it knows about your training lives on your phone — there is no account, no
-server-side profile and no comparison with other users.
+Ranked is a training app for calisthenics and for gym training with weights. It plans your
+training, rates your strength on a nine-tier ladder from F to SSS, tracks your progress through
+skill progressions and lifts, and shows you where each region of your body stands. It also lets you
+log what you eat against a calorie and protein guide and, if you are 18 or older and choose to,
+estimates your body fat and body areas from photos (the "body check").
 
-**Ranked is not a coach, a physiotherapist or a doctor**, and nothing in it is medical advice.
-Calisthenics carries a real risk of injury. Skills like the planche, the front lever and the human
-flag load joints and connective tissue heavily. You train at your own risk, you are responsible for
-judging whether an exercise is safe for you, and you should get medical clearance if you have any
+Ranked has no account and no sign-in, and it does not compare you with other users. Your training
+history stays on your phone. What can leave your device, and when, is set out in the
+[Privacy Policy](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/).
+
+**Ranked is not a coach, a physiotherapist, a dietitian or a doctor**, and nothing in it is medical
+or nutritional advice. Training carries a real risk of injury, with your body weight and with
+weights. Skills like the planche, the front lever and the human flag load joints and connective
+tissue heavily, and so do heavy lifts. You train at your own risk, you are responsible for judging
+whether an exercise or a load is safe for you, and you should get medical clearance if you have any
 reason to doubt it. If something hurts, stop.
+
+The calorie and protein guide, the body check, the recovery values and every outlook Ranked shows
+are estimates. The body check is an estimate made by an AI service from one or two photos: it is not
+a measurement, not a medical assessment and not a diagnosis. An outlook, such as a goal in a number
+of weeks, is an estimate that assumes regular training, not a promise of a result. Talk to a doctor
+before you follow a calorie target if you have a medical condition, are pregnant, or have or have
+had an eating disorder.
 
 ## 2. Who may use Ranked
 
 You must be at least **16 years old** to use Ranked. The app asks for your age during setup
-because the rank formula depends on it; if you are younger than 16, do not use the app.
+because the rank formula depends on it; if you are younger than 16, do not use the app. The body
+check with photos and a calorie target below your needs are only available from the age of **18**.
 
-Ranked has no user accounts. You do not sign in, and nothing you enter is tied to a name or an
-email address. You are responsible for the device the app runs on and for what is entered there.
+Ranked has no user accounts and you do not sign in. A first name or a profile photo you add stays
+on your device. You are responsible for the device the app runs on and for what is entered there.
 
 ## 3. Subscriptions and purchases
 
-Ranked requires an active subscription. You can complete the initial assessment before you
-subscribe; the training features need a subscription.
+Ranked requires an active subscription. You can complete the setup, including the initial
+assessment, before you subscribe; everything after it needs a subscription.
 
 Purchases are made through the App Store and are governed by Apple's terms as well as these. A
 subscription renews automatically unless you cancel at least 24 hours before the current period
 ends. Where a free trial is offered, the purchase screen says so before you buy, and the trial
 turns into a paid subscription unless you cancel it at least 24 hours before it ends. **Manage or
-cancel your subscription in your Apple Account settings — we cannot cancel it for you.** Prices are
-shown in the app before you buy.
+cancel your subscription in your Apple Account settings — we cannot cancel it for you.** Prices,
+including any reduced price for a first period, are shown in the app before you buy.
 
 Refunds are handled by Apple, not by us.
 
-If you cancel, you keep access until the end of the paid period. After that the app locks its
-training features until you subscribe again. Your training data is not deleted when a
+If you cancel, you keep access until the end of the paid period. After that the app shows the
+purchase screen until you subscribe again; from there you can still open Settings to restore
+purchases, ask for help, read these pages and delete your data. Your data is not deleted when a
 subscription ends — it stays on your device and is there again if you resubscribe.
 
 Purchases belong to the Apple Account that made them. On a new device, or after reinstalling, use
-**Restore Purchases** in the app to get them back.
+**Restore purchases** in the app to get them back.
 
 ## 4. Your rank and your data
 
 The rank Ranked gives you is a calculation from what you tell it and what you log. It is an
-estimate of relative strength using our own formula, and we may change that formula as the app is
-calibrated — **your rank and your Power Level can go down as a result of a recalculation, not only
-because of your training.** We will say so in the app when that happens.
+estimate of relative strength using our own formula and thresholds, and we may change them as the
+app is calibrated — **your rank and your Power Level can change as a result of a recalculation, not
+only because of your training, and they can go down.** When a recalculation raises your rank, the
+app tells you; other changes from a recalculation can come without a notice.
 
 Ranked's ratings are our own. They are not certified, not standardised, and carry no meaning
 outside this app.
@@ -89,9 +105,12 @@ training data belongs to you, stays on your device, and we claim no rights over 
 ## 8. Availability
 
 We do not promise Ranked will always be available or error-free. Features may change or be
-withdrawn. We may end the service with reasonable notice. Because your training data is stored only
-on your device, ending the service does not take it away from you — but a version of the app that
-is no longer maintained may stop working with a future version of iOS.
+withdrawn. Features that rely on an online service — recognising food from a photo or a
+description, looking up products and barcodes, and the body check with photos — need an internet
+connection and may be unavailable at times; recognising food and the body check also have daily
+limits. We may end the service with reasonable notice. Because your training data is stored only on your device, ending the service
+does not take it away from you — but a version of the app that is no longer maintained may stop
+working with a future version of iOS.
 
 ## 9. Liability
 
@@ -119,5 +138,3 @@ Ranked is distributed through the Apple App Store. These terms are between you a
 between you and Apple. Apple is not responsible for the app or its content and has no obligation to
 provide maintenance or support for it. Apple and its subsidiaries may enforce these terms against
 you as a third-party beneficiary of them.
-
-<!-- FERTIG -->

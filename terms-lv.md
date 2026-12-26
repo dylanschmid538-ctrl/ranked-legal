@@ -5,12 +5,11 @@ permalink: /terms/lv/
 
 *Šis ir tulkojums. Neatbilstības gadījumā noteicošā ir angļu valodas versija, kas pieejama vietnē https://dylanschmid538-ctrl.github.io/ranked-legal/terms/.*
 
-# Lietošanas noteikumi · Calisthenics Skills – Ranked
+# Lietošanas noteikumi · Calisthenics & Gym – Ranked
 
-**Pēdējoreiz atjaunināts: 2026. gada 4. septembris**
+**Pēdējoreiz atjaunināts: 2026. gada 26. decembris**
 
 Lietotni Ranked nodrošina **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Šveice**, kontaktinformācija **dylan.schmid538@gmail.com**.
-*(Aizpildiet šos datus pirms publicēšanas.)*
 
 Lietojot Ranked, Jūs piekrītat šiem noteikumiem. Ja nepiekrītat, nelietojiet lietotni.
 
@@ -18,53 +17,73 @@ Lietojot Ranked, Jūs piekrītat šiem noteikumiem. Ja nepiekrītat, nelietojiet
 
 ## 1. Kas ir Ranked
 
-Ranked ir kalistēnikas treniņu lietotne. Tā novērtē Jūsu ķermeņa svara spēku deviņu līmeņu kāpnēs,
-seko Jūsu progresam prasmju progresijās un parāda, kādā līmenī ir katra Jūsu ķermeņa daļa. Viss, ko
-lietotne zina par Jūsu treniņiem, paliek Jūsu tālrunī — nav ne konta, ne profila serverī, ne
-salīdzināšanas ar citiem lietotājiem.
+Ranked ir treniņu lietotne kalistēnikai un treniņiem ar svariem trenažieru zālē. Tā plāno Jūsu
+treniņus, novērtē Jūsu spēku deviņu līmeņu kāpnēs no F līdz SSS, seko Jūsu progresam prasmju
+progresijās un spēka vingrinājumos ar svariem un parāda, kādā līmenī ir katra Jūsu ķermeņa daļa. Tā
+arī ļauj reģistrēt, ko ēdat, salīdzinot to ar kaloriju un olbaltumvielu orientieri, un, ja Jums ir
+18 gadi vai vairāk un Jūs tā izvēlaties, pēc fotoattēliem aplēš Jūsu ķermeņa tauku daudzumu un
+ķermeņa daļas (“ķermeņa pārbaude”, angliski “Body check”).
 
-**Ranked nav treneris, fizioterapeits vai ārsts**, un nekas tajā nav uzskatāms par medicīnisku
-padomu. Kalistēnika ir saistīta ar reālu traumu risku. Tādas prasmes kā planche, front lever un
-human flag stipri noslogo locītavas un saistaudus. Jūs trenējaties uz savu risku, Jūs esat atbildīgs
-par izvērtēšanu, vai vingrinājums Jums ir drošs, un Jums vajadzētu saņemt ārsta atļauju, ja Jums ir
-kāds iemesls tajā šaubīties. Ja kaut kas sāp, pārtrauciet.
+Ranked nav ne konta, ne pieteikšanās, un tā nesalīdzina Jūs ar citiem lietotājiem. Jūsu treniņu
+vēsture paliek Jūsu tālrunī. Kas un kad var atstāt Jūsu ierīci, ir izklāstīts
+[Privātuma politikā](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/lv/).
+
+**Ranked nav treneris, fizioterapeits, uztura speciālists vai ārsts**, un nekas tajā nav uzskatāms
+par medicīnisku vai uztura padomu. Treniņi ir saistīti ar reālu traumu risku — gan ar savu ķermeņa
+svaru, gan ar svariem. Tādas prasmes kā planche, front lever un human flag stipri noslogo locītavas
+un saistaudus, un to dara arī smagu svaru celšana. Jūs trenējaties uz savu risku, Jūs esat atbildīgs
+par izvērtēšanu, vai vingrinājums vai slodze Jums ir droša, un Jums vajadzētu saņemt ārsta atļauju,
+ja Jums ir kāds iemesls tajā šaubīties. Ja kaut kas sāp, pārtrauciet.
+
+Kaloriju un olbaltumvielu orientieris, ķermeņa pārbaude, atjaunošanās vērtības un visas Ranked
+rādītās prognozes ir aplēses. Ķermeņa pārbaude ir aplēse, ko mākslīgā intelekta pakalpojums veido
+pēc viena vai diviem fotoattēliem: tas nav mērījums, nav medicīnisks novērtējums un nav diagnoze.
+Prognoze, piemēram, mērķis pēc noteikta nedēļu skaita, ir aplēse, kas pieņem regulārus treniņus, nevis
+rezultāta solījums. Konsultējieties ar ārstu, pirms sekojat kaloriju mērķim, ja Jums ir veselības
+traucējumi, ja esat grūtniece vai ja Jums ir vai ir bijuši ēšanas traucējumi.
 
 ## 2. Kas drīkst lietot Ranked
 
 Lai lietotu Ranked, Jums jābūt vismaz **16 gadus vecam**. Lietotne iestatīšanas laikā jautā Jūsu
 vecumu, jo no tā ir atkarīga ranga formula; ja esat jaunāks par 16 gadiem, lietotni nelietojiet.
+Ķermeņa pārbaude ar fotoattēliem un kaloriju mērķis, kas ir zemāks par Jūsu vajadzībām, ir pieejami
+tikai no **18** gadu vecuma.
 
-Ranked nav lietotāju kontu. Jūs nepieteicaties, un nekas no tā, ko ievadāt, nav saistīts ar vārdu vai
-e-pasta adresi. Jūs esat atbildīgs par ierīci, kurā lietotne darbojas, un par to, kas tajā tiek
+Ranked nav lietotāju kontu, un Jūs nepieteicaties. Vārds vai profila fotoattēls, ko pievienojat,
+paliek Jūsu ierīcē. Jūs esat atbildīgs par ierīci, kurā lietotne darbojas, un par to, kas tajā tiek
 ievadīts.
 
 ## 3. Abonementi un pirkumi
 
-Ranked lietošanai ir nepieciešams aktīvs abonements. Sākotnējo novērtējumu varat izpildīt jau pirms
-tā iegādes; treniņu funkcijām abonements ir nepieciešams.
+Ranked lietošanai ir nepieciešams aktīvs abonements. Iestatīšanu, tostarp sākotnējo novērtējumu,
+varat pabeigt jau pirms abonementa iegādes; viss, kas seko pēc tās, prasa abonementu.
 
 Pirkumi tiek veikti App Store, un uz tiem attiecas gan Apple noteikumi, gan šie noteikumi.
 Abonements tiek automātiski atjaunots, ja vien Jūs to neatceļat vismaz 24 stundas pirms kārtējā
 perioda beigām. Ja tiek piedāvāts bezmaksas izmēģinājuma periods, pirkuma ekrāns to norāda pirms
 pirkuma, un izmēģinājuma periods pāriet maksas abonementā, ja vien to neatceļat vismaz 24 stundas
 pirms tā beigām. **Pārvaldiet vai atceliet savu abonementu sava Apple konta iestatījumos — mēs to
-Jūsu vietā atcelt nevaram.** Cenas tiek parādītas lietotnē pirms pirkuma.
+Jūsu vietā atcelt nevaram.** Cenas, tostarp jebkura pazemināta cena par pirmo periodu, tiek parādītas
+lietotnē pirms pirkuma.
 
 Atmaksas kārto Apple, nevis mēs.
 
 Ja Jūs atceļat abonementu, Jūs saglabājat piekļuvi līdz apmaksātā perioda beigām. Pēc tam lietotne
-bloķē savas treniņu funkcijas, līdz abonementu atjaunojat. Jūsu treniņu dati, abonementam beidzoties,
-netiek dzēsti — tie paliek Jūsu ierīcē un ir atkal pieejami, ja abonementu atjaunojat.
+rāda pirkuma ekrānu, līdz abonementu atjaunojat; no tā Jūs joprojām varat atvērt Settings
+(Iestatījumus), lai atjaunotu pirkumus, lūgtu palīdzību, lasītu šīs lapas un dzēstu savus datus. Jūsu
+dati, abonementam beidzoties, netiek dzēsti — tie paliek Jūsu ierīcē un ir atkal pieejami, ja
+abonementu atjaunojat.
 
 Pirkumi pieder tam Apple kontam, no kura tie veikti. Jaunā ierīcē vai pēc atkārtotas instalēšanas
-tos atgūstat lietotnē ar **Atjaunot pirkumus**.
+tos atgūstat lietotnē ar **Restore purchases** (Atjaunot pirkumus).
 
 ## 4. Jūsu rangs un Jūsu dati
 
 Rangs, ko Ranked Jums piešķir, ir aprēķins no tā, ko Jūs tai norādāt un ko Jūs reģistrējat. Tas ir
-relatīvā spēka aplēse, kas iegūta pēc mūsu pašu formulas, un mēs šo formulu varam mainīt, lietotni
-kalibrējot — **Jūsu rangs un Jūsu Power Level var samazināties pārrēķina rezultātā, nevis tikai Jūsu
-treniņu dēļ.** Kad tas notiks, mēs par to paziņosim lietotnē.
+relatīvā spēka aplēse, kas iegūta pēc mūsu pašu formulas un sliekšņiem, un mēs tos varam mainīt,
+lietotni kalibrējot — **Jūsu rangs un Jūsu Power Level var mainīties pārrēķina rezultātā, nevis tikai
+Jūsu treniņu dēļ, un tie var arī samazināties.** Kad pārrēķins paaugstina Jūsu rangu, lietotne par to
+paziņo; citas pārrēķina radītas izmaiņas var notikt bez paziņojuma.
 
 Ranked vērtējumi ir mūsu pašu. Tie nav sertificēti, nav standartizēti un tiem nav nozīmes ārpus šīs
 lietotnes.
@@ -80,7 +99,6 @@ Jums melot. Norādiet to, ko patiešām esat izdarījis.
 - Veikt lietotnes apgriezto inženieriju, dekompilēt to vai tajā iejaukties
 - Automatizēt to vai izmantot skriptus
 - Iegūt mūsu vingrinājumu katalogu, progresijas vai ranga formulu citam produktam
-- Izmantot to, lai kādu aizskartu
 - Apiet maksājumu
 
 ## 7. Saturs un īpašumtiesības
@@ -91,7 +109,10 @@ treniņu dati pieder Jums, paliek Jūsu ierīcē, un mēs nepretendējam uz nek�
 ## 8. Pieejamība
 
 Mēs nesolām, ka Ranked vienmēr būs pieejama vai bez kļūdām. Funkcijas var tikt mainītas vai
-atsauktas. Mēs varam izbeigt pakalpojumu, par to savlaicīgi paziņojot. Tā kā Jūsu treniņu dati tiek
+atsauktas. Funkcijām, kas balstās uz tiešsaistes pakalpojumu — ēdiena atpazīšanai pēc fotoattēla vai
+apraksta, produktu un svītrkodu meklēšanai un ķermeņa pārbaudei ar fotoattēliem —, ir nepieciešams
+interneta savienojums, un tās brīžiem var nebūt pieejamas; ēdiena atpazīšanai un ķermeņa pārbaudei ir
+arī dienas ierobežojumi. Mēs varam izbeigt pakalpojumu, par to savlaicīgi paziņojot. Tā kā Jūsu treniņu dati tiek
 glabāti tikai Jūsu ierīcē, pakalpojuma izbeigšana tos Jums neatņem — tomēr lietotnes versija, kas
 vairs netiek uzturēta, var pārstāt darboties ar nākamo iOS versiju.
 
@@ -121,11 +142,3 @@ Ranked tiek izplatīta caur Apple App Store. Šie noteikumi ir starp Jums un mum
 Apple. Apple nav atbildīgs par lietotni vai tās saturu, un tam nav pienākuma nodrošināt tai
 uzturēšanu vai atbalstu. Apple un tā meitasuzņēmumi var vērsties pret Jums, pamatojoties uz šiem
 noteikumiem, kā labuma guvējas trešās personas.
-
----
-
-> **⚠️ Nav juridiska konsultācija.** Sagatavojis inženieris, balstoties uz lietotnes faktisko
-> darbību, nevis jurists, un nav pārbaudīts nevienai jurisdikcijai. Katrs operatora un jurisdikcijas
-> lauks ir aizpildīts uz 2026. gada 4. septembri. Šī dokumenta publicēšana apmierina Apple prasības;
-> tā nepadara Jūs atbilstīgu tiesību aktiem. Ļaujiet juristam to izlasīt, tiklīdz lietotne sāk pelnīt
-> naudu.

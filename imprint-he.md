@@ -23,15 +23,13 @@ Fluhmattstrasse 40
 
 ## השירות / Angebot
 
-„Ranked" — אפליקציית iOS לאימוני קליסטניקס, המופצת דרך Apple App Store.
+„Ranked" — אפליקציית iOS לאימוני קליסטניקס וכוח, המופצת דרך Apple App Store.
 
 - [מדיניות פרטיות / Privacy Policy](../privacy/)
 - [תנאי שימוש / Terms of Use](../terms/)
 
 ## יישוב סכסוכים / Streitbeilegung
 
-הנציבות האירופית מעמידה לרשות הציבור פלטפורמה ליישוב סכסוכים מקוון (OS):
-[https://ec.europa.eu/consumers/odr/](https://ec.europa.eu/consumers/odr/).
 איננו נכונים ואיננו מחויבים להשתתף בהליכי יישוב סכסוכים בפני גוף לבירור סכסוכים צרכניים.
 
 </div>

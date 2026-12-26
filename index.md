@@ -3,7 +3,7 @@ title: Ranked
 permalink: /
 ---
 
-# Ranked — Calisthenics Skills
+# Ranked — Calisthenics & Gym
 
 Legal and support pages for the iOS app.
 
