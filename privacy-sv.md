@@ -1,13 +1,13 @@
 ---
-title: Integritetspolicy · Calisthenics Skills – Ranked
+title: Integritetspolicy · Calisthenics & Gym – Ranked
 permalink: /privacy/sv/
 ---
 
 > Detta är en översättning. Vid avvikelser gäller [den engelska versionen](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/).
 
-# Integritetspolicy · Calisthenics Skills – Ranked
+# Integritetspolicy · Calisthenics & Gym – Ranked
 
-**Senast uppdaterad: 2026-12-15**
+**Senast uppdaterad: 2026-12-26**
 
 Den här policyn beskriver vilka uppgifter Ranked samlar in, vart de skickas och vad du kan göra åt det.
 
@@ -37,9 +37,11 @@ Ranked spårar dig inte mellan andra appar eller webbplatser och visar ingen rek
 
 Följande lagras i appens egen databas på din telefon och överförs aldrig:
 
-- Varje träningspass, set, repetition, statiskt håll och extra vikt som du loggar
-- Din träningsplan, ditt schema, dina påminnelser och dina inställningar
-- Dina svar från introduktionen, till exempel ditt mål, din erfarenhet, din utrustning och dina träningsdagar
+- Varje träningspass, set, repetition, statiskt håll och extra vikt som du loggar (vid övningar med
+  vikter den vikt du lyfter)
+- Din träningsplan, ditt schema, dina påminnelser och dina inställningar, inklusive ditt svitmål
+- Dina svar från introduktionen, till exempel ditt mål, din erfarenhet, din utrustning och dina
+  träningsdagar samt dina svar i styrketestet (övning, vikt och repetitioner)
 - Dina kroppsmått (ålder, kön, längd, kroppsvikt), oavsett om du skrivit in dem själv eller hämtat dem från Apple Health (§2.1). Bara ditt kön kan skickas, med fotona från en kroppskoll (§3.7).
 - Ditt mål, inklusive den startnivå och målnivå för kroppsfett samt den aktivitetsnivå som du valde. Om du tog startnivån från en kroppskoll innehåller målet den nivå som du bekräftade; själva resultatet av kroppskollen sparas enligt beskrivningen nedan.
 - Dina poster i **Kroppsvärden**: datum, vikt och kroppsfettnivå, samt varifrån nivån kommer (vald av dig, uppskattad utifrån en kroppskoll, eller "Vet inte"). Kroppsfettnivån är ett grovt intervall, till exempel "Definierad", aldrig en uppmätt procentsats.
@@ -49,10 +51,23 @@ Följande lagras i appens egen databas på din telefon och överförs aldrig:
 Appen undantar inte den här databasen från din enhets säkerhetskopia. Om du använder iCloud Backup eller en säkerhetskopia på en dator ingår dina uppgifter om träning, kroppsvärden och kost i säkerhetskopian och återkommer när du återställer den, enligt Apples villkor, inte våra.
 
 Ditt namn, ditt profilfoto, ditt startfoto (före-foto) och dina framstegsfoton, de foton från kroppskoller som du väljer att behålla, och resultaten av dina kroppskoller (§3.7: den uppskattade procentsatsen och intervallet, kroppsfettnivån, styrkorna och fokusområdena, poängen per region och totalvärdet samt din träningsrang och din Power Level vid den tidpunkten) förvaras skilt från den databasen, endast på den här enheten: med iOS starkaste filskydd (läsbara bara medan enheten är upplåst), undantagna från iCloud- och datorsäkerhetskopior och aldrig synkroniserade eller uppladdade. Varje foto kodas om när det sparas, så att originalets platsuppgifter och andra metadata inte behålls. Eftersom de inte ingår i en säkerhetskopia återkommer dessa foton och resultat inte när du återställer eller flyttar till en ny enhet.
+Förnamnet du skriver in under introduktionen ligger först tillsammans med dina övriga svar från
+introduktionen i appens databas och därmed även i en säkerhetskopia av enheten; när introduktionen
+är klar och Ranked har bekräftat en aktiv prenumeration raderar Ranked den här tillfälliga kopian.
 
-Widgetar på din hemskärm och låsskärm visar några värden från appen, till exempel din rang, din träningsvecka eller dagens kalorier och protein. De läser dem från en kort sammanfattning som appen förvarar på din enhet. Sammanfattningen innehåller ingen vikt, ingen kroppsfettnivå, inget foto och inga sömn- eller hjärtvärden. Om du slår på **Räkna med förbrända kalorier** (§2.1) innehåller kalorimålet i den redan den aktiva energi som Apple Health har rapporterat.
+Widgetar på din hemskärm och låsskärm visar några värden från appen, till exempel din rang, din träningsvecka eller dagens kalorier och protein. De läser dem från en kort sammanfattning som appen förvarar på din enhet. Sammanfattningen innehåller ingen kroppsvikt, ingen kroppsfettnivå, inget foto och inga sömn- eller hjärtvärden. Om du slår på **Räkna med förbrända kalorier** (§2.1) innehåller kalorimålet i den redan den aktiva energi som Apple Health har rapporterat.
+Beroende på widget visar de även dagens kolhydrater och fett, ditt styrkemål (övningen, vikten du
+uppskattas lyfta nu och målvikten i övningen), årets träningspass och vilka av dina muskelregioner
+som är redo igen. Ranked beräknar muskelregionerna utifrån dina loggade träningspass, inte utifrån
+Apple Health.
 
 Medan erbjudandet på 24 timmar pågår kan Ranked dessutom visa det som en Live-aktivitet på låsskärmen och i Dynamic Island, med rabatten och den återstående tiden. Appen skapar den på din telefon; den använder ingen pushtjänst, och ingenting om den lämnar enheten. Du kan stänga av Live-aktiviteter för Ranked i iOS-inställningarna.
+
+Medan ett träningspass pågår kan Ranked visa det som en Live-aktivitet på låsskärmen och i Dynamic
+Island: övningen, setet med repetitioner eller sekunder och vikt, tiden och din rang. Efter slutet
+ligger den kvar på låsskärmen i upp till 15 minuter med passets namn, antalet set, längden och din
+rang. Även den här Live-aktiviteten skapar appen på din telefon, utan pushtjänst, och ingenting om
+den lämnar enheten.
 
 Om du raderar appen raderas allt detta från enheten. Vi kan inte återskapa det eftersom vi aldrig har haft det.
 
@@ -87,17 +102,29 @@ Vi använder **PostHog**, med värdtjänst i **Europeiska unionen**, för att f�
 
 - att du samtyckte till att dela användningsdata (en gång, direkt efter att du valt det), när du öppnar appen eller tar fram den igen, och när ett nytt besök börjar (när du startar appen, eller kommer tillbaka efter mer än 30 minuters frånvaro);
 - vilket steg i introduktionen du nådde, slutförde eller gick tillbaka från, och hur lång tid varje steg tog;
-- vissa svar från introduktionen, bara som fasta alternativ eller antal: var du hittade Ranked (ett av nio fasta svar på ”Hur hittade du Ranked?”, till exempel Instagram, App Store eller vänner eller familj), typen av mål, din utrustningsnivå, träningsdagar per vecka, övningar per pass, ditt främsta hinder, om du besvarade jämförelsefrågorna och styrkefrågorna, vad du valde på sidan för kroppskollen (foto, senare, nej eller avbröt medan fotona analyserades), hur du ställde in din startnivå för kroppsfett (utifrån kroppskollen, för hand eller ”Jag vet inte”), vilken typ av kroppsmål du valde och vilken av appens fasta målbilder du valde (bara dess namn i appen, inget tal och inget kroppsvärde), om du tryckte på **Anslut appen Hälsa** på dess sida i introduktionen, vilket första pass du valde, om du slog på påminnelser och om du gav löftet i slutet av introduktionen. Kroppsmått, ditt kön, kroppsfotona, uppskattningen, själva kroppsfettnivån, siffror för kalorier eller protein och fritext ingår aldrig i detta;
-- vad den första bedömningen resulterade i: hur många färdighetslinjer och steg du gjorde anspråk på, vilken färdighet du valde som mål, din startrang och rangen för var och en av dina sex kroppsregioner;
+- vissa svar från introduktionen, bara som fasta alternativ eller antal: var du hittade Ranked (ett av nio fasta svar på ”Hur hittade du Ranked?”, till exempel Instagram, App Store eller vänner eller familj), typen av mål, din utrustningsnivå, träningsdagar per vecka, övningar per pass, ditt främsta hinder, om du besvarade jämförelsefrågorna och styrkefrågorna, vad du valde på sidan för kroppskollen (foto, senare, nej eller avbröt medan fotona analyserades), hur du ställde in din startnivå för kroppsfett (utifrån kroppskollen, för hand eller ”Jag vet inte”), vilken typ av kroppsmål du valde och vilken av appens fasta målbilder du valde (bara dess namn i appen, inget tal och inget kroppsvärde), om du tryckte på **Anslut appen Hälsa** på dess sida i introduktionen, vilket första pass du valde, om du slog på påminnelser och om du gav löftet i slutet av introduktionen.
+  Bland de svar från introduktionen som skickas finns också, även här bara som fasta alternativ: om
+  du tränar calisthenics, med vikter eller både och; om du angav ett namn (bara ja eller nej, aldrig
+  namnet); om ditt mål är styrka eller en färdighet, om du inte valde något kroppsmål; hur
+  armhävningstestet slutade (räknat eller inskrivet, ett steg klarat eller inte, eller uppskjutet,
+  aldrig repetitionerna); vilken uppdelning av dina träningsdagar du valde, eller att Ranked ska
+  föreslå en; hur många veckor du bestämde dig för (4, 8 eller 12); och om du bekräftade sidan om
+  widgetar eller valde ”Senare”.
+  Kroppsmått, ditt kön, kroppsfotona, uppskattningen, själva kroppsfettnivån, siffror för kalorier eller protein och fritext ingår aldrig i detta;
+- vad den första bedömningen resulterade i: hur många färdighetslinjer och steg du gjorde anspråk på, vilken färdighet du valde som mål, din startrang och rangen för var och en av dina sex kroppsregioner
+  och, om du tränar med vikter, för hur många övningar med vikter du angav ett set (bara antalet,
+  aldrig övningen, vikten eller repetitionerna);
 - när köpskärmen visades eller stängdes, vilken version av den, vilka av dess sidor du såg, varför den visades (det normala erbjudandet, erbjudandet på 24 timmar — med hur många minuter du hade varit borta när det kom efter en återkomst — eller efter att en provperiod eller ett abonnemang hade tagit slut), vilka planer, priser, vilken valuta och vilket App Store-land den visade, när du avböjde erbjudandet på 24 timmar, och när ett köp påbörjades, slutfördes, väntade på godkännande (till exempel Be om köp i Familjedelning) eller återställdes, med den produkt och det erbjudande som det gällde; när appen senare observerar en aktiv provperiod eller betald abonnemangsperiod, om åtkomsten är aktiv eller har gått ut, förnyelsevalet och om en uppsägning eller ett faktureringsproblem upptäckts, med produkten och uppgift om det är ett sandlådeköp (detta är inte en förteckning över varje debitering, och det skickas inte medan appen är stängd). Händelser om köp, abonnemangsstatus och hjälpen för abonnemang (§3.2) skickas bara medan kopplingen till ditt abonnemang (nedan) också är på;
-- när din rang ändrades, och vilken färdighet som utlöste det;
+- när din rang ändrades, och vilken färdighet som utlöste det (eller vilken övning med vikter);
 - när du klarade ett steg: vilken färdighet, vilket steg, och om det kom från ett loggat set, ett i efterhand ifyllt träningspass eller ett manuellt anspråk;
 - när du bekräftar ett **Ranktest**: vilken färdighet och vilket steg, om det tal du skrev in räknar repetitioner eller sekunder, det talet, den rang som följer av det, om testet klarade steget och om du använde extra vikt; och när du börjar dela ett kort från ett ranktest (bara steget, rangen och kortets format);
 - när du väljer en träningsplan (bara antalet träningsdagar per vecka och övningar) och när du öppnar ett träningspass (bara om det återupptas, varifrån du öppnade det och antalet planerade övningar);
-- vilka skärmar och funktioner du öppnar, och när ett träningspass i realtid startar, slutar eller avbryts. Dessa träningshändelser omfattar förflutna sekunder, antalet loggade set, antalet olika färdigheter som använts och om detta var ditt första slutförda träningspass i realtid. De omfattar inte enskilda övningsnamn, repetitioner, statiska håll, extra vikter eller anteckningar;
+- vilka skärmar och funktioner du öppnar, och när ett träningspass i realtid startar, slutar eller avbryts. Dessa träningshändelser omfattar förflutna sekunder, antalet loggade set, antalet olika färdigheter som använts och om detta var ditt första slutförda träningspass i realtid. De omfattar inte enskilda övningsnamn, repetitioner, statiska håll, extra vikter eller anteckningar. Övningar med vikter räknas som färdigheter i det antalet;
 - hur du använder kroppskollen och kostområdet, utan något värde: när en kroppskoll startas och slutförs (bara om med foton eller för hand, hur lång tid den tog och om den gav poäng, aldrig själva poängen), inte kunde slutföras (bara en fast typ av orsak, till exempel inget nätverk, dagens gräns eller en misslyckad sparning) eller raderas — en kroppskoll med foton räknas först efter att du har godkänt fotoanalysen, och om du avböjer den skickas ingenting om foton; när mat loggas, på vilket sätt (sökning, streckkod, foto, beskrivning, skriven text, för hand, från dina senaste, vanliga eller egna livsmedel, eller upprepad från i går) och hur många poster, aldrig vilket livsmedel eller hur mycket; när en sökning, en streckkod eller ett foto inte gav något eller misslyckades (bara en fast typ av orsak); när du ändrar vad du äter eller ditt kostfokus, i inställningarna eller i kostområdet (bara det och var, inte vad); och när du ändrar ditt mål (bara typen av mål, typen av kroppsmål och namnet på målbilden);
 - när iOS visar dig frågan om notiser eller Apple Health, varifrån i appen den ställdes (till exempel introduktionen, inställningarna eller en påminnelse) och, för notiser, om du tillät det (iOS talar inte om för appar om läsning av data från Apple Health tillåtits), när du slår på eller av en påminnelse, och när du byter appens språk (från vilket till vilket);
 - vilken av appens fasta typer av påminnelser som planerades på din telefon (till exempel påminnelsen om en ofullständig introduktion, om erbjudandet på 24 timmar, om ditt första träningspass, om dina kosttillskott eller om slutet på en provperiod) och när du öppnar en genom att trycka på den — bara dess typ, aldrig dess text; påminnelsen om nästa kroppskoll räknas inte. Under en provperiod dessutom när en av dess två påminnelser (första träningspasset, slutet på provperioden) planerades eller öppnades, och på vilken dag av provperioden du slutförde ditt första träningspass.
+  Till de fasta typerna hör också de dagliga meddelanden du får om du inte har någon prenumeration
+  efter introduktionen, och påminnelsen om att logga din mat.
 
 PostHog-programvaran i appen bifogar dessutom vanlig teknisk information till varje händelse, till exempel din enhetsmodell, iOS-version, appversion, språk och tidszon. Appen lägger till det språk du valde i Ranked, om appen installerades från App Store eller från en testversion och vilken version av introduktionen du tilldelades (ett test av två ordningar för introduktionen). PostHog-programvaran registrerar ingenting av sig själv: dess automatiska registrering av tryckningar, skärmar och appstarter, inklusive identifieringen av upprepade tryckningar på samma ställe (”rage clicks”), är avstängd. Appen själv skickar de händelser som anges ovan, och bara dem.
 
@@ -106,6 +133,7 @@ PostHog-programvaran i appen bifogar dessutom vanlig teknisk information till va
 **Var du hittade Ranked:** Ditt svar på ”Hur hittade du Ranked?” sparas på din enhet, så att frågan bara ställs en gång. Med ditt samtycke skickas det med händelsen för det steget i introduktionen, och från och med då lägger appen till det i varje senare händelse (`acquisition_source`), så att vi kan se hur människor hittar Ranked. Det skickas bara som en del av händelser: Ranked anger det inte som en egenskap hos en profil hos PostHog. *Radera lokal träningsdata* (§8) tar bort det sparade svaret.
 
 **Vad som inte ingår:** inget namn, inga kontaktuppgifter från feedbackformuläret, ingen identifierare för Apple-konto, ingen ålder, inget kön, ingen längd eller kroppsvikt, inga uppgifter från Apple Health, inga foton, ingen uppskattning av kroppsfett, inga poäng, styrkor, fokusområden eller kommentarer från en kroppskoll, inga måltidsbeskrivningar, inga kostregistreringar och inga enskilda träningsregistreringar (ett bekräftat ranktest skickar det enda tal du skrev in för det, enligt förteckningen ovan).
+Om ditt namn skickar Ranked bara om du angav ett under introduktionen.
 
 **Hur händelser grupperas:** När du har valt att dela användningsuppgifter genererar PostHog en beständig slumpmässig identifierare på din enhet och grupperar händelser under den. Om du också samtycker till att koppla användningen till din provperiod och ditt abonnemang skickar Ranked en stabil, hashad referens till PostHog, härledd från RevenueCats slumpmässiga installationsidentifierare. Det gör att vi kan sätta produktanvändning i samband med abonnemangsutfall utan att skicka något namn, någon e-postadress, något Apple-konto, något köpkvitto eller några träningsanteckningar. Referensen är pseudonym, inte anonym: händelser som är kopplade till den kan fortfarande gälla samma person. Kontaktuppgifter från feedback lämnas inte vidare till PostHog.
 
@@ -172,6 +200,8 @@ Vad som händer med fotona från en kroppskoll:
 - Begäran går till på samma sätt som i §3.6: den kommer först till **Cloudflares** nätverk, och appen låser serverfunktionen till Supabases region i **Frankfurt, Tyskland (EU)**, där även databasen med räknarna och det anonyma användar-ID som beskrivs nedan finns.
 - Från Frankfurt skickar serverfunktionen fotona och ditt kön vidare till **Anthropic** och dess AI-modell Claude, med en fast instruktion att bara bedöma den synliga kroppssammansättningen, att uppskatta kroppsfettprocenten och att ange de två mest utvecklade regionerna och de två regioner där träning skulle göra den mest synliga skillnaden, var och en jämförd med resten av samma kropp, och att ge varje region som den kan bedöma en poäng från 0 till 100 för dess synliga muskelutveckling som träningsstatus, utan att bedöma utseendet eller hälsan och utan att jämföra dig med andra människor. Utan ett foto bakifrån bedöms inte ryggen; benen bedöms bara om fotot visar dem tillräckligt obetäckta. Om du inte angav något kön säger serverfunktionen ”male” till Claude, eftersom uppskattningen bara har testats på det sättet; detta värde kommer inte från dig. Anthropic får fotona och denna information, men inte ditt användar-ID, din nätverksadress, din ålder, din längd eller din vikt eller några andra uppgifter från Ranked. Fotona används inte för att identifiera dig.
 - Anthropic svarar med en uppskattad kroppsfettprocent och ett intervall, två styrkor och två fokusområden, en poäng från 0 till 100 för varje region som den kunde bedöma och, för varje region som den kunde se, en kort träningskommentar vald ur en fast lista (hur utvecklad regionen är jämfört med resten av samma kropp, och nästa tyngdpunkt i träningen, till exempel ”bakre axlar”), eller med informationen att fotona inte visar tillräckligt. Serverfunktionen skickar bara vidare kommentarer som håller sig till den här fasta listan och bara hela poäng från 0 till 100 för regioner som får bedömas, och den lägger till ett totalvärde: medelvärdet av dessa poäng. Orden du läser är appens egna. Ranked visar dig ett intervall, en kroppsfettnivå om du angav ditt kön, regionerna och deras kommentarer i ord och, om poäng kom tillbaka, poängen per region och totalvärdet (**Kroppsvärde**): som en sexhörning, som dina två lägsta regioner (**Dina luckor**), som en utblick mot de kommande veckorna som beräknas på din telefon, och jämfört med din förra kroppskoll. Med poäng för minst tre regioner tar Ranked fram styrkorna och fokusområdena på din telefon ur poängen: den högsta regionen och de två lägsta. Under introduktionen bekräftar du nivån eller väljer en annan. Om svaret inte tydligt anger regionerna eller kommentarerna visar Ranked inga.
+  Under Kropp visar Ranked också hur poängen och totalvärdet har förändrats sedan din första
+  kroppskoll, beräknat på din telefon.
 - Resultatet, även poängen och totalvärdet, är en grov uppskattning av en AI utifrån ett eller två foton. Det är inte en mätning, inte en medicinsk bedömning och inte en diagnos, och poängen betygsätter varken ditt utseende eller din hälsa.
 - På din telefon sparar Ranked resultatet av kroppskollen: datumet, den uppskattade procentsatsen och intervallet, kroppsfettnivån, styrkorna och fokusområdena, träningskommentarerna per region, poängen per region och totalvärdet, om det fanns ett foto bakifrån, och din träningsrang och din Power Level vid det tillfället, så att nästa kroppskoll kan jämföras med det; dessutom en post i **Kroppsvärden** (§2). En kroppskoll från introduktionen sparas först när du slutför introduktionen. Fotona sparas bara om du väljer **Spara bilden**; de lagras då på samma sätt som dina framstegsfoton (§2). Om du väljer **Spara inte** skrivs fotona aldrig till telefonens lagring: Ranked behåller dem bara i appens minne medan de behövs (tills svaret kommer, så att de kan skickas igen efter ett fel, och under introduktionen tills du slutför den) och kasserar dem sedan.
 - När Ranked skapar de kommande veckorna i din träningsplan använder appen fokusområdena från din senaste kroppskoll, på din telefon.

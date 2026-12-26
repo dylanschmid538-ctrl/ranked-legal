@@ -1,14 +1,14 @@
 ---
-title: Polityka prywatności · Calisthenics Skills – Ranked
+title: Polityka prywatności · Calisthenics & Gym – Ranked
 permalink: /privacy/pl/
 ---
 
 > *To jest tłumaczenie. W razie rozbieżności rozstrzygająca jest wersja angielska dostępna pod
 > adresem https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/.*
 
-# Polityka prywatności · Calisthenics Skills – Ranked
+# Polityka prywatności · Calisthenics & Gym – Ranked
 
-**Ostatnia aktualizacja: 2026-12-15**
+**Ostatnia aktualizacja: 2026-12-26**
 
 Niniejsza polityka opisuje, co Ranked zbiera, dokąd to trafia i co można z tym zrobić.
 
@@ -58,9 +58,11 @@ postępów, fotografujesz posiłek lub robisz zdjęcia do oceny sylwetki (§2.2)
 
 Zapisane we własnej bazie danych aplikacji w telefonie i nigdy nieprzesyłane:
 
-- Każdy trening, seria, powtórzenie, zwis oraz obciążenie dodatkowe, które zapiszesz
-- Plan treningowy, harmonogram, przypomnienia i preferencje
-- Twoje odpowiedzi z konfiguracji, takie jak cel, doświadczenie, sprzęt i dni treningowe
+- Każdy trening, seria, powtórzenie, zwis oraz obciążenie dodatkowe, które zapiszesz (w ćwiczeniach
+  z ciężarami ciężar, który podnosisz)
+- Plan treningowy, harmonogram, przypomnienia i preferencje, w tym cel Twojej passy
+- Twoje odpowiedzi z konfiguracji, takie jak cel, doświadczenie, sprzęt i dni treningowe oraz Twoje
+  odpowiedzi w teście siły (ćwiczenie, ciężar i powtórzenia)
 - Wymiary ciała (wiek, płeć, wzrost, masa ciała), niezależnie od tego, czy wpisałeś(-aś) je sam(a),
   czy pobrano je z Apple Health (§2.1). Wysłana może być tylko Twoja płeć, razem ze zdjęciami z
   oceny sylwetki (§3.7).
@@ -89,19 +91,31 @@ urządzeniu: z najsilniejszą ochroną plików w iOS (do odczytu tylko wtedy, gd
 odblokowane), wykluczone z kopii iCloud i kopii na komputerze, nigdy niesynchronizowane ani
 nieprzesyłane. Każde zdjęcie jest przy zapisie kodowane od nowa, dlatego lokalizacja i inne metadane
 oryginału nie są zachowywane. Ponieważ nie ma ich w kopii zapasowej, te zdjęcia i wyniki nie wracają
-po przywróceniu ani po przeniesieniu na nowe urządzenie.
+po przywróceniu ani po przeniesieniu na nowe urządzenie. Imię, które wpisujesz podczas konfiguracji,
+jest najpierw przechowywane z pozostałymi odpowiedziami z konfiguracji w bazie danych aplikacji, a
+więc także w kopii zapasowej urządzenia; gdy konfiguracja jest zakończona, a Ranked potwierdzi
+aktywną subskrypcję, Ranked usuwa tę tymczasową kopię.
 
 Widżety na ekranie początkowym i ekranie blokady pokazują kilka wartości z aplikacji, na przykład
 Twoją rangę, tydzień treningowy albo dzisiejsze kalorie i białko. Odczytują je z krótkiego
 podsumowania, które aplikacja przechowuje na Twoim urządzeniu. Podsumowanie to nie zawiera
 żadnej masy ciała, żadnego poziomu tkanki tłuszczowej, żadnego zdjęcia ani żadnych wartości snu
 lub tętna. Jeśli włączysz **Wliczaj spalone kalorie** (§2.1), zawarty w nim cel kalorii uwzględnia
-już aktywną energię zgłoszoną przez Apple Health.
+już aktywną energię zgłoszoną przez Apple Health. Zależnie od widżetu pokazują też dzisiejsze
+węglowodany i tłuszcze, Twój cel siłowy (ćwiczenie, ciężar, który według oszacowania teraz
+podnosisz, i ciężar docelowy), treningi z Twojego roku oraz to, które z Twoich partii mięśni są znów
+gotowe. Ranked oblicza partie mięśni na podstawie zapisanych treningów, a nie Apple Health.
 
 Gdy trwa oferta 24-godzinna, Ranked może ją dodatkowo pokazać jako aktywność na żywo (Live Activity) na ekranie
 blokady i w Dynamic Island, z rabatem i pozostałym czasem. Aplikacja tworzy ją w Twoim telefonie;
 nie korzysta z usługi powiadomień push, a nic na jej temat nie opuszcza urządzenia. Aktywności na żywo
 dla Ranked możesz wyłączyć w Ustawieniach iOS.
+
+Gdy trwa trening, Ranked może go pokazać jako aktywność na żywo (Live Activity) na ekranie blokady i
+w Dynamic Island: ćwiczenie, serię z powtórzeniami lub sekundami i ciężarem, czas i Twoją rangę. Po
+zakończeniu pozostaje na ekranie blokady do 15 minut z nazwą sesji, liczbą serii, czasem trwania i
+Twoją rangą. Również tę aktywność na żywo aplikacja tworzy w Twoim telefonie, bez usługi powiadomień
+push, a nic na jej temat nie opuszcza urządzenia.
 
 Usunięcie aplikacji usuwa to wszystko z urządzenia. Nie możemy tego odzyskać, ponieważ nigdy tego
 nie mieliśmy.
@@ -181,17 +195,26 @@ używana. Aplikacja wysyła do niego ustaloną listę zdarzeń:
   sylwetkowego, który wybrałeś(-aś), i który z ustalonych obrazów docelowych aplikacji wybrałeś(-aś)
   (tylko jego nazwa w aplikacji, bez liczby i bez wartości dotyczącej ciała), czy dotknąłeś(-ęłaś) **Połącz Apple Health** na odpowiedniej stronie konfiguracji, którą pierwszą
   sesję wybrałeś(-aś), czy włączyłeś(-aś) przypomnienia oraz czy złożyłeś(-aś) obietnicę na końcu
-  konfiguracji. Wymiary ciała, Twoja płeć, zdjęcia ciała, oszacowanie, sam poziom tkanki
+  konfiguracji. Do wysyłanych odpowiedzi z konfiguracji należą także, również tylko jako ustalone
+  opcje: czy trenujesz kalistenikę, z ciężarami, czy jedno i drugie; czy podałeś(-aś) imię (tylko
+  tak lub nie, nigdy samo imię); czy Twoim celem jest siła, czy umiejętność, jeśli nie wybrałeś(-aś)
+  celu dotyczącego ciała; jak zakończył się test pompek (policzone lub wpisane, z zaliczonym etapem
+  lub bez, albo odłożony, nigdy powtórzenia); jaki podział dni treningowych wybrałeś(-aś) lub że ma
+  go zaproponować Ranked; do ilu tygodni się zobowiązałeś(-aś) (4, 8 lub 12); oraz czy
+  potwierdziłeś(-aś) stronę o widżetach, czy wybrałeś(-aś) „Później”.
+  Wymiary ciała, Twoja płeć, zdjęcia ciała, oszacowanie, sam poziom tkanki
   tłuszczowej, liczby kalorii lub białka i dowolny tekst nigdy nie są jego częścią;
 - wynik oceny początkowej: ile linii umiejętności i etapów zaliczyłeś(-aś), którą umiejętność
-  wybrałeś(-aś) jako cel, Twoja ranga początkowa oraz ranga każdego z sześciu regionów ciała;
+  wybrałeś(-aś) jako cel, Twoja ranga początkowa oraz ranga każdego z sześciu regionów ciała oraz,
+  jeśli trenujesz z ciężarami, dla ilu ćwiczeń z ciężarami podałeś(-aś) serię (tylko liczba, nigdy
+  ćwiczenie, ciężar ani powtórzenia);
 - kiedy pokazano lub zamknięto ekran zakupu, w jakiej wersji, które jego strony widziałeś(-aś), dlaczego został pokazany (zwykła oferta, oferta 24-godzinna — z liczbą minut, przez które Cię nie było, gdy pojawiła się po powrocie — albo po zakończeniu okresu próbnego lub subskrypcji), jakie plany, ceny, walutę i kraj App Store pokazywał, kiedy odrzuciłeś(-aś) ofertę 24-godzinną oraz kiedy zakup został rozpoczęty, ukończony, oczekiwał na zatwierdzenie (na przykład Poproś o zakup w Chmurze rodzinnej) lub przywrócony — z produktem i ofertą, których dotyczył; gdy aplikacja później zaobserwuje aktywny okres próbny lub płatny okres
   subskrypcji, to, czy dostęp jest aktywny, czy wygasły, wybór dotyczący odnowienia oraz to, czy
   wykryto anulowanie lub problem z rozliczeniem, z produktem i informacją, czy jest to zakup w
   piaskownicy (nie jest to zapis każdego obciążenia i nie jest wysyłane, gdy aplikacja jest
   zamknięta). Zdarzenia dotyczące zakupów, stanu subskrypcji i pomocy dotyczącej subskrypcji (§3.2)
   są wysyłane tylko wtedy, gdy włączone jest także powiązanie z Twoją subskrypcją (poniżej);
-- kiedy zmieniła się Twoja ranga i która umiejętność ją wywołała;
+- kiedy zmieniła się Twoja ranga i która umiejętność ją wywołała (lub które ćwiczenie z ciężarami);
 - kiedy zaliczyłeś(-aś) etap — jaka umiejętność, jaki etap oraz to, czy wynikało to z zapisanej
   serii, uzupełnionego wstecznie treningu czy ręcznego zgłoszenia;
 - kiedy potwierdzasz **Test rangi**: jaka umiejętność i jaki etap, czy wpisana przez Ciebie liczba
@@ -204,7 +227,8 @@ używana. Aplikacja wysyła do niego ustaloną listę zdarzeń:
 - które ekrany i funkcje otwierasz oraz kiedy trening na żywo się zaczyna, kończy lub zostaje
   przerwany. Te zdarzenia treningu zawierają upłynione sekundy, liczbę zapisanych serii, liczbę
   różnych użytych umiejętności oraz to, czy był to Twój pierwszy ukończony trening na żywo. Nie
-  zawierają nazw poszczególnych ćwiczeń, powtórzeń, zwisów, obciążeń dodatkowych ani notatek;
+  zawierają nazw poszczególnych ćwiczeń, powtórzeń, zwisów, obciążeń dodatkowych ani notatek.
+  Ćwiczenia z ciężarami liczą się w tej liczbie jako umiejętności;
 - jak korzystasz z oceny sylwetki i obszaru żywienia, bez żadnych wartości: kiedy ocena sylwetki zostaje rozpoczęta i ukończona (tylko to, czy ze zdjęciami, czy ręcznie, jak długo trwała i czy dała wyniki punktowe, nigdy same wyniki punktowe), nie mogła zostać dokończona (tylko ustalony rodzaj przyczyny, na przykład brak sieci, dzisiejszy limit lub nieudany zapis) lub zostaje usunięta — ocena ze zdjęciami liczy się dopiero po tym, jak wyraziłeś(-aś) zgodę na analizę zdjęć, a odmowa nie wysyła niczego o zdjęciach; kiedy zapisywane jest jedzenie, w jaki sposób (wyszukiwanie, kod kreskowy, zdjęcie, opis, wpisany tekst, ręcznie, z ostatnio używanych, często używanych lub własnych produktów albo powtórzone z wczoraj) i ile wpisów, nigdy jakie jedzenie ani ile; kiedy wyszukiwanie, kod kreskowy lub zdjęcie niczego nie znalazło lub się nie powiodło (tylko ustalony rodzaj przyczyny); kiedy zmieniasz to, co jesz, lub swoje ukierunkowanie żywieniowe, w ustawieniach lub w obszarze żywienia (tylko to i gdzie, nie co); oraz kiedy zmieniasz swój cel (tylko rodzaj celu, rodzaj celu sylwetkowego i nazwę obrazu docelowego);
 - kiedy iOS pokazuje Ci pytanie o powiadomienia lub Apple Health, skąd w aplikacji zostało zadane (na przykład z konfiguracji, ustawień lub przypomnienia) i, w przypadku powiadomień, czy na nie zezwoliłeś(-aś) (iOS nie informuje aplikacji, czy odczyt danych Apple Health został dozwolony), kiedy włączasz lub wyłączasz przypomnienie oraz kiedy zmieniasz język aplikacji
   (z którego na który);
@@ -214,7 +238,9 @@ używana. Aplikacja wysyła do niego ustaloną listę zdarzeń:
   dotykając go — tylko jego rodzaj, nigdy jego treść; przypomnienie o następnej ocenie sylwetki
   nie jest liczone. W okresie próbnym także to, kiedy jedno z jego dwóch przypomnień (pierwszy
   trening, koniec okresu próbnego) zostało zaplanowane lub otwarte, oraz którego dnia okresu
-  próbnego ukończyłeś(-aś) pierwszy trening.
+  próbnego ukończyłeś(-aś) pierwszy trening. Ustalone rodzaje obejmują też codzienne wiadomości,
+  które otrzymujesz, jeśli po konfiguracji nie masz subskrypcji, oraz przypomnienie o zapisaniu
+  jedzenia.
 
 Oprogramowanie PostHog wewnątrz aplikacji dołącza też do każdego zdarzenia standardowe informacje
 techniczne — takie jak model urządzenia, wersja iOS, wersja aplikacji, język i strefa czasowa.
@@ -237,7 +263,8 @@ treningowe* (§8) usuwa zapisaną odpowiedź.
 Apple Health, żadnych zdjęć, żadnego oszacowania tkanki tłuszczowej, żadnych wyników punktowych, mocnych stron,
 obszarów priorytetowych ani uwag z oceny sylwetki, żadnych opisów posiłków, żadnych wpisów o
 żywieniu i żadnych pojedynczych wpisów treningowych (potwierdzony test rangi wysyła jedną liczbę,
-którą dla niego wpisałeś(-aś), jak wymieniono powyżej).
+którą dla niego wpisałeś(-aś), jak wymieniono powyżej). O Twoim imieniu Ranked wysyła tylko to, czy
+podałeś(-aś) je podczas konfiguracji.
 
 **Jak zdarzenia są grupowane:** Po tym, jak zdecydujesz się udostępniać dane o użyciu, PostHog
 generuje na Twoim urządzeniu trwały, losowy identyfikator i grupuje pod nim zdarzenia. Jeśli
@@ -476,7 +503,8 @@ Co dzieje się ze zdjęciami z oceny sylwetki:
   trzech regionów Ranked wyprowadza mocne strony i obszary priorytetowe z wyników punktowych w
   Twoim telefonie: najwyższy region i dwa najniższe. Podczas konfiguracji potwierdzasz poziom albo
   wybierasz inny. Jeśli odpowiedź nie wskazuje regionów lub uwag jednoznacznie, Ranked nie pokazuje
-  żadnego.
+  żadnego. W sekcji Ciało Ranked pokazuje też, jak wyniki punktowe i wartość ogólna zmieniły się od
+  Twojej pierwszej oceny; oblicza to Twój telefon.
 - Wynik, także wyniki punktowe i wartość ogólna, jest zgrubnym oszacowaniem wykonanym przez AI na
   podstawie jednego lub dwóch zdjęć. Nie jest pomiarem, oceną medyczną ani diagnozą, a wyniki
   punktowe nie oceniają ani Twojego wyglądu, ani Twojego zdrowia.

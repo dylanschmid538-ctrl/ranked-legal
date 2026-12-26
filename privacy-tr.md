@@ -1,13 +1,13 @@
 ---
-title: Gizlilik Politikası · Calisthenics Skills – Ranked
+title: Gizlilik Politikası · Calisthenics & Gym – Ranked
 permalink: /privacy/tr/
 ---
 
 > Bu metin bir çeviridir. Farklılık olması hâlinde [İngilizce sürüm](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/) esas alınır.
 
-# Gizlilik Politikası · Calisthenics Skills – Ranked
+# Gizlilik Politikası · Calisthenics & Gym – Ranked
 
-**Son güncelleme: 2026-12-15**
+**Son güncelleme: 2026-12-26**
 
 Bu politika, Ranked'in hangi verileri topladığını, bunların nereye gittiğini ve bu konuda neler yapabileceğinizi açıklar.
 
@@ -37,9 +37,11 @@ Ranked sizi başka uygulamalar veya web siteleri arasında takip etmez ve reklam
 
 Aşağıdakiler telefonunuzdaki uygulamanın kendi veritabanında saklanır ve hiçbir zaman iletilmez:
 
-- Kaydettiğiniz her antrenman, set, tekrar, duruş ve ek ağırlık
-- Antrenman planınız, programınız, hatırlatıcılarınız ve tercihleriniz
-- Kurulumdaki yanıtlarınız; örneğin hedefiniz, deneyiminiz, ekipmanınız ve antrenman günleriniz
+- Kaydettiğiniz her antrenman, set, tekrar, duruş ve ek ağırlık (ağırlıkla yapılan egzersizlerde
+  kaldırdığınız ağırlık)
+- Antrenman planınız, programınız, hatırlatıcılarınız ve tercihleriniz (seri hedefiniz dahil)
+- Kurulumdaki yanıtlarınız; örneğin hedefiniz, deneyiminiz, ekipmanınız ve antrenman günleriniz ve
+  kuvvet testindeki yanıtlarınız (egzersiz, ağırlık ve tekrar)
 - Vücut ölçüleriniz (yaş, cinsiyet, boy, vücut ağırlığı); kendiniz yazmış olsanız da Apple Health'ten almış olsanız da (§2.1). Yalnızca cinsiyetiniz, bir vücut kontrolünün fotoğraflarıyla birlikte gönderilebilir (§3.7).
 - Hedefiniz; seçtiğiniz başlangıç ve hedef vücut yağ düzeyi ile aktivite düzeyi dâhil. Başlangıç düzeyini bir vücut kontrolünden aldıysanız hedefte onayladığınız düzey yer alır; kontrolün sonucunun kendisi aşağıda açıklandığı gibi saklanır.
 - **Vücut değerleri** kayıtlarınız: tarih, ağırlık ve vücut yağ düzeyi; ayrıca bu düzeyin nereden geldiği (sizin seçtiğiniz, bir vücut kontrolünden tahmin edilen veya "Bilmiyorum"). Vücut yağ düzeyi, "Belirgin" gibi kaba bir aralıktır; hiçbir zaman ölçülmüş bir yüzde değildir.
@@ -49,10 +51,23 @@ Aşağıdakiler telefonunuzdaki uygulamanın kendi veritabanında saklanır ve h
 Uygulama bu veritabanını cihaz yedeğinden hariç tutmaz. iCloud Backup veya bilgisayar yedeği kullanıyorsanız antrenman, vücut değerleri ve beslenme verileriniz de yedeğe girer ve geri yüklemede döner; burada bizim değil, Apple'ın koşulları geçerlidir.
 
 Adınız, profil fotoğrafınız, başlangıç (önce) fotoğrafınız ve ilerleme fotoğraflarınız, saklamayı seçtiğiniz vücut kontrolü fotoğrafları ve vücut kontrollerinizin sonuçları (§3.7: tahmini yüzde ve aralık, vücut yağ düzeyi, güçlü yönler ve odak alanları, bölge başına puanlar ve genel değer ile o andaki antrenman dereceniz ve Power Level değeriniz) bu veritabanından ayrı olarak yalnızca bu cihazda tutulur: iOS'un en güçlü dosya korumasıyla (yalnızca cihazın kilidi açıkken okunabilir), iCloud ve bilgisayar yedeklerinin dışında bırakılarak ve hiçbir zaman eşitlenmeden veya yüklenmeden. Her fotoğraf kaydedilirken yeniden kodlanır; bu nedenle orijinalin konum ve diğer üst verileri korunmaz. Bu fotoğraflar ve sonuçlar yedekte bulunmadığından, cihazı geri yüklediğinizde veya yeni bir cihaza geçtiğinizde geri gelmez.
+Kurulum sırasında yazdığınız ad, önce diğer kurulum yanıtlarınızla birlikte uygulamanın
+veritabanında, dolayısıyla cihaz yedeğinde de tutulur; kurulum tamamlanıp Ranked etkin bir aboneliği
+doğruladığında Ranked bu geçici kopyayı siler.
 
-Ana Ekranınızdaki ve Kilit Ekranınızdaki widget'lar uygulamadan birkaç değeri gösterir; örneğin derecenizi, antrenman haftanızı veya bugünün kalori ve proteinini. Bunları, uygulamanın cihazınızda tuttuğu kısa bir özetten okurlar. Bu özet ağırlık, vücut yağ düzeyi, fotoğraf veya uyku ya da kalp değeri içermez. **Yakılan kalorileri say** seçeneğini açarsanız (§2.1), içindeki kalori hedefi Apple Health'in bildirdiği aktif enerjiyi zaten içerir.
+Ana Ekranınızdaki ve Kilit Ekranınızdaki widget'lar uygulamadan birkaç değeri gösterir; örneğin derecenizi, antrenman haftanızı veya bugünün kalori ve proteinini. Bunları, uygulamanın cihazınızda tuttuğu kısa bir özetten okurlar. Bu özet vücut ağırlığı, vücut yağ düzeyi, fotoğraf veya uyku ya da kalp değeri içermez. **Yakılan kalorileri say** seçeneğini açarsanız (§2.1), içindeki kalori hedefi Apple Health'in bildirdiği aktif enerjiyi zaten içerir.
+Widget'a göre bugünün karbonhidratını ve yağını, kuvvet hedefinizi (egzersizi, şu anda kaldırdığınız
+tahmin edilen ağırlığı ve hedef ağırlığı), yılınızın antrenmanlarını ve hangi kas bölgelerinizin
+yeniden hazır olduğunu da gösterirler. Ranked kas bölgelerini Apple Health'ten değil, kaydettiğiniz
+antrenmanlardan hesaplar.
 
 24 saatlik teklif sürerken Ranked onu ayrıca Kilit Ekranı'nda ve Dynamic Island'da, indirim ve kalan süreyle birlikte bir Canlı Etkinlik olarak gösterebilir. Uygulama bunu telefonunuzda oluşturur; anlık bildirim hizmeti kullanmaz ve bununla ilgili hiçbir şey cihazdan çıkmaz. Ranked için Canlı Etkinlikleri iOS Ayarları'ndan kapatabilirsiniz.
+
+Bir antrenman sürerken Ranked onu Kilit Ekranı'nda ve Dynamic Island'da bir Canlı Etkinlik olarak
+gösterebilir: egzersizi, tekrarları veya saniyeleri ve ağırlığıyla seti, süreyi ve derecenizi.
+Antrenman bittikten sonra oturumun adı, set sayısı, süre ve derecenizle birlikte en fazla 15 dakika
+Kilit Ekranı'nda kalır. Uygulama bu Canlı Etkinliği de telefonunuzda, anlık bildirim hizmeti olmadan
+oluşturur ve bununla ilgili hiçbir şey cihazdan çıkmaz.
 
 Uygulamayı silmek, bunların tamamını cihazdan siler. Veriler hiçbir zaman elimizde olmadığı için onları geri getiremeyiz.
 
@@ -87,17 +102,31 @@ Uygulamanın nasıl kullanıldığını anlamak için **Avrupa Birliği**'nde ba
 
 - kullanım verilerini paylaşmayı kabul ettiğiniz (bir kez, seçtikten hemen sonra), uygulamayı ne zaman açtığınız veya öne getirdiğiniz ve yeni bir ziyaretin ne zaman başladığı (uygulamayı başlattığınızda veya 30 dakikadan uzun süre uzakta kaldıktan sonra döndüğünüzde);
 - hangi kurulum adımına ulaştığınız, hangisini tamamladığınız veya hangisinden geri döndüğünüz ve her birinin ne kadar sürdüğü;
-- bazı kurulum yanıtları, yalnızca sabit seçenekler veya sayılar olarak: Ranked'i nereden bulduğunuz ("Ranked'i nasıl buldun?" sorusunun dokuz sabit yanıtından biri; örneğin Instagram, App Store veya arkadaşlar ya da aile), hedefin türü, ekipman düzeyiniz, haftalık antrenman günü sayısı, oturum başına egzersiz sayısı, ana engeliniz, karşılaştırma ve güç sorularını yanıtlayıp yanıtlamadığınız, vücut kontrolü sayfasında ne seçtiğiniz (fotoğraf, sonra, hayır veya fotoğraflar analiz edilirken vazgeçmek), başlangıç vücut yağ düzeyinizi nasıl belirlediğiniz (vücut kontrolünden, elle veya "Bilmiyorum"), seçtiğiniz vücut hedefinin türü ve uygulamanın sabit hedef görsellerinden hangisini seçtiğiniz (yalnızca uygulamadaki adı; sayı ve vücut değeri olmadan), kurulum sayfasında **Sağlık uygulamasını bağla** seçeneğine dokunup dokunmadığınız, hangi ilk oturumu seçtiğiniz, hatırlatıcıları açıp açmadığınız ve kurulumun sonunda sözü verip vermediğiniz. Vücut ölçüleri, cinsiyetiniz, vücut fotoğrafları, tahmin, vücut yağ düzeyinin kendisi, kalori veya protein sayıları ve serbest metin hiçbir zaman bunun parçası değildir;
-- ilk değerlendirmenin ne ürettiği: kaç beceri hattı ve aşamayı talep ettiğiniz, hedef olarak hangi beceriyi seçtiğiniz, başlangıç dereceniz ve altı vücut bölgenizin her birinin derecesi;
+- bazı kurulum yanıtları, yalnızca sabit seçenekler veya sayılar olarak: Ranked'i nereden bulduğunuz ("Ranked'i nasıl buldun?" sorusunun dokuz sabit yanıtından biri; örneğin Instagram, App Store veya arkadaşlar ya da aile), hedefin türü, ekipman düzeyiniz, haftalık antrenman günü sayısı, oturum başına egzersiz sayısı, ana engeliniz, karşılaştırma ve güç sorularını yanıtlayıp yanıtlamadığınız, vücut kontrolü sayfasında ne seçtiğiniz (fotoğraf, sonra, hayır veya fotoğraflar analiz edilirken vazgeçmek), başlangıç vücut yağ düzeyinizi nasıl belirlediğiniz (vücut kontrolünden, elle veya "Bilmiyorum"), seçtiğiniz vücut hedefinin türü ve uygulamanın sabit hedef görsellerinden hangisini seçtiğiniz (yalnızca uygulamadaki adı; sayı ve vücut değeri olmadan), kurulum sayfasında **Sağlık uygulamasını bağla** seçeneğine dokunup dokunmadığınız, hangi ilk oturumu seçtiğiniz, hatırlatıcıları açıp açmadığınız ve kurulumun sonunda sözü verip vermediğiniz.
+  Gönderilen kurulum yanıtları, yine yalnızca sabit seçenekler olarak şunları da içerir: kalistenik
+  mi, ağırlıkla mı yoksa her ikisiyle mi çalıştığınız; bir ad verip vermediğiniz (yalnızca evet veya
+  hayır, adın kendisi asla gönderilmez); bir vücut hedefi seçmediyseniz hedefinizin kuvvet mi yoksa
+  bir beceri mi olduğu; şınav testinin nasıl sonuçlandığı (sayılarak veya yazılarak, bir aşama
+  geçilerek veya geçilmeden ya da ertelenerek, tekrarlar asla gönderilmez); antrenman günleriniz
+  için hangi bölünmeyi seçtiğiniz veya bunu Ranked'in önermesini istediğiniz; kaç haftaya söz
+  verdiğiniz (4, 8 veya 12); ve widget'larla ilgili sayfayı onaylayıp onaylamadığınız ya da "Daha
+  sonra"yı seçtiğiniz.
+  Vücut ölçüleri, cinsiyetiniz, vücut fotoğrafları, tahmin, vücut yağ düzeyinin kendisi, kalori veya protein sayıları ve serbest metin hiçbir zaman bunun parçası değildir;
+- ilk değerlendirmenin ne ürettiği: kaç beceri hattı ve aşamayı talep ettiğiniz, hedef olarak hangi beceriyi seçtiğiniz, başlangıç dereceniz ve altı vücut bölgenizin her birinin derecesi
+  ve ağırlıkla çalışıyorsanız ağırlıkla yapılan kaç egzersiz için set belirttiğiniz (yalnızca sayı;
+  egzersiz, ağırlık veya tekrarlar asla);
 - satın alma ekranının ne zaman gösterildiği veya kapatıldığı, hangi sürümünün, sayfalarından hangilerini gördüğünüz, neden gösterildiği (normal teklif, 24 saatlik teklif — bir dönüşün ardından geldiğinde ne kadar dakikadır uzakta olduğunuzla birlikte — veya bir deneme ya da abonelik sona erdikten sonra), hangi planları, fiyatları, para birimini ve App Store ülkesini gösterdiği, 24 saatlik teklifi ne zaman geri çevirdiğiniz ve bir satın almanın ne zaman başlatıldığı, tamamlandığı, onay beklediği (örneğin Aile Paylaşımı'ndaki Satın Alma İzni) veya geri yüklendiği — ilgili ürün ve teklifle birlikte; uygulama daha sonra etkin bir deneme veya ücretli abonelik dönemi gözlemlediğinde, erişimin etkin mi yoksa süresi dolmuş mu olduğu, yenileme tercihi ve bir iptalin veya faturalandırma sorununun tespit edilip edilmediği, ürünle ve bunun bir sandbox satın alması olup olmadığıyla birlikte (bu, her ücret tahsilatının kaydı değildir ve uygulama kapalıyken gönderilmez). Satın almalara, abonelik durumuna ve abonelik yardımına (§3.2) ilişkin olaylar yalnızca abonelikle bağlantı (aşağıda) da açıksa gönderilir;
-- derecenizin ne zaman değiştiği ve bunu hangi becerinin tetiklediği;
+- derecenizin ne zaman değiştiği ve bunu hangi becerinin tetiklediği (veya ağırlıkla yapılan hangi
+  egzersizin tetiklediği);
 - bir aşamayı ne zaman geçtiğiniz — hangi beceri, hangi aşama ve bunun kaydedilmiş bir setten mi, sonradan doldurulmuş bir antrenmandan mı yoksa elle yapılan bir talepten mi geldiği;
 - bir **Rütbe testi**'ni onayladığınızda: hangi beceri ve aşama, yazdığınız sayının tekrarları mı yoksa saniyeleri mi saydığı, bu sayı, ortaya çıkan derece, testin aşamayı geçip geçmediği ve ek yük kullanıp kullanmadığınız; ve bir rütbe testi kartını paylaşmaya başladığınızda (yalnızca aşama, derece ve kartın biçimi);
 - bir antrenman planı seçtiğinizde (yalnızca haftalık antrenman günü sayısı ve egzersizler) ve bir antrenman oturumu açtığınızda (yalnızca devam ettirilip ettirilmediği, nereden açtığınız ve planlanan egzersiz sayısı);
-- hangi ekranları ve özellikleri açtığınız ve bir canlı antrenmanın ne zaman başladığı, bittiği veya yarıda bırakıldığı. Bu antrenman olayları geçen saniyeleri, kaydedilen set sayısını, kullanılan farklı beceri sayısını ve bunun tamamladığınız ilk canlı antrenman olup olmadığını içerir. Tek tek egzersiz adlarını, tekrarları, duruşları, ek ağırlıkları veya notları içermez;
+- hangi ekranları ve özellikleri açtığınız ve bir canlı antrenmanın ne zaman başladığı, bittiği veya yarıda bırakıldığı. Bu antrenman olayları geçen saniyeleri, kaydedilen set sayısını, kullanılan farklı beceri sayısını ve bunun tamamladığınız ilk canlı antrenman olup olmadığını içerir. Tek tek egzersiz adlarını, tekrarları, duruşları, ek ağırlıkları veya notları içermez. Ağırlıkla yapılan egzersizler bu sayıda beceri olarak sayılır;
 - vücut kontrolünü ve beslenme alanını nasıl kullandığınız, hiçbir değer olmadan: bir vücut kontrolünün ne zaman başlatıldığı ve tamamlandığı (yalnızca fotoğraflarla mı yoksa elle mi yapıldığı, ne kadar sürdüğü ve puan üretip üretmediği, puanların kendisi asla), bitirilemediği (yalnızca sabit bir neden türü; örneğin ağ olmaması, bugünkü sınır veya başarısız bir kayıt) veya silindiği — fotoğraflı bir kontrol yalnızca fotoğraf analizine onay verdikten sonra sayılır ve onayı reddetmek fotoğraflarla ilgili hiçbir şey göndermez; bir yiyeceğin ne zaman ve hangi yolla kaydedildiği (arama, barkod, fotoğraf, açıklama, yazılan metin, elle, son kullandığınız, sık kullandığınız veya kendi yiyecekleriniz arasından ya da dünden tekrarlanarak) ve kaç kayıt olduğu, hangi yiyecek veya ne kadar olduğu asla; bir aramanın, barkodun veya fotoğrafın ne zaman hiçbir şey bulamadığı veya başarısız olduğu (yalnızca sabit bir neden türü); ne yediğinizi veya beslenme odağınızı ayarlarda ya da beslenme alanında ne zaman değiştirdiğiniz (yalnızca bunun ve nerede olduğu, ne olduğu değil); ve hedefinizi ne zaman değiştirdiğiniz (yalnızca hedefin türü, vücut hedefinin türü ve hedef görselin adı);
 - iOS'un size bildirimler veya Apple Health için soruyu ne zaman gösterdiği, sorunun uygulamada nereden sorulduğu (örneğin kurulum, ayarlar veya bir hatırlatıcı) ve bildirimler için buna izin verip vermediğiniz (iOS, uygulamalara Apple Health verilerini okumaya izin verilip verilmediğini bildirmez), bir hatırlatıcıyı ne zaman açıp kapattığınız ve uygulamanın dilini ne zaman değiştirdiğiniz (hangisinden hangisine);
 - uygulamanın sabit hatırlatıcı türlerinden hangisinin telefonunuzda planlandığı (örneğin yarım kalan bir kurulumun, 24 saatlik teklifin, ilk antrenmanınızın, takviyelerinizin veya ücretsiz denemenin bitişinin hatırlatıcısı) ve birine dokunarak ne zaman açtığınız — yalnızca türü, metni asla; sonraki vücut kontrolünün hatırlatıcısı sayılmaz. Ücretsiz deneme sırasında ayrıca iki hatırlatıcısından birinin (ilk antrenman, denemenin bitişi) ne zaman planlandığı veya açıldığı ve denemenin hangi gününde ilk antrenmanınızı tamamladığınız.
+  Sabit türler, kurulumdan sonra aboneliğiniz yoksa aldığınız günlük mesajları ve yemeğinizi
+  kaydetme hatırlatıcısını da içerir.
 
 Uygulamanın içindeki PostHog yazılımı her olaya ayrıca standart teknik bilgileri ekler — örneğin cihaz modeliniz, iOS sürümünüz, uygulama sürümü, dil ve saat dilimi. Uygulama, Ranked'te seçtiğiniz dili, uygulamanın App Store'dan mı yoksa bir test sürümünden mi yüklendiğini ve kurulumun hangi sürümüne atandığınızı (iki kurulum sırasının bir testi) ekler. PostHog yazılımı kendiliğinden hiçbir şey kaydetmez: dokunuşların, ekranların ve uygulama başlatmalarının otomatik kaydı, aynı noktaya tekrarlanan dokunuşların algılanması ("rage clicks") dâhil, kapalıdır. Yukarıda sayılan olayları uygulamanın kendisi gönderir, yalnızca bunları.
 
@@ -106,6 +135,7 @@ Uygulamanın içindeki PostHog yazılımı her olaya ayrıca standart teknik bil
 **Ranked'i nereden bulduğunuz:** "Ranked'i nasıl buldun?" sorusuna verdiğiniz yanıt cihazınızda tutulur; böylece soru yalnızca bir kez sorulur. Onayınızla, o kurulum adımının olayıyla birlikte gönderilir ve uygulama o andan itibaren bunu sonraki her olaya ekler (`acquisition_source`); böylece insanların Ranked'i nasıl bulduğunu görebiliriz. Yanıt yalnızca olayların parçası olarak gönderilir: Ranked bunu PostHog'da bir profilin özelliği olarak ayarlamaz. *Yerel antrenman verilerini sil* (§8) saklanan yanıtı kaldırır.
 
 **Bunların içinde olmayanlar:** ad yok, görüş formundaki iletişim bilgileri yok, Apple Hesabı tanımlayıcısı yok, yaş, cinsiyet, boy veya vücut ağırlığı yok, Apple Health verisi yok, fotoğraf yok, vücut yağı tahmini yok, bir vücut kontrolünden elde edilen puanlar, güçlü yönler, odak alanları veya notlar yok, yemek açıklaması yok, beslenme kaydı yok ve tek tek antrenman kayıtları yok (onaylanmış bir rütbe testi, yukarıda sıralandığı gibi, bunun için yazdığınız tek sayıyı gönderir).
+Adınızla ilgili olarak Ranked yalnızca kurulum sırasında bir ad verip vermediğinizi gönderir.
 
 **Olayların nasıl gruplandığı:** Kullanım verilerini paylaşmayı seçtikten sonra PostHog cihazınızda kalıcı, rastgele bir tanımlayıcı oluşturur ve olayları bunun altında gruplar. Kullanımı deneme süreniz ve aboneliğinizle ilişkilendirmeyi de kabul ederseniz Ranked, PostHog'a RevenueCat'in rastgele kurulum tanımlayıcısından türetilmiş, sabit ve karmalanmış bir referans gönderir. Bu, ad, e-posta adresi, Apple Hesabı, satın alma makbuzu veya antrenman notu göndermeden ürün kullanımını abonelik sonuçlarıyla ilişkilendirmemizi sağlar. Referans takma adlıdır, anonim değildir: onunla ilişkilendirilen olaylar yine de aynı kişiyle ilgili olabilir. Görüşlerden gelen iletişim bilgileri PostHog'a aktarılmaz.
 
@@ -172,6 +202,8 @@ Bir vücut kontrolünün fotoğraflarıyla olanlar:
 - İstek §3.6'daki gibi ilerler: önce **Cloudflare**'in ağına ulaşır ve uygulama sunucu işlevini Supabase'in **Frankfurt, Almanya (AB)** bölgesine sabitler; aşağıda açıklanan sayaçları ve anonim kullanıcı kimliğini tutan veritabanı da oradadır.
 - Sunucu işlevi, Frankfurt'tan fotoğrafları ve cinsiyetinizi, yalnızca görünen vücut bileşimini değerlendirmesi, vücut yağ yüzdesini tahmin etmesi ve en gelişmiş iki bölge ile antrenmanın en görünür farkı yaratacağı iki bölgeyi — her birini aynı vücudun geri kalanıyla karşılaştırarak — belirtmesi ve değerlendirebildiği her bölgeye görünür kas gelişimi için bir antrenman durumu olarak 0 ile 100 arasında bir puan vermesi, bunu görünüşü veya sağlığı değerlendirmeden ve sizi başka insanlarla karşılaştırmadan yapması yönündeki sabit bir talimatla **Anthropic**'e ve yapay zekâ modeli Claude'a iletir. Arkadan çekilmiş bir fotoğraf yoksa sırt değerlendirilmez; bacaklar yalnızca fotoğraf onları yeterince açıkta gösteriyorsa değerlendirilir. Cinsiyet vermediyseniz sunucu işlevi Claude'a “male” der, çünkü tahmin yalnızca bu şekilde test edilmiştir; bu değer sizden gelmez. Anthropic fotoğrafları ve bu bilgiyi alır, ancak kullanıcı kimliğinizi, ağ adresinizi, yaşınızı, boyunuzu veya kilonuzu ya da Ranked'ten başka hiçbir veriyi almaz. Fotoğraflar sizi tanımlamak için kullanılmaz.
 - Anthropic, tahmini bir vücut yağ yüzdesi ve bir aralıkla, iki güçlü yön ve iki odak alanıyla, değerlendirebildiği her bölge için 0 ile 100 arasında bir puanla ve görebildiği her bölge için sabit bir listeden seçilmiş kısa bir antrenman notuyla (bölgenin aynı vücudun geri kalanına göre ne kadar gelişmiş olduğu ve bir sonraki antrenman vurgusu, örneğin "arka omuzlar") ya da fotoğrafların yeterince göstermediği bilgisiyle yanıt verir. Sunucu işlevi yalnızca bu sabit listeye uyan notları ve yalnızca değerlendirilmesine izin verilen bölgeler için 0 ile 100 arasındaki tam sayı puanları iletir ve bir genel değer ekler: bu puanların ortalamasını. Okuduğunuz sözcükler uygulamanın kendi sözcükleridir. Ranked size bir aralık, cinsiyetinizi verdiyseniz bir vücut yağ düzeyi, bölgeleri ile notlarını sözcüklerle ve puanlar geldiyse bölge başına puanı ile genel değeri (**Vücut değeri**) gösterir: altıgen olarak, en düşük iki bölgeniz olarak (**Eksiklerin**), telefonunuzda hesaplanan önümüzdeki haftalar için bir görünüm olarak ve bir önceki kontrolünüzle karşılaştırılarak. En az üç bölge için puan varsa Ranked güçlü yönleri ve odak alanlarını telefonunuzda puanlardan çıkarır: en yüksek bölge ve en düşük iki bölge. Kurulum sırasında düzeyi onaylarsınız veya başka bir düzey seçersiniz. Yanıt bölgeleri veya notları açıkça belirtmezse Ranked hiçbirini göstermez.
+  Ranked, Vücut bölümünde puanların ve genel değerin ilk kontrolünüzden bu yana nasıl değiştiğini de
+  telefonunuzda hesaplayarak gösterir.
 - Sonuç, puanlar ve genel değer dâhil, bir veya iki fotoğraftan yapay zekânın yaptığı kaba bir tahmindir. Bir ölçüm, tıbbi bir değerlendirme veya bir teşhis değildir ve puanlar ne görünüşünüzü ne de sağlığınızı değerlendirir.
 - Ranked analizin sonucunu telefonunuza kaydeder: tarih, tahmini yüzde ve aralık, vücut yağ düzeyi, güçlü yönler ve odak alanları, bölge başına antrenman notları, bölge başına puanlar ve genel değer, arkadan çekilmiş bir fotoğraf olup olmadığı ve sonraki kontrolün bununla karşılaştırılabilmesi için o andaki antrenman dereceniz ve Power Level değeriniz; ayrıca bir **Vücut değerleri** kaydı (§2). Kurulumdan gelen bir kontrol yalnızca kurulumu tamamladığınızda kaydedilir. Fotoğraflar yalnızca **Fotoğrafı sakla** seçeneğini seçerseniz kaydedilir; bu durumda ilerleme fotoğraflarınız gibi saklanır (§2). **Saklama** seçeneğini seçerseniz fotoğraflar hiçbir zaman telefonunuzun depolama alanına yazılmaz: Ranked onları yalnızca ihtiyaç duyduğu sürece uygulamanın belleğinde tutar (bir hatadan sonra yeniden gönderilebilmeleri için yanıt gelene kadar, kurulum sırasında ise kurulumu tamamlayana kadar) ve ardından atar.
 - Ranked, antrenman planınızın sonraki haftalarını oluştururken en yeni kontrolünüzün odak alanlarını telefonunuzda kullanır.

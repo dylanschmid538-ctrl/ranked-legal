@@ -1,13 +1,13 @@
 ---
-title: Kebijakan Privasi · Calisthenics Skills – Ranked
+title: Kebijakan Privasi · Calisthenics & Gym – Ranked
 permalink: /privacy/id/
 ---
 
 > *Ini adalah terjemahan. Jika terdapat perbedaan, [versi bahasa Inggris](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/) yang berlaku.*
 
-# Kebijakan Privasi · Calisthenics Skills – Ranked
+# Kebijakan Privasi · Calisthenics & Gym – Ranked
 
-**Terakhir diperbarui: 2026-12-15**
+**Terakhir diperbarui: 2026-12-26**
 
 Kebijakan ini menjelaskan data apa yang dikumpulkan Ranked, ke mana data tersebut dikirim, dan apa yang dapat Anda lakukan.
 
@@ -53,9 +53,11 @@ kamera hanya saat Anda memindai barcode, mengambil foto progres, memotret makana
 
 Disimpan di basis data aplikasi pada ponsel Anda dan tidak pernah dikirim:
 
-- Setiap latihan, set, repetisi, durasi tahan, dan beban tambahan yang Anda catat
-- Rencana latihan, jadwal, pengingat, dan preferensi Anda
-- Jawaban Anda dari penyiapan, seperti tujuan, pengalaman, peralatan, dan hari latihan Anda
+- Setiap latihan, set, repetisi, durasi tahan, dan beban tambahan yang Anda catat (untuk latihan
+  dengan beban, berat yang Anda angkat)
+- Rencana latihan, jadwal, pengingat, dan preferensi Anda, termasuk target rentetan Anda
+- Jawaban Anda dari penyiapan, seperti tujuan, pengalaman, peralatan, dan hari latihan Anda, serta
+  jawaban Anda dalam tes kekuatan (latihan, beban, dan repetisi)
 - Ukuran tubuh Anda (usia, jenis kelamin, tinggi badan, berat badan), baik yang Anda ketik maupun yang
   diambil dari Apple Health (§2.1). Hanya jenis kelamin Anda yang dapat dikirim, bersama foto-foto cek tubuh (§3.7).
 - Tujuan Anda, termasuk tingkat lemak tubuh awal dan target serta tingkat aktivitas yang Anda pilih. Jika
@@ -81,18 +83,32 @@ hanya di perangkat ini: dengan perlindungan berkas terkuat iOS (hanya dapat diba
 perangkat tidak terkunci), dikecualikan dari cadangan iCloud dan komputer, serta tidak pernah disinkronkan atau diunggah.
 Setiap foto dienkode ulang saat disimpan, sehingga lokasi dan metadata lain dari foto asli tidak
 disimpan. Karena tidak berada dalam cadangan, foto dan hasil ini tidak kembali saat Anda memulihkan atau berpindah
-ke perangkat baru.
+ke perangkat baru. Nama depan yang Anda ketik saat penyiapan mula-mula disimpan bersama jawaban
+penyiapan Anda yang lain di basis data aplikasi, sehingga juga masuk dalam cadangan perangkat;
+setelah penyiapan selesai dan Ranked mengonfirmasi langganan yang aktif, Ranked menghapus salinan
+sementara ini.
 
 Widget di Layar Utama dan Layar Kunci menampilkan beberapa nilai dari aplikasi, misalnya
 peringkat, minggu latihan, atau kalori dan protein hari ini. Widget membacanya dari ringkasan singkat
 yang disimpan aplikasi di perangkat Anda. Ringkasan ini tidak berisi berat badan, tingkat lemak tubuh,
 foto, maupun nilai tidur atau detak jantung. Jika Anda mengaktifkan **Hitung kalori terbakar** (§2.1), target
-kalori di dalamnya sudah mencakup energi aktif yang dilaporkan Apple Health.
+kalori di dalamnya sudah mencakup energi aktif yang dilaporkan Apple Health. Bergantung pada
+widgetnya, widget juga menampilkan karbohidrat dan lemak hari ini, target kekuatan Anda (latihannya,
+beban yang diperkirakan Anda angkat sekarang, dan beban target), latihan sepanjang tahun Anda, dan
+wilayah otot mana yang sudah siap kembali. Ranked menghitung wilayah otot dari latihan yang Anda
+catat, bukan dari Apple Health.
 
 Selama penawaran 24 jam berlangsung, Ranked juga dapat menampilkannya sebagai Aktivitas Langsung di Layar
 Kunci dan di Dynamic Island, dengan diskon dan sisa waktunya. Aplikasi membuatnya di ponsel Anda; aplikasi
 tidak menggunakan layanan push, dan tidak ada informasi tentangnya yang meninggalkan perangkat. Anda dapat
 mematikan Aktivitas Langsung untuk Ranked di Pengaturan iOS.
+
+Selama latihan berlangsung, Ranked dapat menampilkannya sebagai Aktivitas Langsung di Layar Kunci
+dan di Dynamic Island: latihannya, set beserta repetisi atau detik dan bebannya, waktu, dan
+peringkat Anda. Setelah selesai, Aktivitas Langsung ini tetap ada di Layar Kunci hingga 15 menit
+dengan nama sesi, jumlah set, durasi, dan peringkat Anda. Aktivitas Langsung ini juga dibuat
+aplikasi di ponsel Anda, tanpa layanan push, dan tidak ada informasi tentangnya yang meninggalkan
+perangkat.
 
 Menghapus aplikasi akan menghapus semua data ini dari perangkat. Kami tidak dapat memulihkannya, karena kami tidak pernah
 memilikinya.
@@ -165,18 +181,27 @@ mengirimkan daftar peristiwa yang tetap kepadanya:
   Anda (dari cek tubuh, secara manual, atau "Aku tidak tahu"), jenis tujuan tubuh yang Anda pilih dan
   gambaran target tetap aplikasi mana yang Anda pilih (hanya namanya di aplikasi, tanpa angka dan tanpa nilai
   tubuh), apakah Anda mengetuk **Hubungkan app Kesehatan** di halaman penyiapannya, sesi pertama mana yang Anda
-  pilih, apakah Anda mengaktifkan pengingat, dan apakah Anda membuat janji di akhir penyiapan. Ukuran tubuh, jenis
+  pilih, apakah Anda mengaktifkan pengingat, dan apakah Anda membuat janji di akhir penyiapan.
+  Jawaban penyiapan yang dikirim juga mencakup, sekali lagi hanya sebagai pilihan tetap: apakah Anda
+  berlatih kalistenik, dengan beban, atau keduanya; apakah Anda memberikan nama (hanya ya atau
+  tidak, tidak pernah namanya); apakah tujuan Anda kekuatan atau suatu keterampilan, jika Anda tidak
+  memilih tujuan tubuh; bagaimana tes push-up berakhir (dihitung atau diketik, dengan tahap yang
+  diselesaikan atau tidak, atau ditunda, tidak pernah repetisinya); pembagian hari latihan mana yang
+  Anda pilih, atau bahwa Ranked harus menyarankannya; berapa minggu komitmen Anda (4, 8, atau 12);
+  dan apakah Anda mengonfirmasi halaman tentang widget atau memilih "Nanti".
+  Ukuran tubuh, jenis
   kelamin Anda, foto-foto tubuh, perkiraannya, tingkat lemak tubuh itu sendiri, angka kalori atau protein, dan teks
   bebas tidak pernah menjadi bagian dari ini;
 - hasil penilaian awal: berapa banyak jalur keterampilan dan tahap yang Anda klaim, keterampilan
-  mana yang Anda pilih sebagai tujuan, peringkat awal Anda, dan peringkat masing-masing dari enam wilayah tubuh Anda;
+  mana yang Anda pilih sebagai tujuan, peringkat awal Anda, dan peringkat masing-masing dari enam wilayah tubuh Anda, dan, jika Anda berlatih dengan beban, untuk berapa latihan dengan beban Anda memberikan set (hanya jumlahnya, tidak pernah latihannya, bebannya, atau repetisinya);
 - saat layar pembelian ditampilkan atau ditutup, versi yang mana, halaman mana saja darinya yang Anda lihat, mengapa layar itu ditampilkan (penawaran biasa, penawaran 24 jam — dengan berapa menit Anda telah pergi saat penawaran itu muncul setelah Anda kembali — atau setelah masa uji coba atau langganan berakhir), paket, harga, mata uang, dan negara App Store apa yang ditampilkannya, saat Anda menolak penawaran 24 jam, dan saat pembelian dimulai, selesai, menunggu persetujuan (misalnya ketika orang tua harus lebih dahulu mengizinkan pembelian melalui Keluarga Berbagi), atau dipulihkan — beserta produk dan penawaran yang bersangkutan; saat aplikasi kemudian mengamati masa uji coba aktif
   atau periode langganan berbayar, apakah akses aktif atau kedaluwarsa, pilihan perpanjangan, dan
   apakah pembatalan atau masalah penagihan terdeteksi, beserta produk dan apakah itu pembelian
   sandbox (ini bukan catatan setiap pembebanan biaya, dan tidak dikirim saat aplikasi
   ditutup). Peristiwa tentang pembelian, status langganan, dan bantuan langganan (§3.2) hanya
   dikirim selama tautan dengan langganan Anda (di bawah) juga aktif;
-- saat peringkat Anda berubah, dan keterampilan mana yang memicunya;
+- saat peringkat Anda berubah, dan keterampilan mana yang memicunya (atau latihan dengan beban yang
+  mana);
 - saat Anda menyelesaikan suatu tahap — keterampilan mana, tahap mana, dan apakah berasal dari set yang dicatat, latihan
   yang diisi belakangan, atau klaim manual;
 - saat Anda mengonfirmasi **Tes peringkat**: keterampilan dan tahap mana, apakah angka yang Anda ketik
@@ -189,7 +214,8 @@ mengirimkan daftar peristiwa yang tetap kepadanya:
 - layar dan fitur mana yang Anda buka, dan saat latihan langsung dimulai, berakhir, atau ditinggalkan.
   Peristiwa latihan ini mencakup detik yang berlalu, jumlah set yang dicatat, jumlah
   keterampilan berbeda yang digunakan, dan apakah ini latihan langsung pertama Anda yang selesai. Peristiwa ini tidak mencakup
-  nama latihan individual, repetisi, durasi tahan, beban tambahan, atau catatan;
+  nama latihan individual, repetisi, durasi tahan, beban tambahan, atau catatan. Latihan dengan
+  beban dihitung sebagai keterampilan dalam jumlah ini;
 - cara Anda menggunakan cek tubuh dan bagian nutrisi, tanpa nilai apa pun: saat cek tubuh dimulai dan selesai (hanya apakah dengan foto atau secara manual, berapa lama prosesnya, dan apakah menghasilkan skor, tidak pernah skornya), tidak dapat diselesaikan (hanya jenis alasan yang tetap, seperti tidak ada jaringan, batas hari ini, atau penyimpanan yang gagal), atau dihapus — cek dengan foto hanya dihitung setelah Anda menyetujui analisis foto, dan penolakan tidak mengirim apa pun tentang foto; saat makanan dicatat, dengan cara apa (pencarian, barcode, foto, deskripsi, teks yang diketik, secara manual, dari makanan terbaru, sering, atau milik Anda sendiri, atau diulang dari kemarin) dan berapa banyak entri, tidak pernah makanan apa atau berapa banyak; saat pencarian, barcode, atau foto tidak menemukan apa pun atau gagal (hanya jenis alasan yang tetap); saat Anda mengubah apa yang Anda makan atau fokus nutrisi Anda, di pengaturan atau di bagian nutrisi (hanya itu dan di mana, bukan apa); dan saat Anda mengubah tujuan Anda (hanya jenis tujuan, jenis tujuan tubuh, dan nama gambaran target);
 - saat iOS menampilkan pertanyaan untuk notifikasi atau Apple Health, dari mana di aplikasi pertanyaan itu diajukan (misalnya penyiapan, pengaturan, atau suatu pengingat) dan, untuk notifikasi, apakah Anda mengizinkannya (iOS tidak memberi tahu aplikasi apakah pembacaan data Apple Health diizinkan), saat Anda
   mengaktifkan atau menonaktifkan pengingat, dan saat Anda mengganti bahasa aplikasi (dari bahasa apa ke bahasa
@@ -199,7 +225,8 @@ mengirimkan daftar peristiwa yang tetap kepadanya:
   coba gratis) dan saat Anda membukanya dengan mengetuknya — hanya jenisnya, tidak pernah teksnya; pengingat
   cek tubuh berikutnya tidak dihitung. Selama masa uji coba gratis, juga saat salah satu dari dua
   pengingatnya (latihan pertama, akhir masa uji coba) dijadwalkan atau dibuka, dan pada hari ke berapa masa
-  uji coba Anda menyelesaikan latihan pertama.
+  uji coba Anda menyelesaikan latihan pertama. Jenis tetap ini juga mencakup pesan harian yang Anda
+  terima jika tidak memiliki langganan setelah penyiapan, dan pengingat untuk mencatat makanan Anda.
 
 Perangkat lunak PostHog di dalam aplikasi juga menyertakan informasi teknis standar pada setiap peristiwa —
 seperti model perangkat, versi iOS, versi aplikasi, bahasa, dan zona waktu Anda. Aplikasi menambahkan bahasa yang Anda pilih di Ranked, apakah aplikasi dipasang dari App Store atau versi uji coba, dan versi penyiapan mana yang ditetapkan untuk Anda (uji coba dua urutan penyiapan). Perangkat lunak PostHog tidak merekam apa pun dengan sendirinya: perekaman otomatis ketukan, layar, dan peluncuran aplikasi, termasuk deteksi ketukan berulang di tempat yang sama ("rage clicks"), dinonaktifkan. Aplikasi sendiri yang mengirim peristiwa yang tercantum di atas, dan hanya itu.
@@ -220,7 +247,8 @@ bagian dari peristiwa: Ranked tidak menetapkannya sebagai properti profil di Pos
 tidak ada usia, jenis kelamin, tinggi badan, atau berat badan, tidak ada data Apple Health, tidak ada foto, tidak ada perkiraan
 lemak tubuh, tidak ada skor, keunggulan, area fokus, atau catatan dari cek tubuh, tidak ada deskripsi makanan,
 tidak ada catatan nutrisi, dan tidak ada catatan latihan individual (tes peringkat yang dikonfirmasi mengirim
-satu angka yang Anda ketik untuknya, seperti tercantum di atas).
+satu angka yang Anda ketik untuknya, seperti tercantum di atas). Tentang nama Anda, Ranked hanya
+mengirim apakah Anda memberikannya saat penyiapan.
 
 **Cara peristiwa dikelompokkan:** Setelah Anda memilih untuk membagikan data penggunaan, PostHog membuat pengenal
 acak yang tetap di perangkat Anda dan mengelompokkan peristiwa di bawahnya. Jika Anda juga menyetujui pengaitan penggunaan
@@ -435,7 +463,9 @@ Yang terjadi pada foto-foto cek tubuh:
   ponsel Anda, dan dibandingkan dengan cek Anda sebelumnya. Dengan skor untuk sedikitnya tiga wilayah,
   Ranked mengambil keunggulan dan area fokus dari skor itu di ponsel Anda: wilayah tertinggi dan dua wilayah
   terendah. Saat penyiapan, Anda mengonfirmasi tingkat itu atau memilih tingkat lain. Jika jawaban tidak
-  menyebutkan wilayah atau catatannya dengan jelas, Ranked tidak menampilkan keduanya.
+  menyebutkan wilayah atau catatannya dengan jelas, Ranked tidak menampilkan keduanya. Di bawah
+  Tubuh, Ranked juga menampilkan perubahan skor dan nilai keseluruhan sejak cek pertama Anda,
+  dihitung di ponsel Anda.
 - Hasilnya, termasuk skor dan nilai keseluruhan, adalah perkiraan kasar oleh AI dari satu atau dua foto. Ini bukan
   pengukuran, bukan penilaian medis, dan bukan diagnosis, dan skor tidak menilai penampilan maupun kesehatan Anda.
 - Di ponsel Anda, Ranked menyimpan hasil cek: tanggal, perkiraan persentase dan rentangnya, tingkat lemak tubuh,

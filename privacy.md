@@ -5,9 +5,9 @@ permalink: /privacy/
 
 > **Other languages:** [العربية](ar/) · [Català](ca/) · [Čeština](cs/) · [Dansk](da/) · [Deutsch](de/) · [Ελληνικά](el/) · [Español](es/) · [Suomi](fi/) · [Français](fr/) · [עברית](he/) · [Hrvatski](hr/) · [Magyar](hu/) · [Bahasa Indonesia](id/) · [Italiano](it/) · [日本語](ja/) · [한국어](ko/) · [Bahasa Melayu](ms/) · [Nederlands](nl/) · [Norsk](no/) · [Polski](pl/) · [Português](pt/) · [Română](ro/) · [Русский](ru/) · [Slovenčina](sk/) · [Slovenščina](sl/) · [Svenska](sv/) · [ไทย](th/) · [Türkçe](tr/) · [Tiếng Việt](vi/) · [中文（简体）](zh-Hans/) · [中文（繁體）](zh-Hant/) · [Lietuvių](lt/) · [Latviešu](lv/)
 
-# Privacy Policy · Calisthenics Skills – Ranked
+# Privacy Policy · Calisthenics & Gym – Ranked
 
-**Last updated: 2026-12-15**
+**Last updated: 2026-12-26**
 
 This policy describes what Ranked collects, where it goes, and what you can do about it.
 
@@ -55,9 +55,11 @@ of a body check (§2.2).
 
 Stored in the app's own database on your phone and never transmitted:
 
-- Every workout, set, repetition, hold and added weight you log
-- Your training plan, schedule, reminders and preferences
-- Your answers from setup, such as your goal, experience, equipment and training days
+- Every workout, set, repetition, hold and added weight you log (for exercises with weights, the
+  weight you lift)
+- Your training plan, schedule, reminders and preferences, including your streak goal
+- Your answers from setup, such as your goal, experience, equipment and training days, and your
+  answers in the strength test (exercise, weight and repetitions)
 - Your body measurements (age, sex, height, bodyweight), whether you typed them or took them
   from Apple Health (§2.1). Only your sex can be sent, with the photos of a body check (§3.7).
 - Your goal, including the starting and target body-fat level and activity level you chose. If
@@ -84,18 +86,30 @@ apart from that database, only on this device: with iOS's strongest file protect
 while the device is unlocked), excluded from iCloud and computer backups, and never synced or
 uploaded. Every photo is re-encoded when saved, so location and other metadata of the original are
 not kept. Because they are not in a backup, these photos and results do not come back when you
-restore or move to a new device.
+restore or move to a new device. The first name you type during setup is first kept with your other
+setup answers in the app's database, and so in a device backup too; once setup is finished and
+Ranked has confirmed an active subscription, Ranked deletes this interim copy.
 
 Widgets on your Home Screen and Lock Screen show a few values from the app, for example your
 rank, your training week or today's calories and protein. They read them from a short summary
-that the app keeps on your device. This summary contains no weight, no body-fat level, no photo
+that the app keeps on your device. This summary contains no bodyweight, no body-fat level, no photo
 and no sleep or heart values. If you switch on **Count burned calories** (§2.1), the calorie
-target in it already includes the active energy that Apple Health reported.
+target in it already includes the active energy that Apple Health reported. Depending on the widget,
+they also show today's carbohydrates and fat, your strength goal (the exercise, the weight you are
+estimated to lift now and your target weight), the workouts of your year and which of your muscle
+regions are ready again. Ranked works out the muscle regions from your logged workouts, not from
+Apple Health.
 
 While the 24-hour offer runs, Ranked can also show it as a Live Activity on the Lock Screen and in
 the Dynamic Island, with the discount and the time left. The app creates it on your phone; it uses
 no push service, and nothing about it leaves the device. You can turn off Live Activities for
 Ranked in iOS Settings.
+
+While a workout is running, Ranked can show it as a Live Activity on the Lock Screen and in the
+Dynamic Island: the exercise, the set with its repetitions or seconds and its weight, the time and
+your rank. After the end, it stays on the Lock Screen for up to 15 minutes with the name of the
+session, the number of sets, the duration and your rank. The app creates this Live Activity on your
+phone too, without a push service, and nothing about it leaves the device.
 
 Deleting the app deletes all of this from the device. We cannot recover it, because we never had
 it.
@@ -174,17 +188,26 @@ sends it a fixed list of events:
   you chose and which of the app's fixed target pictures you picked (only its name in the app, no
   number and no body value), whether you tapped **Connect Apple Health** on its
   setup page, which first session you picked, whether you turned on reminders, and whether you made
-  the promise at the end of setup. Body measurements, your sex, the body photos, the estimate, the
+  the promise at the end of setup. The setup answers sent also include, again only as fixed options:
+  whether you train calisthenics, with weights or both; whether you gave a name (only yes or no,
+  never the name); whether your goal is strength or a skill, if you chose no body goal; how the
+  push-up test ended (counted or typed in, a stage cleared or not, or postponed, never the
+  repetitions); which split of your training days you chose, or that Ranked should suggest one; how
+  many weeks you committed to (4, 8 or 12); and whether you confirmed the page about widgets or
+  chose "Later".
+  Body measurements, your sex, the body photos, the estimate, the
   body-fat level itself, calorie or protein numbers and free text are never part of this;
 - what the initial assessment produced: how many skill lines and stages you claimed, which skill
-  you chose as your goal, your starting rank and the rank of each of your six body regions;
+  you chose as your goal, your starting rank and the rank of each of your six body regions, and, if
+  you train with weights, for how many exercises with weights you gave a set (only the number, never
+  the exercise, the weight or the repetitions);
 - when the purchase screen was shown or dismissed, which version of it, which of its pages you saw, why it was shown (the normal offer, the 24-hour offer — with how many minutes you had been away when it came after a return — or after a trial or subscription had ended), which plans, prices, currency and App Store country it showed, when you turned down the 24-hour offer, and when a purchase was started, completed, waiting for approval (for example Ask to Buy in Family Sharing) or restored — with the product and offer it concerned; when the app later observes an active trial
   or paid subscription period, whether access is active or expired, the renewal choice, and
   whether a cancellation or billing issue was detected, with the product and whether it is a
   sandbox purchase (this is not a record of every charge, and it is not sent while the app is
   closed). Events about purchases, the subscription state and the subscription help (§3.2) are
   only sent while the link with your subscription (below) is also on;
-- when your rank changed, and which skill triggered it;
+- when your rank changed, and which skill triggered it (or which exercise with weights);
 - when you cleared a stage — which skill, which stage, and whether it came from a logged set, a
   back-filled workout or a manual claim;
 - when you confirm a **Rank test**: which skill and stage, whether the number you typed counts
@@ -197,7 +220,8 @@ sends it a fixed list of events:
 - which screens and features you open, and when a live workout starts, ends or is abandoned.
   These workout events include elapsed seconds, the number of logged sets, the number of distinct
   skills used, and whether this was your first completed live workout. They do not include
-  individual exercise names, repetitions, holds, added weights or notes;
+  individual exercise names, repetitions, holds, added weights or notes. Exercises with weights
+  count as skills in that number;
 - how you use the body check and the nutrition area, without any value: when a body check is started and completed (only whether with photos or by hand, how long it took and whether it brought scores, never the scores themselves), could not be finished (only a fixed kind of reason, such as no network, today's limit or a failed save) or deleted — a check with photos counts only after you agreed to the photo analysis, and declining it sends nothing about photos; when food is logged, by which way (search, barcode, photo, description, typed text, by hand, from your recent, frequent or own foods, or repeated from yesterday) and how many entries, never which food or how much; when a search, a barcode or a photo found nothing or failed (only a fixed kind of reason); when you change what you eat or your nutrition focus, in the settings or in the nutrition area (only that and where, not what); and when you change your goal (only the kind of goal, the kind of body goal and the name of the target picture);
 - when iOS shows you the question for notifications or Apple Health, from where in the app it was asked (for example the setup, the settings or a reminder) and, for notifications, whether you allowed it (iOS does not tell apps whether reading Apple Health data was allowed), when you switch a reminder on or off, and when you change the app's language (from which to
   which);
@@ -206,7 +230,8 @@ sends it a fixed list of events:
   the end of a free trial) and when you open one by tapping it — only its kind, never its text;
   the reminder of the next body check is not counted. During a free trial, also when one of its two
   reminders (first training, end of the trial) was planned or opened, and on which day of the
-  trial you finished your first training.
+  trial you finished your first training. The fixed kinds also include the daily messages you get if
+  you have no subscription after setup, and the reminder to log your food.
 
 The PostHog software inside the app also attaches standard technical information to each event —
 such as your device model, iOS version, app version, language and time zone. The app adds the language you chose in Ranked, whether it was installed from the App Store or a test version, and which version of the setup you were assigned to (a test of two setup orders). The PostHog software records nothing on its own: its automatic recording of taps, screens and app starts, including the detection of repeated taps on the same spot ("rage clicks"), is turned off. The app itself sends the events listed above, and only those.
@@ -226,7 +251,8 @@ a profile at PostHog. *Delete local training data* (§8) removes the stored answ
 identifier, no age, sex, height or bodyweight, no Apple Health data, no photos, no body-fat
 estimate, no scores, strengths, focus areas or notes from a body check, no meal descriptions, no
 nutrition entries and no individual workout entries (a confirmed rank test sends the one number
-you typed for it, as listed above).
+you typed for it, as listed above). About your name, Ranked sends only whether you gave one during
+setup.
 
 **How events are grouped:** After you choose to share usage data, PostHog generates a persistent
 random identifier on your device and groups events under it. If you also agree to link usage
@@ -454,7 +480,9 @@ What happens with the photos of a body check:
   calculated on your phone, and compared with your previous check. With scores for at least three
   regions, Ranked takes the strengths and focus areas from the scores on your phone: the highest
   region and the two lowest. During setup you confirm the level or choose another one. If the
-  answer does not name the regions or the notes clearly, Ranked shows none.
+  answer does not name the regions or the notes clearly, Ranked shows none. Under Body, Ranked also
+  shows how the scores and the overall value have changed since your first check, calculated on your
+  phone.
 - The result, including the scores and the overall value, is a rough estimate by an AI from one
   or two photos. It is not a measurement, not a medical assessment and not a diagnosis, and the
   scores rate neither your looks nor your health.

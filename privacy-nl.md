@@ -1,13 +1,13 @@
 ---
-title: Privacyverklaring · Calisthenics Skills – Ranked
+title: Privacyverklaring · Calisthenics & Gym – Ranked
 permalink: /privacy/nl/
 ---
 
 > *Dit is een vertaling. Bij verschillen is de [Engelse versie](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/) leidend.*
 
-# Privacyverklaring · Calisthenics Skills – Ranked
+# Privacyverklaring · Calisthenics & Gym – Ranked
 
-**Laatst bijgewerkt: 2026-12-15**
+**Laatst bijgewerkt: 2026-12-26**
 
 Deze verklaring beschrijft welke gegevens Ranked verzamelt, waar ze naartoe gaan en wat u eraan kunt doen.
 
@@ -53,9 +53,11 @@ lichaamscheck maakt (§2.2).
 
 Opgeslagen in de eigen database van de app op uw telefoon en nooit verzonden:
 
-- Elke training, set, herhaling, houdduur en extra gewicht die u registreert
-- Uw trainingsplan, schema, herinneringen en voorkeuren
-- Uw antwoorden uit de inrichting, zoals uw doel, ervaring, uitrusting en trainingsdagen
+- Elke training, set, herhaling, houdduur en extra gewicht die u registreert (bij oefeningen met
+  gewichten het gewicht dat u tilt)
+- Uw trainingsplan, schema, herinneringen en voorkeuren, inclusief uw reeksdoel
+- Uw antwoorden uit de inrichting, zoals uw doel, ervaring, uitrusting en trainingsdagen, en uw
+  antwoorden in de krachttest (oefening, gewicht en herhalingen)
 - Uw lichaamsmaten (leeftijd, geslacht, lengte, lichaamsgewicht), of u ze nu zelf hebt ingevoerd of
   uit Apple Health hebt overgenomen (§2.1). Alleen uw geslacht kan worden verzonden, met de foto's van een
   lichaamscheck (§3.7).
@@ -84,18 +86,30 @@ iOS (alleen leesbaar terwijl het apparaat is ontgrendeld), uitgesloten van iClou
 nooit gesynchroniseerd of geüpload. Elke foto wordt bij het opslaan opnieuw gecodeerd, zodat
 locatiegegevens en andere metagegevens van het origineel niet worden bewaard. Omdat ze niet in een back-up
 zitten, keren deze foto's en resultaten niet terug wanneer u de back-up herstelt of naar een nieuw apparaat
-overstapt.
+overstapt. De voornaam die u tijdens de inrichting typt, staat eerst samen met uw andere antwoorden
+uit de inrichting in de database van de app, en dus ook in een back-up van het apparaat; zodra de
+inrichting is afgerond en Ranked een actief abonnement heeft bevestigd, verwijdert Ranked deze
+tussentijdse kopie.
 
 Widgets op uw beginscherm en vergrendelscherm tonen enkele waarden uit de app, bijvoorbeeld uw rang, uw
 trainingsweek of de calorieën en eiwitten van vandaag. Ze lezen die uit een korte samenvatting die de app
-op uw apparaat bijhoudt. Deze samenvatting bevat geen gewicht, geen lichaamsvetniveau, geen foto
+op uw apparaat bijhoudt. Deze samenvatting bevat geen lichaamsgewicht, geen lichaamsvetniveau, geen foto
 en geen slaap- of hartwaarden. Als u **Verbrande calorieën meetellen** inschakelt (§2.1), bevat het
-caloriedoel erin al de actieve energie die Apple Health heeft gemeld.
+caloriedoel erin al de actieve energie die Apple Health heeft gemeld. Afhankelijk van de widget
+tonen ze ook de koolhydraten en vetten van vandaag, uw krachtdoel (de oefening, het gewicht dat u nu
+naar schatting tilt en het doelgewicht), de trainingen van uw jaar en welke van uw spierregio's weer
+klaar zijn. Ranked berekent de spierregio's uit uw geregistreerde trainingen, niet uit Apple Health.
 
 Zolang het aanbod van 24 uur loopt, kan Ranked het ook tonen als Live-activiteit op het vergrendelscherm
 en in het Dynamic Island, met de korting en de resterende tijd. De app maakt die aan op uw telefoon; ze
 gebruikt geen pushdienst, en niets ervan verlaat het apparaat. U kunt Live-activiteiten voor Ranked
 uitschakelen in de iOS-instellingen.
+
+Terwijl een training loopt, kan Ranked die tonen als Live-activiteit op het vergrendelscherm en in
+het Dynamic Island: de oefening, de set met herhalingen of seconden en gewicht, de tijd en uw rang.
+Na afloop blijft die maximaal 15 minuten op het vergrendelscherm staan met de naam van de sessie,
+het aantal sets, de duur en uw rang. Ook deze Live-activiteit maakt de app aan op uw telefoon,
+zonder pushdienst, en niets ervan verlaat het apparaat.
 
 Als u de app verwijdert, worden al deze gegevens van het apparaat gewist. Wij kunnen ze niet herstellen,
 omdat we ze nooit hebben gehad.
@@ -171,17 +185,27 @@ app stuurt een vaste lijst gebeurtenissen:
   gekozen (alleen de naam ervan in de app, geen getal en geen lichaamswaarde), of u op de
   bijbehorende inrichtingspagina op **Gezondheid-app koppelen** hebt getikt, welke eerste sessie u hebt
   gekozen, of u herinneringen hebt ingeschakeld en of u de belofte aan het einde van de inrichting hebt
-  gedaan. Lichaamsmaten, uw geslacht, de lichaamsfoto's, de schatting, het lichaamsvetniveau zelf,
+  gedaan. Tot de verzonden antwoorden uit de inrichting behoren ook, eveneens alleen als vaste
+  keuzes: of u calisthenics doet, met gewichten traint of allebei; of u een naam hebt opgegeven
+  (alleen ja of nee, nooit de naam); of uw doel kracht of een vaardigheid is, als u geen
+  lichaamsdoel hebt gekozen; hoe de push-uptest eindigde (geteld of getypt, een fase afgerond of
+  niet, of uitgesteld, nooit de herhalingen); welke verdeling van uw trainingsdagen u hebt gekozen,
+  of dat Ranked er een moet voorstellen; hoeveel weken u zich hebt voorgenomen (4, 8 of 12); en of u
+  de pagina over widgets hebt bevestigd of voor 'Later' hebt gekozen.
+  Lichaamsmaten, uw geslacht, de lichaamsfoto's, de schatting, het lichaamsvetniveau zelf,
   getallen voor calorieën of eiwit en vrije tekst maken hier nooit deel van uit;
 - wat de eerste beoordeling heeft opgeleverd: hoeveel vaardigheidslijnen en fasen u hebt opgeëist, welke
-  vaardigheid u als doel hebt gekozen, uw beginrang en de rang van elk van uw zes lichaamsregio's;
+  vaardigheid u als doel hebt gekozen, uw beginrang en de rang van elk van uw zes lichaamsregio's
+  en, als u met gewichten traint, voor hoeveel oefeningen met gewichten u een set hebt opgegeven
+  (alleen het aantal, nooit de oefening, het gewicht of de herhalingen);
 - wanneer het aankoopscherm werd getoond of gesloten, welke versie ervan, welke van de pagina’s u hebt gezien, waarom het werd getoond (het normale aanbod, het aanbod van 24 uur — met hoeveel minuten u weg was toen het kwam na een terugkeer — of nadat een proefperiode of een abonnement was geëindigd), welke abonnementen, prijzen, valuta en App Store-land het toonde, wanneer u het aanbod van 24 uur hebt afgeslagen, en wanneer een aankoop werd gestart, voltooid, wachtte op goedkeuring (bijvoorbeeld Vraag om te kopen bij Delen met gezin) of hersteld — met het product en het aanbod waar het om ging; wanneer de app later een actieve proefperiode of betaalde
   abonnementsperiode waarneemt, of de toegang actief of verlopen is, de verlengingskeuze, en of een
   opzegging of factureringsprobleem is gedetecteerd, met het product en of het een sandbox-aankoop is
   (dit is geen registratie van elke afschrijving en het wordt niet verzonden terwijl de app gesloten is).
   Gebeurtenissen over aankopen, de abonnementsstatus en de abonnementshulp (§3.2) worden alleen verzonden
   zolang ook de koppeling met uw abonnement (hieronder) is ingeschakeld;
-- wanneer uw rang veranderde en welke vaardigheid dat teweegbracht;
+- wanneer uw rang veranderde en welke vaardigheid dat teweegbracht (of welke oefening met
+  gewichten);
 - wanneer u een fase hebt afgerond — welke vaardigheid, welke fase, en of dat voortkwam uit een
   geregistreerde set, een achteraf ingevoerde training of een handmatige claim;
 - wanneer u een **Rangtest** bevestigt: welke vaardigheid en welke fase, of het getal dat u hebt getypt
@@ -194,7 +218,8 @@ app stuurt een vaste lijst gebeurtenissen:
 - welke schermen en functies u opent, en wanneer een live training begint, eindigt of wordt afgebroken.
   Deze trainingsgebeurtenissen bevatten de verstreken seconden, het aantal geregistreerde sets, het aantal
   verschillende vaardigheden en of dit uw eerste voltooide live training was. Ze bevatten geen
-  afzonderlijke oefennamen, herhalingen, houdduren, extra gewichten of notities;
+  afzonderlijke oefennamen, herhalingen, houdduren, extra gewichten of notities. Oefeningen met
+  gewichten tellen in dit aantal als vaardigheden;
 - hoe u de lichaamscheck en het voedingsgedeelte gebruikt, zonder enige waarde: wanneer een lichaamscheck wordt gestart en voltooid (alleen of met foto’s of met de hand, hoe lang het duurde en of er scores uit kwamen, nooit de scores zelf), niet kon worden afgerond (alleen een vast soort reden, zoals geen netwerk, de limiet van vandaag of een mislukte opslag) of verwijderd — een lichaamscheck met foto’s telt pas nadat u hebt ingestemd met de foto-analyse, en als u die weigert, wordt er niets over foto’s verzonden; wanneer voedsel wordt vastgelegd, op welke manier (zoeken, barcode, foto, beschrijving, getypte tekst, met de hand, uit uw recente, vaak gebruikte of eigen voedingsmiddelen, of herhaald van gisteren) en hoeveel registraties, nooit welk voedsel of hoeveel; wanneer een zoekopdracht, een barcode of een foto niets vond of mislukte (alleen een vast soort reden); wanneer u wijzigt wat u eet of uw voedingsfocus, in de instellingen of in het voedingsgedeelte (alleen dat en waar, niet wat); en wanneer u uw doel wijzigt (alleen het soort doel, het soort lichaamsdoel en de naam van het streefbeeld);
 - wanneer iOS u de vraag toont voor meldingen of Apple Health, vanaf welke plek in de app die werd gesteld (bijvoorbeeld de inrichting, de instellingen of een herinnering) en, voor meldingen, of u die hebt toegestaan (iOS vertelt apps niet of het lezen van Apple Health-gegevens is toegestaan), wanneer
   u een herinnering in- of uitschakelt, en wanneer u de taal van de app wijzigt (van welke naar welke);
@@ -204,7 +229,8 @@ app stuurt een vaste lijst gebeurtenissen:
   alleen de soort, nooit de tekst; de herinnering aan de volgende lichaamscheck wordt niet geteld.
   Tijdens een proefperiode ook wanneer een van de twee herinneringen daarvan (eerste training, einde van
   de proefperiode) is gepland of geopend, en op welke dag van de proefperiode u uw eerste training hebt
-  afgerond.
+  afgerond. Tot de vaste soorten behoren ook de dagelijkse berichten die u krijgt als u na de
+  inrichting geen abonnement hebt, en de herinnering om uw eten te registreren.
 
 De PostHog-software in de app voegt aan elke gebeurtenis ook gebruikelijke technische gegevens toe — zoals
 uw apparaatmodel, iOS-versie, appversie, taal en tijdzone. De app voegt de taal toe die u in Ranked hebt gekozen, of de app uit de App Store of uit een testversie is geïnstalleerd en aan welke versie van de inrichting u bent toegewezen (een test van twee inrichtingsvolgordes). De PostHog-software registreert zelf niets: de automatische registratie van tikken, schermen en appstarts, inclusief de detectie van herhaalde tikken op dezelfde plek ("rage clicks"), is uitgeschakeld. De app zelf verzendt de hierboven genoemde gebeurtenissen, en alleen die.
@@ -226,7 +252,8 @@ Account-ID, geen leeftijd, geslacht, lengte of lichaamsgewicht, geen Apple Healt
 geen schatting van het lichaamsvet, geen scores, sterke punten, focusgebieden of opmerkingen uit een
 lichaamscheck, geen maaltijdbeschrijvingen, geen voedingsregistraties en geen afzonderlijke
 trainingsregistraties (een bevestigde rangtest verzendt het ene getal dat u ervoor hebt getypt, zoals
-hierboven vermeld).
+hierboven vermeld). Over uw naam verstuurt Ranked alleen of u er tijdens de inrichting een hebt
+opgegeven.
 
 **Hoe gebeurtenissen worden gegroepeerd:** Nadat u ervoor hebt gekozen gebruiksgegevens te delen, genereert
 PostHog op uw apparaat een blijvende willekeurige code en groepeert het gebeurtenissen daaronder. Als u ook
@@ -461,7 +488,9 @@ Wat er met de foto's van een lichaamscheck gebeurt:
   op uw telefoon wordt berekend, en vergeleken met uw vorige check. Met scores voor ten minste drie
   regio's leidt Ranked de sterke punten en focusgebieden op uw telefoon af uit de scores: de hoogste
   regio en de twee laagste. Tijdens de inrichting bevestigt u het niveau of kiest u een ander niveau.
-  Als het antwoord de regio's of de opmerkingen niet duidelijk noemt, toont Ranked er geen.
+  Als het antwoord de regio's of de opmerkingen niet duidelijk noemt, toont Ranked er geen. Onder
+  Lichaam toont Ranked ook hoe de scores en de totaalwaarde sinds uw eerste check zijn veranderd,
+  berekend op uw telefoon.
 - Het resultaat, ook de scores en de totaalwaarde, is een grove schatting door een AI op basis van een of
   twee foto's. Het is geen meting, geen medische beoordeling en geen diagnose, en de scores beoordelen
   noch uw uiterlijk noch uw gezondheid.

@@ -1,13 +1,13 @@
 ---
-title: Política de Privacidade · Calisthenics Skills – Ranked
+title: Política de Privacidade · Calisthenics & Gym – Ranked
 permalink: /privacy/pt/
 ---
 
 > *Esta é uma tradução. Em caso de divergência, prevalece a [versão inglesa](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/).*
 
-# Política de Privacidade · Calisthenics Skills – Ranked
+# Política de Privacidade · Calisthenics & Gym – Ranked
 
-**Última atualização: 2026-12-15**
+**Última atualização: 2026-12-26**
 
 Esta política descreve o que o Ranked recolhe, para onde vão os dados e o que pode fazer a esse respeito.
 
@@ -57,9 +57,11 @@ tira as fotografias de uma verificação do corpo (§2.2).
 
 Guardado na base de dados própria da aplicação no seu telemóvel e nunca transmitido:
 
-- Cada treino, série, repetição, sustentação e peso adicional que regista
-- O seu plano de treino, calendário, lembretes e preferências
-- As suas respostas da configuração, como o seu objetivo, experiência, equipamento e dias de treino
+- Cada treino, série, repetição, sustentação e peso adicional que regista (nos exercícios com pesos,
+  o peso que levanta)
+- O seu plano de treino, calendário, lembretes e preferências, incluindo o seu objetivo de sequência
+- As suas respostas da configuração, como o seu objetivo, experiência, equipamento e dias de treino,
+  e as suas respostas no teste de força (exercício, peso e repetições)
 - As suas medidas corporais (idade, sexo, altura, peso corporal), quer as tenha escrito, quer as
   tenha obtido do Apple Health (§2.1). Apenas o seu sexo pode ser enviado, com as fotografias de uma verificação do corpo (§3.7).
 - O seu objetivo, incluindo o nível de gordura corporal inicial e o pretendido e o nível de
@@ -88,18 +90,30 @@ mais forte do iOS (legíveis apenas enquanto o dispositivo está desbloqueado), 
 de segurança do iCloud e do computador, e nunca sincronizados nem carregados. Cada fotografia é
 codificada de novo ao ser guardada, pelo que a localização e outros metadados do original não são
 conservados. Como não estão numa cópia de segurança, estas fotografias e estes resultados não
-regressam quando restaura ou muda para um novo dispositivo.
+regressam quando restaura ou muda para um novo dispositivo. O nome próprio que escreve durante a
+configuração fica primeiro guardado com as suas outras respostas da configuração na base de dados da
+aplicação e, por isso, também numa cópia de segurança do dispositivo; assim que a configuração
+termina e o Ranked confirma uma subscrição ativa, o Ranked apaga esta cópia provisória.
 
 Os widgets do Ecrã principal e do Ecrã de bloqueio mostram alguns valores da aplicação, por
 exemplo a sua classificação, a sua semana de treino ou as calorias e a proteína de hoje. Leem-nos
-de um pequeno resumo que a aplicação mantém no seu dispositivo. Este resumo não contém peso, nível de gordura corporal, fotografias nem valores de sono ou cardíacos. Se ativar
+de um pequeno resumo que a aplicação mantém no seu dispositivo. Este resumo não contém peso corporal, nível de gordura corporal, fotografias nem valores de sono ou cardíacos. Se ativar
 **Contar calorias queimadas** (§2.1), a meta de calorias que contém já inclui a energia ativa que o
-Apple Health comunicou.
+Apple Health comunicou. Consoante o widget, mostram também os hidratos de carbono e a gordura de
+hoje, o seu objetivo de força (o exercício, o peso que se estima que levanta agora e o peso-alvo),
+os treinos do seu ano e quais das suas regiões musculares estão novamente prontas. O Ranked calcula
+as regiões musculares a partir dos treinos que registou, não a partir do Apple Health.
 
 Enquanto a oferta de 24 horas decorre, o Ranked pode também mostrá-la como Live Activity no Ecrã de
 bloqueio e na Dynamic Island, com o desconto e o tempo restante. A aplicação cria-a no seu telemóvel; não
 usa nenhum serviço push e nada sobre ela sai do dispositivo. Pode desativar as Live Activities do Ranked
 nas Definições do iOS.
+
+Enquanto um treino decorre, o Ranked pode mostrá-lo como Live Activity no Ecrã de bloqueio e na
+Dynamic Island: o exercício, a série com as repetições ou os segundos e o peso, o tempo e a sua
+classificação. Depois de terminar, permanece até 15 minutos no Ecrã de bloqueio com o nome da
+sessão, o número de séries, a duração e a sua classificação. A aplicação cria também esta Live
+Activity no seu telemóvel, sem serviço push, e nada sobre ela sai do dispositivo.
 
 Eliminar a aplicação apaga tudo isto do dispositivo. Não o podemos recuperar, porque nunca o
 tivemos.
@@ -178,19 +192,27 @@ aplicação envia-lhe uma lista fixa de eventos:
   manualmente, ou “Não sei”), o tipo de objetivo corporal que escolheu e qual das imagens-alvo fixas
   da aplicação escolheu (apenas o seu nome na aplicação, sem número e sem valor corporal), se tocou
   em **Ligar o Apple Health** na respetiva página de configuração, que primeira sessão escolheu, se
-  ativou os lembretes e se fez a promessa no final da configuração. As medidas corporais, o seu
+  ativou os lembretes e se fez a promessa no final da configuração. As respostas da configuração
+  enviadas incluem também, mais uma vez apenas como opções fixas: se treina calistenia, com pesos ou
+  ambos; se indicou um nome (apenas sim ou não, nunca o nome); se o seu objetivo é a força ou uma
+  competência, caso não tenha escolhido um objetivo corporal; como terminou o teste de flexões
+  (contadas ou escritas, com uma etapa concluída ou não, ou adiado, nunca as repetições); que
+  divisão dos dias de treino escolheu, ou que o Ranked deve sugerir uma; a quantas semanas se
+  comprometeu (4, 8 ou 12); e se confirmou a página sobre os widgets ou escolheu «Mais tarde».
+  As medidas corporais, o seu
   sexo, as fotografias do corpo, a estimativa, o próprio nível de gordura corporal, os números de
   calorias ou de proteína e o texto livre nunca fazem parte disto;
 - o que a avaliação inicial produziu: quantas linhas de competências e etapas reivindicou, que
   competência escolheu como objetivo, a sua classificação inicial e a classificação de cada uma das
-  suas seis regiões do corpo;
+  suas seis regiões do corpo e, se treina com pesos, para quantos exercícios com pesos indicou uma
+  série (apenas o número, nunca o exercício, o peso ou as repetições);
 - quando o ecrã de compra foi mostrado ou dispensado, que versão dele, quais das suas páginas viu, porque foi mostrado (a oferta normal, a oferta de 24 horas — com quantos minutos esteve ausente quando surgiu após um regresso — ou depois de um período de teste ou de uma assinatura ter terminado), que planos, preços, moeda e país da App Store mostrou, quando recusou a oferta de 24 horas, e quando uma compra foi iniciada, concluída, ficou a aguardar aprovação (por exemplo, Pedir para comprar na Partilha com a família) ou foi restaurada — com o produto e a oferta em causa; quando a aplicação observa mais tarde um período de teste ou de
   assinatura paga ativo, se o acesso está ativo ou expirado, a escolha de renovação, e se foi
   detetado um cancelamento ou um problema de faturação, com o produto e se é uma compra em sandbox
   (isto não é um registo de cada cobrança e não é enviado enquanto a aplicação está fechada). Os
   eventos sobre compras, sobre o estado da assinatura e sobre o apoio relativo a assinaturas (§3.2)
   só são enviados enquanto a ligação à sua assinatura (abaixo) também estiver ativada;
-- quando a sua classificação mudou, e que competência a desencadeou;
+- quando a sua classificação mudou, e que competência a desencadeou (ou que exercício com pesos);
 - quando concluiu uma etapa — que competência, que etapa, e se resultou de uma série registada, de
   um treino preenchido a posteriori ou de uma reivindicação manual;
 - quando confirma um **Teste de rank**: que competência e que etapa, se o número que escreveu conta
@@ -203,7 +225,8 @@ aplicação envia-lhe uma lista fixa de eventos:
 - que ecrãs e funcionalidades abre, e quando um treino em direto começa, termina ou é abandonado.
   Estes eventos de treino incluem os segundos decorridos, o número de séries registadas, o número
   de competências diferentes usadas e se foi o seu primeiro treino em direto concluído. Não incluem
-  nomes de exercícios individuais, repetições, sustentações, pesos adicionais nem notas;
+  nomes de exercícios individuais, repetições, sustentações, pesos adicionais nem notas. Os
+  exercícios com pesos contam como competências nesse número;
 - como usa a verificação do corpo e a área de nutrição, sem qualquer valor: quando uma verificação do corpo é iniciada e concluída (apenas se com fotografias ou manualmente, quanto tempo demorou e se deu pontuações, nunca as próprias pontuações), não pôde ser terminada (apenas um tipo de motivo fixo, como a falta de rede, o limite de hoje ou uma falha ao guardar) ou é eliminada — uma verificação do corpo com fotografias só conta depois de ter concordado com a análise das fotografias, e recusá-la não envia nada sobre fotografias; quando um alimento é registado, de que forma (pesquisa, código de barras, fotografia, descrição, texto escrito, manualmente, a partir dos seus alimentos recentes, frequentes ou próprios, ou repetido de ontem) e quantas entradas, nunca que alimento nem quanto; quando uma pesquisa, um código de barras ou uma fotografia não encontrou nada ou falhou (apenas um tipo de motivo fixo); quando altera o que come ou o seu foco de nutrição, nas definições ou na área de nutrição (apenas isso e onde, não o quê); e quando altera o seu objetivo (apenas o tipo de objetivo, o tipo de objetivo corporal e o nome da imagem-alvo);
 - quando o iOS lhe mostra a pergunta sobre as notificações ou o Apple Health, a partir de que ponto da aplicação foi feita (por exemplo a configuração, as definições ou um lembrete) e, no caso das notificações, se a permitiu (o iOS não diz às aplicações se a leitura dos dados do Apple Health foi permitida), quando ativa ou desativa um lembrete, e quando muda o idioma da aplicação (de qual para
   qual);
@@ -212,7 +235,9 @@ aplicação envia-lhe uma lista fixa de eventos:
   fim de um período de teste gratuito) e quando abre um ao tocar nele — apenas o seu tipo, nunca o seu
   texto; o lembrete da próxima verificação do corpo não é contado. Durante um período de teste gratuito,
   também quando um dos seus dois lembretes (primeiro treino, fim do período de teste) foi agendado ou
-  aberto, e em que dia do período de teste concluiu o seu primeiro treino.
+  aberto, e em que dia do período de teste concluiu o seu primeiro treino. Os tipos fixos incluem
+  também as mensagens diárias que recebe se não tiver uma subscrição depois da configuração, e o
+  lembrete para registar a sua alimentação.
 
 O software PostHog dentro da aplicação associa também a cada evento informação técnica habitual —
 como o modelo do dispositivo, a versão do iOS, a versão da aplicação, o idioma e o fuso horário. A
@@ -235,7 +260,7 @@ identificador da Conta Apple, nenhuma idade, sexo, altura ou peso corporal, nenh
 Health, nenhuma fotografia, nenhuma estimativa de gordura corporal, nenhuma pontuação, ponto forte, área
 prioritária ou nota de uma verificação do corpo, nenhuma descrição de refeição, nenhuma entrada de nutrição e nenhuma
 entrada de treino individual (um teste de rank confirmado envia o único número que escreveu para ele,
-como enumerado acima).
+como enumerado acima). Sobre o seu nome, o Ranked envia apenas se indicou um durante a configuração.
 
 **Como os eventos são agrupados:** Depois de escolher partilhar dados de utilização, o PostHog gera
 no seu dispositivo um identificador aleatório persistente e agrupa os eventos sob ele. Se também
@@ -482,7 +507,9 @@ O que acontece com as fotografias de uma verificação do corpo:
   no seu telemóvel, e em comparação com a sua verificação anterior. Com pontuações para pelo menos três
   regiões, o Ranked tira os pontos fortes e as áreas prioritárias das pontuações no seu telemóvel: a região
   mais alta e as duas mais baixas. Durante a configuração, você confirma o nível ou escolhe outro. Se a resposta não indicar
-  claramente as regiões ou as notas, o Ranked não mostra nenhuma.
+  claramente as regiões ou as notas, o Ranked não mostra nenhuma. Em Corpo, o Ranked mostra também
+  como as pontuações e o valor global mudaram desde a sua primeira verificação, com o cálculo feito
+  no seu telemóvel.
 - O resultado, incluindo as pontuações e o valor global, é uma estimativa aproximada feita por uma IA a
   partir de uma ou duas fotografias. Não é uma medição, nem uma avaliação médica, nem um diagnóstico, e
   as pontuações não avaliam nem o seu aspeto nem a sua saúde.

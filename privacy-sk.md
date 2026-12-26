@@ -1,14 +1,14 @@
 ---
-title: Zásady ochrany osobných údajov · Calisthenics Skills – Ranked
+title: Zásady ochrany osobných údajov · Calisthenics & Gym – Ranked
 permalink: /privacy/sk/
 ---
 
 > *Toto je preklad. V prípade rozporu je rozhodujúca anglická verzia na adrese
 > https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/.*
 
-# Zásady ochrany osobných údajov · Calisthenics Skills – Ranked
+# Zásady ochrany osobných údajov · Calisthenics & Gym – Ranked
 
-**Posledná aktualizácia: 2026-12-15**
+**Posledná aktualizácia: 2026-12-26**
 
 Tieto zásady opisujú, čo Ranked zbiera, kam to ide a čo s tým môžete urobiť.
 
@@ -55,9 +55,11 @@ kontroly postavy (§2.2).
 
 Uložené vo vlastnej databáze aplikácie vo vašom telefóne a nikdy neprenášané:
 
-- Každý tréning, séria, opakovanie, výdrž a prídavná záťaž, ktoré zaznamenáte
-- Váš tréningový plán, rozvrh, pripomienky a nastavenia
-- Vaše odpovede z nastavenia, napríklad cieľ, skúsenosti, vybavenie a tréningové dni
+- Každý tréning, séria, opakovanie, výdrž a prídavná záťaž, ktoré zaznamenáte (pri cvikoch so
+  závažím váha, ktorú dvíhate)
+- Váš tréningový plán, rozvrh, pripomienky a nastavenia vrátane cieľa vašej šnúry
+- Vaše odpovede z nastavenia, napríklad cieľ, skúsenosti, vybavenie a tréningové dni, ako aj vaše
+  odpovede v silovom teste (cvik, váha a opakovania)
 - Vaše telesné miery (vek, pohlavie, výška, telesná hmotnosť), či ste ich zadali sami, alebo
   prevzali z Apple Health (§2.1). Odoslať sa môže len vaše pohlavie, s fotkami kontroly postavy
   (§3.7).
@@ -83,19 +85,31 @@ hodnota a vaša tréningová hodnosť a Power Level v danom okamihu) sa uchováv
 súborov systému iOS (čitateľné, len kým je zariadenie odomknuté), vylúčené zo záloh do iCloudu aj
 cez počítač a nikdy sa nesynchronizujú ani nenahrávajú. Každá fotka sa pri ukladaní znova zakóduje,
 takže poloha a ďalšie metadáta originálu sa neuchovajú. Keďže nie sú v zálohe, tieto fotky a
-výsledky sa pri obnove ani pri prechode na nové zariadenie nevrátia.
+výsledky sa pri obnove ani pri prechode na nové zariadenie nevrátia. Krstné meno, ktoré zadáte počas
+nastavenia, je najprv uložené s vašimi ostatnými odpoveďami z nastavenia v databáze aplikácie, a
+teda aj v zálohe zariadenia; keď je nastavenie dokončené a Ranked potvrdí aktívne predplatné, Ranked
+túto dočasnú kópiu vymaže.
 
 Miniaplikácie (widgety) na vašej úvodnej obrazovke a uzamknutej obrazovke zobrazujú niekoľko hodnôt
 z aplikácie, napríklad vašu hodnosť, váš tréningový týždeň alebo dnešné kalórie a bielkoviny.
 Čítajú ich z krátkeho súhrnu, ktorý aplikácia uchováva vo vašom zariadení. Tento súhrn neobsahuje
-žiadnu hmotnosť, žiadnu úroveň telesného tuku, žiadnu fotku ani žiadne hodnoty spánku či srdca. Ak
+žiadnu telesnú hmotnosť, žiadnu úroveň telesného tuku, žiadnu fotku ani žiadne hodnoty spánku či srdca. Ak
 zapnete **Započítať spálené kalórie** (§2.1), cieľ kalórií v ňom už zahŕňa aktívnu energiu, ktorú
-Apple Health nahlásilo.
+Apple Health nahlásilo. Podľa druhu miniaplikácie zobrazujú aj dnešné sacharidy a tuky, váš silový
+cieľ (cvik, váhu, ktorú podľa odhadu teraz zdvihnete, a cieľovú váhu), tréningy vášho roka a to,
+ktoré vaše svalové oblasti sú opäť pripravené. Svalové oblasti Ranked počíta z vašich zaznamenaných
+tréningov, nie z Apple Health.
 
 Počas 24-hodinovej ponuky ju Ranked môže navyše zobraziť ako živú aktivitu (Live Activity) na
 uzamknutej obrazovke a v Dynamic Island, so zľavou a zostávajúcim časom. Aplikácia ju vytvorí vo
 vašom telefóne; nepoužíva žiadnu službu push a nič o nej zariadenie neopúšťa. Živé aktivity pre
 Ranked môžete vypnúť v Nastaveniach systému iOS.
+
+Keď prebieha tréning, Ranked ho môže zobraziť ako živú aktivitu (Live Activity) na uzamknutej
+obrazovke a v Dynamic Island: cvik, sériu s opakovaniami alebo sekundami a váhou, čas a vašu
+hodnosť. Po skončení zostane na uzamknutej obrazovke najviac 15 minút s názvom tréningu, počtom
+sérií, trvaním a vašou hodnosťou. Aj túto živú aktivitu aplikácia vytvorí vo vašom telefóne, bez
+služby push, a nič o nej zariadenie neopúšťa.
 
 Odstránenie aplikácie vymaže toto všetko zo zariadenia. Obnoviť to nedokážeme, pretože sme to nikdy
 nemali.
@@ -172,19 +186,27 @@ používa. Aplikácia mu odosiela pevný zoznam udalostí:
   druh telesného cieľa, ktorý ste zvolili, a ktorý z pevných cieľových obrázkov aplikácie ste
   vybrali (len jeho názov v aplikácii, žiadne číslo a žiadna telesná hodnota), či ste na príslušnej
   stránke nastavenia klepli na **Pripojiť aplikáciu Zdravie**, ktorý prvý tréning
-  ste zvolili, či ste zapli pripomienky a či ste na konci nastavenia dali sľub. Telesné miery, vaše
+  ste zvolili, či ste zapli pripomienky a či ste na konci nastavenia dali sľub. K odosielaným
+  odpovediam z nastavenia patrí aj, opäť len ako pevné možnosti: či trénujete kalisteniku, so
+  závažím alebo oboje; či ste uviedli meno (len áno alebo nie, nikdy samotné meno); či je vaším
+  cieľom sila alebo zručnosť, ak ste nezvolili telesný cieľ; ako dopadol test klikov (počítaný alebo
+  zadaný, s dokončeným stupňom alebo bez neho, alebo odložený, nikdy počet opakovaní); aké
+  rozdelenie tréningových dní ste zvolili alebo že ho má navrhnúť Ranked; na koľko týždňov ste sa
+  zaviazali (4, 8 alebo 12); a či ste stránku o miniaplikáciách potvrdili alebo zvolili „Neskôr“.
+  Telesné miery, vaše
   pohlavie, fotky tela, odhad, samotná úroveň telesného tuku, čísla kalórií či bielkovín a voľný
   text nikdy nie sú súčasťou týchto údajov;
 - čo prinieslo úvodné hodnotenie: koľko línií zručností a stupňov ste si nárokovali, ktorú
   zručnosť ste zvolili ako svoj cieľ, vašu východiskovú hodnosť a hodnosť každej zo šiestich
-  telesných oblastí;
+  telesných oblastí a, ak trénujete so závažím, pri koľkých cvikoch so závažím ste uviedli sériu
+  (len počet, nikdy cvik, váha ani opakovania);
 - kedy sa zobrazila nákupná obrazovka alebo bola zatvorená, ktorá jej verzia, ktoré jej stránky ste videli, prečo sa zobrazila (bežná ponuka, 24-hodinová ponuka — s počtom minút, počas ktorých ste boli preč, keď prišla po návrate — alebo po skončení skúšobného obdobia či predplatného), ktoré plány, ceny, mena a krajina App Store sa na nej zobrazili, kedy ste 24-hodinovú ponuku odmietli a kedy sa nákup začal, dokončil, čakal na schválenie (napríklad keď nákup musí najprv povoliť rodič cez Rodinné zdieľanie) alebo obnovil — s produktom a ponukou, ktorých sa týkal; keď aplikácia neskôr zistí aktívne skúšobné obdobie
   alebo platené obdobie predplatného, či je prístup aktívny alebo vypršaný, voľbu obnovenia a či
   bolo zistené zrušenie alebo problém s fakturáciou, s produktom a údajom, či ide o nákup v
   testovacom prostredí (sandbox) (nejde o záznam každej platby a neodosiela sa, kým je aplikácia
   zatvorená). Udalosti o nákupoch, stave predplatného a pomoci k predplatnému (§3.2) sa odosielajú,
   len ak je zapnuté aj prepojenie s vaším predplatným (nižšie);
-- kedy sa zmenila vaša hodnosť a ktorá zručnosť ju spustila;
+- kedy sa zmenila vaša hodnosť a ktorá zručnosť ju spustila (alebo ktorý cvik so závažím);
 - kedy ste dokončili stupeň — ktorá zručnosť, ktorý stupeň a či pochádzal zo zaznamenanej série,
   z dodatočne doplneného tréningu alebo z ručného nároku;
 - kedy potvrdíte **Test hodnosti**: ktorá zručnosť a ktorý stupeň, či číslo, ktoré ste napísali,
@@ -197,7 +219,8 @@ používa. Aplikácia mu odosiela pevný zoznam udalostí:
 - ktoré obrazovky a funkcie otvoríte a kedy sa živý tréning začne, skončí alebo preruší. Tieto
   udalosti tréningu zahŕňajú uplynulé sekundy, počet zaznamenaných sérií, počet rôznych použitých
   zručností a údaj, či ide o váš prvý dokončený živý tréning. Neobsahujú názvy jednotlivých
-  cvikov, opakovania, výdrže, prídavné záťaže ani poznámky;
+  cvikov, opakovania, výdrže, prídavné záťaže ani poznámky. Cviky so závažím sa v tomto počte rátajú
+  ako zručnosti;
 - ako používate kontrolu postavy a oblasť výživy, bez akejkoľvek hodnoty: kedy sa kontrola postavy začne a dokončí (len či s fotkami alebo ručne, ako dlho trvala a či priniesla skóre, nikdy samotné skóre), nemohla byť dokončená (len pevný druh dôvodu, napríklad chýbajúca sieť, dnešný limit alebo zlyhané uloženie) alebo sa vymaže — kontrola s fotkami sa počíta až po tom, čo ste súhlasili s analýzou fotiek, a odmietnutie neodošle nič o fotkách; kedy sa zaznamená jedlo, akým spôsobom (vyhľadávanie, čiarový kód, fotka, popis, napísaný text, ručne, z vašich nedávnych, častých alebo vlastných potravín, alebo zopakované zo včera) a koľko záznamov, nikdy ktoré jedlo ani koľko; kedy vyhľadávanie, čiarový kód alebo fotka nič nenašli alebo zlyhali (len pevný druh dôvodu); kedy zmeníte, čo jete, alebo svoje výživové zameranie, v nastaveniach alebo v oblasti výživy (len to a kde, nie čo); a kedy zmeníte svoj cieľ (len druh cieľa, druh telesného cieľa a názov cieľového obrázka);
 - kedy iOS zobrazí otázku pre upozornenia alebo Apple Health, z ktorého miesta v aplikácii bola položená (napríklad z úvodného nastavenia, z nastavení alebo z pripomienky) a, pri upozorneniach, či ste ho udelili (iOS aplikáciám nehovorí, či bolo čítanie údajov Apple Health povolené), kedy zapnete alebo vypnete pripomienku a kedy zmeníte jazyk aplikácie (z ktorého na ktorý);
 - ktorý z pevných druhov pripomienok aplikácie bol vo vašom telefóne naplánovaný (napríklad
@@ -205,7 +228,9 @@ používa. Aplikácia mu odosiela pevný zoznam udalostí:
   doplnkov alebo konca skúšobného obdobia) a kedy niektorú z nich otvoríte klepnutím — len jej
   druh, nikdy jej text; pripomienka ďalšej kontroly postavy sa nepočíta. Počas skúšobného obdobia
   aj to, kedy bola jedna z jeho dvoch pripomienok (prvý tréning, koniec skúšobného obdobia)
-  naplánovaná alebo otvorená, a ktorý deň skúšobného obdobia ste dokončili svoj prvý tréning.
+  naplánovaná alebo otvorená, a ktorý deň skúšobného obdobia ste dokončili svoj prvý tréning. K
+  pevným druhom patria aj denné správy, ktoré dostávate, ak po nastavení nemáte predplatné, a
+  pripomienka, aby ste si zapísali jedlo.
 
 Softvér PostHog vo vnútri aplikácie k každej udalosti pripája aj bežné technické údaje — napríklad
 model vášho zariadenia, verziu iOS, verziu aplikácie, jazyk a časové pásmo. Aplikácia pridáva jazyk, ktorý ste zvolili v Ranked, údaj, či bola nainštalovaná z App Store alebo ako testovacia verzia, a ktorá verzia nastavenia vám bola pridelená (test dvoch poradí nastavenia). Softvér PostHog sám nezaznamenáva nič: jeho automatické zaznamenávanie klepnutí, obrazoviek a spustení aplikácie, vrátane rozpoznávania opakovaných klepnutí na to isté miesto („rage clicks“), je vypnuté. Samotná aplikácia odosiela udalosti uvedené vyššie, a len tie.
@@ -227,7 +252,7 @@ identifikátor účtu Apple, žiadny vek, pohlavie, výška ani telesná hmotnos
 Health, žiadne fotky, žiadny odhad telesného tuku, žiadne skóre, silné stránky, prioritné oblasti ani poznámky
 z kontroly postavy, žiadne popisy jedál, žiadne záznamy o výžive a žiadne jednotlivé záznamy
 tréningov (potvrdený test hodnosti odošle jediné číslo, ktoré ste pre neho napísali, ako je
-uvedené vyššie).
+uvedené vyššie). O vašom mene Ranked odosiela len to, či ste pri nastavení nejaké uviedli.
 
 **Ako sa udalosti zoskupujú:** Po vašom rozhodnutí zdieľať údaje o používaní vytvorí PostHog vo
 vašom zariadení trvalý náhodný identifikátor a pod ním zoskupuje udalosti. Ak súhlasíte aj
@@ -459,7 +484,8 @@ postaviť rovnako, a porovná postoj vo vašom telefóne. Nič z toho sa neodosi
   porovnaní s vašou predchádzajúcou kontrolou. Pri skóre aspoň pre tri oblasti Ranked odvodí silné
   stránky a prioritné oblasti zo skóre vo vašom telefóne: najvyššiu oblasť a dve najnižšie. Počas
   nastavenia úroveň potvrdíte alebo zvolíte inú. Ak odpoveď oblasti alebo poznámky jednoznačne
-  neurčí, Ranked nezobrazí žiadnu.
+  neurčí, Ranked nezobrazí žiadnu. V sekcii Telo Ranked zobrazuje aj to, ako sa skóre a celková
+  hodnota zmenili od vašej prvej kontroly; počíta sa to vo vašom telefóne.
 - Výsledkom, vrátane skóre a celkovej hodnoty, je hrubý odhad od AI z jednej alebo dvoch fotiek.
   Nie je to meranie, lekárske posúdenie ani diagnóza a skóre neposudzujú ani váš vzhľad, ani vaše
   zdravie.

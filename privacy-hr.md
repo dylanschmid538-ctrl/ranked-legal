@@ -1,13 +1,13 @@
 ---
-title: Pravila o privatnosti · Calisthenics Skills – Ranked
+title: Pravila o privatnosti · Calisthenics & Gym – Ranked
 permalink: /privacy/hr/
 ---
 
 > Ovo je prijevod. U slučaju odstupanja mjerodavna je [engleska verzija](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/).
 
-# Pravila o privatnosti · Calisthenics Skills – Ranked
+# Pravila o privatnosti · Calisthenics & Gym – Ranked
 
-**Posljednje ažuriranje: 2026-12-15**
+**Posljednje ažuriranje: 2026-12-26**
 
 Ova pravila opisuju koje podatke Ranked prikuplja, kamo odlaze i što možete učiniti u vezi s njima.
 
@@ -37,9 +37,11 @@ Ranked vas ne prati kroz druge aplikacije ili web-mjesta i ne prikazuje oglase. 
 
 U bazi podataka aplikacije na vašem telefonu pohranjuje se i nikad se ne prenosi:
 
-- Svaki zabilježeni trening, serija, ponavljanje, izdržaj i dodatna težina
-- Plan i raspored treninga, podsjetnici i postavke
-- Vaši odgovori iz postavljanja, poput cilja, iskustva, opreme i dana treninga
+- Svaki zabilježeni trening, serija, ponavljanje, izdržaj i dodatna težina (kod vježbi s utezima
+  težina koju podižete)
+- Plan i raspored treninga, podsjetnici i postavke, uključujući cilj vašeg niza
+- Vaši odgovori iz postavljanja, poput cilja, iskustva, opreme i dana treninga te vaši odgovori u
+  testu snage (vježba, težina i ponavljanja)
 - Vaše tjelesne mjere (dob, spol, visina, tjelesna težina), bez obzira jeste li ih sami unijeli ili preuzeli iz Apple Healtha (§2.1). Može se poslati samo vaš spol, i to s fotografijama provjere tijela (§3.7).
 - Vaš cilj, uključujući početnu i ciljnu razinu tjelesne masti te razinu aktivnosti koje ste odabrali. Ako ste početnu razinu preuzeli iz provjere tijela, cilj sadrži razinu koju ste potvrdili; sam rezultat provjere tijela čuva se kako je opisano u nastavku.
 - Vaši unosi **Tjelesne vrijednosti**: datum, težina i razina tjelesne masti, te odakle ta razina potječe (odabrali ste je vi, procijenjena je iz provjere tijela, ili „Ne znam"). Razina tjelesne masti gruba je kategorija, na primjer „Definiran", nikad izmjereni postotak.
@@ -49,10 +51,23 @@ U bazi podataka aplikacije na vašem telefonu pohranjuje se i nikad se ne prenos
 Aplikacija ne isključuje ovu bazu iz sigurnosne kopije uređaja. Ako koristite iCloud Backup ili sigurnosnu kopiju na računalu, podaci o vašem treningu, tjelesnim vrijednostima i prehrani dio su te kopije i vraćaju se pri obnovi — prema Appleovim uvjetima, a ne našima.
 
 Vaše ime, profilna fotografija, fotografija prije početka i fotografije napretka, fotografije iz provjere tijela koje odlučite zadržati te rezultati vaših provjera tijela (§3.7: procijenjeni postotak i raspon, razina tjelesne masti, jače strane i područja za napredak, bodovi po regiji i ukupna vrijednost te vaš rang treninga i Power Level u tom trenutku) čuvaju se odvojeno od te baze, samo na ovom uređaju: uz najjaču iOS-ovu zaštitu datoteka (čitljive samo dok je uređaj otključan), isključene iz iCloud sigurnosnih kopija i sigurnosnih kopija na računalu, i nikad se ne sinkroniziraju niti prenose. Svaka se fotografija pri spremanju ponovno kodira, pa se lokacija i drugi metapodaci izvornika ne zadržavaju. Budući da nisu u sigurnosnoj kopiji, te se fotografije i rezultati ne vraćaju kad obnovite uređaj ili prijeđete na novi.
+Ime koje upišete tijekom postavljanja najprije se čuva s vašim ostalim odgovorima iz postavljanja u
+bazi podataka aplikacije, a time i u sigurnosnoj kopiji uređaja; čim je postavljanje završeno i
+Ranked potvrdi aktivnu pretplatu, Ranked briše tu privremenu kopiju.
 
-Widgeti na početnom zaslonu i zaslonu zaključavanja prikazuju nekoliko vrijednosti iz aplikacije, na primjer vaš rang, tjedan treninga ili današnje kalorije i bjelančevine. Čitaju ih iz kratkog sažetka koji aplikacija čuva na vašem uređaju. Taj sažetak ne sadrži nikakvu težinu, nikakvu razinu tjelesne masti, nikakvu fotografiju ni vrijednosti sna ili srca. Ako uključite **Uračunaj potrošene kalorije** (§2.1), cilj kalorija u njemu već uključuje aktivnu energiju koju je prijavio Apple Health.
+Widgeti na početnom zaslonu i zaslonu zaključavanja prikazuju nekoliko vrijednosti iz aplikacije, na primjer vaš rang, tjedan treninga ili današnje kalorije i bjelančevine. Čitaju ih iz kratkog sažetka koji aplikacija čuva na vašem uređaju. Taj sažetak ne sadrži nikakvu tjelesnu težinu, nikakvu razinu tjelesne masti, nikakvu fotografiju ni vrijednosti sna ili srca. Ako uključite **Uračunaj potrošene kalorije** (§2.1), cilj kalorija u njemu već uključuje aktivnu energiju koju je prijavio Apple Health.
+Ovisno o widgetu, prikazuju i današnje ugljikohidrate i masti, vaš cilj snage (vježbu, težinu za
+koju se procjenjuje da je sada podižete i ciljnu težinu), treninge vaše godine te koje su vaše
+mišićne regije ponovno spremne. Ranked mišićne regije izračunava iz vaših zabilježenih treninga, a
+ne iz Apple Healtha.
 
 Dok traje ponuda od 24 sata, Ranked je može prikazati i kao aktivnost uživo (Live Activity) na zaslonu zaključavanja i u Dynamic Islandu, s popustom i preostalim vremenom. Aplikacija je stvara na vašem telefonu; ne koristi push uslugu i ništa od toga ne napušta uređaj. Aktivnosti uživo za Ranked možete isključiti u iOS postavkama (iOS Settings).
+
+Dok trening traje, Ranked ga može prikazati kao aktivnost uživo (Live Activity) na zaslonu
+zaključavanja i u Dynamic Islandu: vježbu, seriju s ponavljanjima ili sekundama i težinom, vrijeme i
+vaš rang. Nakon završetka ostaje na zaslonu zaključavanja do 15 minuta s nazivom treninga, brojem
+serija, trajanjem i vašim rangom. I tu aktivnost uživo aplikacija stvara na vašem telefonu, bez push
+usluge, i ništa od toga ne napušta uređaj.
 
 Brisanjem aplikacije sve se to briše s uređaja. Ne možemo to vratiti jer nikad nismo imali te podatke.
 
@@ -87,17 +102,28 @@ Koristimo **PostHog**, smješten u **Europskoj uniji**, kako bismo razumjeli kak
 
 - da ste pristali na dijeljenje podataka o korištenju (jednom, odmah nakon što ste to odabrali), kad otvorite aplikaciju ili je vratite u prvi plan te kad počne nova posjeta (kad pokrenete aplikaciju ili se vratite nakon više od 30 minuta odsutnosti);
 - do kojeg ste koraka postavljanja stigli, koje ste dovršili ili iz kojeg ste se vratili te koliko je koji trajao;
-- neke odgovore iz postavljanja, samo kao unaprijed zadane opcije ili brojeve: gdje ste saznali za Ranked (jedan od devet unaprijed zadanih odgovora na „Kako si pronašao Ranked?", poput Instagrama, App Storea ili prijatelja ili obitelji), vrsta cilja, razina opreme, dani treninga tjedno, vježbe po treningu, vaša glavna prepreka, jeste li odgovorili na pitanja o usporedbi i snazi, što ste odabrali na stranici provjere tijela (fotografija, kasnije, ne ili prekid dok su se fotografije analizirale), kako ste postavili početnu razinu tjelesne masti (iz provjere tijela, ručno ili „Ne znam"), koju ste vrstu tjelesnog cilja odabrali i koju ste od unaprijed zadanih ciljnih slika aplikacije izabrali (samo njezin naziv u aplikaciji, bez broja i bez tjelesne vrijednosti), jeste li dodirnuli **Poveži aplikaciju Zdravlje** na njegovoj stranici za postavljanje, koji ste prvi trening odabrali, jeste li uključili podsjetnike i jeste li dali obećanje na kraju postavljanja. Tjelesne mjere, vaš spol, fotografije tijela, procjena, sama razina tjelesne masti, brojevi kalorija ili bjelančevina i slobodan tekst nikad nisu dio toga;
-- što je proizašlo iz početne procjene: koliko ste linija vještina i stupnjeva ostvarili, koju ste vještinu odabrali kao cilj, vaš početni rang i rang svake od vaših šest tjelesnih regija;
+- neke odgovore iz postavljanja, samo kao unaprijed zadane opcije ili brojeve: gdje ste saznali za Ranked (jedan od devet unaprijed zadanih odgovora na „Kako si pronašao Ranked?", poput Instagrama, App Storea ili prijatelja ili obitelji), vrsta cilja, razina opreme, dani treninga tjedno, vježbe po treningu, vaša glavna prepreka, jeste li odgovorili na pitanja o usporedbi i snazi, što ste odabrali na stranici provjere tijela (fotografija, kasnije, ne ili prekid dok su se fotografije analizirale), kako ste postavili početnu razinu tjelesne masti (iz provjere tijela, ručno ili „Ne znam"), koju ste vrstu tjelesnog cilja odabrali i koju ste od unaprijed zadanih ciljnih slika aplikacije izabrali (samo njezin naziv u aplikaciji, bez broja i bez tjelesne vrijednosti), jeste li dodirnuli **Poveži aplikaciju Zdravlje** na njegovoj stranici za postavljanje, koji ste prvi trening odabrali, jeste li uključili podsjetnike i jeste li dali obećanje na kraju postavljanja.
+  Među odgovorima iz postavljanja koji se šalju su i, opet samo kao fiksne mogućnosti: trenirate li
+  kalisteniku, s utezima ili oboje; jeste li naveli ime (samo da ili ne, nikad samo ime); je li vaš
+  cilj snaga ili vještina, ako niste odabrali tjelesni cilj; kako je završio test sklekova (izbrojen
+  ili upisan, sa svladanim stupnjem ili bez njega, ili odgođen, nikad ponavljanja); koju ste
+  raspodjelu dana treninga odabrali ili da je Ranked treba predložiti; na koliko ste se tjedana
+  obvezali (4, 8 ili 12); te jeste li stranicu o widgetima potvrdili ili odabrali „Kasnije”.
+  Tjelesne mjere, vaš spol, fotografije tijela, procjena, sama razina tjelesne masti, brojevi kalorija ili bjelančevina i slobodan tekst nikad nisu dio toga;
+- što je proizašlo iz početne procjene: koliko ste linija vještina i stupnjeva ostvarili, koju ste vještinu odabrali kao cilj, vaš početni rang i rang svake od vaših šest tjelesnih regija
+  i, ako trenirate s utezima, za koliko ste vježbi s utezima naveli seriju (samo broj, nikad vježba,
+  težina ni ponavljanja);
 - kad je zaslon za kupnju prikazan ili odbačen, koja njegova verzija, koje ste njegove stranice vidjeli, zašto je prikazan (uobičajena ponuda, ponuda od 24 sata — s brojem minuta koliko vas nije bilo kad se pojavila nakon povratka — ili nakon što je probno razdoblje ili pretplata završila), koje je planove, cijene, valutu i državu App Storea prikazivao, kad ste odbili ponudu od 24 sata te kad je kupnja pokrenuta, dovršena, čekala odobrenje (na primjer Pitaj prije kupnje u Dijeljenju s obitelji) ili vraćena — s proizvodom i ponudom na koje se odnosila; kad aplikacija poslije uoči aktivno probno ili plaćeno razdoblje pretplate, je li pristup aktivan ili istekao, izbor obnove te je li otkriven otkaz ili problem s naplatom, s proizvodom i podatkom je li riječ o sandbox kupnji (to nije zapis svake naplate i ne šalje se dok je aplikacija zatvorena). Događaji o kupnjama, stanju pretplate i podršci za pretplatu (§3.2) šalju se samo dok je uključena i veza s vašom pretplatom (u nastavku);
-- kad se vaš rang promijenio i koja ga je vještina izazvala;
+- kad se vaš rang promijenio i koja ga je vještina izazvala (ili koja vježba s utezima);
 - kad ste svladali stupanj — koja vještina, koji stupanj i potječe li iz zabilježene serije, naknadno unesenog treninga ili ručnog zahtjeva;
 - kad potvrdite **Test ranga**: koja vještina i koji stupanj, broji li broj koji ste upisali ponavljanja ili sekunde, taj broj, rang koji iz toga proizlazi, je li test svladao stupanj i jeste li koristili dodatnu težinu; te kad počnete dijeliti karticu testa ranga (samo stupanj, rang i format kartice);
 - kad odaberete plan treninga (samo broj dana treninga tjedno i vježbi) i kad otvorite trening (samo nastavlja li se, odakle ste ga otvorili i broj planiranih vježbi);
-- koje zaslone i funkcije otvarate te kad trening uživo počne, završi ili se prekine. Ti događaji treninga uključuju protekle sekunde, broj zabilježenih serija, broj različitih korištenih vještina i je li to bio vaš prvi dovršeni trening uživo. Ne uključuju nazive pojedinačnih vježbi, ponavljanja, izdržaje, dodatne težine ni bilješke;
+- koje zaslone i funkcije otvarate te kad trening uživo počne, završi ili se prekine. Ti događaji treninga uključuju protekle sekunde, broj zabilježenih serija, broj različitih korištenih vještina i je li to bio vaš prvi dovršeni trening uživo. Ne uključuju nazive pojedinačnih vježbi, ponavljanja, izdržaje, dodatne težine ni bilješke. Vježbe s utezima u tom se broju računaju kao vještine;
 - kako koristite provjeru tijela i područje prehrane, bez ikakve vrijednosti: kad je provjera tijela pokrenuta i dovršena (samo je li s fotografijama ili ručno, koliko je trajala i je li donijela bodove, nikad same bodove), nije mogla biti dovršena (samo unaprijed zadana vrsta razloga, poput nedostatka mreže, današnjeg ograničenja ili neuspjelog spremanja) ili izbrisana — provjera s fotografijama računa se tek nakon što ste pristali na analizu fotografija, a odbijanje ne šalje ništa o fotografijama; kad je hrana unesena, na koji način (pretraživanje, barkod, fotografija, opis, upisani tekst, ručno, iz vaših nedavnih, čestih ili vlastitih namirnica ili ponovljeno od jučer) i koliko unosa, nikad koja hrana ni koliko; kad pretraživanje, barkod ili fotografija nisu ništa pronašli ili nisu uspjeli (samo unaprijed zadana vrsta razloga); kad promijenite što jedete ili svoj fokus prehrane, u postavkama ili u dijelu za prehranu (samo to i gdje, ne što); te kad promijenite svoj cilj (samo vrsta cilja, vrsta tjelesnog cilja i naziv ciljne slike);
 - kad vam iOS prikaže pitanje o obavijestima ili Apple Healthu, odakle u aplikaciji je postavljeno (na primjer iz postavljanja, iz postavki ili iz podsjetnika) i, za obavijesti, jeste li ih dopustili (iOS aplikacijama ne govori je li čitanje podataka iz Apple Healtha dopušteno), kad uključite ili isključite podsjetnik te kad promijenite jezik aplikacije (s kojeg na koji);
 - koja je od fiksnih vrsta podsjetnika aplikacije zakazana na vašem telefonu (na primjer podsjetnik na nedovršeno postavljanje, na ponudu od 24 sata, na vaš prvi trening, na vaše dodatke prehrani ili na kraj besplatnog probnog razdoblja) i kad jedan od njih otvorite dodirom — samo njegova vrsta, nikad njegov tekst; podsjetnik na sljedeću provjeru tijela ne broji se. Tijekom besplatnog probnog razdoblja također kad je jedan od njegova dva podsjetnika (prvi trening, kraj probnog razdoblja) zakazan ili otvoren te kojeg ste dana probnog razdoblja završili svoj prvi trening.
+  Fiksne vrste uključuju i dnevne poruke koje dobivate ako nakon postavljanja nemate pretplatu te
+  podsjetnik da zabilježite hranu.
 
 PostHog softver unutar aplikacije svakom događaju dodaje i uobičajene tehničke podatke — poput modela vašeg uređaja, verzije iOS-a, verzije aplikacije, jezika i vremenske zone. Aplikacija dodaje jezik koji ste odabrali u aplikaciji Ranked, je li instalirana iz App Storea ili iz testne verzije te koja vam je verzija postavljanja dodijeljena (test dvaju redoslijeda postavljanja). PostHog softver sam ne bilježi ništa: njegovo automatsko bilježenje dodira, zaslona i pokretanja aplikacije, uključujući prepoznavanje ponovljenih dodira na isto mjesto („rage clicks"), isključeno je. Gore navedene događaje, i samo njih, šalje sama aplikacija.
 
@@ -106,6 +132,7 @@ PostHog softver unutar aplikacije svakom događaju dodaje i uobičajene tehničk
 **Gdje ste saznali za Ranked:** Vaš odgovor na „Kako si pronašao Ranked?" čuva se na vašem uređaju, pa se pitanje postavlja samo jednom. Uz vaš pristanak šalje se s događajem tog koraka postavljanja, a od tada ga aplikacija dodaje svakom sljedećem događaju (`acquisition_source`), kako bismo mogli vidjeti kako ljudi pronalaze Ranked. Šalje se samo kao dio događaja: Ranked ga ne postavlja kao svojstvo profila u PostHogu. *Izbriši lokalne podatke treninga* (§8) uklanja pohranjeni odgovor.
 
 **Što u tome nije:** nikakvo ime, nikakvi podaci za kontakt iz obrasca za povratne informacije, nikakav identifikator Apple računa, nikakva dob, spol, visina ni tjelesna težina, nikakvi podaci iz Apple Healtha, nikakve fotografije, nikakva procjena tjelesne masti, nikakvi bodovi, jače strane, područja za napredak ni napomene iz provjere tijela, nikakvi opisi obroka, nikakvi unosi o prehrani i nikakvi pojedinačni unosi treninga (potvrđeni test ranga šalje jedan broj koji ste za njega upisali, kako je gore navedeno).
+O vašem imenu Ranked šalje samo jeste li ga naveli tijekom postavljanja.
 
 **Kako se događaji grupiraju:** Nakon što odlučite dijeliti podatke o korištenju, PostHog na vašem uređaju generira trajni nasumični identifikator i pod njim grupira događaje. Ako dodatno pristanete na povezivanje korištenja s probnim razdobljem i pretplatom, Ranked šalje PostHogu stabilnu, hashiranu referencu izvedenu iz nasumičnog instalacijskog identifikatora usluge RevenueCat. To nam omogućuje povezati korištenje proizvoda s ishodima pretplate bez slanja imena, adrese e-pošte, Apple računa, potvrde o kupnji ili bilježaka treninga. Referenca je pseudonimna, a ne anonimna: događaji povezani s njom i dalje se mogu odnositi na istu osobu. Podaci za kontakt iz povratnih informacija ne prosljeđuju se PostHogu.
 
@@ -172,6 +199,8 @@ Dok namještate fotografiju, Ranked na vašem telefonu provjerava vaše držanje
 - Zahtjev ide istim putem kao u §3.6: najprije stiže u mrežu usluge **Cloudflare**, a aplikacija određuje da se serverska funkcija izvodi u Supabaseovoj regiji u **Frankfurtu, Njemačka (EU)**, gdje je i baza podataka s brojačima i anonimnim korisničkim ID-jem opisanima u nastavku.
 - Iz Frankfurta serverska funkcija prosljeđuje fotografije i vaš spol usluzi **Anthropic** i njezinu modelu umjetne inteligencije Claude, uz fiksnu uputu da ocijeni samo vidljivi sastav tijela, procijeni postotak tjelesne masti te navede dvije najrazvijenije regije i dvije regije u kojima bi trening donio najvidljiviju razliku, svaku u usporedbi s ostatkom istog tijela, te svakoj regiji koju može ocijeniti dodijeli broj bodova od 0 do 100 za njezinu vidljivu mišićnu razvijenost kao stanje treninga, bez ocjenjivanja izgleda ili zdravlja i bez uspoređivanja s drugim ljudima. Bez fotografije straga leđa se ne ocjenjuju; noge se ocjenjuju samo ako ih fotografija prikazuje dovoljno nepokrivene. Ako niste naveli spol, serverska funkcija Claudeu kaže „male", jer je procjena testirana samo na taj način; ta vrijednost ne potječe od vas. Anthropic prima fotografije i ovu informaciju, ali ne i vaš korisnički ID, vašu mrežnu adresu, vašu dob, visinu ni težinu niti druge podatke iz aplikacije Ranked. Fotografije se ne koriste za vašu identifikaciju.
 - Anthropic odgovara procijenjenim postotkom tjelesne masti i rasponom, dvjema jačim stranama i dvama područjima za napredak, brojem bodova od 0 do 100 za svaku regiju koju je mogao ocijeniti te, za svaku regiju koju je mogao vidjeti, kratkom napomenom za trening odabranom s fiksnog popisa (koliko je regija razvijena u usporedbi s ostatkom istog tijela i sljedeći naglasak treninga, na primjer „stražnja ramena"), ili informacijom da fotografije ne prikazuju dovoljno. Serverska funkcija prosljeđuje samo napomene koje se drže tog fiksnog popisa i samo cijele brojeve bodova od 0 do 100 za regije koje se smiju ocjenjivati te dodaje ukupnu vrijednost: prosjek tih bodova. Riječi koje čitate vlastite su riječi aplikacije. Ranked vam prikazuje raspon, razinu tjelesne masti ako ste naveli spol, regije i njihove napomene riječima te, ako su stigli bodovi, broj bodova po regiji i ukupnu vrijednost (**Tjelesna vrijednost**): kao šesterokut, kao vaše dvije najniže regije (**Tvoje slabe točke**), kao izgled za sljedećih nekoliko tjedana koji se izračunava na vašem telefonu te u usporedbi s vašom prethodnom provjerom. S bodovima za najmanje tri regije Ranked jače strane i područja za napredak preuzima iz bodova na vašem telefonu: najvišu regiju i dvije najniže. Tijekom postavljanja potvrđujete razinu ili odabirete drugu. Ako odgovor ne navodi jasno regije ili napomene, Ranked ne prikazuje nijednu.
+  Pod Tijelo Ranked prikazuje i kako su se bodovi i ukupna vrijednost promijenili od vaše prve
+  provjere, izračunato na vašem telefonu.
 - Rezultat, uključujući bodove i ukupnu vrijednost, gruba je procjena umjetne inteligencije iz jedne ili dvije fotografije. Nije mjerenje, nije medicinska procjena i nije dijagnoza, a bodovi ne ocjenjuju ni vaš izgled ni vaše zdravlje.
 - Na vašem telefonu Ranked sprema rezultat provjere tijela: datum, procijenjeni postotak i raspon, razinu tjelesne masti, jače strane i područja za napredak, napomene za trening po regiji, bodove po regiji i ukupnu vrijednost, podatak je li postojala fotografija straga te vaš rang treninga i Power Level u tom trenutku, kako bi se sljedeća provjera tijela mogla usporediti s njime; uz to i unos **Tjelesne vrijednosti** (§2). Provjera tijela iz postavljanja sprema se tek kad dovršite postavljanje. Fotografije se spremaju samo ako odaberete **Zadrži fotografiju**; tada se pohranjuju kao vaše fotografije napretka (§2). Ako odaberete **Ne zadržavaj**, fotografije se nikad ne zapisuju u pohranu vašeg telefona: Ranked ih drži samo u memoriji aplikacije dok su mu potrebne (dok ne stigne odgovor, kako bi se mogle ponovno poslati nakon pogreške, a tijekom postavljanja dok ga ne dovršite) i zatim ih odbacuje.
 - Kad Ranked izrađuje sljedeće tjedne vašeg plana treninga, koristi područja za napredak iz vaše najnovije provjere tijela, na vašem telefonu.

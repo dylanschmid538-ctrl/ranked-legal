@@ -1,14 +1,14 @@
 ---
-title: Privātuma politika · Calisthenics Skills – Ranked
+title: Privātuma politika · Calisthenics & Gym – Ranked
 permalink: /privacy/lv/
 ---
 
 > *Šis ir tulkojums. Neatbilstību gadījumā noteicošā ir angļu valodas versija adresē
 > https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/.*
 
-# Privātuma politika · Calisthenics Skills – Ranked
+# Privātuma politika · Calisthenics & Gym – Ranked
 
-**Pēdējoreiz atjaunināts: 2026-12-15**
+**Pēdējoreiz atjaunināts: 2026-12-26**
 
 Šī politika apraksta, ko Ranked vāc, kurp tas nonāk un ko Jūs varat ar to darīt.
 
@@ -58,9 +58,11 @@ izmanto kameru tikai tad, kad skenējat svītrkodu, uzņemat progresa fotoattēl
 
 Glabājas lietotnes pašas datubāzē Jūsu tālrunī un nekad netiek pārsūtīts:
 
-- Katrs treniņš, piegājiens, atkārtojums, noturējums un papildu svars, ko reģistrējat
-- Jūsu treniņu plāns, grafiks, atgādinājumi un iestatījumi
-- Jūsu atbildes iestatīšanas laikā, piemēram, Jūsu mērķis, pieredze, aprīkojums un treniņu dienas
+- Katrs treniņš, piegājiens, atkārtojums, noturējums un papildu svars, ko reģistrējat (vingrinājumos
+  ar svariem – svars, ko ceļat)
+- Jūsu treniņu plāns, grafiks, atgādinājumi un iestatījumi, tostarp Jūsu dienu sērijas mērķis
+- Jūsu atbildes iestatīšanas laikā, piemēram, Jūsu mērķis, pieredze, aprīkojums un treniņu dienas,
+  kā arī Jūsu atbildes spēka testā (vingrinājums, svars un atkārtojumi)
 - Jūsu ķermeņa mēri (vecums, dzimums, augums, ķermeņa svars), neatkarīgi no tā, vai tos ievadījāt
   paši vai pārņēmāt no Apple Health (§2.1). Tikai Jūsu dzimumu var nosūtīt, kopā ar ķermeņa
   pārbaudes fotoattēliem (§3.7).
@@ -89,17 +91,28 @@ failu aizsardzību (nolasāmi tikai tad, kad ierīce ir atbloķēta), izslēgti 
 rezerves kopijām un nekad netiek sinhronizēti vai augšupielādēti. Katrs fotoattēls tiek pārkodēts
 saglabāšanas brīdī, tāpēc oriģināla atrašanās vieta un citi metadati netiek saglabāti. Tā kā tie nav
 rezerves kopijā, šie fotoattēli un rezultāti neatgriežas, kad atjaunojat vai pārceļat uz jaunu
-ierīci.
+ierīci. Vārds, ko ierakstāt iestatīšanas laikā, vispirms glabājas kopā ar pārējām iestatīšanas
+atbildēm lietotnes datubāzē un tādējādi arī ierīces rezerves kopijā; kad iestatīšana ir pabeigta un
+Ranked ir apstiprinājis aktīvu abonementu, Ranked šo pagaidu kopiju izdzēš.
 
 Logrīki Jūsu sākuma ekrānā un bloķēšanas ekrānā rāda dažas vērtības no lietotnes, piemēram, Jūsu
 rangu, Jūsu treniņu nedēļu vai šodienas kalorijas un olbaltumvielas. Tie tās nolasa no īsa
-kopsavilkuma, ko lietotne glabā Jūsu ierīcē. Šajā kopsavilkumā nav svara, nav ķermeņa
+kopsavilkuma, ko lietotne glabā Jūsu ierīcē. Šajā kopsavilkumā nav ķermeņa svara, nav ķermeņa
 tauku līmeņa, nav fotoattēla un nav miega vai sirds vērtību. Ja ieslēdzat **Count burned calories** (§2.1), tajā esošais
-kaloriju mērķis jau ietver aktīvo enerģiju, ko ziņojis Apple Health.
+kaloriju mērķis jau ietver aktīvo enerģiju, ko ziņojis Apple Health. Atkarībā no logrīka tie rāda
+arī šodienas ogļhidrātus un taukus, Jūsu spēka mērķi (vingrinājumu, svaru, ko pēc aplēses pašlaik
+paceļat, un mērķa svaru), Jūsu gada treniņus un to, kuri Jūsu muskuļu reģioni atkal ir gatavi.
+Muskuļu reģionus Ranked aprēķina no Jūsu reģistrētajiem treniņiem, nevis no Apple Health.
 
 Kamēr darbojas 24 stundu piedāvājums, Ranked var to rādīt arī kā Live Activity (tiešraides aktivitāti) bloķēšanas ekrānā un
 Dynamic Island, ar atlaidi un atlikušo laiku. Lietotne to izveido Jūsu tālrunī; tā neizmanto nekādu push pakalpojumu, un
 nekas par to ierīci neatstāj. Live Activities lietotnei Ranked varat izslēgt iOS iestatījumos.
+
+Kamēr notiek treniņš, Ranked to var rādīt kā Live Activity (tiešraides aktivitāti) bloķēšanas ekrānā
+un Dynamic Island: vingrinājumu, piegājienu ar atkārtojumiem vai sekundēm un svaru, laiku un Jūsu
+rangu. Pēc beigām tā paliek bloķēšanas ekrānā līdz 15 minūtēm ar treniņa nosaukumu, piegājienu
+skaitu, ilgumu un Jūsu rangu. Arī šo Live Activity lietotne izveido Jūsu tālrunī, bez push
+pakalpojuma, un nekas par to ierīci neatstāj.
 
 Lietotnes dzēšana izdzēš to visu no ierīces. Mēs to atjaunot nevaram, jo mums tā nekad nav bijusi.
 
@@ -177,17 +190,25 @@ tiek lietota. Lietotne tam sūta fiksētu notikumu sarakstu:
   veida ķermeņa mērķi izvēlējāties un kuru no lietotnes fiksētajiem mērķa attēliem izvēlējāties
   (tikai tā nosaukums lietotnē, bez skaitļa un bez ķermeņa vērtības), vai pieskārāties **Connect Apple Health** (Pievienot Apple Health) tam paredzētajā iestatīšanas
   lapā, kuru pirmo treniņu izvēlējāties, vai ieslēdzāt atgādinājumus un vai iestatīšanas beigās
-  devāt solījumu. Ķermeņa mēri, Jūsu dzimums, ķermeņa fotoattēli, aplēse, pats ķermeņa tauku
+  devāt solījumu. Nosūtītajās iestatīšanas atbildēs, tāpat tikai kā fiksētas izvēles, ietilpst arī:
+  vai trenējaties kalistēnikā, ar svariem vai abējādi; vai norādījāt vārdu (tikai jā vai nē, nekad
+  pats vārds); vai Jūsu mērķis ir spēks vai prasme, ja neizvēlējāties ķermeņa mērķi; kā beidzās
+  atspiešanās tests (saskaitīts vai ierakstīts, ar pabeigtu posmu vai bez tā, vai atlikts, nekad
+  atkārtojumi); kādu treniņu dienu sadalījumu izvēlējāties vai ka tas jāiesaka Ranked; cik nedēļām
+  apņēmāties (4, 8 vai 12); un vai apstiprinājāt lapu par logrīkiem vai izvēlējāties "Vēlāk".
+  Ķermeņa mēri, Jūsu dzimums, ķermeņa fotoattēli, aplēse, pats ķermeņa tauku
   līmenis, kaloriju vai olbaltumvielu skaitļi un brīvs teksts nekad nav šī daļa;
 - ko sākotnējais novērtējums radīja: cik prasmju līniju un posmu pieprasījāt, kuru prasmi izvēlējāties
-  par savu mērķi, Jūsu sākuma rangu un katra no Jūsu sešiem ķermeņa reģioniem rangu;
+  par savu mērķi, Jūsu sākuma rangu un katra no Jūsu sešiem ķermeņa reģioniem rangu un, ja
+  trenējaties ar svariem, cik vingrinājumiem ar svariem norādījāt piegājienu (tikai skaitu, nekad
+  vingrinājumu, svaru vai atkārtojumus);
 - kad pirkuma ekrāns tika parādīts vai aizvērts, kura tā versija, kuras tā lapas redzējāt, kāpēc tas tika parādīts (parastais piedāvājums, 24 stundu piedāvājums — norādot, cik minūšu Jūsu nebija, kad tas parādījās pēc atgriešanās — vai pēc tam, kad izmēģinājuma periods vai abonements bija beidzies), kādus plānus, cenas, valūtu un App Store valsti tas rādīja, kad noraidījāt 24 stundu piedāvājumu un kad pirkums tika sākts, pabeigts, gaidīja apstiprinājumu (piemēram, „Ask to Buy” (Lūgt atļauju iegādāties) sadaļā „Family Sharing” (Koplietošana ģimenē)) vai atjaunots — ar produktu un piedāvājumu, uz ko tas attiecās; kad lietotne vēlāk novēro aktīvu izmēģinājuma vai maksas
   abonementa periodu, vai piekļuve ir aktīva vai beigusies, atjaunošanas izvēli un to, vai
   konstatēta atcelšana vai norēķinu problēma, ar produktu un to, vai tas ir smilškastes
   (sandbox) pirkums (tas nav katra maksājuma ieraksts, un tas netiek sūtīts, kamēr lietotne ir
   aizvērta). Notikumi par pirkumiem, abonementa stāvokli un atbalstu saistībā ar abonementu (§3.2)
   tiek sūtīti tikai tad, kad ir ieslēgta arī saite ar Jūsu abonementu (zemāk);
-- kad Jūsu rangs mainījās un kura prasme to izraisīja;
+- kad Jūsu rangs mainījās un kura prasme to izraisīja (vai kurš vingrinājums ar svariem);
 - kad pabeidzāt posmu — kura prasme, kurš posms un vai tas nāca no reģistrēta piegājiena, ar
   atpakaļejošu datumu pievienota treniņa vai manuāla pieprasījuma;
 - kad apstiprināt **Rank test** (Ranga tests): kura prasme un kurš posms, vai Jūsu ievadītais skaitlis skaita atkārtojumus vai
@@ -199,7 +220,8 @@ tiek lietota. Lietotne tam sūta fiksētu notikumu sarakstu:
 - kurus ekrānus un funkcijas atverat, un kad tiešsaistes treniņš sākas, beidzas vai tiek pamests.
   Šie treniņa notikumi ietver pagājušās sekundes, reģistrēto sēriju skaitu, izmantoto dažādo
   prasmju skaitu un to, vai šis bija Jūsu pirmais pabeigtais tiešsaistes treniņš. Tie neietver
-  atsevišķus vingrinājumu nosaukumus, atkārtojumus, noturējumus, papildu svarus vai piezīmes;
+  atsevišķus vingrinājumu nosaukumus, atkārtojumus, noturējumus, papildu svarus vai piezīmes.
+  Vingrinājumi ar svariem šajā skaitā tiek uzskatīti par prasmēm;
 - kā izmantojat ķermeņa pārbaudi un uztura sadaļu, bez jebkādas vērtības: kad ķermeņa pārbaude tiek sākta un pabeigta (tikai vai ar fotoattēliem, vai ar roku, cik ilgi tā ilga un vai tā deva punktus, nekad pašus punktus), nevarēja tikt pabeigta (tikai fiksēts iemesla veids, piemēram, nav tīkla, šodienas ierobežojums vai neizdevusies saglabāšana) vai tiek dzēsta — pārbaude ar fotoattēliem tiek skaitīta tikai pēc tam, kad piekritāt fotoattēlu analīzei, un, ja atsakāties, par fotoattēliem netiek nosūtīts nekas; kad tiek reģistrēts ēdiens, kādā veidā (meklēšana, svītrkods, fotoattēls, apraksts, ievadīts teksts, ar roku, no Jūsu nesen lietotiem, bieži lietotiem vai pašu produktiem, vai atkārtots no vakardienas) un cik ierakstu, nekad ne kāds ēdiens, ne cik daudz; kad meklēšana, svītrkods vai fotoattēls neko neatrada vai neizdevās (tikai fiksēts iemesla veids); kad maināt, ko ēdat, vai savu uztura fokusu, iestatījumos vai uztura sadaļā (tikai to un kur, nevis ko); un kad maināt savu mērķi (tikai mērķa veids, ķermeņa mērķa veids un mērķa attēla nosaukums);
 - kad iOS parāda Jums jautājumu par paziņojumiem vai Apple Health, no kuras lietotnes vietas tas tika uzdots (piemēram, iestatīšanas, iestatījumu vai atgādinājuma) un, par paziņojumiem, vai to atļāvāt (iOS nepasaka lietotnēm, vai Apple Health datu lasīšana ir atļauta), kad ieslēdzat
   vai izslēdzat atgādinājumu un kad maināt lietotnes valodu (no kuras uz kuru);
@@ -207,7 +229,9 @@ tiek lietota. Lietotne tam sūta fiksētu notikumu sarakstu:
   iestatīšanu, par 24 stundu piedāvājumu, par Jūsu pirmo treniņu, par Jūsu uztura bagātinātājiem vai par bezmaksas izmēģinājuma
   beigām) un kad kādu no tiem atverat, pieskaroties — tikai tā veids, nekad ne tā teksts; atgādinājums par nākamo ķermeņa
   pārbaudi netiek skaitīts. Bezmaksas izmēģinājuma laikā arī tad, kad kāds no tā diviem atgādinājumiem (pirmais treniņš,
-  izmēģinājuma beigas) tika ieplānots vai atvērts, un kurā izmēģinājuma dienā pabeidzāt savu pirmo treniņu.
+  izmēģinājuma beigas) tika ieplānots vai atvērts, un kurā izmēģinājuma dienā pabeidzāt savu pirmo
+  treniņu. Fiksētie veidi ietver arī ikdienas ziņojumus, ko saņemat, ja pēc iestatīšanas Jums nav
+  abonementa, un atgādinājumu reģistrēt ēdienu.
 
 PostHog programmatūra lietotnē katram notikumam pievieno arī standarta tehnisko informāciju —
 piemēram, Jūsu ierīces modeli, iOS versiju, lietotnes versiju, valodu un laika joslu. Lietotne pievieno valodu, ko izvēlējāties Ranked, to, vai tā tika instalēta no App Store vai testa versijas, un to, kura iestatīšanas versija Jums tika piešķirta (divu iestatīšanas secību tests). PostHog programmatūra pati neko nereģistrē: tās automātiskā pieskārienu, ekrānu un lietotnes palaišanas reižu reģistrēšana, tostarp atkārtotu pieskārienu vienā un tajā pašā vietā noteikšana (“rage clicks”), ir izslēgta. Iepriekš uzskaitītos notikumus, un tikai tos, sūta pati lietotne.
@@ -227,7 +251,8 @@ sūtīta tikai kā notikumu daļa: Ranked to neiestata kā profila īpašību pa
 identifikatora, nav vecuma, dzimuma, auguma vai ķermeņa svara, nav Apple Health datu, nav
 fotoattēlu, nav ķermeņa tauku aplēses, nav punktu, stipro pušu, fokusa jomu vai piezīmju no ķermeņa pārbaudes, nav
 ēdienreižu aprakstu, nav uztura ierakstu un nav atsevišķu treniņu ierakstu (apstiprināts ranga tests nosūta vienu skaitli,
-ko tam ievadījāt, kā uzskaitīts iepriekš).
+ko tam ievadījāt, kā uzskaitīts iepriekš). Par Jūsu vārdu Ranked nosūta tikai to, vai iestatīšanas
+laikā to norādījāt.
 
 **Kā notikumi tiek grupēti:** Pēc tam, kad izvēlaties kopīgot lietojuma datus, PostHog Jūsu
 ierīcē izveido pastāvīgu nejaušu identifikatoru un grupē notikumus zem tā. Ja piekrītat arī
@@ -468,7 +493,8 @@ Kas notiek ar ķermeņa pārbaudes fotoattēliem:
   nākamajām nedēļām, kas tiek aprēķināta Jūsu tālrunī, un salīdzinājumā ar iepriekšējo pārbaudi. Ja ir punkti vismaz
   trim reģioniem, Ranked stiprās puses un fokusa jomas Jūsu tālrunī ņem no punktiem: augstāko reģionu un divus zemākos.
   Iestatīšanas laikā Jūs apstiprināt līmeni vai izvēlaties citu. Ja atbildē reģioni vai piezīmes nav nosaukti skaidri,
-  Ranked nerāda nevienu.
+  Ranked nerāda nevienu. Sadaļā Body Ranked rāda arī to, kā punkti un kopējā vērtība ir mainījušies
+  kopš Jūsu pirmās pārbaudes; tas tiek aprēķināts Jūsu tālrunī.
 - Rezultāts, ieskaitot punktus un kopējo vērtību, ir mākslīgā intelekta rupja aplēse no viena vai diviem fotoattēliem.
   Tas nav mērījums, nav medicīnisks novērtējums un nav diagnoze, un punkti nevērtē ne Jūsu izskatu, ne Jūsu veselību.
 - Jūsu tālrunī Ranked saglabā pārbaudes rezultātu: datumu, aplēsto procentu un diapazonu, ķermeņa

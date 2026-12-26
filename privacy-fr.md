@@ -1,14 +1,14 @@
 ---
-title: Politique de confidentialité · Calisthenics Skills – Ranked
+title: Politique de confidentialité · Calisthenics & Gym – Ranked
 permalink: /privacy/fr/
 ---
 
 > *Ceci est une traduction. En cas de divergence, la version anglaise disponible à l'adresse
 > https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/ fait foi.*
 
-# Politique de confidentialité · Calisthenics Skills – Ranked
+# Politique de confidentialité · Calisthenics & Gym – Ranked
 
-**Dernière mise à jour : 2026-12-15**
+**Dernière mise à jour : 2026-12-26**
 
 La présente politique décrit ce que Ranked collecte, où cela va et ce que vous pouvez y faire.
 
@@ -61,10 +61,13 @@ photo de progression, photographiez un repas ou prenez les photos d’un bilan c
 
 Stocké dans la base de données propre à l’application sur votre téléphone et jamais transmis :
 
-- Chaque séance, série, répétition, maintien et charge additionnelle que vous enregistrez
-- Votre plan d’entraînement, votre calendrier, vos rappels et vos préférences
+- Chaque séance, série, répétition, maintien et charge additionnelle que vous enregistrez (pour les
+  exercices avec poids, le poids que vous soulevez)
+- Votre plan d’entraînement, votre calendrier, vos rappels et vos préférences, y compris votre
+  objectif de séquence
 - Vos réponses lors de la configuration, telles que votre objectif, votre expérience, votre
-  équipement et vos jours d’entraînement
+  équipement et vos jours d’entraînement, ainsi que vos réponses au test de force (exercice, poids
+  et répétitions)
 - Vos mensurations (âge, sexe, taille, poids), que vous les ayez saisies ou reprises
   d’Apple Santé (§2.1). Seul votre sexe peut être envoyé, avec les photos d’un bilan corporel (§3.7).
 - Votre objectif, y compris le niveau de masse grasse de départ et le niveau visé, ainsi que le
@@ -96,19 +99,34 @@ fichiers la plus forte d’iOS (lisibles seulement lorsque l’appareil est dév
 sauvegardes iCloud et sur ordinateur, et jamais synchronisés ni envoyés. Chaque photo est
 réencodée lors de son enregistrement, de sorte que la localisation et les autres métadonnées de
 l’original ne sont pas conservées. Comme ils ne figurent dans aucune sauvegarde, ces photos et ces
-résultats ne reviennent pas lorsque vous restaurez ou passez à un nouvel appareil.
+résultats ne reviennent pas lorsque vous restaurez ou passez à un nouvel appareil. Le prénom que
+vous saisissez pendant la configuration est d’abord conservé avec vos autres réponses de
+configuration dans la base de données de l’application, et donc aussi dans une sauvegarde de
+l’appareil ; une fois la configuration terminée et un abonnement actif confirmé, Ranked supprime
+cette copie provisoire.
 
 Les widgets de votre écran d’accueil et de votre écran verrouillé affichent quelques valeurs issues
 de l’application, par exemple votre rang, votre semaine d’entraînement ou les calories et protéines
 du jour. Ils les lisent dans un court récapitulatif que l’application conserve sur votre appareil.
-Ce récapitulatif ne contient ni poids, ni niveau de masse grasse, ni photo, ni valeurs de sommeil ou de
+Ce récapitulatif ne contient ni poids corporel, ni niveau de masse grasse, ni photo, ni valeurs de sommeil ou de
 fréquence cardiaque. Si vous activez **Compter les calories brûlées** (§2.1), l’objectif de calories qu’il
-contient inclut déjà l’énergie active signalée par Apple Santé.
+contient inclut déjà l’énergie active signalée par Apple Santé. Selon le widget, ils affichent aussi
+les glucides et les lipides du jour, votre objectif de force (l’exercice, le poids que vous soulevez
+actuellement selon l’estimation et le poids visé), les entraînements de votre année et celles de vos
+régions musculaires qui sont de nouveau prêtes. Ranked calcule les régions musculaires à partir de
+vos entraînements enregistrés, et non à partir d’Apple Santé.
 
 Pendant que l’offre de 24 heures est en cours, Ranked peut aussi l’afficher sous forme de Live Activity
 sur l’écran verrouillé et dans la Dynamic Island, avec la réduction et le temps restant. L’application la
 crée sur votre téléphone ; elle n’utilise aucun service push, et rien à son sujet ne quitte l’appareil.
 Vous pouvez désactiver les Live Activities de Ranked dans les réglages d’iOS.
+
+Pendant un entraînement, Ranked peut l’afficher sous forme de Live Activity sur l’écran verrouillé
+et dans la Dynamic Island : l’exercice, la série avec ses répétitions ou ses secondes et son poids,
+le temps et votre rang. Une fois l’entraînement terminé, elle reste jusqu’à 15 minutes sur l’écran
+verrouillé avec le nom de la séance, le nombre de séries, la durée et votre rang. L’application crée
+aussi cette Live Activity sur votre téléphone, sans service push, et rien à son sujet ne quitte
+l’appareil.
 
 Supprimer l’application supprime tout cela de l’appareil. Nous ne pouvons rien récupérer, parce que
 nous ne l’avons jamais eu.
@@ -192,12 +210,23 @@ l’application est utilisée. L’application lui envoie une liste fixe d’év
   départ (à partir du bilan corporel, à la main, ou « Je ne sais pas »), le type d’objectif corporel que
   vous avez choisi et laquelle des images cibles fixes de l’application vous avez retenue
   (uniquement son nom dans l’application, sans nombre ni valeur corporelle), si vous avez touché **Connecter Apple Santé** sur sa page de configuration, la première séance que vous avez choisie, si vous avez activé
-  les rappels, et si vous avez pris l’engagement à la fin de la configuration. Les mensurations,
+  les rappels, et si vous avez pris l’engagement à la fin de la configuration. Les réponses de
+  configuration envoyées comprennent aussi, là encore uniquement sous forme de choix fixes : si vous
+  pratiquez la callisthénie, l’entraînement avec poids ou les deux ; si vous avez indiqué un nom
+  (seulement oui ou non, jamais le nom) ; si votre objectif est la force ou une compétence, lorsque
+  vous n’avez pas choisi d’objectif corporel ; comment s’est terminé le test de pompes (comptées ou
+  saisies, avec un palier franchi ou non, ou reporté, jamais les répétitions) ; quelle répartition
+  de vos jours d’entraînement vous avez choisie, ou que Ranked doit en proposer une ; sur combien de
+  semaines vous vous êtes engagé(e) (4, 8 ou 12) ; et si vous avez confirmé la page sur les widgets
+  ou choisi « Plus tard ».
+  Les mensurations,
   votre sexe, les photos de votre corps, l’estimation, le niveau de masse grasse
   lui-même, les valeurs de calories ou de protéines et les textes libres n’en font jamais partie ;
 - ce que l’évaluation initiale a produit : combien de lignées de compétences et de paliers vous avez
   revendiqués, la compétence que vous avez choisie comme objectif, votre rang de départ et le rang
-  de chacune de vos six régions du corps ;
+  de chacune de vos six régions du corps et, si vous vous entraînez avec des poids, pour combien
+  d’exercices avec poids vous avez indiqué une série (seulement le nombre, jamais l’exercice, le
+  poids ni les répétitions);
 - quand l’écran d’achat a été affiché ou fermé, sa version, lesquelles de ses pages vous avez vues, pourquoi il a été affiché (l’offre normale, l’offre de 24 heures — avec le nombre de minutes pendant lesquelles vous aviez été absent lorsqu’elle est arrivée après un retour — ou après la fin d’un essai ou d’un abonnement), les formules, prix, devise et pays de l’App Store qu’il présentait, quand vous avez refusé l’offre de 24 heures, et quand un achat a été lancé, terminé, en attente d’approbation (par exemple lorsqu’un parent doit d’abord autoriser l’achat dans le Partage familial) ou restauré — avec le produit et l’offre concernés ; lorsque l’application observe ensuite une période d’essai ou d’abonnement
   payant active, si l’accès est actif ou expiré, le choix de renouvellement, et si une résiliation
   ou un problème de facturation a été détecté, avec le produit et l’indication qu’il s’agit ou non
@@ -205,7 +234,7 @@ l’application est utilisée. L’application lui envoie une liste fixe d’év
   n’est envoyé tant que l’application est fermée). Les événements relatifs aux achats, à l’état de
   l’abonnement et à l’aide relative aux abonnements (§3.2) ne sont envoyés que si le lien avec votre
   abonnement (ci-dessous) est lui aussi activé ;
-- quand votre rang a changé, et quelle compétence l’a déclenché ;
+- quand votre rang a changé, et quelle compétence l’a déclenché (ou quel exercice avec poids);
 - quand vous avez franchi un palier — quelle compétence, quel palier, et s’il provient d’une série
   enregistrée, d’une séance saisie après coup ou d’une revendication manuelle ;
 - quand vous confirmez un **Test de rang** : quelle compétence et quel palier, si le nombre que vous avez
@@ -219,7 +248,8 @@ l’application est utilisée. L’application lui envoie une liste fixe d’év
   est abandonnée. Ces événements de séance incluent les secondes écoulées, le nombre de séries
   enregistrées, le nombre de compétences distinctes utilisées, et s’il s’agissait de votre première
   séance en direct terminée. Ils n’incluent pas les noms d’exercices individuels, les répétitions,
-  les maintiens, les charges additionnelles ni les notes ;
+  les maintiens, les charges additionnelles ni les notes. Les exercices avec poids comptent comme
+  des compétences dans ce nombre;
 - la manière dont vous utilisez le bilan corporel et l’espace nutrition, sans aucune valeur : quand un bilan corporel est lancé et terminé (uniquement s’il l’a été avec photos ou à la main, sa durée et s’il a donné des scores, jamais les scores eux-mêmes), n’a pas pu être mené à terme (uniquement un type de motif fixe, par exemple l’absence de réseau, la limite du jour ou un échec d’enregistrement) ou a été supprimé — un bilan corporel avec photos ne compte qu’une fois que vous avez accepté l’analyse des photos, et si vous la refusez, rien n’est envoyé au sujet des photos ; quand un aliment est enregistré, par quel moyen (recherche, code-barres, photo, description, texte saisi, à la main, à partir de vos aliments récents, fréquents ou personnels, ou repris d’hier) et combien d’entrées, jamais quel aliment ni quelle quantité ; quand une recherche, un code-barres ou une photo n’a rien trouvé ou a échoué (uniquement un type de motif fixe) ; quand vous modifiez ce que vous mangez ou votre orientation nutritionnelle, dans les réglages ou dans l’espace nutrition (uniquement cela et l’endroit, pas quoi) ; et quand vous modifiez votre objectif (uniquement le type d’objectif, le type d’objectif corporel et le nom de l’image cible) ;
 - quand iOS vous pose la question pour les notifications ou Apple Santé, à partir de quel endroit de l’application elle a été posée (par exemple la configuration, les réglages ou un rappel) et, pour les notifications, si vous l’avez autorisée (iOS n’indique pas aux applications si la lecture des données Apple Santé a été autorisée), quand vous activez ou désactivez un rappel, et quand vous changez la langue de
   l’application (de laquelle vers laquelle) ;
@@ -229,7 +259,8 @@ l’application est utilisée. L’application lui envoie une liste fixe d’év
   touchant — uniquement son type, jamais son texte ; le rappel du prochain bilan corporel n’est pas
   compté. Pendant un essai gratuit, aussi quand l’un de ses deux rappels (premier entraînement, fin de
   l’essai) a été programmé ou ouvert, et quel jour de l’essai vous avez terminé votre premier
-  entraînement.
+  entraînement. Les types fixes comprennent aussi les messages quotidiens que vous recevez si vous
+  n’avez pas d’abonnement après la configuration, et le rappel de noter vos repas.
 
 Le logiciel PostHog intégré à l’application joint aussi à chaque événement des informations
 techniques standard — telles que le modèle de votre appareil, la version d’iOS, la version de
@@ -252,7 +283,8 @@ identifiant de compte Apple, aucun âge, sexe, taille ni poids, aucune donnée d
 photo, aucune estimation de la masse grasse, aucun score, aucun point fort, aucune zone prioritaire ni aucune
 note issus d’un bilan corporel, aucune description de repas, aucune saisie nutritionnelle et aucune entrée de séance
 individuelle (un test de rang confirmé envoie le seul nombre que vous avez saisi pour lui, comme
-énuméré ci-dessus).
+énuméré ci-dessus). À propos de votre nom, Ranked envoie seulement si vous en avez indiqué un
+pendant la configuration.
 
 **Comment les événements sont regroupés :** Après que vous avez choisi de partager des données
 d’utilisation, PostHog génère sur votre appareil un identifiant aléatoire persistant et regroupe
@@ -515,7 +547,8 @@ Ce qui se passe avec les photos d’un bilan corporel :
   régions, Ranked tire les points forts et les zones prioritaires des scores sur votre téléphone : la
   région la plus haute et les deux plus basses. Pendant la configuration, vous confirmez le niveau ou
   en choisissez un autre. Si la réponse ne désigne pas clairement les régions ou les notes, Ranked
-  n’en affiche aucune.
+  n’en affiche aucune. Sous Corps, Ranked montre aussi comment les scores et la valeur globale ont
+  évolué depuis votre première analyse ; ce calcul est fait sur votre téléphone.
 - Le résultat, y compris les scores et la valeur globale, est une estimation approximative faite par
   une IA à partir d’une ou de deux photos. Ce n’est ni une mesure, ni une évaluation médicale, ni un
   diagnostic, et les scores n’évaluent ni votre apparence ni votre santé.

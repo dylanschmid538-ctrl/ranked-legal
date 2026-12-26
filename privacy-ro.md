@@ -1,13 +1,13 @@
 ---
-title: Politica de confidențialitate · Calisthenics Skills – Ranked
+title: Politica de confidențialitate · Calisthenics & Gym – Ranked
 permalink: /privacy/ro/
 ---
 
 > Aceasta este o traducere. În caz de diferențe, prevalează [versiunea în limba engleză](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/).
 
-# Politica de confidențialitate · Calisthenics Skills – Ranked
+# Politica de confidențialitate · Calisthenics & Gym – Ranked
 
-**Ultima actualizare: 2026-12-15**
+**Ultima actualizare: 2026-12-26**
 
 Această politică descrie ce date colectează Ranked, unde ajung și ce puteți face în privința lor.
 
@@ -55,8 +55,11 @@ unei verificări corporale (§2.2).
 Stocate în baza de date proprie a aplicației, pe telefon, și niciodată transmise:
 
 - Fiecare antrenament, serie, repetare, menținere și greutate suplimentară pe care le înregistrați
-- Planul de antrenament, programul, mementourile și preferințele dvs.
-- Răspunsurile dvs. din configurare, cum ar fi obiectivul, experiența, echipamentul și zilele de antrenament
+  (la exercițiile cu greutăți, greutatea pe care o ridicați)
+- Planul de antrenament, programul, mementourile și preferințele dvs., inclusiv obiectivul seriei
+  dvs. de zile
+- Răspunsurile dvs. din configurare, cum ar fi obiectivul, experiența, echipamentul și zilele de
+  antrenament, precum și răspunsurile dvs. la testul de forță (exercițiu, greutate și repetări)
 - Măsurile dvs. corporale (vârsta, sexul, înălțimea, greutatea), indiferent dacă le-ați introdus sau le-ați preluat
   din Apple Health (§2.1). Numai sexul dvs. poate fi trimis, împreună cu fotografiile unei verificări corporale (§3.7).
 - Obiectivul dvs., inclusiv nivelul de grăsime corporală de pornire și cel țintă, precum și nivelul de activitate pe care l-ați ales. Dacă
@@ -82,17 +85,30 @@ separat de această bază de date, numai pe acest dispozitiv: cu cea mai puterni
 dispozitivul este deblocat), excluse din copiile de rezervă iCloud și de pe computer și niciodată sincronizate sau încărcate.
 Fiecare fotografie este recodificată la salvare, astfel încât locația și celelalte metadate ale originalului nu
 sunt păstrate. Deoarece nu se află într-o copie de rezervă, aceste fotografii și rezultate nu revin atunci când restaurați sau treceți
-pe un dispozitiv nou.
+pe un dispozitiv nou. Prenumele pe care îl scrieți în timpul configurării se află mai întâi,
+împreună cu celelalte răspunsuri din configurare, în baza de date a aplicației și, prin urmare, și
+într-o copie de rezervă a dispozitivului; după ce configurarea s-a încheiat și Ranked a confirmat un
+abonament activ, Ranked șterge această copie provizorie.
 
 Widgeturile de pe ecranul principal și de pe ecranul de blocare afișează câteva valori din aplicație, de exemplu rangul dvs.,
 săptămâna de antrenament sau caloriile și proteinele de azi. Le citesc dintr-un scurt rezumat
-pe care aplicația îl păstrează pe dispozitivul dvs. Acest rezumat nu conține nicio greutate, niciun nivel de grăsime
+pe care aplicația îl păstrează pe dispozitivul dvs. Acest rezumat nu conține nicio greutate corporală, niciun nivel de grăsime
 corporală, nicio fotografie și nicio valoare de somn sau de puls. Dacă activați **Include caloriile arse** (§2.1), ținta
-de calorii din el include deja energia activă raportată de Apple Health.
+de calorii din el include deja energia activă raportată de Apple Health. În funcție de widget,
+afișează și carbohidrații și grăsimile de azi, obiectivul dvs. de forță (exercițiul, greutatea pe
+care se estimează că o ridicați acum și greutatea-țintă), antrenamentele din anul dvs. și care
+dintre regiunile dvs. musculare sunt din nou pregătite. Ranked calculează regiunile musculare din
+antrenamentele înregistrate, nu din Apple Health.
 
 Cât timp rulează oferta de 24 de ore, Ranked o poate afișa și ca Activitate live pe ecranul de blocare și în Dynamic
 Island, cu reducerea și timpul rămas. Aplicația o creează pe telefonul dvs.; nu folosește niciun serviciu push și nimic
 din ea nu părăsește dispozitivul. Puteți dezactiva Activitățile live pentru Ranked în Setări iOS.
+
+Cât timp se desfășoară un antrenament, Ranked îl poate afișa ca Activitate live pe ecranul de
+blocare și în Dynamic Island: exercițiul, seria cu repetările sau secundele și greutatea ei, timpul
+și rangul dvs. După încheiere, rămâne pe ecranul de blocare cel mult 15 minute, cu numele sesiunii,
+numărul de serii, durata și rangul dvs. Și această Activitate live este creată de aplicație pe
+telefonul dvs., fără serviciu push, și nimic din ea nu părăsește dispozitivul.
 
 Ștergerea aplicației șterge toate acestea de pe dispozitiv. Nu le putem recupera, deoarece nu le-am avut
 niciodată.
@@ -166,18 +182,28 @@ Folosim **PostHog**, găzduit în **Uniunea Europeană**, pentru a înțelege cu
   fotografiile erau analizate), cum ați stabilit nivelul de grăsime corporală de pornire (din verificarea corporală, manual sau
   „Nu știu”), tipul de obiectiv corporal pe care l-ați ales și ce imagine-țintă fixă a aplicației ați selectat (numai numele ei
   în aplicație, fără niciun număr și nicio valoare corporală), dacă ați atins **Conectează Apple Health** pe pagina sa de configurare, ce primă
-  sesiune ați ales, dacă ați activat mementourile și dacă ați făcut promisiunea de la sfârșitul configurării. Măsurile corporale,
+  sesiune ați ales, dacă ați activat mementourile și dacă ați făcut promisiunea de la sfârșitul
+  configurării. Răspunsurile din configurare care se trimit includ și, tot numai ca opțiuni fixe:
+  dacă faceți calistenie, antrenament cu greutăți sau ambele; dacă ați indicat un nume (numai da sau
+  nu, niciodată numele); dacă obiectivul dvs. este forța sau o abilitate, în cazul în care nu ați
+  ales un obiectiv corporal; cum s-a încheiat testul de flotări (numărate sau scrise, cu o etapă
+  trecută sau nu, ori amânat, niciodată repetările); ce împărțire a zilelor de antrenament ați ales
+  sau că Ranked trebuie să propună una; pentru câte săptămâni v-ați angajat (4, 8 sau 12); și dacă
+  ați confirmat pagina despre widgeturi sau ați ales „Mai târziu”.
+  Măsurile corporale,
   sexul dvs., fotografiile corporale, estimarea, nivelul de grăsime corporală în sine, valorile de calorii sau de proteine și textul
   liber nu fac niciodată parte din aceasta;
 - ce a rezultat din evaluarea inițială: câte linii de abilități și etape ați revendicat, ce abilitate
-  ați ales ca obiectiv, rangul dvs. de pornire și rangul fiecăreia dintre cele șase regiuni ale corpului dvs.;
+  ați ales ca obiectiv, rangul dvs. de pornire și rangul fiecăreia dintre cele șase regiuni ale
+  corpului dvs. și, dacă vă antrenați cu greutăți, pentru câte exerciții cu greutăți ați indicat o
+  serie (numai numărul, niciodată exercițiul, greutatea sau repetările);
 - când a fost afișat ecranul de cumpărare sau a fost închis, ce versiune a lui, care dintre paginile sale ați văzut, de ce a fost afișat (oferta obișnuită, oferta de 24 de ore — cu câte minute ați fost plecat când a apărut după o revenire — sau după încheierea unei perioade de probă sau a unui abonament), ce planuri, prețuri, monedă și țară App Store a afișat, când ați refuzat oferta de 24 de ore și când a fost începută, finalizată, a așteptat aprobarea (de exemplu, când un părinte trebuie să aprobe mai întâi achiziția în Partajare familială) sau a fost restaurată o cumpărare — cu produsul și oferta în cauză; când aplicația observă ulterior o perioadă de probă activă
   sau o perioadă de abonament plătit, dacă accesul este activ sau expirat, opțiunea de reînnoire și
   dacă a fost detectată o anulare sau o problemă de facturare, cu produsul și dacă este o cumpărare
   în sandbox (aceasta nu este o evidență a fiecărei debitări și nu este trimisă cât timp aplicația este
   închisă). Evenimentele despre cumpărături, starea abonamentului și asistența pentru abonamente (§3.2) sunt trimise numai cât timp este activată și legătura cu
   abonamentul dvs. (mai jos);
-- când s-a schimbat rangul dvs. și ce abilitate l-a declanșat;
+- când s-a schimbat rangul dvs. și ce abilitate l-a declanșat (sau ce exercițiu cu greutăți);
 - când ați trecut o etapă — ce abilitate, ce etapă și dacă provine dintr-o serie înregistrată, un antrenament
   completat retroactiv sau o revendicare manuală;
 - când confirmați un **Test de rang**: ce abilitate și ce etapă, dacă numărul pe care l-ați tastat reprezintă repetări sau
@@ -189,7 +215,8 @@ Folosim **PostHog**, găzduit în **Uniunea Europeană**, pentru a înțelege cu
 - ce ecrane și funcții deschideți și când un antrenament în timp real începe, se încheie sau este abandonat.
   Aceste evenimente de antrenament includ secundele scurse, numărul de serii înregistrate, numărul de abilități
   diferite folosite și dacă a fost primul dvs. antrenament în timp real finalizat. Nu includ
-  numele exercițiilor individuale, repetările, menținerile, greutățile suplimentare sau notele;
+  numele exercițiilor individuale, repetările, menținerile, greutățile suplimentare sau notele.
+  Exercițiile cu greutăți se numără ca abilități în acest număr;
 - cum folosiți verificarea corporală și zona de nutriție, fără nicio valoare: când o verificare corporală este începută și finalizată (numai dacă a fost cu fotografii sau manual, cât a durat și dacă a adus scoruri, niciodată scorurile în sine), nu a putut fi încheiată (numai un tip fix de motiv, cum ar fi lipsa rețelei, limita de azi sau o salvare eșuată) sau este ștearsă — o verificare corporală cu fotografii contează numai după ce v-ați dat acordul pentru analiza fotografiilor, iar dacă o refuzați nu se trimite nimic despre fotografii; când este înregistrat un aliment, în ce mod (căutare, cod de bare, fotografie, descriere, text tastat, manual, din alimentele dvs. recente, frecvente sau proprii, sau repetat de ieri) și câte intrări, niciodată ce aliment sau cât; când o căutare, un cod de bare sau o fotografie nu a găsit nimic sau a eșuat (numai un tip fix de motiv); când vă modificați ce mâncați sau orientarea de nutriție, în setări sau în zona de nutriție (numai asta și unde, nu ce); și când vă modificați obiectivul (numai tipul de obiectiv, tipul de obiectiv corporal și numele imaginii-țintă);
 - când iOS vă arată întrebarea pentru notificări sau pentru Apple Health, din ce loc al aplicației a fost pusă (de exemplu configurarea, setările sau un memento) și, pentru notificări, dacă ați permis-o (iOS nu spune aplicațiilor dacă citirea datelor Apple Health a fost permisă), când activați sau
   dezactivați un memento și când schimbați limba aplicației (din care în care);
@@ -198,7 +225,9 @@ Folosim **PostHog**, găzduit în **Uniunea Europeană**, pentru a înțelege cu
   unei perioade de probă gratuite) și când deschideți unul atingându-l — numai tipul său, niciodată textul; mementoul
   următoarei verificări corporale nu este numărat. În timpul unei perioade de probă gratuite, de asemenea, când unul dintre
   cele două mementouri ale ei (primul antrenament, sfârșitul perioadei de probă) a fost programat sau deschis și în ce zi a
-  perioadei de probă ați terminat primul antrenament.
+  perioadei de probă ați terminat primul antrenament. Tipurile fixe includ și mesajele zilnice pe
+  care le primiți dacă nu aveți un abonament după configurare, precum și mementoul de a vă
+  înregistra mâncarea.
 
 Software-ul PostHog din aplicație atașează, de asemenea, informații tehnice standard fiecărui eveniment —
 cum ar fi modelul dispozitivului, versiunea iOS, versiunea aplicației, limba și fusul orar. Aplicația adaugă
@@ -218,7 +247,8 @@ antrenament* (§8) elimină răspunsul stocat.
 nicio vârstă, niciun sex, nicio înălțime sau greutate, nicio dată din Apple Health, nicio fotografie, nicio estimare a grăsimii
 corporale, niciun scor, niciun punct forte, nicio zonă prioritară sau nicio notă dintr-o verificare corporală, nicio descriere de masă, nicio
 înregistrare de nutriție și nicio înregistrare individuală de antrenament (un test de rang confirmat trimite numărul unic
-pe care l-ați tastat pentru el, așa cum este enumerat mai sus).
+pe care l-ați tastat pentru el, așa cum este enumerat mai sus). Despre numele dvs., Ranked trimite
+numai dacă ați indicat unul în timpul configurării.
 
 **Cum sunt grupate evenimentele:** După ce alegeți să partajați datele de utilizare, PostHog generează pe dispozitivul dvs. un
 identificator aleatoriu persistent și grupează evenimentele sub acesta. Dacă sunteți de acord și cu asocierea utilizării
@@ -434,6 +464,8 @@ Ce se întâmplă cu fotografiile unei verificări corporale:
   și în comparație cu verificarea dvs. anterioară. Cu scoruri pentru cel puțin trei regiuni, Ranked preia punctele forte și
   zonele prioritare din scoruri, pe telefonul dvs.: regiunea cea mai înaltă și cele două cele mai joase. În timpul configurării
   confirmați nivelul sau alegeți altul. Dacă răspunsul nu numește clar regiunile sau notele, Ranked nu afișează niciuna.
+  La pagina Corp, Ranked arată și cum s-au schimbat scorurile și valoarea globală de la prima dvs.
+  verificare, calculat pe telefonul dvs.
 - Rezultatul, inclusiv scorurile și valoarea globală, este o estimare aproximativă făcută de o AI din una sau două fotografii.
   Nu este o măsurătoare, nu este o evaluare medicală și nu este un diagnostic, iar scorurile nu evaluează nici aspectul dvs.,
   nici sănătatea dvs.

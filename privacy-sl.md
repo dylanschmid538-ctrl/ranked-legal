@@ -1,14 +1,14 @@
 ---
-title: Politika zasebnosti · Calisthenics Skills – Ranked
+title: Politika zasebnosti · Calisthenics & Gym – Ranked
 permalink: /privacy/sl/
 ---
 
 > *To je prevod. V primeru odstopanj velja angleška različica na naslovu
 > https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/.*
 
-# Politika zasebnosti · Calisthenics Skills – Ranked
+# Politika zasebnosti · Calisthenics & Gym – Ranked
 
-**Zadnja posodobitev: 2026-12-15**
+**Zadnja posodobitev: 2026-12-26**
 
 Ta politika opisuje, kaj Ranked zbira, kam to gre in kaj lahko glede tega storite.
 
@@ -58,9 +58,11 @@ posnamete fotografije za analizo telesa (§2.2).
 
 Shranjeno v lastni podatkovni zbirki aplikacije v vašem telefonu in nikoli preneseno:
 
-- Vsaka vadba, niz, ponovitev, izdrž in dodatna obremenitev, ki jo zabeležite
-- Vaš načrt vadbe, urnik, opomniki in nastavitve
-- Vaši odgovori iz nastavitve, na primer cilj, izkušnje, oprema in dnevi vadbe
+- Vsaka vadba, niz, ponovitev, izdrž in dodatna obremenitev, ki jo zabeležite (pri vajah z utežmi
+  teža, ki jo dvignete)
+- Vaš načrt vadbe, urnik, opomniki in nastavitve, vključno s ciljem zaporednih dni
+- Vaši odgovori iz nastavitve, na primer cilj, izkušnje, oprema in dnevi vadbe ter vaši odgovori v
+  testu moči (vaja, teža in ponovitve)
 - Vaše telesne mere (starost, spol, višina, telesna teža), ne glede na to, ali ste jih vnesli sami
   ali prevzeli iz aplikacije Apple Health (§2.1). Samo vaš spol se lahko pošlje, in sicer s
   fotografijami analize telesa (§3.7).
@@ -87,19 +89,31 @@ vadbeni rang in Power Level v tistem trenutku) se hranijo ločeno od te podatkov
 najmočnejšo zaščito datotek v sistemu iOS (berljive samo, dokler je naprava odklenjena), izključene iz varnostnih kopij v iCloud in prek
 računalnika ter nikoli sinhronizirane ali naložene. Vsaka fotografija se ob shranjevanju znova
 kodira, zato lokacija in drugi metapodatki izvirnika niso ohranjeni. Ker niso v varnostni kopiji, se
-te fotografije in rezultati ob obnovitvi ali selitvi v novo napravo ne vrnejo.
+te fotografije in rezultati ob obnovitvi ali selitvi v novo napravo ne vrnejo. Ime, ki ga vnesete
+med nastavitvijo, je najprej shranjeno skupaj z drugimi odgovori iz nastavitve v podatkovni zbirki
+aplikacije in s tem tudi v varnostni kopiji naprave; ko je nastavitev končana in Ranked potrdi
+aktivno naročnino, Ranked to začasno kopijo izbriše.
 
 Pripomočki na vašem domačem zaslonu in zaklenjenem zaslonu prikazujejo nekaj vrednosti iz
 aplikacije, na primer vaš rang, vaš teden vadbe ali današnje kalorije in beljakovine. Preberejo jih
 iz kratkega povzetka, ki ga aplikacija hrani v vaši napravi. Ta povzetek ne vsebuje
-nobene teže, nobene ravni telesne maščobe, nobene fotografije in nobenih vrednosti spanja ali
+nobene telesne teže, nobene ravni telesne maščobe, nobene fotografije in nobenih vrednosti spanja ali
 srčnega utripa. Če vklopite **Count burned calories** (Upoštevaj porabljene kalorije) (§2.1), cilj za kalorije v njem že vključuje
-aktivno energijo, ki jo je sporočil Apple Health.
+aktivno energijo, ki jo je sporočil Apple Health. Glede na pripomoček prikazujejo tudi današnje
+ogljikove hidrate in maščobe, vaš cilj moči (vajo, težo, ki jo po oceni zdaj dvignete, in ciljno
+težo), vadbe vašega leta ter katere vaše mišične regije so spet pripravljene. Mišične regije Ranked
+izračuna iz vaših zabeleženih vadb, ne iz Apple Health.
 
 Dokler poteka 24-urna ponudba, jo Ranked lahko dodatno prikaže kot živo aktivnost (Live Activity)
 na zaklenjenem zaslonu in v Dynamic Island, s popustom in preostalim časom. Aplikacija jo ustvari v
 vašem telefonu; ne uporablja nobene storitve potisnih obvestil in nič o njej ne zapusti naprave.
 Žive aktivnosti za Ranked lahko izklopite v nastavitvah sistema iOS.
+
+Med vadbo jo Ranked lahko prikaže kot živo aktivnost (Live Activity) na zaklenjenem zaslonu in v
+Dynamic Island: vajo, niz s ponovitvami ali sekundami in težo, čas in vaš rang. Po koncu ostane na
+zaklenjenem zaslonu do 15 minut z imenom vadbe, številom nizov, trajanjem in vašim rangom. Tudi to
+živo aktivnost aplikacija ustvari v vašem telefonu, brez storitve potisnih obvestil, in nič o njej
+ne zapusti naprave.
 
 Izbris aplikacije izbriše vse to iz naprave. Obnoviti tega ne moremo, ker tega nikoli nismo imeli.
 
@@ -173,18 +187,26 @@ Aplikacija mu pošilja stalen seznam dogodkov:
   strani analize telesa (fotografija, pozneje, ne ali prekinitev med analizo fotografij), kako ste
   določili svojo začetno raven telesne maščobe (iz analize telesa, ročno ali „I don't know" (Ne vem)), vrsta telesnega cilja, ki ste ga izbrali, in katero od stalnih ciljnih podob aplikacije
   ste izbrali (samo njeno ime v aplikaciji, nobenega števila in nobene telesne vrednosti), ali ste se dotaknili **Connect Apple Health** na strani nastavitve zanj, katero prvo vadbo ste
-  izbrali, ali ste vklopili opomnike in ali ste dali obljubo ob koncu nastavitve. Telesne mere, vaš
+  izbrali, ali ste vklopili opomnike in ali ste dali obljubo ob koncu nastavitve. Med poslane
+  odgovore iz nastavitve spadajo tudi, prav tako samo kot stalne možnosti: ali vadite kalisteniko, z
+  utežmi ali oboje; ali ste navedli ime (samo da ali ne, nikoli imena samega); ali je vaš cilj moč
+  ali spretnost, če niste izbrali telesnega cilja; kako se je končal test sklec (prešteto ali
+  vneseno, z zaključeno stopnjo ali brez nje, ali preloženo, nikoli ponovitve); katero razporeditev
+  dni vadbe ste izbrali ali da naj jo predlaga Ranked; za koliko tednov ste se zavezali (4, 8 ali
+  12); in ali ste stran o pripomočkih potrdili ali izbrali »Pozneje«.
+  Telesne mere, vaš
   spol, fotografije telesa, ocena, sama raven telesne maščobe, števila kalorij ali beljakovin in
   prosto besedilo nikoli niso del tega;
 - kaj je dala začetna ocena: koliko spretnostnih linij in stopenj ste uveljavili, katero spretnost
-  ste izbrali za cilj, vaš začetni rang in rang vsake od vaših šestih telesnih regij;
+  ste izbrali za cilj, vaš začetni rang in rang vsake od vaših šestih telesnih regij ter, če vadite
+  z utežmi, za koliko vaj z utežmi ste navedli niz (samo število, nikoli vaje, teže ali ponovitev);
 - kdaj je bil plačilni zaslon prikazan ali zaprt, katera različica, katere njegove strani ste videli, zakaj je bil prikazan (običajna ponudba, 24-urna ponudba — s številom minut, ko vas ni bilo, kadar se je pojavila po vrnitvi — ali po tem, ko se je preizkusno obdobje ali naročnina končala), kateri načrti, cene, valuta in država trgovine App Store so bili prikazani, kdaj ste 24-urno ponudbo zavrnili ter kdaj je bil nakup začet, zaključen, je čakal na odobritev (na primer Nakup z dovoljenjem v Deljenju v družini) ali obnovljen — s pripadajočim izdelkom in ponudbo; ko aplikacija pozneje opazi dejavno preizkusno ali plačano
   obdobje naročnine, ali je dostop dejaven ali potekel, izbiro glede podaljšanja in ali je bila
   zaznana odpoved ali težava z obračunavanjem, s pripadajočim izdelkom in podatkom, ali gre za
   nakup v peskovniku (to ni zapis vsake bremenitve in se ne pošilja, medtem ko je aplikacija
   zaprta). Dogodki o nakupih, stanju naročnine in pomoči pri naročnini (§3.2) se pošiljajo samo,
   kadar je vklopljena tudi povezava z vašo naročnino (spodaj);
-- kdaj se je vaš rang spremenil in katera spretnost ga je sprožila;
+- kdaj se je vaš rang spremenil in katera spretnost ga je sprožila (ali katera vaja z utežmi);
 - kdaj ste zaključili stopnjo — katera spretnost, katera stopnja in ali je izhajala iz zabeleženega
   niza, naknadno vnesene vadbe ali ročne uveljavitve;
 - kdaj potrdite **Rank test** (Test ranga): katera spretnost in katera stopnja, ali število, ki ste
@@ -196,7 +218,8 @@ Aplikacija mu pošilja stalen seznam dogodkov:
 - katere zaslone in funkcije odprete ter kdaj se vadba v živo začne, konča ali prekine. Ti dogodki
   vadbe vključujejo pretečene sekunde, število zabeleženih nizov, število različnih uporabljenih
   spretnosti in ali je šlo za vašo prvo zaključeno vadbo v živo. Ne vključujejo posameznih imen vaj,
-  ponovitev, izdrž, dodatnih obremenitev ali zapiskov;
+  ponovitev, izdrž, dodatnih obremenitev ali zapiskov. Vaje z utežmi v tem številu štejejo kot
+  spretnosti;
 - kako uporabljate analizo telesa in področje prehrane, brez kakršne koli vrednosti: kdaj se analiza telesa začne in zaključi (samo ali s fotografijami ali ročno, koliko časa je trajala in ali je prinesla točkovne ocene, nikoli samih točkovnih ocen), ni mogla biti dokončana (samo stalna vrsta razloga, na primer brez omrežja, današnja omejitev ali neuspešno shranjevanje) ali se izbriše — analiza s fotografijami se šteje šele, ko ste privolili v analizo fotografij, zavrnitev pa o fotografijah ne pošlje ničesar; kdaj se zabeleži hrana, na kakšen način (iskanje, črtna koda, fotografija, opis, vneseno besedilo, ročno, iz vaših nedavnih, pogostih ali lastnih živil ali ponovljeno od včeraj) in koliko vnosov, nikoli katera hrana ali koliko; kdaj iskanje, črtna koda ali fotografija ni ničesar našla ali ni uspela (samo stalna vrsta razloga); kdaj spremenite, kaj jeste, ali svoj prehranski poudarek, v nastavitvah ali na področju prehrane (samo to in kje, ne kaj); in kdaj spremenite svoj cilj (samo vrsta cilja, vrsta telesnega cilja in ime ciljne podobe);
 - kdaj iOS prikaže vprašanje za obvestila ali Apple Health, od kod v aplikaciji je bilo zastavljeno (na primer iz nastavitve, iz nastavitev ali iz opomnika) in, pri obvestilih, ali ste jih dovolili (iOS aplikacijam ne pove, ali je bilo branje podatkov Apple Health dovoljeno), kdaj vklopite ali izklopite opomnik in kdaj spremenite jezik aplikacije (iz katerega v katerega);
 - katera od stalnih vrst opomnikov aplikacije je bila načrtovana v vašem telefonu (na primer
@@ -205,7 +228,8 @@ Aplikacija mu pošilja stalen seznam dogodkov:
   njegova vrsta, nikoli njegovo besedilo; opomnik na naslednjo analizo telesa se ne šteje. Med
   preizkusnim obdobjem tudi kdaj je bil eden od njegovih dveh opomnikov (prva vadba, konec
   preizkusnega obdobja) načrtovan ali odprt in kateri dan preizkusnega obdobja ste zaključili svojo
-  prvo vadbo.
+  prvo vadbo. Med stalne vrste spadajo tudi dnevna sporočila, ki jih prejmete, če po nastavitvi
+  nimate naročnine, in opomnik, da zabeležite hrano.
 
 Programska oprema PostHog v aplikaciji vsakemu dogodku doda tudi običajne tehnične podatke — na
 primer model vaše naprave, različico sistema iOS, različico aplikacije, jezik in časovni pas.
@@ -228,7 +252,8 @@ nobenega identifikatorja računa Apple, nobene starosti, spola, višine ali tele
 podatkov iz aplikacije Apple Health, nobenih fotografij, nobene ocene telesne maščobe, nobenih
 točkovnih ocen, močnih točk, področij za napredek ali opomb iz analize telesa, nobenih opisov obrokov,
 nobenih vnosov o prehrani in nobenih posameznih vnosov vadbe (potrjen test ranga pošlje eno število,
-ki ste ga vnesli zanj, kot je navedeno zgoraj).
+ki ste ga vnesli zanj, kot je navedeno zgoraj). O vašem imenu Ranked pošlje samo to, ali ste ga med
+nastavitvijo navedli.
 
 **Kako se dogodki združujejo:** Potem ko se odločite deliti podatke o uporabi, PostHog v vaši
 napravi ustvari trajen naključen identifikator in dogodke združuje pod njim. Če se strinjate tudi s
@@ -467,7 +492,9 @@ Kaj se zgodi s fotografijami analize telesa:
   naslednje tedne, ki se izračuna v vašem telefonu, in v primerjavi z vašo prejšnjo analizo. Pri
   točkovnih ocenah za vsaj tri regije Ranked močne točke in področja za napredek izpelje iz točkovnih
   ocen v vašem telefonu: najvišja regija in dve najnižji. Med nastavitvijo raven potrdite ali
-  izberete drugo. Če odgovor regij ali opomb ne navede jasno, Ranked ne prikaže nobene.
+  izberete drugo. Če odgovor regij ali opomb ne navede jasno, Ranked ne prikaže nobene. Pod Body
+  Ranked prikazuje tudi, kako so se točkovne ocene in skupna vrednost spremenile od vaše prve
+  analize; to se izračuna v vašem telefonu.
 - Rezultat, vključno s točkovnimi ocenami in skupno vrednostjo, je groba ocena umetne inteligence iz
   ene ali dveh fotografij. Ni meritev, ni zdravstvena ocena in ni diagnoza, točkovne ocene pa ne
   ocenjujejo ne vašega videza ne vašega zdravja.
