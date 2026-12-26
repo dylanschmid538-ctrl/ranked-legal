@@ -8,7 +8,7 @@ permalink: /privacy/de/
 
 # Datenschutzerklärung · Calisthenics Skills – Ranked
 
-**Zuletzt aktualisiert: 2026-12-15**
+**Zuletzt aktualisiert: 2026-12-26**
 
 Diese Erklärung beschreibt, was Ranked erhebt, wohin es geht und was Sie dagegen tun können.
 
@@ -61,10 +61,11 @@ fotografieren oder die Fotos eines Körper-Checks aufnehmen (§2.2).
 In der eigenen Datenbank der App auf Ihrem Telefon gespeichert und niemals übertragen:
 
 - Jedes Training, jeder Satz, jede Wiederholung, jedes Halten und jedes Zusatzgewicht, das Sie
-  loggen
-- Ihr Trainingsplan, Ihr Zeitplan, Ihre Erinnerungen und Ihre Einstellungen
+  loggen (bei Übungen mit Gewichten das Gewicht, das Sie heben)
+- Ihr Trainingsplan, Ihr Zeitplan, Ihre Erinnerungen und Ihre Einstellungen, einschliesslich Ihres
+  Serien-Ziels
 - Ihre Antworten aus der Einrichtung, etwa Ihr Ziel, Ihre Erfahrung, Ihre Ausrüstung und Ihre
-  Trainingstage
+  Trainingstage sowie Ihre Antworten im Kraft-Test (Übung, Gewicht und Wiederholungen)
 - Ihre Körpermasse (Alter, Geschlecht, Grösse, Körpergewicht), ob Sie sie eingetippt oder aus
   Apple Health übernommen haben (§2.1). Nur Ihr Geschlecht kann gesendet werden, mit den Fotos
   eines Körper-Checks (§3.7).
@@ -96,19 +97,32 @@ solange das Gerät entsperrt ist), von iCloud- und Computer-Sicherungen ausgesch
 synchronisiert oder hochgeladen. Jedes Foto wird beim Speichern neu kodiert, sodass Standort und
 andere Metadaten des Originals nicht erhalten bleiben. Weil sie in keiner Sicherung enthalten sind,
 kommen diese Fotos und Ergebnisse beim Wiederherstellen oder beim Wechsel auf ein neues Gerät nicht
-zurück.
+zurück. Der Vorname, den Sie bei der Einrichtung eingeben, liegt zunächst mit Ihren übrigen
+Antworten aus der Einrichtung in der Datenbank der App und damit auch in einer Sicherung Ihres
+Geräts; sobald die Einrichtung abgeschlossen ist und Ranked ein aktives Abonnement bestätigt hat,
+löscht Ranked diesen Zwischenstand.
 
 Widgets auf Ihrem Home-Bildschirm und Sperrbildschirm zeigen einige Werte aus der App, zum
 Beispiel Ihren Rang, Ihre Trainingswoche oder die Kalorien und das Protein von heute. Sie lesen sie
 aus einer kurzen Zusammenfassung, die die App auf Ihrem Gerät ablegt. Diese Zusammenfassung enthält
-kein Gewicht, kein Körperfettniveau, kein Foto und keine Schlaf- oder Herzwerte. Wenn Sie
+kein Körpergewicht, kein Körperfettniveau, kein Foto und keine Schlaf- oder Herzwerte. Wenn Sie
 **Verbrannte Kalorien anrechnen** einschalten (§2.1), enthält das Kalorienziel darin bereits die
-aktive Energie, die Apple Health gemeldet hat.
+aktive Energie, die Apple Health gemeldet hat. Je nach Widget zeigen sie auch die Kohlenhydrate und
+das Fett von heute, Ihr Kraftziel (die Übung, das Gewicht, das Sie heute schätzungsweise heben, und
+Ihr Zielgewicht), die Trainings Ihres Jahres und welche Ihrer Muskelregionen wieder bereit sind. Die
+Muskelregionen berechnet Ranked aus Ihren geloggten Trainings, nicht aus Apple Health.
 
 Während das 24-Stunden-Angebot läuft, kann Ranked es zusätzlich als Live-Aktivität auf dem
 Sperrbildschirm und in der Dynamic Island zeigen, mit dem Rabatt und der verbleibenden Zeit. Die
 App erstellt sie auf Ihrem Telefon; sie nutzt keinen Push-Dienst, und nichts davon verlässt das
 Gerät. Live-Aktivitäten für Ranked können Sie in den iOS-Einstellungen ausschalten.
+
+Während ein Training läuft, kann Ranked es als Live-Aktivität auf dem Sperrbildschirm und in der
+Dynamic Island zeigen: die Übung, den Satz mit seinen Wiederholungen oder Sekunden und seinem
+Gewicht, die Zeit und Ihren Rang. Nach dem Ende bleibt sie bis zu 15 Minuten auf dem
+Sperrbildschirm, mit dem Namen der Einheit, der Anzahl Sätze, der Dauer und Ihrem Rang. Auch diese
+Live-Aktivität erstellt die App auf Ihrem Telefon, ohne Push-Dienst, und nichts davon verlässt das
+Gerät.
 
 Das Löschen der App löscht all das vom Gerät. Wir können es nicht wiederherstellen, weil wir es nie
 hatten.
@@ -196,10 +210,19 @@ genutzt wird. Die App sendet eine feste Liste von Ereignissen:
   kein Körperwert), ob Sie auf der Seite der Einrichtung
   **Apple Health verbinden** getippt haben, welche erste Einheit Sie gewählt haben, ob Sie
   Erinnerungen eingeschaltet haben und ob Sie am Ende der Einrichtung das Versprechen abgegeben
-  haben. Körpermasse, Ihr Geschlecht, die Körperfotos, die Schätzung, das Körperfettniveau selbst,
+  haben. Zu den gesendeten Antworten gehören ausserdem, ebenfalls nur als feste Auswahl: ob Sie
+  Calisthenics, mit Gewichten oder beides trainieren; ob Sie einen Namen angegeben haben (nur ja
+  oder nein, nie der Name); ob Ihr Ziel Kraft oder ein Skill ist, wenn Sie kein Körperziel gewählt
+  haben; wie der Liegestütz-Test ausging (gezählt oder eingetippt, eine Stufe geschafft oder nicht,
+  oder verschoben, nie die Wiederholungen); welche Aufteilung Ihrer Trainingstage Sie gewählt haben
+  oder dass Ranked eine vorschlagen soll; wie viele Wochen Sie sich vorgenommen haben (4, 8 oder
+  12); und ob Sie die Seite zu den Widgets bestätigt oder «Später» gewählt haben.
+  Körpermasse, Ihr Geschlecht, die Körperfotos, die Schätzung, das Körperfettniveau selbst,
   Zahlen zu Kalorien oder Eiweiss und freier Text gehören nie dazu;
 - was die Ersteinstufung ergab: wie viele Skill-Linien und Stufen Sie angegeben haben, welchen
-  Skill Sie als Ziel gewählt haben, Ihr Startrang und der Rang jeder Ihrer sechs Körperregionen;
+  Skill Sie als Ziel gewählt haben, Ihr Startrang und der Rang jeder Ihrer sechs Körperregionen und,
+  wenn Sie mit Gewichten trainieren, zu wie vielen Übungen mit Gewichten Sie einen Satz angegeben
+  haben (nur die Anzahl, nie die Übung, das Gewicht oder die Wiederholungen);
 - wann der Kaufbildschirm gezeigt oder geschlossen wurde, welche Version davon, welche seiner Seiten Sie gesehen haben, warum er kam (das normale Angebot, das 24-Stunden-Angebot — mit den Minuten, die Sie weg waren, wenn es nach einer Rückkehr kam — oder nach einer abgelaufenen Probezeit oder einem abgelaufenen Abonnement), welche Pläne, Preise, Währung und welches App-Store-Land er zeigte, wann Sie das 24-Stunden-Angebot abgelehnt haben und wann ein Kauf gestartet, abgeschlossen, zur Freigabe gesendet (etwa über die Kaufanfrage der Familienfreigabe) oder wiederhergestellt wurde — mit dem betroffenen Produkt und Angebot; wenn die App später eine
   aktive Probezeit oder bezahlte Abo-Periode feststellt, ob der Zugang aktiv oder abgelaufen ist,
   die Verlängerungswahl und ob eine Kündigung oder ein Abrechnungsproblem festgestellt wurde, mit
@@ -207,7 +230,8 @@ genutzt wird. Die App sendet eine feste Liste von Ereignissen:
   wird nicht gesendet, solange die App geschlossen ist). Ereignisse zu Käufen, zum Abo-Status und
   zur Hilfe zu Abonnements (§3.2) werden nur gesendet, solange auch die Verknüpfung mit Ihrem
   Abonnement (unten) eingeschaltet ist;
-- wann sich Ihr Rang geändert hat und welcher Skill das ausgelöst hat;
+- wann sich Ihr Rang geändert hat und welcher Skill das ausgelöst hat (oder welche Übung mit
+  Gewichten);
 - wann Sie eine Stufe geschafft haben — welcher Skill, welche Stufe und ob es aus einem geloggten
   Satz, einem nachgetragenen Training oder einer manuellen Angabe kam;
 - wann Sie einen **Rang-Test** bestätigen: welcher Skill und welche Stufe, ob die eingetippte Zahl
@@ -221,7 +245,7 @@ genutzt wird. Die App sendet eine feste Liste von Ereignissen:
   abgebrochen wird. Diese Trainingsereignisse enthalten die verstrichenen Sekunden, die Anzahl
   geloggter Sätze, die Anzahl unterschiedlicher Skills und ob es Ihr erstes abgeschlossenes
   Live-Training war. Sie enthalten keine einzelnen Übungsnamen, Wiederholungen, Haltezeiten,
-  Zusatzgewichte oder Notizen;
+  Zusatzgewichte oder Notizen. Übungen mit Gewichten zählen in dieser Anzahl als Skills;
 - wie Sie den Körper-Check und den Ernährungsbereich nutzen, ohne jeden Wert: wann ein Körper-Check gestartet und abgeschlossen wurde (nur ob mit Fotos oder von Hand, wie lange er dauerte und ob er Punktwerte ergab, nie die Punktwerte selbst), nicht abgeschlossen werden konnte (nur eine feste Art von Grund, etwa kein Netz, das Tageslimit oder ein fehlgeschlagenes Speichern) oder gelöscht wurde — ein Check mit Fotos zählt erst, nachdem Sie der Auswertung der Fotos zugestimmt haben, und eine Ablehnung sendet nichts über Fotos; wann Sie Essen eintragen, auf welchem Weg (Suche, Barcode, Foto, Beschreibung, getippter Text, von Hand, aus Ihren letzten, häufigen oder eigenen Lebensmitteln oder von gestern wiederholt) und wie viele Einträge, nie welches Lebensmittel oder wie viel; wann eine Suche, ein Barcode oder ein Foto nichts fand oder fehlschlug (nur eine feste Art von Grund); wann Sie Ihre Ernährungsweise oder Ihren Ernährungsschwerpunkt ändern, in den Einstellungen oder im Ernährungsbereich (nur dass und wo, nicht was); und wann Sie Ihr Ziel ändern (nur die Art des Ziels, die Art des Körperziels und der Name des Zielbilds);
 - wann iOS Ihnen die Frage nach Mitteilungen oder Apple Health zeigt, von wo in der App sie gestellt wurde (etwa in der Einrichtung, in den Einstellungen oder bei einer Erinnerung) und, bei Mitteilungen, ob Sie sie erlaubt haben (ob das Lesen von Apple-Health-Daten erlaubt wurde, teilt iOS Apps nicht mit), wann Sie eine Erinnerung ein- oder ausschalten und wann Sie die Sprache der App
   wechseln (von welcher zu welcher);
@@ -231,7 +255,9 @@ genutzt wird. Die App sendet eine feste Liste von Ereignissen:
   durch Antippen öffnen — nur ihre Art, nie ihr Text; die Erinnerung an den nächsten Körper-Check
   wird nicht gezählt. Während einer Probezeit ausserdem, wann eine ihrer zwei Erinnerungen (erstes
   Training, Ende der Probezeit) geplant oder geöffnet wurde und an welchem Tag der Probezeit Sie
-  Ihr erstes Training abgeschlossen haben.
+  Ihr erstes Training abgeschlossen haben. Zu den festen Arten gehören auch die täglichen
+  Mitteilungen, die Sie erhalten, wenn Sie nach der Einrichtung kein Abonnement haben, und die
+  Erinnerung, Ihr Essen einzutragen.
 
 Die PostHog-Software in der App fügt jedem Ereignis ausserdem übliche technische Angaben hinzu —
 etwa Gerätemodell, iOS-Version, App-Version, Sprache und Zeitzone. Die App ergänzt die Sprache, die Sie in Ranked gewählt haben, ob sie aus dem App Store oder als Testversion installiert wurde und welcher Fassung der Einrichtung Sie zugeteilt wurden (ein Test zweier Reihenfolgen der Einrichtung). Die PostHog-Software zeichnet nichts von sich aus auf: Ihre automatische Aufzeichnung von Antippen, Bildschirmen und App-Starts, auch das Erkennen wiederholten Antippens derselben Stelle («Rage Clicks»), ist ausgeschaltet. Die App selbst sendet die oben genannten Ereignisse und nur diese.
@@ -253,7 +279,8 @@ Ihres Apple-Accounts, kein Alter, kein Geschlecht, keine Grösse und kein Körpe
 aus Apple Health, keine Fotos, keine Schätzung des Körperfettanteils, keine Punktwerte, Stärken,
 Fokusbereiche oder Hinweise aus einem Körper-Check, keine Beschreibungen von Mahlzeiten, keine
 Ernährungseinträge und keine einzelnen Trainingseinträge (ein bestätigter Rang-Test sendet die eine
-Zahl, die Sie dafür eingetippt haben, wie oben aufgeführt).
+Zahl, die Sie dafür eingetippt haben, wie oben aufgeführt). Zum Namen sendet Ranked nur, ob Sie bei
+der Einrichtung einen angegeben haben.
 
 **Wie Ereignisse zusammengefasst werden:** Nachdem Sie das Teilen von Nutzungsdaten gewählt haben,
 erzeugt PostHog auf Ihrem Gerät eine dauerhafte, zufällige Kennung und fasst die Ereignisse
@@ -511,7 +538,9 @@ Was mit den Fotos eines Körper-Checks geschieht:
   im Vergleich mit Ihrem vorherigen Check. Mit Punktwerten für mindestens drei Regionen leitet Ranked die
   Stärken und Fokusbereiche auf Ihrem Telefon aus den Punktwerten ab: die höchste Region und die zwei
   tiefsten. Bei der Einrichtung bestätigen Sie das Niveau oder wählen ein anderes. Nennt die Antwort
-  die Regionen oder die Hinweise nicht eindeutig, zeigt Ranked keine.
+  die Regionen oder die Hinweise nicht eindeutig, zeigt Ranked keine. Unter Körper zeigt Ranked
+  ausserdem, wie sich die Punktwerte und der Gesamtwert seit Ihrem ersten Check verändert haben,
+  berechnet auf Ihrem Telefon.
 - Das Ergebnis, auch die Punktwerte und der Gesamtwert, ist eine grobe Schätzung einer KI aus einem
   oder zwei Fotos. Es ist keine Messung, keine medizinische Beurteilung und keine Diagnose, und die
   Punktwerte bewerten weder Ihr Aussehen noch Ihre Gesundheit.

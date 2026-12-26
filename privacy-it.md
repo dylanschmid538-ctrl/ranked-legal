@@ -7,7 +7,7 @@ permalink: /privacy/it/
 
 # Informativa sulla privacy · Calisthenics Skills – Ranked
 
-**Ultimo aggiornamento: 2026-12-15**
+**Ultimo aggiornamento: 2026-12-26**
 
 La presente informativa descrive quali dati Ranked raccoglie, dove vanno a finire e cosa puoi fare al riguardo.
 
@@ -55,9 +55,12 @@ un codice a barre, scatti una foto dei progressi, fotografi un pasto o scatti le
 
 Conservato nel database proprio dell'app sul tuo telefono e mai trasmesso:
 
-- Ogni allenamento, serie, ripetizione, tenuta e peso aggiuntivo che registri
-- Il tuo piano di allenamento, il calendario, i promemoria e le preferenze
-- Le tue risposte della configurazione, come obiettivo, esperienza, attrezzatura e giorni di allenamento
+- Ogni allenamento, serie, ripetizione, tenuta e peso aggiuntivo che registri (negli esercizi con i
+  pesi, il peso che sollevi)
+- Il tuo piano di allenamento, il calendario, i promemoria e le preferenze, compreso il tuo
+  obiettivo di streak
+- Le tue risposte della configurazione, come obiettivo, esperienza, attrezzatura e giorni di
+  allenamento, e le tue risposte nel test di forza (esercizio, peso e ripetizioni)
 - Le tue misure corporee (età, sesso, altezza, peso corporeo), che tu le abbia digitate o prese da
   Apple Health (§2.1). Solo il tuo sesso può essere inviato, con le foto di un controllo del corpo (§3.7).
 - Il tuo obiettivo, compresi il livello di grasso corporeo iniziale e quello da raggiungere e il livello di attività che hai scelto. Se
@@ -85,18 +88,32 @@ database, solo su questo dispositivo: con la protezione dei file più forte di i
 il dispositivo è sbloccato), esclusi dai backup di iCloud e del computer, e mai sincronizzati né caricati.
 Ogni foto viene ricodificata al momento del salvataggio, quindi la posizione e gli altri metadati
 dell'originale non vengono conservati. Poiché non sono in un backup, queste foto e questi risultati
-non tornano quando ripristini o passi a un nuovo dispositivo.
+non tornano quando ripristini o passi a un nuovo dispositivo. Il nome che scrivi durante la
+configurazione viene prima conservato insieme alle altre risposte della configurazione nel database
+dell'app, e quindi anche in un backup del dispositivo; quando la configurazione è terminata e Ranked
+ha confermato un abbonamento attivo, Ranked elimina questa copia provvisoria.
 
 I widget sulla schermata Home e sulla schermata di blocco mostrano alcuni valori dell'app, ad esempio il tuo
 rango, la tua settimana di allenamento o le calorie e le proteine di oggi. Li leggono da un breve riepilogo
-che l'app conserva sul tuo dispositivo. Questo riepilogo non contiene nessun peso, nessun livello di grasso corporeo, nessuna foto e nessun
+che l'app conserva sul tuo dispositivo. Questo riepilogo non contiene nessun peso corporeo, nessun livello di grasso corporeo, nessuna foto e nessun
 valore del sonno o del cuore. Se attivi **Conta le calorie bruciate** (§2.1), l'obiettivo di calorie al suo
-interno include già l'energia attiva segnalata da Apple Health.
+interno include già l'energia attiva segnalata da Apple Health. A seconda del widget, mostrano anche
+i carboidrati e i grassi di oggi, il tuo obiettivo di forza (l'esercizio, il peso che si stima tu
+sollevi ora e il peso obiettivo), gli allenamenti del tuo anno e quali delle tue regioni muscolari
+sono di nuovo pronte. Ranked calcola le regioni muscolari dai tuoi allenamenti registrati, non da
+Apple Health.
 
 Mentre l'offerta di 24 ore è in corso, Ranked può mostrarla anche come Live Activity nella schermata di
 blocco e nella Dynamic Island, con lo sconto e il tempo rimanente. L'app la crea sul tuo telefono; non usa
 alcun servizio push e nulla che la riguardi lascia il dispositivo. Puoi disattivare le Live Activity di
 Ranked nelle Impostazioni di iOS.
+
+Mentre un allenamento è in corso, Ranked può mostrarlo come Live Activity nella schermata di blocco
+e nella Dynamic Island: l'esercizio, la serie con le ripetizioni o i secondi e il peso, il tempo e
+il tuo rango. Al termine resta nella schermata di blocco per un massimo di 15 minuti con il nome
+della sessione, il numero di serie, la durata e il tuo rango. Anche questa Live Activity viene
+creata dall'app sul tuo telefono, senza servizio push, e nulla che la riguardi lascia il
+dispositivo.
 
 Eliminando l'app, elimini tutto questo dal dispositivo. Non possiamo recuperarlo, perché non lo abbiamo
 mai avuto.
@@ -174,18 +191,28 @@ gli invia un elenco fisso di eventi:
   corporeo iniziale (dal controllo del corpo, a mano, oppure "Non lo so"), il tipo di obiettivo corporeo che
   hai scelto e quale delle immagini obiettivo fisse dell'app hai selezionato (solo il suo nome
   nell'app, nessun numero e nessun valore corporeo), se hai toccato **Collega Salute** nella relativa pagina di configurazione, quale prima sessione hai scelto, se hai
-  attivato i promemoria e se hai fatto la promessa alla fine della configurazione. Le misure
+  attivato i promemoria e se hai fatto la promessa alla fine della configurazione. Le risposte della
+  configurazione inviate comprendono anche, sempre solo come opzioni fisse: se ti alleni a corpo
+  libero (calisthenics), con i pesi o in entrambi i modi; se hai indicato un nome (solo sì o no, mai
+  il nome); se il tuo obiettivo è la forza o un'abilità, quando non hai scelto un obiettivo
+  corporeo; com'è finito il test dei piegamenti (contati o digitati, con un livello superato o no,
+  oppure rimandato, mai le ripetizioni); quale suddivisione dei giorni di allenamento hai scelto, o
+  che Ranked deve proporne una; per quante settimane ti sei impegnato (4, 8 o 12); e se hai
+  confermato la pagina sui widget o scelto «Più tardi».
+  Le misure
   corporee, il tuo sesso, le foto del corpo, la stima, il livello di grasso corporeo in sé, i valori
   di calorie o proteine e il testo libero non ne fanno mai parte;
 - cosa ha prodotto la valutazione iniziale: quante linee di abilità e quali livelli hai dichiarato, quale abilità
-  hai scelto come obiettivo, il tuo rango iniziale e il rango di ciascuna delle tue sei regioni del corpo;
+  hai scelto come obiettivo, il tuo rango iniziale e il rango di ciascuna delle tue sei regioni del
+  corpo e, se ti alleni con i pesi, per quanti esercizi con i pesi hai indicato una serie (solo il
+  numero, mai l'esercizio, il peso o le ripetizioni);
 - quando è stata mostrata o chiusa la schermata di acquisto, quale versione, quali delle sue pagine hai visto, perché è stata mostrata (l'offerta normale, l'offerta di 24 ore — con quanti minuti eri stato assente quando è arrivata dopo un ritorno — oppure dopo la fine di una prova o di un abbonamento), quali piani, prezzi, valuta e paese dell'App Store ha mostrato, quando hai rifiutato l'offerta di 24 ore, e quando un acquisto è stato avviato, completato, messo in attesa di approvazione (ad esempio con Chiedi di acquistare, all’interno di In famiglia) o ripristinato, con il prodotto e l'offerta interessati; quando l'app osserva successivamente un periodo di prova attivo
   o di abbonamento a pagamento, se l'accesso è attivo o scaduto, la scelta di rinnovo e
   se è stata rilevata una disdetta o un problema di fatturazione, con il prodotto e se si tratta di un
   acquisto in sandbox (non è una registrazione di ogni addebito e non viene inviato mentre l'app è
   chiusa). Gli eventi su acquisti, stato dell'abbonamento e assistenza per gli abbonamenti (§3.2) vengono
   inviati solo se è attivo anche il collegamento con il tuo abbonamento (vedi sotto);
-- quando il tuo rango è cambiato e quale abilità lo ha determinato;
+- quando il tuo rango è cambiato e quale abilità lo ha determinato (o quale esercizio con i pesi);
 - quando hai superato un livello: quale abilità, quale livello e se deriva da una serie registrata, da un
   allenamento inserito a posteriori o da una dichiarazione manuale;
 - quando confermi un **Test del rango**: quale abilità e quale livello, se il numero che hai digitato
@@ -198,7 +225,8 @@ gli invia un elenco fisso di eventi:
 - quali schermate e funzioni apri e quando un allenamento dal vivo inizia, finisce o viene abbandonato.
   Questi eventi di allenamento comprendono i secondi trascorsi, il numero di serie registrate, il numero di abilità
   distinte usate e se si trattava del tuo primo allenamento dal vivo completato. Non comprendono
-  i nomi dei singoli esercizi, le ripetizioni, le tenute, i pesi aggiuntivi né le note;
+  i nomi dei singoli esercizi, le ripetizioni, le tenute, i pesi aggiuntivi né le note. Gli esercizi
+  con i pesi contano come abilità in questo numero;
 - come usi il controllo del corpo e l'area alimentazione, senza alcun valore: quando un controllo del corpo viene avviato e completato (solo se con foto o a mano, quanto è durato e se ha dato punteggi, mai i punteggi stessi), non è stato possibile portarlo a termine (solo un tipo di motivo fisso, ad esempio l'assenza di rete, il limite di oggi o un salvataggio non riuscito) o viene eliminato — un controllo del corpo con foto conta solo dopo che hai acconsentito all'analisi delle foto, e se la rifiuti non viene inviato nulla sulle foto; quando viene registrato un alimento, in quale modo (ricerca, codice a barre, foto, descrizione, testo digitato, a mano, dai tuoi alimenti recenti, frequenti o personali, oppure ripetuto da ieri) e quante voci, mai quale alimento né quanto; quando una ricerca, un codice a barre o una foto non ha trovato nulla o non è riuscita (solo un tipo di motivo fisso); quando modifichi cosa mangi o il tuo orientamento alimentare, nelle impostazioni o nell'area alimentazione (solo questo e dove, non cosa); e quando modifichi il tuo obiettivo (solo il tipo di obiettivo, il tipo di obiettivo corporeo e il nome dell'immagine obiettivo);
 - quando iOS ti mostra la domanda per le notifiche o per Apple Health, da quale punto dell'app è stata posta (ad esempio la configurazione, le impostazioni o un promemoria) e, per le notifiche, se lo hai consentito (iOS non dice alle app se la lettura dei dati di Apple Health è stata consentita), quando attivi o disattivi un promemoria, e quando cambi la lingua dell'app (da quale a quale);
 - quale dei tipi fissi di promemoria dell'app è stato programmato sul tuo telefono (ad esempio il
@@ -206,7 +234,9 @@ gli invia un elenco fisso di eventi:
   tuoi integratori o della fine di una prova gratuita) e quando ne apri uno toccandolo — solo il suo tipo,
   mai il suo testo; il promemoria del prossimo controllo del corpo non viene conteggiato. Durante una
   prova gratuita, anche quando uno dei suoi due promemoria (primo allenamento, fine della prova) è stato
-  programmato o aperto, e in quale giorno della prova hai completato il tuo primo allenamento.
+  programmato o aperto, e in quale giorno della prova hai completato il tuo primo allenamento. I
+  tipi fissi comprendono anche i messaggi giornalieri che ricevi se non hai un abbonamento dopo la
+  configurazione, e il promemoria per registrare il cibo.
 
 Il software PostHog all'interno dell'app associa inoltre a ogni evento informazioni tecniche standard,
 come il modello del tuo dispositivo, la versione di iOS, la versione dell'app, la lingua e il fuso orario. L'app aggiunge la lingua che hai scelto in Ranked, se è stata installata dall'App Store o da una versione di test e quale versione della configurazione ti è stata assegnata (un test di due ordini di configurazione). Il software PostHog non registra nulla da solo: la sua registrazione automatica di tocchi, schermate e avvii dell'app, compreso il rilevamento di tocchi ripetuti nello stesso punto («rage clicks»), è disattivata. È l'app stessa a inviare gli eventi elencati sopra, e solo quelli.
@@ -226,7 +256,8 @@ profilo presso PostHog. *Elimina i dati locali di allenamento* (§8) rimuove la 
 nessuna età, sesso, altezza o peso corporeo, nessun dato di Apple Health, nessuna foto, nessuna stima
 del grasso corporeo, nessun punteggio, punto di forza, area prioritaria o nota di un controllo del corpo, nessuna
 descrizione di pasti, nessuna voce di alimentazione e nessuna singola voce di allenamento (un test del rango
-confermato invia l'unico numero che hai digitato per esso, come elencato sopra).
+confermato invia l'unico numero che hai digitato per esso, come elencato sopra). Del tuo nome Ranked
+invia solo se ne hai indicato uno durante la configurazione.
 
 **Come vengono raggruppati gli eventi:** Dopo che scegli di condividere i dati d'uso, PostHog genera un
 identificativo casuale persistente sul tuo dispositivo e raggruppa gli eventi sotto di esso. Se acconsenti anche a collegare l'uso
@@ -460,7 +491,9 @@ Cosa succede con le foto di un controllo del corpo:
   calcolata sul tuo telefono, e a confronto con il tuo controllo precedente. Con punteggi per almeno tre
   regioni, Ranked ricava i punti di forza e le aree prioritarie dai punteggi sul tuo telefono: la regione
   più alta e le due più basse. Durante la configurazione confermi il livello oppure ne scegli un altro.
-  Se la risposta non indica chiaramente le regioni o le note, Ranked non ne mostra nessuna.
+  Se la risposta non indica chiaramente le regioni o le note, Ranked non ne mostra nessuna. Sotto
+  Corpo, Ranked mostra anche come sono cambiati i punteggi e il valore complessivo dal tuo primo
+  controllo, con un calcolo eseguito sul tuo telefono.
 - Il risultato, compresi i punteggi e il valore complessivo, è una stima approssimativa fatta da un'IA
   a partire da una o due foto. Non è una misura, non è una valutazione medica e non è una diagnosi, e i
   punteggi non valutano né il tuo aspetto né la tua salute.

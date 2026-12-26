@@ -8,7 +8,7 @@ permalink: /privacy/lt/
 
 # Privatumo politika · Calisthenics Skills – Ranked
 
-**Paskutinį kartą atnaujinta: 2026-12-15**
+**Paskutinį kartą atnaujinta: 2026-12-26**
 
 Ši politika aprašo, ką „Ranked“ renka, kur tai keliauja ir ką Jūs galite dėl to padaryti.
 
@@ -58,9 +58,11 @@ fotografuojate kūno analizės nuotraukas (§2.2).
 Saugoma pačios programėlės duomenų bazėje Jūsų telefone ir niekada neperduodama:
 
 - Kiekviena treniruotė, serija, pakartojimas, išlaikymas ir papildomas svoris, kurį
-  užregistruojate
-- Jūsų treniruočių planas, tvarkaraštis, priminimai ir nuostatos
-- Jūsų atsakymai sąrankos metu, pavyzdžiui, tikslas, patirtis, įranga ir treniruočių dienos
+  užregistruojate (pratimuose su svoriais – svoris, kurį keliate)
+- Jūsų treniruočių planas, tvarkaraštis, priminimai ir nuostatos, įskaitant Jūsų iš eilės einančių
+  dienų tikslą
+- Jūsų atsakymai sąrankos metu, pavyzdžiui, tikslas, patirtis, įranga ir treniruočių dienos, taip
+  pat Jūsų atsakymai jėgos teste (pratimas, svoris ir pakartojimai)
 - Jūsų kūno matmenys (amžius, lytis, ūgis, kūno svoris), nesvarbu, ar juos įvedėte patys, ar
   paėmėte iš „Apple Health“ (§2.1). Gali būti išsiųsta tik Jūsų lytis, su kūno analizės
   nuotraukomis (§3.7).
@@ -89,17 +91,29 @@ treniruočių reitingas ir Power Level tuo metu) laikomi atskirai nuo tos duomen
 į „iCloud“ ir kompiuterio atsargines kopijas ir niekada nesinchronizuojami bei neįkeliami.
 Kiekviena nuotrauka išsaugant perkoduojama, todėl originalo vietos ir kiti metaduomenys nesaugomi.
 Kadangi jų nėra atsarginėje kopijoje, šios nuotraukos ir rezultatai negrįžta atkuriant ar
-perkeliant į naują įrenginį.
+perkeliant į naują įrenginį. Vardas, kurį įrašote sąrankos metu, iš pradžių laikomas kartu su kitais
+sąrankos atsakymais programėlės duomenų bazėje, taigi ir įrenginio atsarginėje kopijoje; kai sąranka
+baigta ir „Ranked“ patvirtina aktyvią prenumeratą, „Ranked“ šią laikiną kopiją ištrina.
 
 Valdikliai Jūsų pagrindiniame ir užrakinimo ekrane rodo kelias programėlės reikšmes, pavyzdžiui,
 Jūsų reitingą, treniruočių savaitę ar šiandienos kalorijas ir baltymus. Jie jas skaito iš trumpos
-santraukos, kurią programėlė laiko Jūsų įrenginyje. Šioje santraukoje nėra svorio, kūno
+santraukos, kurią programėlė laiko Jūsų įrenginyje. Šioje santraukoje nėra kūno svorio, kūno
 riebalų lygio, nuotraukos ar miego arba širdies reikšmių. Jei įjungiate **Count burned calories** (§2.1), joje esantis
-kalorijų tikslas jau apima aktyviąją energiją, kurią pranešė „Apple Health“.
+kalorijų tikslas jau apima aktyviąją energiją, kurią pranešė „Apple Health“. Priklausomai nuo
+valdiklio, jie taip pat rodo šiandienos angliavandenius ir riebalus, Jūsų jėgos tikslą (pratimą,
+svorį, kurį, kaip apskaičiuota, dabar pakeliate, ir tikslinį svorį), Jūsų metų treniruotes ir tai,
+kurios Jūsų raumenų sritys vėl pasirengusios. Raumenų sritis „Ranked“ apskaičiuoja iš Jūsų
+užregistruotų treniruočių, o ne iš „Apple Health“.
 
 Kol galioja 24 valandų pasiūlymas, „Ranked“ gali jį rodyti ir kaip „Live Activity“ (tiesioginę veiklą) užrakinimo ekrane ir
 „Dynamic Island“, su nuolaida ir likusiu laiku. Programėlė ją sukuria Jūsų telefone; ji nenaudoja jokios „push“ paslaugos ir
 nieko apie ją įrenginio nepalieka. „Live Activities“ skirtas „Ranked“ galite išjungti „iOS“ nustatymuose.
+
+Kol vyksta treniruotė, „Ranked“ gali ją rodyti kaip „Live Activity“ (tiesioginę veiklą) užrakinimo
+ekrane ir „Dynamic Island“: pratimą, seriją su pakartojimais arba sekundėmis ir svoriu, laiką ir
+Jūsų reitingą. Pasibaigus treniruotei, ji lieka užrakinimo ekrane iki 15 minučių su treniruotės
+pavadinimu, serijų skaičiumi, trukme ir Jūsų reitingu. Šią „Live Activity“ programėlė taip pat
+sukuria Jūsų telefone, be „push“ paslaugos, ir niekas apie ją įrenginio nepalieka.
 
 Programėlės ištrynimas ištrina visa tai iš įrenginio. Mes to atkurti negalime, nes niekada to
 neturėjome.
@@ -177,18 +191,27 @@ Sąjungoje**. Programėlė siunčia jai nustatytą įvykių sąrašą:
   kurį iš fiksuotų programėlės tikslo vaizdų išsirinkote (tik jo pavadinimą programėlėje, jokio
   skaičiaus ir jokios kūno vertės), ar bakstelėjote **Connect Apple Health**
   (Prisijungti prie „Apple Health“) jam skirtame sąrankos puslapyje, kurią pirmąją treniruotę
-  pasirinkote, ar įjungėte priminimus ir ar sąrankos pabaigoje davėte pažadą. Kūno matmenų, Jūsų
+  pasirinkote, ar įjungėte priminimus ir ar sąrankos pabaigoje davėte pažadą. Tarp siunčiamų
+  sąrankos atsakymų, taip pat tik kaip fiksuoti pasirinkimai, yra ir: ar treniruojatės kalisteniką,
+  su svoriais, ar abu; ar nurodėte vardą (tik taip arba ne, niekada pats vardas); ar Jūsų tikslas
+  yra jėga, ar įgūdis, jei nepasirinkote kūno tikslo; kaip baigėsi atsispaudimų testas (suskaičiuota
+  ar įvesta, pakopa įveikta ar ne, arba atidėta, niekada pakartojimai); kokį treniruočių dienų
+  paskirstymą pasirinkote arba kad jį turi pasiūlyti „Ranked“; keliems savaičių įsipareigojote (4, 8
+  ar 12); ir ar patvirtinote puslapį apie valdiklius, ar pasirinkote „Vėliau“.
+  Kūno matmenų, Jūsų
   lyties, kūno nuotraukų, įvertinimo, paties kūno riebalų lygio, kalorijų ar baltymų skaičių ir
   laisvo teksto čia niekada nėra;
 - ką davė pradinis įvertinimas: kiek įgūdžių linijų ir pakopų pasiėmėte, kurį įgūdį pasirinkote
-  savo tikslu, Jūsų pradinį reitingą ir kiekvieno iš šešių Jūsų kūno sričių reitingą;
+  savo tikslu, Jūsų pradinį reitingą ir kiekvieno iš šešių Jūsų kūno sričių reitingą ir, jei
+  treniruojatės su svoriais, keliems pratimams su svoriais nurodėte seriją (tik skaičių, niekada
+  pratimą, svorį ar pakartojimus);
 - kada buvo parodytas ar uždarytas pirkimo ekranas, kokia jo versija, kuriuos jo puslapius matėte, kodėl jis buvo parodytas (įprastas pasiūlymas, 24 valandų pasiūlymas — nurodant, kiek minučių Jūsų nebuvo, kai jis pasirodė grįžus — arba pasibaigus bandomajam laikotarpiui ar prenumeratai), kokius planus, kainas, valiutą ir „App Store“ šalį jis rodė, kada atmetėte 24 valandų pasiūlymą ir kada pirkimas buvo pradėtas, užbaigtas, laukė patvirtinimo (pavyzdžiui, „Ask to Buy“ (pirkimas gavus leidimą) naudojant „Family Sharing“ (bendrinimas su šeima)) ar atkurtas — nurodant produktą ir pasiūlymą, kurių tai buvo; kai programėlė vėliau pastebi aktyvų bandomąjį
   ar mokamą prenumeratos laikotarpį, ar prieiga aktyvi, ar pasibaigusi, atnaujinimo pasirinkimą ir
   ar aptiktas atšaukimas ar atsiskaitymo problema, nurodant produktą ir ar tai bandomasis
   („sandbox“) pirkimas (tai nėra kiekvieno nurašymo įrašas ir jis nesiunčiamas, kol programėlė
   uždaryta). Įvykiai apie pirkimus, prenumeratos būseną ir pagalbą dėl prenumeratos (§3.2)
   siunčiami tik tada, kai įjungtas ir ryšys su Jūsų prenumerata (toliau);
-- kada pasikeitė Jūsų reitingas ir kuris įgūdis tai sukėlė;
+- kada pasikeitė Jūsų reitingas ir kuris įgūdis tai sukėlė (arba kuris pratimas su svoriais);
 - kada įveikėte pakopą — kurį įgūdį, kurią pakopą ir ar ji atėjo iš užregistruotos serijos,
   atgaline data užpildytos treniruotės ar rankinio pareiškimo;
 - kada patvirtinate **Rank test** (Reitingo testas): kurį įgūdį ir kurią pakopą, ar Jūsų įvestas skaičius reiškia pakartojimus,
@@ -200,7 +223,8 @@ Sąjungoje**. Programėlė siunčia jai nustatytą įvykių sąrašą:
 - kuriuos ekranus ir funkcijas atidarote ir kada tiesioginė treniruotė prasideda, baigiasi ar
   nutraukiama. Šie treniruotės įvykiai apima praėjusias sekundes, užregistruotų serijų skaičių,
   skirtingų panaudotų įgūdžių skaičių ir ar tai buvo Jūsų pirmoji baigta tiesioginė treniruotė.
-  Juose nėra atskirų pratimų pavadinimų, pakartojimų, išlaikymų, papildomų svorių ar užrašų;
+  Juose nėra atskirų pratimų pavadinimų, pakartojimų, išlaikymų, papildomų svorių ar užrašų.
+  Pratimai su svoriais šiame skaičiuje laikomi įgūdžiais;
 - kaip naudojatės kūno analize ir mitybos sritimi, be jokios vertės: kada kūno analizė pradėta ir baigta (tik ar su nuotraukomis, ar rankiniu būdu, kiek laiko ji truko ir ar ji davė balus, niekada pačių balų), negalėjo būti užbaigta (tik fiksuota priežasties rūšis, pavyzdžiui, nėra tinklo, šiandienos riba ar nepavykęs išsaugojimas) ar ištrinta — analizė su nuotraukomis skaičiuojama tik tada, kai sutikote su nuotraukų analize, o atsisakius nieko apie nuotraukas nesiunčiama; kada užregistruotas maistas, kokiu būdu (paieška, brūkšninis kodas, nuotrauka, aprašymas, įvestas tekstas, rankiniu būdu, iš Jūsų neseniai naudotų, dažnai naudojamų ar savų maisto produktų arba pakartotas nuo vakar) ir kiek įrašų, niekada kokio maisto ar kiek; kada paieška, brūkšninis kodas ar nuotrauka nieko nerado ar nepavyko (tik fiksuota priežasties rūšis); kada pakeičiate, ką valgote, arba savo mitybos akcentą, nustatymuose ar mitybos srityje (tik tai ir kur, ne ką); ir kada pakeičiate savo tikslą (tik tikslo rūšį, kūno tikslo rūšį ir tikslo vaizdo pavadinimą);
 - kada „iOS“ parodo Jums klausimą dėl pranešimų ar „Apple Health“, iš kurios programėlės vietos jis buvo užduotas (pavyzdžiui, sąrankos, nustatymų ar priminimo) ir, dėl pranešimų, ar jį leidote („iOS“ nepasako programėlėms, ar skaityti „Apple Health“ duomenis leista), kada
   įjungiate ar išjungiate priminimą ir kada pakeičiate programėlės kalbą (iš kurios į kurią);
@@ -209,6 +233,8 @@ Sąjungoje**. Programėlė siunčia jai nustatytą įvykių sąrašą:
   iš jų atidarote bakstelėdami — tik jo tipas, niekada ne jo tekstas; kito kūno analizės priminimas neskaičiuojamas.
   Nemokamo bandomojo laikotarpio metu taip pat kada vienas iš dviejų jo priminimų (pirmoji treniruotė, bandomojo
   laikotarpio pabaiga) buvo suplanuotas ar atidarytas ir kurią bandomojo laikotarpio dieną baigėte pirmąją treniruotę.
+  Fiksuoti tipai taip pat apima kasdienius pranešimus, kuriuos gaunate, jei po sąrankos neturite
+  prenumeratos, ir priminimą užregistruoti maistą.
 
 Programėlės viduje esanti „PostHog“ programinė įranga prie kiekvieno įvykio prideda ir įprastą
 techninę informaciją — pavyzdžiui, Jūsų įrenginio modelį, „iOS“ versiją, programėlės versiją,
@@ -230,7 +256,8 @@ siunčiamas tik kaip įvykių dalis: „Ranked“ nenustato jo kaip profilio sav
 identifikatoriaus, jokio amžiaus, lyties, ūgio ar kūno svorio, jokių „Apple Health“ duomenų,
 jokių nuotraukų, jokio kūno riebalų įvertinimo, jokių balų, kūno analizės stipriųjų pusių, dėmesio
 sričių ar pastabų, jokių valgių aprašymų, jokių mitybos įrašų ir jokių atskirų treniruočių įrašų (patvirtintas reitingo
-testas siunčia vieną skaičių, kurį jam įvedėte, kaip išvardyta pirmiau).
+testas siunčia vieną skaičių, kurį jam įvedėte, kaip išvardyta pirmiau). Apie Jūsų vardą „Ranked“
+siunčia tik tai, ar sąrankos metu jį nurodėte.
 
 **Kaip įvykiai grupuojami:** Jums pasirinkus dalytis naudojimo duomenimis, „PostHog“ sukuria
 nuolatinį atsitiktinį identifikatorių Jūsų įrenginyje ir pagal jį grupuoja įvykius. Jei taip pat
@@ -478,7 +505,8 @@ Kas vyksta su kūno analizės nuotraukomis:
   spragos), kaip ateinančių savaičių prognozę, kuri apskaičiuojama Jūsų telefone, ir palyginti su ankstesne Jūsų
   analize. Turint balus bent trims sritims, „Ranked“ stipriąsias puses ir dėmesio sritis Jūsų telefone paima iš balų:
   aukščiausią sritį ir dvi žemiausias. Sąrankos metu lygį patvirtinate arba pasirenkate kitą. Jei atsakyme sritys ar
-  pastabos nenurodytos aiškiai, „Ranked“ jų nerodo.
+  pastabos nenurodytos aiškiai, „Ranked“ jų nerodo. Skiltyje Body „Ranked“ taip pat rodo, kaip balai
+  ir bendra vertė pasikeitė nuo pirmosios Jūsų analizės; tai apskaičiuojama Jūsų telefone.
 - Rezultatas, įskaitant balus ir bendrą vertę, yra apytikslis dirbtinio intelekto įvertinimas pagal vieną ar dvi
   nuotraukas. Tai nėra matavimas, medicininis vertinimas ar diagnozė, o balai nevertina nei Jūsų išvaizdos, nei Jūsų
   sveikatos.
