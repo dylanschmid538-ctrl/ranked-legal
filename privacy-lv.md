@@ -8,7 +8,7 @@ permalink: /privacy/lv/
 
 # Privātuma politika · Calisthenics & Gym – Ranked
 
-**Pēdējoreiz atjaunināts: 2026-12-26**
+**Pēdējoreiz atjaunināts: 2027-01-02**
 
 Šī politika apraksta, ko Ranked vāc, kurp tas nonāk un ko Jūs varat ar to darīt.
 
@@ -20,19 +20,22 @@ Ranked pārvalda **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Šveice*
 ## 1. Īsumā
 
 **Jūsu vecums, augums un ķermeņa svars nekad neatstāj Jūsu ierīci.** Ranga formula tos izmanto
-Jūsu tālrunī. Tie netiek sūtīti ne mums, ne analītikas pakalpojumam. Arī Jūsu dzimums paliek Jūsu
+Jūsu tālrunī. Tie netiek sūtīti ne mums, ne analītikas pakalpojumam. Ja esat
+grupā, daļa no Jūsu ķermeņa svara var tikt ieskaitīta Jūsu paceltā svara kopsummā, ko Ranked
+nosūta; pats ķermeņa svars netiek sūtīts (§3.8). Arī Jūsu dzimums paliek Jūsu
 ierīcē, ja vien nesākat ķermeņa pārbaudi (“Body check”): tad tas tiek nosūtīts kopā ar tās
 fotoattēliem (§3.7). Arī Jūsu **Body values** (Ķermeņa vērtības) ieraksti, Jūsu ķermeņa pārbaužu rezultāti, Jūsu
 saglabātie fotoattēli (profila, sākuma un progresa fotoattēli, kā arī ķermeņa pārbaužu
 fotoattēli, ko izvēlaties paturēt), Jūsu uztura ieraksti un viss, ko Ranked nolasa no Apple Health
 (§2), paliek Jūsu ierīcē.
 
-Jūsu ierīci var atstāt septiņi datu veidi:
+Jūsu ierīci var atstāt astoņi datu veidi:
 
 1. **Lietojuma statistika**, tikai tad, ja izvēlaties to kopīgot. Kopīgošana ir izslēgta, ja to
    neizvēlaties, un Jūs varat savu izvēli jebkurā brīdī atsaukt (§3.1).
-2. **Pirkuma dati**, lai varētu pārbaudīt App Store abonementu, un izvēles, ko veicat atbalstā
-   saistībā ar abonementu, ja to atverat. Maksājumu apstrādā Apple; Jūsu maksājumu datus mēs nekad
+2. **Pirkuma dati**, lai varētu pārbaudīt App Store abonementu, izvēles, ko veicat atbalstā
+   saistībā ar abonementu, ja to atverat, un trīs ziņas par divu iestatīšanas un pirkuma ekrāna versiju
+   testu. Maksājumu apstrādā Apple; Jūsu maksājumu datus mēs nekad
    neredzam (§3.2).
 3. **Atsauksmju un atbalsta ziņojumi**, tikai tad, ja izvēlaties tādu nosūtīt. Ar piekrišanu varat
    arī norādīt e-pasta adresi vai tālruņa numuru, lai saņemtu atbildi (§3.3).
@@ -46,6 +49,8 @@ Jūsu ierīci var atstāt septiņi datu veidi:
    Jūsu dzimumu, ja to norādījāt, tikai tad, ja iestatīšanas laikā vai lietotnē sākat ķermeņa
    pārbaudi un uzņemat vai izvēlaties fotoattēlus; lapa to paskaidro pirms Jūsu pirmās pārbaudes
    (§3.7).
+8. **Vārds un treniņu vērtības grupām**, tikai tad, ja izveidojat grupu vai pievienojaties tai, lai
+   salīdzinātu sevi ar draugiem (§3.8).
 
 Ranked neseko Jums citās lietotnēs vai tīmekļa vietnēs un nerāda reklāmas. Tas nolasa datus no
 Apple Health tikai pēc tam, kad Jūs to esat pieprasījuši, un nekā Health neraksta (§2.1). Tas
@@ -56,7 +61,8 @@ izmanto kameru tikai tad, kad skenējat svītrkodu, uzņemat progresa fotoattēl
 
 ## 2. Kas paliek Jūsu ierīcē
 
-Glabājas lietotnes pašas datubāzē Jūsu tālrunī un nekad netiek pārsūtīts:
+Glabājas lietotnes pašas datubāzē Jūsu tālrunī un netiek pārsūtīts, izņemot gadījumus, kad šajā sadaļā
+tas ir norādīts:
 
 - Katrs treniņš, piegājiens, atkārtojums, noturējums un papildu svars, ko reģistrējat (vingrinājumos
   ar svariem – svars, ko ceļat)
@@ -65,7 +71,8 @@ Glabājas lietotnes pašas datubāzē Jūsu tālrunī un nekad netiek pārsūtī
   kā arī Jūsu atbildes spēka testā (vingrinājums, svars un atkārtojumi)
 - Jūsu ķermeņa mēri (vecums, dzimums, augums, ķermeņa svars), neatkarīgi no tā, vai tos ievadījāt
   paši vai pārņēmāt no Apple Health (§2.1). Tikai Jūsu dzimumu var nosūtīt, kopā ar ķermeņa
-  pārbaudes fotoattēliem (§3.7).
+  pārbaudes fotoattēliem (§3.7); par
+  Jūsu ķermeņa svara daļu paceltajā svarā skatīt §3.8.
 - Jūsu mērķis, ieskaitot sākuma un mērķa ķermeņa tauku līmeni un aktivitātes līmeni, ko izvēlējāties.
   Ja sākuma līmeni pārņēmāt no ķermeņa pārbaudes, mērķī ir līmenis, ko apstiprinājāt; pašas
   pārbaudes rezultāts tiek glabāts, kā aprakstīts tālāk.
@@ -79,6 +86,10 @@ Glabājas lietotnes pašas datubāzē Jūsu tālrunī un nekad netiek pārsūtī
   enerģijas no Apple Health (§2.1).
 - Jūsu treniņu piezīmes
 
+Ja esat grupā, Ranked nosūta vērtības, ko tas Jūsu tālrunī aprēķina no Jūsu treniņiem un Jūsu plāna,
+piemēram, Jūsu treniņu skaitu un pacelto svaru kā kopsummu. Atsevišķi treniņi, vingrinājumi,
+piegājieni un piezīmes netiek sūtīti arī tad (§3.8).
+
 Lietotne šo datubāzi neizslēdz no Jūsu ierīces rezerves kopijas. Ja izmantojat iCloud Backup
 (iCloud rezerves kopiju) vai kopiju datorā, Jūsu treniņu, ķermeņa vērtību un uztura dati ir
 tās daļa un atgriežas, veicot atjaunošanu — saskaņā ar Apple noteikumiem, nevis mūsu.
@@ -88,7 +99,9 @@ fotoattēli, ko izvēlaties paturēt, un Jūsu ķermeņa pārbaužu rezultāti (
 diapazons, ķermeņa tauku līmenis, stiprās puses un fokusa jomas, punkti pa reģioniem un kopējā vērtība, kā arī Jūsu treniņu rangs un Power
 Level tajā brīdī) tiek glabāti atsevišķi no šīs datubāzes, tikai šajā ierīcē: ar iOS stingrāko
 failu aizsardzību (nolasāmi tikai tad, kad ierīce ir atbloķēta), izslēgti no iCloud un datora
-rezerves kopijām un nekad netiek sinhronizēti vai augšupielādēti. Katrs fotoattēls tiek pārkodēts
+rezerves kopijām un nekad netiek sinhronizēti vai augšupielādēti. Vārdam ir viens izņēmums: ja
+izveidojat grupu vai pievienojaties tai, Ranked nosūta vārdu, ko tai apstiprināt; tiek ierosināts
+iestatīšanā norādītais vārds (§3.8). Katrs fotoattēls tiek pārkodēts
 saglabāšanas brīdī, tāpēc oriģināla atrašanās vieta un citi metadati netiek saglabāti. Tā kā tie nav
 rezerves kopijā, šie fotoattēli un rezultāti neatgriežas, kad atjaunojat vai pārceļat uz jaunu
 ierīci. Vārds, ko ierakstāt iestatīšanas laikā, vispirms glabājas kopā ar pārējām iestatīšanas
@@ -115,6 +128,7 @@ skaitu, ilgumu un Jūsu rangu. Arī šo Live Activity lietotne izveido Jūsu tā
 pakalpojuma, un nekas par to ierīci neatstāj.
 
 Lietotnes dzēšana izdzēš to visu no ierīces. Mēs to atjaunot nevaram, jo mums tā nekad nav bijusi.
+Grupu datiem serverī piemēro §7 minētos termiņus.
 
 ### 2.1 Apple Health (tikai lasīšana)
 
@@ -143,7 +157,8 @@ un tas neraksta neko Apple Health.
   un lietotnes dzēšana tās noņem.
 
 Ranked nesūta nekādus Apple Health datus ne mums, ne analītikas pakalpojumam, ne nevienam citam,
-un neglabā tos iCloud. Piekļuvi varat jebkurā brīdī atsaukt lietotnē Veselība (Health app)
+un neglabā tos iCloud. Ir viens netiešs izņēmums: ja savu svaru pārņēmāt no Apple Health un esat grupā, daļa no tā var tikt
+ieskaitīta Jūsu paceltā svara kopsummā, ko Ranked nosūta (§3.8). Piekļuvi varat jebkurā brīdī atsaukt lietotnē Veselība (Health app)
 (Profils (Profile) ▸ Lietotnes (Apps) ▸ Ranked), un nolasīšanu varat izslēgt sadaļā Settings ▸ Apple Health un, attiecībā uz aktīvo enerģiju, ar **Count burned calories**.
 
 ### 2.2 Kamera
@@ -231,10 +246,17 @@ tiek lietota. Lietotne tam sūta fiksētu notikumu sarakstu:
   pārbaudi netiek skaitīts. Bezmaksas izmēģinājuma laikā arī tad, kad kāds no tā diviem atgādinājumiem (pirmais treniņš,
   izmēģinājuma beigas) tika ieplānots vai atvērts, un kurā izmēģinājuma dienā pabeidzāt savu pirmo
   treniņu. Fiksētie veidi ietver arī ikdienas ziņojumus, ko saņemat, ja pēc iestatīšanas Jums nav
-  abonementa, un atgādinājumu reģistrēt ēdienu.
+  abonementa, un atgādinājumu reģistrēt ēdienu;
+- kad lietotne pēc treniņa parāda Jums jaunu figūru par pacelto svaru: tikai to, kura figūra tā ir
+  (tās nosaukums un numurs kolekcijā), nekad ne Jūsu pacelto svaru. Katra figūra apzīmē noteiktu
+  svaru, ko kopumā esat sasnieguši;
+- kā izmantojat grupas (§3.8): kad izveidojat grupu, kad pievienojaties grupai (tikai tas, vai ar
+  ierakstītu kodu vai caur uzaicinājuma saiti), kad atverat grupu (tikai tas, cik tajā ir dalībnieku)
+  un kad atverat tiešo salīdzinājumu ar kādu dalībnieku — nekad ne vārds, ne kods, ne tas, kura grupa
+  tā ir, un ne kāda vērtība no tās.
 
 PostHog programmatūra lietotnē katram notikumam pievieno arī standarta tehnisko informāciju —
-piemēram, Jūsu ierīces modeli, iOS versiju, lietotnes versiju, valodu un laika joslu. Lietotne pievieno valodu, ko izvēlējāties Ranked, to, vai tā tika instalēta no App Store vai testa versijas, un to, kura iestatīšanas versija Jums tika piešķirta (divu iestatīšanas secību tests). PostHog programmatūra pati neko nereģistrē: tās automātiskā pieskārienu, ekrānu un lietotnes palaišanas reižu reģistrēšana, tostarp atkārtotu pieskārienu vienā un tajā pašā vietā noteikšana (“rage clicks”), ir izslēgta. Iepriekš uzskaitītos notikumus, un tikai tos, sūta pati lietotne.
+piemēram, Jūsu ierīces modeli, iOS versiju, lietotnes versiju, valodu un laika joslu. Lietotne pievieno valodu, ko izvēlējāties Ranked, to, vai tā tika instalēta no App Store vai testa versijas, to, kura no divām atšķirīgām iestatīšanas versijām Jums tika piešķirta un vai tas notika pēc nejaušības principa, un, kad esat redzējuši pirkuma ekrānu, – kura tā versija (A vai B) Jums tika piešķirta (§3.2 aprakstītais tests). PostHog programmatūra pati neko nereģistrē: tās automātiskā pieskārienu, ekrānu un lietotnes palaišanas reižu reģistrēšana, tostarp atkārtotu pieskārienu vienā un tajā pašā vietā noteikšana (“rage clicks”), ir izslēgta. Iepriekš uzskaitītos notikumus, un tikai tos, sūta pati lietotne.
 
 **Aptuvena atrašanās vieta:** Tāpat kā jebkurš interneta pakalpojums, PostHog saņem katra
 pieprasījuma IP adresi. PostHog no tās iegūst aptuvenu atrašanās vietu — valsti, reģionu un
@@ -251,7 +273,7 @@ sūtīta tikai kā notikumu daļa: Ranked to neiestata kā profila īpašību pa
 identifikatora, nav vecuma, dzimuma, auguma vai ķermeņa svara, nav Apple Health datu, nav
 fotoattēlu, nav ķermeņa tauku aplēses, nav punktu, stipro pušu, fokusa jomu vai piezīmju no ķermeņa pārbaudes, nav
 ēdienreižu aprakstu, nav uztura ierakstu un nav atsevišķu treniņu ierakstu (apstiprināts ranga tests nosūta vienu skaitli,
-ko tam ievadījāt, kā uzskaitīts iepriekš). Par Jūsu vārdu Ranked nosūta tikai to, vai iestatīšanas
+ko tam ievadījāt, kā uzskaitīts iepriekš). Par Jūsu vārdu Ranked nosūta PostHog tikai to, vai iestatīšanas
 laikā to norādījāt.
 
 **Kā notikumi tiek grupēti:** Pēc tam, kad izvēlaties kopīgot lietojuma datus, PostHog Jūsu
@@ -284,6 +306,15 @@ sākās un kad beidzas — kopā ar standarta tehnisko informāciju, piemēram, 
 lietotnes versiju. Jūsu instalāciju tas atpazīst pēc nejauša identifikatora, ko pats izveido un
 saglabā Jūsu ierīcē. Mēs nenododam RevenueCat Jūsu vārdu, Jūsu e-pasta adresi vai jebkādu citu
 identitāti, un, tā kā Ranked nav kontu, nav ko nodot.
+
+Lai uzzinātu, kura no divām iestatīšanas un pirkuma ekrāna versijām ir vieglāk saprotama un biežāk
+noved līdz abonementam, mēs pakalpojumā RevenueCat ar šo nejaušo identifikatoru glabājam trīs ziņas:
+kura iestatīšanas versija ir piešķirta Jūsu instalācijai, vai tā piešķirta pēc nejaušības principa un
+kura pirkuma ekrāna versija (A vai B) ir piešķirta Jums. Tās nesatur ne Jūsu vārdu, ne Jūsu atbildes.
+Ranked tās nosūta neatkarīgi no tā, vai kopīgojat lietojuma statistiku. Tās tiek glabātas kopā ar
+Jūsu pirkuma datiem pakalpojumā RevenueCat (§7); *Delete local training data* tās tur neizdzēš.
+Juridiskais pamats ir mūsu leģitīmā interese uzlabot lietotni (VDAR 6. panta 1. punkta f)
+apakšpunkts).
 
 Kad pieskaraties **Restore purchases** (Atjaunot pirkumus), lietotne pajautā Apple par pirkumiem,
 kas veikti ar ierīcē pieteikto Apple kontu, un rezultātu tādā pašā veidā nodod RevenueCat.
@@ -533,14 +564,68 @@ fokusa jomas un piezīmes netiek sūtīti PostHog vai RevenueCat. Ja kopīgojat 
 ķermeņa pārbaudi uzzina tikai to, ko izvēlējāties iestatīšanas lapā, kā iestatījāt savu ķermeņa
 tauku līmeni, kad ķermeņa pārbaude tiek sākta, pabeigta (un vai tā deva punktus, nevis paši punkti), nevarēja tikt pabeigta vai tiek dzēsta (§3.1) un, tāpat kā par jebkuru lietotnes daļu, kurus tās ekrānus atverat.
 
+### 3.8 Salīdzināšana ar draugiem: grupas (Supabase)
+
+Sadaļā **Friends** (Draugi) varat izveidot nelielu grupu vai pievienoties tai ar uzaicinājuma kodu un
+salīdzināt savus treniņus ar pārējo dalībnieku treniņiem. Tas nav obligāti: kamēr neizveidojat grupu
+un nepievienojaties tai, Ranked tās vajadzībām neko nesūta. Grupā ir ne vairāk kā desmit dalībnieku,
+un Jūs varat būt ne vairāk kā trijās grupās. Vienīgais mērķis ir salīdzināšana grupas ietvaros.
+
+- **Anonīms lietotāja ID.** Kad izveidojat grupu vai pievienojaties tai, lietotne anonīmi pierakstās
+  **Supabase** ar nejaušu lietotāja ID, kas paredzēts tikai grupām un ir atsevišķs no ēdienreizēm
+  (§3.6) un ķermeņa pārbaudei (§3.7) paredzētajiem. Jums nav vajadzīgs ne konts, ne e-pasta adrese.
+  Lietotne arī izveido nejaušu atslēgu, ar kuru tā var atgūt Jūsu vietu, ja pieteikšanās tiek
+  zaudēta; serveris glabā tikai tās jaucējvērtību. Pieteikšanās un atslēga tiek glabātas iPhone
+  atslēgu saišķī (keychain) un var tur palikt arī pēc lietotnes dzēšanas.
+- **Kas tiek glabāts serverī.** Par grupu: tās nosaukums, uzaicinājuma kods, kad tā izveidota un kas
+  to vada. Par Jums: vārds, ko ierakstāt grupai, Jūsu ranga burts, kad pievienojāties un aptuveni kad
+  lietotne pēdējoreiz nosūtīja vērtības. Papildus tam tiek glabātas vērtības par pašreizējo nedēļu,
+  iepriekšējo nedēļu, pašreizējo mēnesi un visu laiku: izpildīto un ieplānoto treniņu skaits, Jūsu
+  sērija, Jūsu Power Level izmaiņa, jauno rekordu skaits un paceltais svars kilogramos; par nedēļām
+  arī, kurās dienās trenējāties un kuras dienas bija ieplānotas, izlaistas vai atpūtas dienas. Jūsu
+  vārds grupai un Jūsu grupu nosaukumi tiek glabāti arī lietotnes iestatījumos Jūsu tālrunī, kas ir
+  daļa no Jūsu ierīces rezerves kopijas.
+- **Kas netiek sūtīts.** Jūsu ķermeņa svars, fotoattēli, uztura ieraksti, Jūsu **Body values**
+  (Ķermeņa vērtības) un atsevišķi treniņu ieraksti netiek sūtīti. Pacelto svaru lietotne aprēķina Jūsu
+  tālrunī un nosūta tikai kopsummu par katru periodu. Vingrinājumos ar savu ķermeņa svaru tajā par
+  katru atkārtojumu tiek ieskaitīta daļa no Jūsu ķermeņa svara. Tāpēc kāds, kas zina Jūsu
+  vingrinājumus un atkārtojumus, no kopsummas varētu aptuveni secināt Jūsu ķermeņa svaru.
+- **Kas to redz.** Jūsu grupu dalībnieki redz Jūsu vārdu, Jūsu rangu un šīs vērtības. Pievienoties var
+  ikviens, kam ir uzaicinājuma kods, kamēr grupā ir vieta. Persona, kas vada grupu, var noņemt
+  dalībniekus un izveidot jaunu kodu. Uzaicinājums vai nedēļas rezultāts, kurā var būt dalībnieku
+  vārdi, atstāj tālruni tikai caur iOS kopīgošanas lapu, uz vietu, ko izvēlas persona, kas kopīgo.
+  **Report group** (Ziņot par grupu) sadaļā **Manage group** (Pārvaldīt grupu) atver veidlapu
+  ziņojumiem mums (§3.3). Ja tajā nav saglabāta melnraksta, lietotne kā pirmo rindu ieraksta grupas
+  nosaukumu un uzaicinājuma kodu; šo rindu varat mainīt, un tā tiek nosūtīta tikai tad, kad nosūtāt
+  ziņojumu.
+- **Kad tiek sūtīts.** Kad izveidojat grupu vai pievienojaties tai, kad atverat vai atsvaidzināt grupas
+  lapu, kad tajā maināt savu vārdu un pēc pabeigta tiešsaistes treniņa; treniņu vērtības tikai tad,
+  kamēr esat vismaz vienā grupā. Sākuma lapa ielādē Jūsu grupu stāvokli, nenosūtot treniņu vērtības.
+- **Aizsardzība pret kodu minēšanu.** Kad kāds ievada kodu, kas nepieder nevienai grupai, Supabase
+  saglabā anonīmo lietotāja ID un šī neveiksmīgā pievienošanās mēģinājuma laiku, lai ierobežotu
+  mēģinājumu skaitu. Ikdienas palaide dzēš šos ierakstus, tiklīdz tie ir vecāki par 1 dienu.
+- **Ceļš un vieta.** Pieprasījumi vispirms nonāk **Cloudflare** tīklā; Supabase datubāze atrodas
+  **Frankfurtē, Vācijā (ES)**. Tas, ko Supabase glabā kopā ar anonīmo pieteikšanos (IP adresi un
+  lietotāja aģentu), un tas, ka tā platforma glabā pieprasījumu tehniskos žurnālus, aprakstīts §3.6 un
+  attiecas arī uz šo. Grupu dati netiek sūtīti Anthropic, PostHog vai RevenueCat; PostHog uzzina tikai
+  to, kas par grupām uzskaitīts §3.1, un tikai tad, ja kopīgojat lietojuma statistiku.
+- **Cik ilgi tas tiek glabāts.** Kad izstājaties no grupas, tiekat no tās noņemts vai grupa tiek
+  dzēsta, Jūsu dati no tās pazūd nekavējoties. Ja tā bija Jūsu pēdējā grupa, serveris nekavējoties
+  izdzēš arī visas Jūsu grupu vērtības un anonīmo lietotāja ID. Ja lietotne vairs nenosūta vērtības,
+  serveris izdzēš Jūsu grupu datus un ID ne vēlāk kā 92 dienas pēc pēdējās vērtību nosūtīšanas.
+  Nedēļas vērtības tiek dzēstas, tiklīdz nedēļas sākums ir senāks par 21 dienu, mēneša vērtības —
+  tiklīdz mēneša sākums ir senāks par 62 dienām. Grupa bez dalībniekiem tiek dzēsta. Vairāk par to
+  teikts §7.
+
 ---
 
 ## 4. Ko Ranked nedara
 
 - **Nekādu lietotnes kontu.** Jūs nekad neizveidojat kontu un nepiesakāties. Ja piekrītat, PostHog
   glabā pseidonīmu lietojuma profilu; ēdienreizes fotoattēliem un ēdienreižu aprakstiem un
-  atsevišķi ķermeņa pārbaudei Supabase glabā anonīmu nejaušu lietotāja ID (§3.6, §3.7). Ranked
-  neglabā kontu ar Jūsu vārdu vai kontaktinformāciju.
+  atsevišķi ķermeņa pārbaudei un grupām Supabase glabā pa anonīmam nejaušam lietotāja ID (§3.6, §3.7,
+  §3.8). Vārds, ko ierakstāt grupai, pieder grupu ID. Ranked neglabā kontu ar Jūsu
+  kontaktinformāciju.
 - **Nekāda rakstīšana Apple Health.** Ranked tikai nolasa §2.1 uzskaitītos datus, tikai pēc Jūsu
   pieprasījuma, un neglabā nevienu no miega un sirds vērtībām.
 - **Nekāda Jūsu saglabāto fotoattēlu augšupielāde.** Jūsu profila, sākuma un progresa fotoattēli
@@ -568,12 +653,14 @@ tauku līmeni, kad ķermeņa pārbaude tiek sākta, pabeigta (un vai tā deva pu
 | Kas | Pamats |
 |---|---|
 | Pirkumi, abonementa pārbaude un atbalsts saistībā ar abonementu (§3.2) | Līguma izpilde |
+| Divu iestatīšanas un pirkuma ekrāna versiju salīdzinājums pakalpojumā RevenueCat (§3.2) | Mūsu leģitīmā interese uzlabot lietotni (VDAR 6. panta 1. punkta f) apakšpunkts) |
 | Lietojuma statistika (§3.1) | Jūsu piekrišana, ko varat jebkurā brīdī atsaukt Settings (Iestatījumos), skatīt §8 |
 | Svītrkoda meklēšana un produktu meklēšana (§3.5) | Līguma izpilde: meklēšana, ko Jūs pieprasāt |
-| Apple Health dati (§2.1) | Jūsu piekrišana, ko sniedzat iOS atļaujā un ko tur varat jebkurā brīdī atsaukt. Dati tiek apstrādāti tikai Jūsu ierīcē. |
+| Apple Health dati (§2.1) | Jūsu piekrišana, ko sniedzat iOS atļaujā un ko tur varat jebkurā brīdī atsaukt. Dati tiek apstrādāti tikai Jūsu ierīcē; par pārņemta ķermeņa svara daļu paceltajā svarā skatīt §3.8. |
 | Kamera (§2.2) | Jūsu pieprasījums: kameru palaižat paši un atļaujat iOS. Svītrkoda attēls tiek apstrādāts tikai Jūsu ierīcē. |
 | Ēdienreizes fotoattēls un ēdienreizes apraksts (§3.6) | Jūsu piekrišana, ko sniedzat pirms pirmā fotoattēla un ko varat jebkurā brīdī atsaukt Settings (Iestatījumos), skatīt §8 |
 | Ķermeņa pārbaude: ķermeņa tauku aplēse no fotoattēliem (§3.7) | Jūsu nepārprotama piekrišana, ko sniedzat ar **Send photos to Claude** (Sūtīt fotoattēlus Claude) pirms jebkuru fotoattēlu nosūtīšanas: iestatīšanas laikā jautājumā pirms tiek atvērta kamera vai Jūsu bibliotēka; lietotnē lapā pirms Jūsu pirmās pārbaudes (ja vien tā nav sniegta jau iestatīšanas laikā). Jūs to varat jebkurā laikā atsaukt Settings (iestatījumos), skat. §8. Tā kā fotoattēli, aplēse, punkti, stiprās puses un fokusa jomas un treniņa piezīmes attiecas uz Jūsu ķermeni, mēs tos uzskatām par datiem par veselību: VDAR 9. panta 2. punkta a) apakšpunkts; saskaņā ar revDSG kā sensitīvus personas datus (revDSG 6. panta 7. punkta a) apakšpunkts). |
+| Salīdzināšana ar draugiem: grupas (§3.8) | Līguma izpilde (VDAR 6. panta 1. punkta b) apakšpunkts): salīdzināšana grupā, ko izveidojat vai kurai pievienojaties |
 
 **Šeit piemēro divas tiesību sistēmas, ne vienu.** Ranked tiek pārvaldīta no Šveices, tāpēc šo
 apstrādi regulē pārskatītais Šveices federālais datu aizsardzības likums (**revDSG**, spēkā kopš
@@ -594,9 +681,9 @@ pantiem.
 - **Supabase, Inc.** atrodas Amerikas Savienotajās Valstīs. Tā darbina servera funkcijas
   ēdienreižu fotoattēliem un ēdienreižu aprakstiem (§3.6) un ķermeņa pārbaudei (§3.7) savā
   reģionā Frankfurtē, Vācijā (ES); datubāze ar skaitītājiem un anonīmajiem lietotāju ID arī
-  atrodas Frankfurtē.
+  atrodas Frankfurtē, tāpat kā grupu dati (§3.8).
 - **Cloudflare** ir vieta, kur vispirms nonāk katrs pieprasījums Supabase; tas nodod pieprasījumu
-  tālāk Supabase (§3.6, §3.7).
+  tālāk Supabase (§3.6, §3.7, §3.8).
 - **Anthropic** analizē ēdienreižu fotoattēlus un ēdienreižu aprakstus (§3.6) un ķermeņa
   pārbaudes fotoattēlus kopā ar tiem nosūtīto dzimumu (§3.7), ko tā saņem no Supabase Frankfurtes
   reģiona. Mūsu līgumpartneris ir Anthropic Ireland, Limited; apstrāde notiek uzņēmumā Anthropic,
@@ -639,7 +726,15 @@ kas aprakstīts §2 un §3.7. Pakalpojumā Supabase automātiska palaide reizi d
   ēdienreizes fotoattēla vai ēdienreizes apraksta; anonīmais lietotāja ID, kas nekad nav
   nosūtījis nevienu no tiem, tiek dzēsts 90 līdz 91 dienu pēc tā izveides;
 - anonīmo lietotāja ID ķermeņa pārbaudei kopā ar tā pieteikšanās reizēm un skaitītājiem 90
-  līdz 91 dienu pēc tā izveides. Nākamā ķermeņa pārbaude tad pierakstās ar jaunu ID.
+  līdz 91 dienu pēc tā izveides. Nākamā ķermeņa pārbaude tad pierakstās ar jaunu ID;
+- attiecībā uz grupām (§3.8): Jūsu dalības, visas Jūsu grupu vērtības un anonīmo lietotāja ID kopā ar tā
+  pieteikšanās reizēm ne vēlāk kā 92 dienas pēc tam, kad lietotne pēdējoreiz nosūtīja vērtības; nedēļas
+  vērtības, tiklīdz nedēļas sākums ir senāks par 21 dienu; mēneša vērtības, tiklīdz mēneša sākums ir
+  senāks par 62 dienām; neveiksmīgos pievienošanās mēģinājumus, tiklīdz tie ir vecāki par 1 dienu; un
+  anonīmo lietotāja ID, kas nav nevienā grupā, piemēram, pēc nepareiza koda, 90 līdz 91 dienu pēc tā
+  izveides. Visa laika vērtības saglabājas, kamēr esat kādā grupā, bet ne ilgāk par iepriekš minēto 92 dienu termiņu. Ja izstājaties no savas pēdējās
+  grupas, tiekat no tās noņemts vai tā tiek dzēsta, serveris Jūsu grupu datus un ID izdzēš
+  nekavējoties, ne tikai ar ikdienas palaidi. Vēl neizdzēsts pievienošanās mēģinājums tad paliek bez ID.
 
 Šie termiņi paredz, ka ikdienas palaide izdodas; ja kāda neizdodas, nākamā palaide izdzēš to, kam
 pienācis laiks. Ja izvēlaties *Delete local training data*, Ranked mēģina anonīmo lietotāja ID
@@ -686,6 +781,10 @@ Jūs varat jebkurā brīdī:
   **No** (Nē). Jūsu piekrišana tiek atzīmēta tikai Jūsu tālrunī; *Delete local training data* to
   noņem, un tad Ranked pirms nākamās pārbaudes jautā vēlreiz. Lietotnē varat izdzēst ķermeņa
   pārbaudi, kas izdzēš arī tās rezultātu un paturētos fotoattēlus, vai noņemt tikai tās fotoattēlus.
+- **Izstāties no grupas** vai mainīt savu vārdu tajā grupas lapā sadaļā **Manage group** (Pārvaldīt
+  grupu). Tad Jūsu dati no šīs grupas pazūd nekavējoties; ja tā bija Jūsu pēdējā grupa, serveris
+  izdzēš visus Jūsu grupu datus (§3.8). Ja vadāt grupu, tur varat to arī dzēst visiem; ja tikai no tās
+  izstājaties, turpmāk to vada dalībnieks, kurš tajā ir visilgāk.
 - **Apturēt piekļuvi Apple Health** sadaļā Settings ▸ Apple Health vai lietotnē Veselība
   (Health) (§2.1) un **apturēt piekļuvi kamerai** iOS iestatījumos.
 - **Dzēst vietējos treniņu datus** sadaļā Settings ▸ Account and data ▸ *Delete local training data*, vai izdzēst lietotni. Tas noņem lietotnes vietējos ierakstus, ieskaitot Jūsu ķermeņa rādītājus, **Body values** (Ķermeņa vērtības) ierakstus, Jūsu ķermeņa pārbaužu rezultātus, uztura ierakstus, produktu
@@ -697,7 +796,13 @@ Jūs varat jebkurā brīdī:
   nav tīkla savienojuma, piemēro §7 minētos termiņus. Anonīmais lietotāja ID ķermeņa
   pārbaudei netiek dzēsts nekavējoties; tas tiek dzēsts pēc §7 minētā termiņa. Ja izdzēšat
   tikai lietotni, abi anonīmie lietotāju ID pakalpojumā Supabase tiek dzēsti pēc §7 minētajiem
-  termiņiem.
+  termiņiem. Ja esat grupās, *Delete local training data* nekavējoties aptur sūtīšanu un pieprasa
+  serverim izdzēst Jūsu dalības, grupu vērtības un grupām paredzēto anonīmo lietotāja ID; ja tas
+  neizdodas, piemēram, bez tīkla savienojuma, Ranked mēģina vēlreiz katrā lietotnes palaišanas reizē.
+  Grupām paredzētā pieteikšanās un tās atslēga tiek noņemtas no ierīces, tiklīdz serveris ir
+  apstiprinājis dzēšanu vai vairs nepieņem pieteikšanos.
+  Ja serveris vairs nepieņem pieteikšanos vai ja izdzēšat tikai lietotni, grupu datiem piemēro §7
+  minētos termiņus.
 - **Pajautāt mums par datiem, kas jau nosūtīti PostHog.** Ranked nav lietotnes lietotāja konta,
   taču neobligātā stabilā pirkuma atsauce var sasaistīt notikumus ar to pašu abonementu.
   Aptuvens datums vai ierīces modelis vien var neļaut mums droši identificēt Jūsu profilu.

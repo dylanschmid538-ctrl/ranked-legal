@@ -7,7 +7,7 @@ permalink: /terms/lt/
 
 # Naudojimo sąlygos · Calisthenics & Gym – Ranked
 
-**Paskutinį kartą atnaujinta: 2026 m. gruodžio 26 d.**
+**Paskutinį kartą atnaujinta: 2027 m. sausio 2 d.**
 
 „Ranked“ valdo **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Šveicarija**, kontaktai **dylan.schmid538@gmail.com**.
 
@@ -25,8 +25,10 @@ taip pat leidžia registruoti, ką valgote, pagal kalorijų ir baltymų orientyr
 metų ar daugiau ir Jūs taip nusprendžiate, iš nuotraukų įvertina Jūsų kūno riebalus ir kūno sritis
 (kūno analizė, „body check“).
 
-„Ranked“ neturi paskyros ir prisijungimo ir nelygina Jūsų su kitais naudotojais. Jūsų treniruočių
-istorija lieka Jūsų telefone. Kas gali palikti Jūsų įrenginį ir kada, nurodyta
+„Ranked“ neturi paskyros ir prisijungimo ir nelygina Jūsų su kitais naudotojais, nebent
+nuspręstumėte sukurti grupę arba prie jos prisijungti: tada jos nariai mato Jūsų vardą grupėje, Jūsų
+reitingą ir apibendrintas treniruočių reikšmes (Privatumo politika, §3.8). Išskyrus šias reikšmes,
+Jūsų treniruočių istorija lieka Jūsų telefone. Kas gali palikti Jūsų įrenginį ir kada, nurodyta
 [Privatumo politikoje](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/lt/).
 
 **„Ranked“ nėra treneris, kineziterapeutas, dietologas ar gydytojas**, ir jokia jos turinio dalis
@@ -52,7 +54,9 @@ nesinaudokite. Kūno analizė su nuotraukomis ir Jūsų poreikių nesiekiantis k
 tik nuo **18** metų.
 
 „Ranked“ neturi naudotojų paskyrų, ir Jūs neprisijungiate. Jūsų pridėtas vardas ar profilio nuotrauka
-lieka Jūsų įrenginyje. Jūs atsakote už įrenginį, kuriame veikia programėlė, ir už tai, kas jame
+lieka Jūsų įrenginyje. Išimtis: jei sukuriate grupę arba prie jos prisijungiate, vardas, kurį ten
+naudojate, siunčiamas į mūsų serverį; programėlė tam pasiūlo Jūsų vardą, ir Jūs galite jį pakeisti
+(Privatumo politika, §3.8). Jūs atsakote už įrenginį, kuriame veikia programėlė, ir už tai, kas jame
 įvedama.
 
 ## 3. Prenumeratos ir pirkiniai
@@ -107,7 +111,7 @@ neužsitarnavote, tik verčia jį Jums meluoti. Įveskite tai, ką iš tikrųjų
 ## 7. Turinys ir nuosavybė
 
 Programėlė, jos pratimų katalogas, jos progresijų struktūra ir jos reitingo sistema priklauso mums.
-Jūsų treniruočių duomenys priklauso Jums, lieka Jūsų įrenginyje, ir mes nepretenduojame į jokias
+Jūsų treniruočių duomenys priklauso Jums, lieka Jūsų įrenginyje (išskyrus neprivalomų grupių apibendrintas reikšmes, kurios yra mūsų serveryje; Privatumo politika, §3.8), ir mes nepretenduojame į jokias
 teises į juos.
 
 ## 8. Prieinamumas
@@ -117,7 +121,7 @@ panaikintos. Funkcijoms, kurios remiasi internetine paslauga, — maisto atpaži
 aprašymo, produktų ir brūkšninių kodų paieškai ir kūno analizei su nuotraukomis — reikia interneto
 ryšio, ir kartais jos gali būti neprieinamos; maisto atpažinimui ir kūno analizei taip pat taikomi
 dienos limitai. Mes galime nutraukti paslaugos teikimą, apie tai iš anksto per protingą terminą
-įspėję. Kadangi Jūsų treniruočių duomenys saugomi tik Jūsų įrenginyje, paslaugos nutraukimas jų iš
+įspėję. Kadangi Jūsų treniruočių duomenys saugomi tik Jūsų įrenginyje (išskyrus šias grupių reikšmes), paslaugos nutraukimas jų iš
 Jūsų neatima — tačiau nebepalaikoma programėlės versija su būsima „iOS“ versija gali nustoti
 veikti.
 

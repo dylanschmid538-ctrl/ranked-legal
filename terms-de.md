@@ -8,7 +8,7 @@ permalink: /terms/de/
 
 # Nutzungsbedingungen · Calisthenics & Gym – Ranked
 
-**Zuletzt aktualisiert: 26. Dezember 2026**
+**Zuletzt aktualisiert: 2. Januar 2027**
 
 Ranked wird betrieben von **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Schweiz**, Kontakt **dylan.schmid538@gmail.com**.
 
@@ -27,7 +27,9 @@ vergleichen. Wenn Sie 18 Jahre oder älter sind und es wünschen, schätzt Ranke
 und Ihre Körperbereiche aus Fotos (der «Körper-Check»).
 
 Ranked hat kein Konto und keine Anmeldung und vergleicht Sie nicht mit anderen Nutzerinnen und
-Nutzern. Ihr Trainingsverlauf bleibt auf Ihrem Telefon. Was Ihr Gerät verlassen kann und wann,
+Nutzern, ausser Sie erstellen freiwillig eine Gruppe oder treten einer bei: Dann sehen deren
+Mitglieder Ihren Namen in der Gruppe, Ihren Rang und zusammengefasste Trainingswerte
+(Datenschutzerklärung, §3.8). Abgesehen von diesen Werten bleibt Ihr Trainingsverlauf auf Ihrem Telefon. Was Ihr Gerät verlassen kann und wann,
 steht in der [Datenschutzerklärung](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/de/).
 
 **Ranked ist kein Coach, keine Physiotherapeutin, keine Ernährungsberaterin und keine Ärztin**, und
@@ -54,7 +56,9 @@ nicht. Der Körper-Check mit Fotos und ein Kalorienziel unter Ihrem Bedarf stehe
 Jahren zur Verfügung.
 
 Ranked hat keine Benutzerkonten, und Sie melden sich nicht an. Ein Vorname oder ein Profilfoto, das
-Sie hinzufügen, bleibt auf Ihrem Gerät. Sie sind für das Gerät verantwortlich, auf dem die App
+Sie hinzufügen, bleibt auf Ihrem Gerät. Ausnahme: Wenn Sie eine Gruppe erstellen oder ihr beitreten,
+wird der Name, den Sie dort verwenden, an unseren Server gesendet; die App schlägt dafür Ihren
+Vornamen vor, und Sie können ihn ändern (Datenschutzerklärung, §3.8). Sie sind für das Gerät verantwortlich, auf dem die App
 läuft, und für das, was dort eingegeben wird.
 
 ## 3. Abonnements und Käufe
@@ -111,7 +115,7 @@ lässt ihn Sie bloss anlügen. Geben Sie ein, was Sie tatsächlich getan haben.
 ## 7. Inhalte und Eigentum
 
 Die App, ihr Übungskatalog, ihre Progressionsstruktur und ihr Rangsystem gehören uns. Ihre
-Trainingsdaten gehören Ihnen, bleiben auf Ihrem Gerät, und wir beanspruchen keinerlei Rechte
+Trainingsdaten gehören Ihnen, bleiben auf Ihrem Gerät (ausser den zusammengefassten Werten freiwilliger Gruppen, die auf unserem Server liegen; Datenschutzerklärung, §3.8), und wir beanspruchen keinerlei Rechte
 daran.
 
 ## 8. Verfügbarkeit
@@ -122,7 +126,7 @@ Essen aus einem Foto oder einer Beschreibung, die Suche nach Produkten und Barco
 Körper-Check mit Fotos —, benötigen eine Internetverbindung und können zeitweise nicht verfügbar
 sein; für das Erkennen von Essen und den Körper-Check gelten zudem Tageslimits. Wir können den
 Dienst mit angemessener Vorankündigung beenden. Da
-Ihre Trainingsdaten nur auf Ihrem Gerät liegen, nimmt Ihnen das Ende des Dienstes sie nicht weg —
+Ihre Trainingsdaten (abgesehen von diesen Gruppenwerten) nur auf Ihrem Gerät liegen, nimmt Ihnen das Ende des Dienstes sie nicht weg —
 eine nicht mehr gepflegte Version der App kann aber mit einer künftigen iOS-Version aufhören zu
 funktionieren.
 

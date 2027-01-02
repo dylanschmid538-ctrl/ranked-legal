@@ -7,7 +7,7 @@ permalink: /privacy/
 
 # Privacy Policy · Calisthenics & Gym – Ranked
 
-**Last updated: 2026-12-26**
+**Last updated: 2027-01-02**
 
 This policy describes what Ranked collects, where it goes, and what you can do about it.
 
@@ -20,18 +20,21 @@ described here.
 ## 1. The short version
 
 **Your age, height and bodyweight never leave your device.** The rank formula uses them on your
-phone. They are not sent to us, and they are not sent to the analytics service. Your sex stays on
+phone. They are not sent to us, and they are not sent to the analytics service. If you are in a
+group, a share of your bodyweight can be counted in the total of your lifted weight that Ranked
+sends; the bodyweight itself is not sent (§3.8). Your sex stays on
 your device too, unless you start a body check: then it is sent together with its photos (§3.7).
 Your **Body values** entries, the results of your body checks, your saved photos (profile, start and
 progress photos, and the body check photos you choose to keep), your nutrition entries and
 everything Ranked reads from Apple Health (§2) also stay on your device.
 
-Seven kinds of data can leave your device:
+Eight kinds of data can leave your device:
 
 1. **Usage statistics**, only if you choose to share them. Sharing is off unless you choose it,
    and you can withdraw your choice at any time (§3.1).
-2. **Purchase data**, so the App Store subscription can be verified, and the choices you make in
-   the subscription help if you open it. Apple handles the payment; we never see your payment
+2. **Purchase data**, so the App Store subscription can be verified, the choices you make in
+   the subscription help if you open it, and three details of a test of two versions of the setup
+   and of the purchase screen. Apple handles the payment; we never see your payment
    details (§3.2).
 3. **Feedback and support messages**, only when you choose to send one. You may also give an
    email address or phone number with consent for a reply (§3.3).
@@ -43,6 +46,8 @@ Seven kinds of data can leave your device:
 7. **Body photos** — one from the front, and one from behind if you like — together with your sex
    if you gave it, only when you start a body check during setup or in the app and take or choose
    the photos; a page explains this before your first check (§3.7).
+8. **A name and training values for groups**, only when you create or join a group to compare
+   yourself with friends (§3.8).
 
 Ranked does not track you across other apps or websites and shows no advertising. It reads data
 from Apple Health only after you ask it to, and it writes nothing to Health (§2.1). It uses the
@@ -53,7 +58,8 @@ of a body check (§2.2).
 
 ## 2. What stays on your device
 
-Stored in the app's own database on your phone and never transmitted:
+Stored in the app's own database on your phone and not transmitted, except where this section says
+so:
 
 - Every workout, set, repetition, hold and added weight you log (for exercises with weights, the
   weight you lift)
@@ -61,7 +67,8 @@ Stored in the app's own database on your phone and never transmitted:
 - Your answers from setup, such as your goal, experience, equipment and training days, and your
   answers in the strength test (exercise, weight and repetitions)
 - Your body measurements (age, sex, height, bodyweight), whether you typed them or took them
-  from Apple Health (§2.1). Only your sex can be sent, with the photos of a body check (§3.7).
+  from Apple Health (§2.1). Only your sex can be sent, with the photos of a body check (§3.7); for
+  the share of your bodyweight in the lifted weight, see §3.8.
 - Your goal, including the starting and target body-fat level and activity level you chose. If
   you took the starting level from a body check, the goal holds the level you confirmed; the
   result of the check itself is kept as described below.
@@ -74,6 +81,10 @@ Stored in the app's own database on your phone and never transmitted:
   **Count burned calories**, the active energy from Apple Health (§2.1).
 - Your training notes
 
+If you are in a group, Ranked sends values that it calculates on your phone from your workouts and
+your plan, for example the number of your workouts and the lifted weight as a total. The individual
+workouts, exercises, sets and notes are not sent even then (§3.8).
+
 The app does not exclude this database from your device backup. If you use iCloud Backup or a
 computer backup, your training, body values and nutrition data are part of that backup and come
 back when you restore it — on Apple's terms, not ours.
@@ -84,7 +95,8 @@ level, the strengths and focus areas, the scores per region and the overall valu
 rank and Power Level at the time) are kept
 apart from that database, only on this device: with iOS's strongest file protection (readable only
 while the device is unlocked), excluded from iCloud and computer backups, and never synced or
-uploaded. Every photo is re-encoded when saved, so location and other metadata of the original are
+uploaded. There is one exception for the name: if you create or join a group, Ranked sends the name
+you confirm for it; the name from setup is suggested (§3.8). Every photo is re-encoded when saved, so location and other metadata of the original are
 not kept. Because they are not in a backup, these photos and results do not come back when you
 restore or move to a new device. The first name you type during setup is first kept with your other
 setup answers in the app's database, and so in a device backup too; once setup is finished and
@@ -112,7 +124,7 @@ session, the number of sets, the duration and your rank. The app creates this Li
 phone too, without a push service, and nothing about it leaves the device.
 
 Deleting the app deletes all of this from the device. We cannot recover it, because we never had
-it.
+it. For the group data on the server, the periods in §7 apply.
 
 ### 2.1 Apple Health (read only)
 
@@ -141,7 +153,9 @@ it writes nothing to Apple Health.
   deleting the app remove them.
 
 Ranked does not send any Apple Health data to us, to the analytics service or to anyone else,
-and does not store it in iCloud. You can withdraw access at any time in the Health app
+and does not store it in iCloud. There is one indirect exception: if you took your weight
+from Apple Health and are in a group, a share of it can be counted in the total of your lifted weight
+that Ranked sends (§3.8). You can withdraw access at any time in the Health app
 (Profile ▸ Apps ▸ Ranked), and you can switch off reading in Settings ▸ Apple Health and, for
 active energy, with **Count burned calories**.
 
@@ -231,10 +245,17 @@ sends it a fixed list of events:
   the reminder of the next body check is not counted. During a free trial, also when one of its two
   reminders (first training, end of the trial) was planned or opened, and on which day of the
   trial you finished your first training. The fixed kinds also include the daily messages you get if
-  you have no subscription after setup, and the reminder to log your food.
+  you have no subscription after setup, and the reminder to log your food;
+- when the app shows you a new figure for your lifted weight after a workout: only which figure (its
+  name and its number in the collection), never your lifted weight. Each figure stands for a fixed
+  weight that you have reached in total;
+- how you use groups (§3.8): when you create a group, when you join one (only whether with a typed
+  code or through an invite link), when you open a group (only how many members it has) and when you
+  open the direct comparison with a member — never a name, a code, which group it is or a value from
+  it.
 
 The PostHog software inside the app also attaches standard technical information to each event —
-such as your device model, iOS version, app version, language and time zone. The app adds the language you chose in Ranked, whether it was installed from the App Store or a test version, and which version of the setup you were assigned to (a test of two setup orders). The PostHog software records nothing on its own: its automatic recording of taps, screens and app starts, including the detection of repeated taps on the same spot ("rage clicks"), is turned off. The app itself sends the events listed above, and only those.
+such as your device model, iOS version, app version, language and time zone. The app adds the language you chose in Ranked, whether it was installed from the App Store or a test version, which of two different versions of the setup you were assigned to and whether it was assigned at random, and, once you have seen the purchase screen, which version of it (A or B) you were assigned (the test described in §3.2). The PostHog software records nothing on its own: its automatic recording of taps, screens and app starts, including the detection of repeated taps on the same spot ("rage clicks"), is turned off. The app itself sends the events listed above, and only those.
 
 **Approximate location:** Like any internet service, PostHog receives the IP address of each
 request. PostHog derives an approximate location from it — country, region and city, never your
@@ -251,7 +272,7 @@ a profile at PostHog. *Delete local training data* (§8) removes the stored answ
 identifier, no age, sex, height or bodyweight, no Apple Health data, no photos, no body-fat
 estimate, no scores, strengths, focus areas or notes from a body check, no meal descriptions, no
 nutrition entries and no individual workout entries (a confirmed rank test sends the one number
-you typed for it, as listed above). About your name, Ranked sends only whether you gave one during
+you typed for it, as listed above). About your name, Ranked sends PostHog only whether you gave one during
 setup.
 
 **How events are grouped:** After you choose to share usage data, PostHog generates a persistent
@@ -282,6 +303,14 @@ and when it expires — together with standard technical information such as you
 the app version. It identifies your installation by a random identifier it generates itself and
 stores on your device. We do not give RevenueCat your name, your email address or any other
 identity, and because Ranked has no accounts, there is none to give.
+
+To learn which of two versions of the setup and of the purchase screen is easier to understand and
+more often leads to a subscription, we store three details with RevenueCat under this random
+identifier: which version of the setup your installation is assigned to, whether it was assigned at
+random, and which version of the purchase screen (A or B) you were assigned. They contain neither your
+name nor your answers. Ranked sends them whether or not you share usage statistics. They are kept with
+your purchase data at RevenueCat (§7); *Delete local training data* does not remove them there. The
+legal basis is our legitimate interest in improving the app (GDPR Art. 6(1)(f)).
 
 When you tap **Restore purchases**, the app asks Apple for the purchases made with the Apple
 Account signed in on the device and passes the result to RevenueCat in the same way.
@@ -525,14 +554,65 @@ body-fat level, when a check is started, completed (and whether it brought score
 could not be finished or deleted (§3.1) and, as for every part of the app, which of its screens you
 open.
 
+### 3.8 Comparing with friends: groups (Supabase)
+
+Under **Friends** you can create a small group, or join one with an invite code, and compare your
+training with that of the other members. This is optional: as long as you do not create or join a
+group, Ranked sends nothing for it. A group has at most ten members, and you can be in at most three
+groups. The only purpose is the comparison within the group.
+
+- **Anonymous user ID.** When you create or join a group, the app signs in to **Supabase**
+  anonymously, with a random user ID for groups only, separate from those for meals (§3.6) and for the
+  body check (§3.7). You need no account and no email address. The app also creates a random key with
+  which it can take back your place if the sign-in is lost; the server stores only a hash of it. The
+  sign-in and the key are kept in the iPhone's keychain and can remain there after the app is deleted.
+- **What is stored on the server.** About the group: its name, its invite code, when it was created and
+  who runs it. About you: the name you enter for the group, your rank letter, when you joined and
+  roughly when the app last sent values. Added to this are values for the current week, the previous
+  week, the current month and overall: the number of workouts done and planned, your streak, the change
+  in your Power Level, the number of new bests and the lifted weight in kilograms; for the weeks also
+  on which days you trained and which days were planned, missed or rest days. Your name for the group
+  and the names of your groups are also kept in the app's settings on your phone, which are part of
+  your device backup.
+- **What is not sent.** Your bodyweight, photos, nutrition entries, your **Body values** and individual
+  workout entries are not sent. The app calculates the lifted weight on your phone and sends only the
+  total per period. For exercises with your own bodyweight, a share of your bodyweight counts towards
+  it for each repetition. Someone who knows your exercises and repetitions could therefore roughly
+  infer your bodyweight from the total.
+- **Who sees it.** The members of your groups see your name, your rank and these values. Anyone who has
+  the invite code can join as long as the group has room. The person who runs the group can remove
+  members and create a new code. An invitation or the result of the week, which can contain names of
+  members, leaves the phone only through the iOS share sheet, to where the person sharing it chooses.
+  **Report group** under **Manage group** opens the form for messages to us (§3.3). If no draft is
+  saved there, the app fills in the group's name and invite code as the first line; you can change
+  that line, and it is only sent when you send the message.
+- **When it is sent.** When you create or join a group, when you open or refresh the group page, when
+  you change your name there, and after a completed live workout; training values only while you are in
+  at least one group. The home page loads the state of your groups without sending training values.
+- **Protection against guessing codes.** When someone enters a code that belongs to no group, Supabase
+  stores the anonymous user ID and the time of this failed attempt to join, to limit the number of
+  attempts. The daily run deletes these entries once they are older than 1 day.
+- **Route and place.** The requests arrive first in the network of **Cloudflare**; Supabase's database
+  is in **Frankfurt, Germany (EU)**. What Supabase stores with the anonymous sign-in (IP address and
+  user agent), and that its platform keeps technical logs of requests, is described in §3.6 and applies
+  here too. Group data is not sent to Anthropic, PostHog or RevenueCat; PostHog learns only what §3.1
+  lists about groups, and only if you share usage statistics.
+- **How long it is kept.** When you leave a group, are removed from it or the group is deleted, your
+  details disappear from it at once. If it was your last group, the server also deletes all your group
+  values and the anonymous user ID at once. If the app sends no more values, the server deletes your
+  group data and the ID at the latest 92 days after values were last sent. Week values are deleted once
+  the start of the week is more than 21 days ago, month values once the start of the month is more than
+  62 days ago. A group without members is deleted. §7 says more.
+
 ---
 
 ## 4. What Ranked does not do
 
 - **No app accounts.** You never create an account or sign in. If you opt in, PostHog holds a
   pseudonymous usage profile; for meal photos and meal descriptions, and separately for the body
-  check, Supabase holds an anonymous random user ID (§3.6, §3.7). Ranked does not hold an account
-  with your name or contact details.
+  check and for groups, Supabase holds an anonymous random user ID each (§3.6, §3.7, §3.8). The name
+  you enter for the group belongs to the ID for groups. Ranked does not hold an account with your
+  contact details.
 - **No writing to Apple Health.** Ranked only reads the data listed in §2.1, only after you ask
   for it, and keeps none of the sleep and heart values.
 - **No upload of your saved photos.** Your profile, start and progress photos and the body check
@@ -559,12 +639,14 @@ open.
 | What | Basis |
 |---|---|
 | Purchases, subscription verification and subscription help (§3.2) | Performance of a contract |
+| Comparison of two versions of the setup and of the purchase screen at RevenueCat (§3.2) | Our legitimate interest in improving the app (GDPR Art. 6(1)(f)) |
 | Usage statistics (§3.1) | Your consent, which you can withdraw at any time in Settings, see §8 |
 | Barcode lookup and product search (§3.5) | Performance of a contract: the lookup or search you ask for |
-| Apple Health data (§2.1) | Your consent, which you give in the iOS permission and can withdraw there at any time. The data is processed only on your device. |
+| Apple Health data (§2.1) | Your consent, which you give in the iOS permission and can withdraw there at any time. The data is processed only on your device; for the share of an imported bodyweight in the lifted weight, see §3.8. |
 | Camera (§2.2) | Your request: you start the camera yourself and allow it in iOS. A barcode picture is processed only on your device. |
 | Meal photo and meal description (§3.6) | Your consent, which you give before the first photo and can withdraw at any time in Settings, see §8 |
 | Body check: body fat estimate from photos (§3.7) | Your explicit consent, which you give with **Send photos to Claude** before any photos are sent: during setup in the question before the camera or your library opens; in the app on the page before your first check (unless you already gave it during setup). You can withdraw it at any time in Settings, see §8. Because the photos, the estimate, the scores, the strengths and focus areas and the training notes concern your body, we treat them as data concerning health: GDPR Art. 9(2)(a); under the revDSG as sensitive personal data (Art. 6(7)(a) revDSG). |
+| Comparing with friends: groups (§3.8) | Performance of a contract (GDPR Art. 6(1)(b)): the comparison within the group you create or join |
 
 **Two laws apply here, not one.** Ranked is operated from Switzerland, so the revised Swiss
 Federal Act on Data Protection (**revDSG**, in force since September 2023) governs this
@@ -582,9 +664,10 @@ the same core rights listed in §8 under Article 25 ff. revDSG.
 - **Open Food Facts** receives barcode lookups and product searches (§3.5) on its own servers.
 - **Supabase, Inc.** is based in the United States. It runs the server functions for meal photos
   and meal descriptions (§3.6) and for the body check (§3.7) in its region in Frankfurt, Germany
-  (EU); the database with the counters and the anonymous user IDs is also in Frankfurt.
+  (EU); the database with the counters and the anonymous user IDs is also in Frankfurt, and so is the
+  group data (§3.8).
 - **Cloudflare** is where every request to Supabase arrives first; it passes the request on to
-  Supabase (§3.6, §3.7).
+  Supabase (§3.6, §3.7, §3.8).
 - **Anthropic** analyses meal photos and meal descriptions (§3.6) and the photos of a body check
   with the sex sent with them (§3.7), which it receives from Supabase's Frankfurt region. Our
   contract partner is Anthropic Ireland, Limited; the processing takes place at Anthropic, PBC in
@@ -627,7 +710,15 @@ At Supabase, an automatic run once a day deletes:
   sent with it; an anonymous user ID that never sent one is deleted 90 to 91 days after it was
   created;
 - the anonymous user ID for the body check, together with its sign-ins and its counters, 90 to 91
-  days after it was created. The next body check then signs in with a new one.
+  days after it was created. The next body check then signs in with a new one;
+- for groups (§3.8): your memberships, all your group values and the anonymous user ID, together with
+  its sign-ins, at the latest 92 days after the app last sent values; week values once the start of the
+  week is more than 21 days ago; month values once the start of the month is more than 62 days ago;
+  failed attempts to join once they are older than 1 day; and an anonymous user ID that is in no group,
+  for example after a wrong code, 90 to 91 days after it was created. The overall values stay as long
+  as you are in a group, but no longer than the period of 92 days named above. If you leave your last group, are removed from it or it is deleted, the server
+  deletes your group data and the ID at once, not only with the daily run. An attempt to join that has
+  not been deleted yet then remains without the ID.
 
 These periods assume that the daily run succeeds; if one fails, the next run deletes what is due.
 If you choose *Delete local training data*, Ranked tries to delete the anonymous user ID for meal
@@ -671,6 +762,10 @@ You can, at any time:
   *Delete local training data* removes it, and Ranked then asks again before the next check. You can
   delete a body check in the app, which also deletes its result and its kept photos, or remove only
   its photos.
+- **Leave a group**, or change your name in it, on the group page under **Manage group**. Your details
+  then disappear from this group at once; if it was your last one, the server deletes all your group
+  data (§3.8). If you run the group, you can also delete it there for everyone; if you only leave it,
+  the member who has been in it longest runs it from then on.
 - **Stop Apple Health access** in Settings ▸ Apple Health or in the Health app (§2.1), and
   **stop camera access** in iOS Settings.
 - **Delete local training data** in Settings ▸ Account and data ▸ *Delete local training data*, or
@@ -683,7 +778,12 @@ You can, at any time:
   ID for meals at Supabase right away. If that does not succeed, for example without a network
   connection, the periods in §7 apply. The anonymous user ID for the body check is not deleted right
   away; it is deleted after the period in §7. If you only delete the app, both anonymous user IDs at
-  Supabase are deleted after the periods in §7.
+  Supabase are deleted after the periods in §7. If you are in groups, *Delete local training data*
+  stops sending at once and asks the server to delete your memberships, group values and the anonymous
+  user ID for groups; if that does not succeed, for example without a network connection, Ranked tries
+  again every time the app starts. The sign-in for groups and its key are removed from the device as soon
+  as the server has confirmed the deletion or no longer accepts the sign-in. If the server no longer accepts the sign-in, or if you only delete
+  the app, the periods in §7 apply to the group data.
 - **Ask us about data already sent to PostHog.** Ranked has no in-app user account, but the
   optional stable purchase reference can connect events to the same subscription. An approximate
   date or device model alone may not let us identify your profile reliably. Contact us and we

@@ -7,7 +7,7 @@ permalink: /terms/sk/
 
 # Podmienky používania · Calisthenics & Gym – Ranked
 
-**Posledná aktualizácia: 26. decembra 2026**
+**Posledná aktualizácia: 2. januára 2027**
 
 Aplikáciu Ranked prevádzkuje **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Švajčiarsko**, kontakt **dylan.schmid538@gmail.com**.
 
@@ -25,8 +25,10 @@ tela. Umožňuje vám tiež zaznamenávať, čo jete, a porovnávať to s orient
 bielkovín, a ak máte 18 rokov alebo viac a rozhodnete sa pre to, odhaduje z fotiek váš telesný tuk a
 oblasti tela („kontrola postavy“).
 
-Ranked nemá žiadny účet ani prihlasovanie a neporovnáva vás s inými používateľmi. Vaša tréningová
-história zostáva vo vašom telefóne. Čo môže opustiť vaše zariadenie a kedy, je uvedené v
+Ranked nemá žiadny účet ani prihlasovanie a neporovnáva vás s inými používateľmi, okrem prípadu,
+keď sa rozhodnete vytvoriť skupinu alebo sa k nejakej pridať: jej členovia potom vidia vaše meno
+v skupine, vašu hodnosť a súhrnné tréningové hodnoty (Zásady ochrany osobných údajov, §3.8). Okrem
+týchto hodnôt vaša tréningová história zostáva vo vašom telefóne. Čo môže opustiť vaše zariadenie a kedy, je uvedené v
 [Zásadách ochrany osobných údajov](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/sk/).
 
 **Ranked nie je tréner, fyzioterapeut, nutričný terapeut ani lekár** a nič v nej nepredstavuje
@@ -51,7 +53,9 @@ Kontrola postavy s fotkami a kalorický cieľ pod úrovňou vašej potreby sú d
 **18** rokov.
 
 Ranked nemá používateľské účty a neprihlasujete sa. Krstné meno alebo profilová fotka, ktoré
-pridáte, zostávajú vo vašom zariadení. Zodpovedáte za zariadenie, na ktorom aplikácia beží, a za to,
+pridáte, zostávajú vo vašom zariadení. Výnimka: ak vytvoríte skupinu alebo sa k nejakej pridáte,
+meno, ktoré v nej používate, sa odošle na náš server; aplikácia preň navrhne vaše krstné meno a
+môžete ho zmeniť (Zásady ochrany osobných údajov, §3.8). Zodpovedáte za zariadenie, na ktorom aplikácia beží, a za to,
 čo sa doň zadá.
 
 ## 3. Predplatné a nákupy
@@ -105,7 +109,7 @@ klamať vám. Zadávajte to, čo ste naozaj urobili.
 ## 7. Obsah a vlastníctvo
 
 Aplikácia, jej katalóg cvikov, jej štruktúra progresií a jej systém hodností patria nám. Vaše
-tréningové údaje patria vám, zostávajú vo vašom zariadení a nenárokujeme si k nim žiadne práva.
+tréningové údaje patria vám, zostávajú vo vašom zariadení (okrem súhrnných hodnôt dobrovoľných skupín, ktoré sú na našom serveri; Zásady ochrany osobných údajov, §3.8) a nenárokujeme si k nim žiadne práva.
 
 ## 8. Dostupnosť
 
@@ -113,7 +117,7 @@ Nesľubujeme, že Ranked bude vždy dostupná alebo bezchybná. Funkcie sa môž
 stiahnuté. Funkcie závislé od online služby — rozpoznávanie jedla z fotky alebo opisu, vyhľadávanie
 výrobkov a čiarových kódov a kontrola postavy s fotkami — vyžadujú internetové pripojenie a môžu byť
 niekedy nedostupné; rozpoznávanie jedla a kontrola postavy majú tiež denné limity. Službu môžeme s
-primeraným predstihom ukončiť. Keďže vaše tréningové údaje sú uložené len vo vašom zariadení,
+primeraným predstihom ukončiť. Keďže vaše tréningové údaje sú uložené len vo vašom zariadení (okrem týchto hodnôt skupín),
 ukončenie služby vám ich neberie — už neudržiavaná verzia aplikácie však môže s budúcou verziou
 systému iOS prestať fungovať.
 

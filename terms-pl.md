@@ -7,7 +7,7 @@ permalink: /terms/pl/
 
 # Warunki korzystania · Calisthenics & Gym – Ranked
 
-**Ostatnia aktualizacja: 26 grudnia 2026 r.**
+**Ostatnia aktualizacja: 2 stycznia 2027 r.**
 
 Aplikację Ranked prowadzi **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Szwajcaria**, kontakt **dylan.schmid538@gmail.com**.
 
@@ -25,8 +25,10 @@ zapisywać to, co użytkownik je, i odnosić to do orientacyjnych wartości kalo
 użytkownik ma ukończone 18 lat i tego chce, szacuje na podstawie zdjęć poziom tkanki tłuszczowej i
 poszczególne partie ciała („Ocena sylwetki”).
 
-W Ranked nie ma konta ani logowania, a aplikacja nie porównuje użytkownika z innymi użytkownikami.
-Historia treningów pozostaje na telefonie. To, co może opuścić urządzenie i kiedy, określono w
+W Ranked nie ma konta ani logowania, a aplikacja nie porównuje użytkownika z innymi użytkownikami, chyba że
+użytkownik zdecyduje się utworzyć grupę lub do niej dołączyć: wtedy jej członkowie widzą jego imię w
+grupie, jego rangę i zbiorcze wartości treningowe (Polityka prywatności, §3.8). Poza tymi wartościami
+historia treningów pozostaje na telefonie. To, co może opuścić urządzenie i kiedy, określono w
 [Polityce prywatności](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/pl/).
 
 **Ranked nie jest trenerem, fizjoterapeutą, dietetykiem ani lekarzem**, a nic, co zawiera, nie
@@ -52,7 +54,9 @@ korzystać. Ocena sylwetki na podstawie zdjęć oraz cel kaloryczny poniżej zap
 dopiero od **18** roku życia.
 
 W Ranked nie ma kont użytkowników i użytkownik się nie loguje. Imię lub zdjęcie profilowe dodane
-przez użytkownika pozostaje na jego urządzeniu. Użytkownik odpowiada za urządzenie, na którym działa
+przez użytkownika pozostaje na jego urządzeniu. Wyjątek: jeśli użytkownik utworzy grupę lub do niej
+dołączy, imię, którego tam używa, jest wysyłane na nasz serwer; aplikacja proponuje w tym celu jego
+imię, a użytkownik może je zmienić (Polityka prywatności, §3.8). Użytkownik odpowiada za urządzenie, na którym działa
 aplikacja, i za to, co zostaje na nim wprowadzone.
 
 ## 3. Subskrypcje i zakupy
@@ -106,7 +110,7 @@ zapracowało, sprawia jedynie, że ranga kłamie. Należy wprowadzać to, co rze
 ## 7. Treści i własność
 
 Aplikacja, jej katalog ćwiczeń, struktura progresji oraz system rang należą do nas. Dane treningowe
-należą do użytkownika, pozostają na jego urządzeniu i nie zgłaszamy do nich żadnych praw.
+należą do użytkownika, pozostają na jego urządzeniu (z wyjątkiem zbiorczych wartości dobrowolnych grup, które znajdują się na naszym serwerze; Polityka prywatności, §3.8) i nie zgłaszamy do nich żadnych praw.
 
 ## 8. Dostępność
 
@@ -116,7 +120,7 @@ lub opisu, wyszukiwanie produktów i kodów kreskowych oraz Ocena sylwetki na po
 wymagają połączenia z internetem i mogą być czasami niedostępne; rozpoznawanie jedzenia i Ocena
 sylwetki mają ponadto dzienne limity. Możemy zakończyć świadczenie usługi z odpowiednim
 wyprzedzeniem. Ponieważ dane
-treningowe są przechowywane wyłącznie na urządzeniu, zakończenie usługi ich nie odbiera — jednak
+treningowe są przechowywane wyłącznie na urządzeniu (poza tymi wartościami grup), zakończenie usługi ich nie odbiera — jednak
 niewspierana już wersja aplikacji może przestać działać z przyszłą wersją systemu iOS.
 
 ## 9. Odpowiedzialność
