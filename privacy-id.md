@@ -7,7 +7,7 @@ permalink: /privacy/id/
 
 # Kebijakan Privasi · Calisthenics & Gym – Ranked
 
-**Terakhir diperbarui: 2026-12-26**
+**Terakhir diperbarui: 2027-01-02**
 
 Kebijakan ini menjelaskan data apa yang dikumpulkan Ranked, ke mana data tersebut dikirim, dan apa yang dapat Anda lakukan.
 
@@ -19,13 +19,15 @@ kontak **dylan.schmid538@gmail.com**. Monica Dede Schmid adalah pengendali pemro
 ## 1. Ringkasan
 
 **Usia, tinggi badan, dan berat badan Anda tidak pernah meninggalkan perangkat.** Rumus peringkat menggunakannya di
-ponsel Anda. Data itu tidak dikirim kepada kami, dan tidak dikirim ke layanan analitik. Jenis kelamin Anda
+ponsel Anda. Data itu tidak dikirim kepada kami, dan tidak dikirim ke layanan analitik. Jika Anda berada dalam
+grup, sebagian dari berat badan Anda dapat ikut dihitung dalam total beban yang Anda angkat yang dikirim
+Ranked; berat badan itu sendiri tidak dikirim (§3.8). Jenis kelamin Anda
 juga tetap di perangkat, kecuali Anda memulai cek tubuh: maka jenis kelamin dikirim bersama foto-fotonya
 (§3.7). Catatan **Nilai tubuh** Anda, hasil cek tubuh Anda, foto tersimpan Anda (foto profil, foto awal, dan foto
 progres, serta foto cek tubuh yang Anda pilih untuk disimpan), catatan nutrisi Anda, dan semua yang dibaca
 Ranked dari Apple Health (§2) juga tetap di perangkat Anda.
 
-Tujuh jenis data dapat meninggalkan perangkat Anda:
+Delapan jenis data dapat meninggalkan perangkat Anda:
 
 1. **Statistik penggunaan**, hanya jika Anda memilih untuk membagikannya. Berbagi nonaktif kecuali Anda memilihnya,
    dan Anda dapat menarik pilihan Anda kapan saja (§3.1).
@@ -42,6 +44,8 @@ Tujuh jenis data dapat meninggalkan perangkat Anda:
 7. **Foto tubuh** — satu dari depan, dan satu dari belakang jika Anda mau — beserta jenis kelamin Anda jika Anda
    memberikannya, hanya jika Anda memulai cek tubuh saat penyiapan atau di aplikasi dan mengambil atau
    memilih foto-fotonya; sebuah halaman menjelaskan hal ini sebelum cek pertama Anda (§3.7).
+8. **Sebuah nama dan nilai latihan untuk grup**, hanya jika Anda membuat atau bergabung dengan grup untuk
+   membandingkan diri dengan teman (§3.8).
 
 Ranked tidak melacak Anda di aplikasi atau situs web lain dan tidak menampilkan iklan. Ranked membaca data
 dari Apple Health hanya setelah Anda memintanya, dan tidak menulis apa pun ke Health (§2.1). Ranked menggunakan
@@ -51,7 +55,8 @@ kamera hanya saat Anda memindai barcode, mengambil foto progres, memotret makana
 
 ## 2. Data yang tetap berada di perangkat
 
-Disimpan di basis data aplikasi pada ponsel Anda dan tidak pernah dikirim:
+Disimpan di basis data aplikasi pada ponsel Anda dan tidak dikirim, kecuali jika bagian ini menyatakan
+demikian:
 
 - Setiap latihan, set, repetisi, durasi tahan, dan beban tambahan yang Anda catat (untuk latihan
   dengan beban, berat yang Anda angkat)
@@ -59,7 +64,8 @@ Disimpan di basis data aplikasi pada ponsel Anda dan tidak pernah dikirim:
 - Jawaban Anda dari penyiapan, seperti tujuan, pengalaman, peralatan, dan hari latihan Anda, serta
   jawaban Anda dalam tes kekuatan (latihan, beban, dan repetisi)
 - Ukuran tubuh Anda (usia, jenis kelamin, tinggi badan, berat badan), baik yang Anda ketik maupun yang
-  diambil dari Apple Health (§2.1). Hanya jenis kelamin Anda yang dapat dikirim, bersama foto-foto cek tubuh (§3.7).
+  diambil dari Apple Health (§2.1). Hanya jenis kelamin Anda yang dapat dikirim, bersama foto-foto cek tubuh (§3.7); untuk
+  bagian dari berat badan Anda dalam beban yang diangkat, lihat §3.8.
 - Tujuan Anda, termasuk tingkat lemak tubuh awal dan target serta tingkat aktivitas yang Anda pilih. Jika
   Anda mengambil tingkat awal dari cek tubuh, tujuan memuat tingkat yang Anda konfirmasi; hasil cek itu
   sendiri disimpan sebagaimana dijelaskan di bawah.
@@ -72,6 +78,10 @@ Disimpan di basis data aplikasi pada ponsel Anda dan tidak pernah dikirim:
   **Hitung kalori terbakar**, dari energi aktif dari Apple Health (§2.1).
 - Catatan latihan Anda
 
+Jika Anda berada dalam grup, Ranked mengirim nilai yang dihitungnya di ponsel Anda dari latihan dan rencana
+Anda, misalnya jumlah latihan Anda dan beban yang diangkat sebagai total. Latihan satu per satu, gerakan, set,
+dan catatan tidak dikirim bahkan dalam hal itu (§3.8).
+
 Aplikasi tidak mengecualikan basis data ini dari cadangan perangkat Anda. Jika Anda memakai iCloud Backup atau
 cadangan komputer, data latihan, nilai tubuh, dan nutrisi Anda menjadi bagian dari cadangan itu dan
 kembali saat Anda memulihkannya — sesuai ketentuan Apple, bukan ketentuan kami.
@@ -81,7 +91,8 @@ dan hasil cek tubuh Anda (§3.7: perkiraan persentase dan rentangnya, tingkat le
 area fokus, skor per wilayah dan nilai keseluruhan, serta peringkat latihan dan Power Level Anda pada saat itu) disimpan terpisah dari basis data tersebut,
 hanya di perangkat ini: dengan perlindungan berkas terkuat iOS (hanya dapat dibaca saat
 perangkat tidak terkunci), dikecualikan dari cadangan iCloud dan komputer, serta tidak pernah disinkronkan atau diunggah.
-Setiap foto dienkode ulang saat disimpan, sehingga lokasi dan metadata lain dari foto asli tidak
+Ada satu pengecualian untuk nama: jika Anda membuat atau bergabung dengan grup, Ranked mengirim nama yang
+Anda konfirmasi untuk grup itu; nama dari penyiapan diusulkan (§3.8). Setiap foto dienkode ulang saat disimpan, sehingga lokasi dan metadata lain dari foto asli tidak
 disimpan. Karena tidak berada dalam cadangan, foto dan hasil ini tidak kembali saat Anda memulihkan atau berpindah
 ke perangkat baru. Nama depan yang Anda ketik saat penyiapan mula-mula disimpan bersama jawaban
 penyiapan Anda yang lain di basis data aplikasi, sehingga juga masuk dalam cadangan perangkat;
@@ -111,7 +122,7 @@ aplikasi di ponsel Anda, tanpa layanan push, dan tidak ada informasi tentangnya 
 perangkat.
 
 Menghapus aplikasi akan menghapus semua data ini dari perangkat. Kami tidak dapat memulihkannya, karena kami tidak pernah
-memilikinya.
+memilikinya. Untuk data grup di server, berlaku jangka waktu pada §7.
 
 ### 2.1 Apple Health (hanya baca)
 
@@ -137,7 +148,9 @@ tidak menulis apa pun ke Apple Health.
   aplikasi akan menghapusnya.
 
 Ranked tidak mengirim data Apple Health apa pun kepada kami, ke layanan analitik, atau kepada pihak lain,
-dan tidak menyimpannya di iCloud. Anda dapat mencabut akses kapan saja di aplikasi Kesehatan
+dan tidak menyimpannya di iCloud. Ada satu pengecualian tidak langsung: jika Anda mengambil berat badan Anda
+dari Apple Health dan berada dalam grup, sebagian darinya dapat ikut dihitung dalam total beban yang Anda
+angkat yang dikirim Ranked (§3.8). Anda dapat mencabut akses kapan saja di aplikasi Kesehatan
 (Profil ▸ Aplikasi ▸ Ranked) (Profile ▸ Apps ▸ Ranked), dan Anda dapat menonaktifkan pembacaan di Pengaturan ▸ App Kesehatan dan, untuk energi aktif, dengan
 **Hitung kalori terbakar**.
 
@@ -226,7 +239,11 @@ mengirimkan daftar peristiwa yang tetap kepadanya:
   cek tubuh berikutnya tidak dihitung. Selama masa uji coba gratis, juga saat salah satu dari dua
   pengingatnya (latihan pertama, akhir masa uji coba) dijadwalkan atau dibuka, dan pada hari ke berapa masa
   uji coba Anda menyelesaikan latihan pertama. Jenis tetap ini juga mencakup pesan harian yang Anda
-  terima jika tidak memiliki langganan setelah penyiapan, dan pengingat untuk mencatat makanan Anda.
+  terima jika tidak memiliki langganan setelah penyiapan, dan pengingat untuk mencatat makanan Anda;
+- cara Anda menggunakan grup (§3.8): saat Anda membuat grup, saat Anda bergabung dengan grup (hanya apakah
+  dengan kode yang diketik atau melalui tautan undangan), saat Anda membuka grup (hanya berapa jumlah
+  anggotanya) dan saat Anda membuka perbandingan langsung dengan seorang anggota — tidak pernah nama, kode,
+  grup yang mana, atau nilai darinya.
 
 Perangkat lunak PostHog di dalam aplikasi juga menyertakan informasi teknis standar pada setiap peristiwa —
 seperti model perangkat, versi iOS, versi aplikasi, bahasa, dan zona waktu Anda. Aplikasi menambahkan bahasa yang Anda pilih di Ranked, apakah aplikasi dipasang dari App Store atau versi uji coba, dan versi penyiapan mana yang ditetapkan untuk Anda (uji coba dua urutan penyiapan). Perangkat lunak PostHog tidak merekam apa pun dengan sendirinya: perekaman otomatis ketukan, layar, dan peluncuran aplikasi, termasuk deteksi ketukan berulang di tempat yang sama ("rage clicks"), dinonaktifkan. Aplikasi sendiri yang mengirim peristiwa yang tercantum di atas, dan hanya itu.
@@ -248,7 +265,7 @@ tidak ada usia, jenis kelamin, tinggi badan, atau berat badan, tidak ada data Ap
 lemak tubuh, tidak ada skor, keunggulan, area fokus, atau catatan dari cek tubuh, tidak ada deskripsi makanan,
 tidak ada catatan nutrisi, dan tidak ada catatan latihan individual (tes peringkat yang dikonfirmasi mengirim
 satu angka yang Anda ketik untuknya, seperti tercantum di atas). Tentang nama Anda, Ranked hanya
-mengirim apakah Anda memberikannya saat penyiapan.
+mengirim kepada PostHog apakah Anda memberikannya saat penyiapan.
 
 **Cara peristiwa dikelompokkan:** Setelah Anda memilih untuk membagikan data penggunaan, PostHog membuat pengenal
 acak yang tetap di perangkat Anda dan mengelompokkan peristiwa di bawahnya. Jika Anda juga menyetujui pengaitan penggunaan
@@ -278,6 +295,14 @@ dan kapan berakhir — bersama informasi teknis standar seperti versi iOS dan
 versi aplikasi. RevenueCat mengenali pemasangan Anda melalui pengenal acak yang dibuatnya sendiri dan
 disimpan di perangkat Anda. Kami tidak memberikan nama, alamat email, atau identitas lain apa pun kepada RevenueCat,
 dan karena Ranked tidak memiliki akun, tidak ada yang dapat diberikan.
+
+Untuk mengetahui mana dari dua versi penyiapan dan layar pembelian yang lebih mudah dipahami dan lebih sering
+berujung pada langganan, kami menyimpan tiga keterangan di RevenueCat di bawah pengenal acak ini: versi
+penyiapan mana yang ditetapkan untuk pemasangan Anda, apakah versi itu ditetapkan secara acak, dan versi layar
+pembelian (A atau B) mana yang ditetapkan untuk Anda. Keterangan itu tidak berisi nama maupun jawaban Anda.
+Ranked mengirimnya baik Anda membagikan statistik penggunaan maupun tidak. Keterangan itu disimpan bersama
+data pembelian Anda di RevenueCat (§7); *Hapus data latihan lokal* tidak menghapusnya di sana. Dasar hukumnya
+adalah kepentingan sah kami untuk meningkatkan aplikasi (Pasal 6 ayat (1) huruf f GDPR).
 
 Saat Anda mengetuk **Pulihkan pembelian**, aplikasi meminta Apple memberikan pembelian yang dilakukan dengan Akun
 Apple yang masuk pada perangkat dan menyampaikan hasilnya kepada RevenueCat dengan cara yang sama.
@@ -503,14 +528,65 @@ tidak dikirim ke PostHog atau RevenueCat. Jika Anda membagikan statistik penggun
 mengetahui apa yang Anda pilih di halaman penyiapan, bagaimana Anda menetapkan tingkat lemak tubuh Anda, saat cek dimulai, selesai (dan apakah menghasilkan skor, bukan skornya), tidak dapat diselesaikan, atau dihapus (§3.1), dan,
 seperti untuk setiap bagian aplikasi, layar mana darinya yang Anda buka.
 
+### 3.8 Membandingkan dengan teman: grup (Supabase)
+
+Di bawah **Teman** Anda dapat membuat grup kecil, atau bergabung dengan grup menggunakan kode undangan, dan
+membandingkan latihan Anda dengan latihan anggota lain. Ini opsional: selama Anda tidak membuat atau bergabung
+dengan grup, Ranked tidak mengirim apa pun untuk itu. Satu grup memiliki paling banyak sepuluh anggota, dan
+Anda dapat berada di paling banyak tiga grup. Satu-satunya tujuan adalah perbandingan di dalam grup.
+
+- **ID pengguna anonim.** Saat Anda membuat atau bergabung dengan grup, aplikasi masuk ke **Supabase** secara
+  anonim, dengan ID pengguna acak khusus untuk grup, terpisah dari ID untuk makanan (§3.6) dan untuk cek tubuh
+  (§3.7). Anda tidak memerlukan akun maupun alamat email. Aplikasi juga membuat kunci acak yang dengannya
+  aplikasi dapat mengambil kembali tempat Anda jika status masuk hilang; server hanya menyimpan hash dari
+  kunci itu. Status masuk dan kunci tersebut disimpan di keychain iPhone dan dapat tetap ada di sana setelah
+  aplikasi dihapus.
+- **Apa yang disimpan di server.** Tentang grup: namanya, kode undangannya, kapan grup dibuat, dan siapa yang
+  memimpinnya. Tentang Anda: nama yang Anda masukkan untuk grup, huruf peringkat Anda, kapan Anda bergabung,
+  dan kira-kira kapan aplikasi terakhir mengirim nilai. Ditambah nilai untuk minggu berjalan, minggu
+  sebelumnya, bulan berjalan, dan keseluruhan: jumlah latihan yang dilakukan dan direncanakan, rentetan Anda,
+  perubahan Power Level Anda, jumlah rekor terbaik baru, dan beban yang diangkat dalam kilogram; untuk minggu
+  juga pada hari apa Anda berlatih dan hari mana yang direncanakan, terlewat, atau hari istirahat. Nama Anda
+  untuk grup dan nama grup-grup Anda juga disimpan di pengaturan aplikasi pada ponsel Anda, yang merupakan
+  bagian dari cadangan perangkat Anda.
+- **Apa yang tidak dikirim.** Berat badan Anda, foto, catatan nutrisi, **Nilai tubuh** Anda, dan catatan
+  latihan individual tidak dikirim. Aplikasi menghitung beban yang diangkat di ponsel Anda dan hanya mengirim
+  total per periode. Untuk latihan dengan berat badan sendiri, sebagian dari berat badan Anda ikut dihitung
+  untuk setiap repetisi. Karena itu, seseorang yang mengetahui latihan dan repetisi Anda dapat memperkirakan
+  secara kasar berat badan Anda dari total tersebut.
+- **Siapa yang melihatnya.** Anggota grup Anda melihat nama Anda, peringkat Anda, dan nilai-nilai ini. Siapa
+  pun yang memiliki kode undangan dapat bergabung selama grup masih memiliki tempat. Orang yang memimpin grup
+  dapat mengeluarkan anggota dan membuat kode baru. Undangan atau hasil minggu itu, yang dapat memuat nama
+  anggota, meninggalkan ponsel hanya melalui lembar berbagi iOS, ke tujuan yang dipilih oleh orang yang
+  membagikannya.
+- **Kapan dikirim.** Saat Anda membuat atau bergabung dengan grup, saat Anda membuka atau menyegarkan halaman
+  grup, saat Anda mengubah nama Anda di sana, dan setelah latihan langsung selesai; nilai latihan hanya selama
+  Anda berada di setidaknya satu grup. Halaman utama memuat keadaan grup-grup Anda tanpa mengirim nilai
+  latihan.
+- **Perlindungan terhadap penebakan kode.** Saat seseorang memasukkan kode yang tidak dimiliki grup mana pun,
+  Supabase menyimpan ID pengguna anonim dan waktu percobaan bergabung yang gagal ini, untuk membatasi jumlah
+  percobaan. Proses harian menghapus entri ini setelah berusia lebih dari 1 hari.
+- **Jalur dan tempat.** Permintaan lebih dulu tiba di jaringan **Cloudflare**; basis data Supabase berada di
+  **Frankfurt, Jerman (UE)**. Apa yang disimpan Supabase pada proses masuk anonim (alamat IP dan user agent),
+  dan bahwa platformnya menyimpan log teknis atas permintaan, dijelaskan pada §3.6 dan juga berlaku di sini.
+  Data grup tidak dikirim ke Anthropic, PostHog, atau RevenueCat; PostHog hanya mengetahui apa yang disebutkan
+  §3.1 tentang grup, dan hanya jika Anda membagikan statistik penggunaan.
+- **Berapa lama disimpan.** Saat Anda keluar dari grup, dikeluarkan darinya, atau grup itu dihapus, data Anda
+  langsung hilang dari grup tersebut. Jika itu grup terakhir Anda, server juga langsung menghapus semua nilai
+  grup Anda dan ID pengguna anonim. Jika aplikasi tidak mengirim nilai lagi, server menghapus data grup Anda
+  dan ID tersebut paling lambat 92 hari setelah nilai terakhir dikirim. Nilai mingguan dihapus setelah awal
+  minggu itu sudah lebih dari 21 hari yang lalu, nilai bulanan setelah awal bulan itu sudah lebih dari 62 hari
+  yang lalu. Grup tanpa anggota dihapus. Selengkapnya ada di §7.
+
 ---
 
 ## 4. Hal yang tidak dilakukan Ranked
 
 - **Tidak ada akun aplikasi.** Anda tidak pernah membuat akun atau masuk. Jika Anda memilih ikut serta, PostHog
   menyimpan profil penggunaan pseudonim; untuk foto makanan dan deskripsi makanan, dan secara terpisah untuk
-  cek tubuh, Supabase menyimpan ID pengguna acak anonim (§3.6, §3.7). Ranked tidak memegang akun dengan nama
-  atau informasi kontak Anda.
+  cek tubuh serta untuk grup, Supabase menyimpan masing-masing sebuah ID pengguna acak anonim (§3.6, §3.7,
+  §3.8). Nama yang Anda masukkan untuk grup termasuk pada ID untuk grup. Ranked tidak memegang akun dengan
+  informasi kontak Anda.
 - **Tidak menulis ke Apple Health.** Ranked hanya membaca data yang tercantum pada §2.1, hanya setelah Anda memintanya,
   dan tidak menyimpan satu pun nilai tidur dan detak jantung.
 - **Tidak ada unggahan foto tersimpan Anda.** Foto profil, foto awal, dan foto progres Anda serta foto cek tubuh yang Anda simpan tetap di perangkat Anda (§2). Hanya foto makanan yang Anda pilih untuk dianalisis (§3.6)
@@ -536,12 +612,14 @@ seperti untuk setiap bagian aplikasi, layar mana darinya yang Anda buka.
 | Apa | Dasar |
 |---|---|
 | Pembelian, verifikasi langganan, dan bantuan langganan (§3.2) | Pelaksanaan kontrak |
+| Perbandingan dua versi penyiapan dan layar pembelian di RevenueCat (§3.2) | Kepentingan sah kami untuk meningkatkan aplikasi (Pasal 6 ayat (1) huruf f GDPR) |
 | Statistik penggunaan (§3.1) | Persetujuan Anda, yang dapat Anda tarik kapan saja di Pengaturan, lihat §8 |
 | Pencarian barcode dan pencarian produk (§3.5) | Pelaksanaan kontrak: pencarian yang Anda minta |
-| Data Apple Health (§2.1) | Persetujuan Anda, yang Anda berikan pada izin iOS dan dapat Anda tarik di sana kapan saja. Data hanya diproses di perangkat Anda. |
+| Data Apple Health (§2.1) | Persetujuan Anda, yang Anda berikan pada izin iOS dan dapat Anda tarik di sana kapan saja. Data hanya diproses di perangkat Anda; untuk bagian dari berat badan yang diimpor dalam beban yang diangkat, lihat §3.8. |
 | Kamera (§2.2) | Permintaan Anda: Anda sendiri memulai kamera dan mengizinkannya di iOS. Gambar barcode hanya diproses di perangkat Anda. |
 | Foto makanan dan deskripsi makanan (§3.6) | Persetujuan Anda, yang Anda berikan sebelum foto pertama dan dapat Anda tarik kapan saja di Pengaturan, lihat §8 |
 | Cek tubuh: perkiraan lemak tubuh dari foto (§3.7) | Persetujuan eksplisit Anda, yang Anda berikan dengan **Kirim foto ke Claude** sebelum foto apa pun dikirim: saat penyiapan pada pertanyaan sebelum kamera atau pustaka Anda terbuka; di aplikasi pada halaman sebelum cek pertama Anda (kecuali Anda sudah memberikannya saat penyiapan). Anda dapat menariknya kapan saja di Pengaturan, lihat §8. Karena foto-foto, perkiraannya, skor, keunggulan dan area fokus, serta catatan latihan menyangkut tubuh Anda, kami memperlakukannya sebagai data terkait kesehatan: Pasal 9 ayat (2) huruf a GDPR; menurut revDSG sebagai data pribadi yang sensitif (Pasal 6 ayat 7 huruf a revDSG). |
+| Membandingkan dengan teman: grup (§3.8) | Pelaksanaan kontrak (Pasal 6 ayat (1) huruf b GDPR): perbandingan di dalam grup yang Anda buat atau ikuti |
 
 **Dua hukum berlaku di sini, bukan satu.** Ranked dioperasikan dari Swiss, sehingga Undang-Undang
 Federal Swiss tentang Perlindungan Data yang direvisi (**revDSG**, berlaku sejak September 2023) mengatur
@@ -559,9 +637,9 @@ hak-hak pokok yang sama sebagaimana tercantum pada §8 berdasarkan Pasal 25 dan 
 - **Open Food Facts** menerima pencarian barcode dan pencarian produk (§3.5) di servernya sendiri.
 - **Supabase, Inc.** berkedudukan di Amerika Serikat. Perusahaan ini menjalankan fungsi server untuk foto
   makanan dan deskripsi makanan (§3.6) serta untuk cek tubuh (§3.7) di wilayahnya di Frankfurt, Jerman (UE);
-  basis data dengan penghitung dan ID pengguna anonim juga berada di Frankfurt.
+  basis data dengan penghitung dan ID pengguna anonim juga berada di Frankfurt, begitu pula data grup (§3.8).
 - **Cloudflare** adalah tempat setiap permintaan ke Supabase tiba lebih dulu; Cloudflare meneruskan permintaan itu ke
-  Supabase (§3.6, §3.7).
+  Supabase (§3.6, §3.7, §3.8).
 - **Anthropic** menganalisis foto makanan dan deskripsi makanan (§3.6) serta foto-foto cek tubuh beserta
   jenis kelamin yang dikirim bersamanya (§3.7), yang diterimanya dari wilayah Supabase di Frankfurt. Mitra kontrak
   kami adalah Anthropic Ireland, Limited; pemrosesan dilakukan di Anthropic, PBC di Amerika Serikat.
@@ -599,7 +677,16 @@ tidak disimpan oleh fungsi server Ranked. Di ponsel Anda, Ranked hanya menyimpan
   agent), paling lambat 91 hari setelah foto makanan atau deskripsi makanan terakhir yang dikirim dengannya;
   ID pengguna anonim yang tidak pernah mengirim salah satunya dihapus 90 hingga 91 hari setelah dibuat;
 - ID pengguna anonim untuk cek tubuh, beserta proses masuk dan penghitungnya, 90 hingga 91 hari setelah
-  dibuat. Cek tubuh berikutnya kemudian masuk dengan ID baru.
+  dibuat. Cek tubuh berikutnya kemudian masuk dengan ID baru;
+- untuk grup (§3.8): keanggotaan Anda, semua nilai grup Anda, dan ID pengguna anonim beserta proses masuknya,
+  paling lambat 92 hari setelah aplikasi terakhir mengirim nilai; nilai mingguan setelah awal minggu itu sudah
+  lebih dari 21 hari yang lalu; nilai bulanan setelah awal bulan itu sudah lebih dari 62 hari yang lalu;
+  percobaan bergabung yang gagal setelah berusia lebih dari 1 hari; dan ID pengguna anonim yang tidak berada
+  di grup mana pun, misalnya setelah kode yang salah, 90 hingga 91 hari setelah dibuat. Nilai keseluruhan
+  tetap ada selama Anda berada dalam grup, tetapi tidak lebih lama dari jangka waktu 92 hari yang disebutkan
+  di atas. Jika Anda keluar dari grup terakhir Anda, dikeluarkan darinya, atau grup itu dihapus, server
+  menghapus data grup Anda dan ID tersebut saat itu juga, tidak hanya pada proses harian. Percobaan bergabung
+  yang belum dihapus kemudian tetap tersimpan tanpa ID.
 
 Jangka waktu ini mengasumsikan bahwa proses harian berhasil dijalankan; jika satu proses gagal, proses berikutnya menghapus apa yang sudah jatuh tempo.
 Jika Anda memilih *Hapus data latihan lokal*, Ranked mencoba menghapus ID pengguna anonim untuk foto makanan
@@ -640,6 +727,10 @@ Anda dapat, kapan saja:
   Persetujuan Anda hanya dicatat di ponsel Anda; *Hapus data latihan lokal* menghapusnya, dan Ranked kemudian
   bertanya lagi sebelum cek berikutnya. Anda dapat menghapus cek tubuh di aplikasi, yang juga menghapus
   hasilnya dan foto yang disimpan darinya, atau hanya menghapus foto-fotonya.
+- **Keluar dari grup**, atau ubah nama Anda di dalamnya, pada halaman grup di bawah **Kelola grup**. Data Anda
+  kemudian langsung hilang dari grup ini; jika itu grup terakhir Anda, server menghapus semua data grup Anda
+  (§3.8). Jika Anda memimpin grup, Anda juga dapat menghapusnya di sana untuk semua orang; jika Anda hanya
+  keluar, anggota yang paling lama berada di dalamnya akan memimpinnya sejak saat itu.
 - **Menghentikan akses Apple Health** di Pengaturan ▸ App Kesehatan atau di aplikasi Kesehatan (§2.1), dan
   **menghentikan akses kamera** di Pengaturan iOS.
 - **Hapus data latihan lokal** di Pengaturan ▸ Akun dan data ▸ *Hapus data latihan lokal*,
@@ -652,6 +743,12 @@ Anda dapat, kapan saja:
   Jika tidak berhasil, misalnya tanpa koneksi jaringan, jangka waktu pada §7 berlaku. ID pengguna anonim untuk
   cek tubuh tidak dihapus saat itu juga; ID itu dihapus setelah jangka waktu pada §7. Jika
   Anda hanya menghapus aplikasi, kedua ID pengguna anonim di Supabase dihapus setelah jangka waktu pada §7.
+  Jika Anda berada dalam grup, *Hapus data latihan lokal* langsung menghentikan pengiriman dan meminta server
+  untuk menghapus keanggotaan Anda, nilai grup, dan ID pengguna anonim untuk grup; jika tidak berhasil,
+  misalnya tanpa koneksi jaringan, Ranked mencoba lagi setiap kali aplikasi dimulai. Proses masuk untuk grup
+  dan kuncinya dihapus dari perangkat segera setelah server mengonfirmasi penghapusan atau tidak lagi menerima
+  proses masuk tersebut. Jika server tidak lagi menerima proses masuk tersebut, atau jika Anda hanya menghapus
+  aplikasi, jangka waktu pada §7 berlaku untuk data grup.
 - **Bertanya kepada kami tentang data yang sudah dikirim ke PostHog.** Ranked tidak memiliki akun pengguna dalam aplikasi, tetapi
   referensi pembelian stabil yang opsional dapat menghubungkan peristiwa dengan langganan yang sama. Tanggal perkiraan
   atau model perangkat saja mungkin tidak memungkinkan kami mengidentifikasi profil Anda secara andal. Hubungi kami dan kami

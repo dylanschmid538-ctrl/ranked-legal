@@ -7,7 +7,7 @@ permalink: /privacy/nl/
 
 # Privacyverklaring · Calisthenics & Gym – Ranked
 
-**Laatst bijgewerkt: 2026-12-26**
+**Laatst bijgewerkt: 2027-01-02**
 
 Deze verklaring beschrijft welke gegevens Ranked verzamelt, waar ze naartoe gaan en wat u eraan kunt doen.
 
@@ -19,13 +19,15 @@ contact **dylan.schmid538@gmail.com**. Monica Dede Schmid is de verwerkingsveran
 ## 1. In het kort
 
 **Uw leeftijd, lengte en lichaamsgewicht verlaten uw apparaat nooit.** De rangformule gebruikt ze
-op uw telefoon. Ze worden niet naar ons gestuurd en ook niet naar de analysedienst. Uw geslacht blijft
+op uw telefoon. Ze worden niet naar ons gestuurd en ook niet naar de analysedienst. Als u in een
+groep zit, kan een deel van uw lichaamsgewicht worden meegeteld in het totaal van uw getilde gewicht dat
+Ranked verstuurt; het lichaamsgewicht zelf wordt niet verzonden (§3.8). Uw geslacht blijft
 eveneens op uw apparaat, tenzij u een lichaamscheck start: dan wordt het samen met de foto's daarvan
 verzonden (§3.7). Uw **Lichaamswaarden**-registraties, de resultaten van uw lichaamschecks, uw opgeslagen foto's
 (profielfoto, startfoto en voortgangsfoto's, en de foto's van lichaamschecks die u besluit te bewaren),
 uw voedingsregistraties en alles wat Ranked uit Apple Health leest (§2) blijven eveneens op uw apparaat.
 
-Zeven soorten gegevens kunnen uw apparaat verlaten:
+Acht soorten gegevens kunnen uw apparaat verlaten:
 
 1. **Gebruiksstatistieken**, alleen als u ervoor kiest ze te delen. Delen staat uit, tenzij u het zelf
    inschakelt, en u kunt uw keuze op elk moment intrekken (§3.1).
@@ -41,6 +43,8 @@ Zeven soorten gegevens kunnen uw apparaat verlaten:
 7. **Lichaamsfoto's** — één van voren en, als u wilt, één van achteren — samen met uw geslacht als u
    dat hebt opgegeven, alleen wanneer u tijdens de inrichting of in de app een lichaamscheck start en de
    foto's neemt of kiest; een pagina legt dit uit vóór uw eerste check (§3.7).
+8. **Een naam en trainingswaarden voor groepen**, alleen wanneer u een groep maakt of eraan gaat
+   meedoen om u met vrienden te vergelijken (§3.8).
 
 Ranked volgt u niet in andere apps of op websites en toont geen advertenties. Het leest alleen gegevens uit
 Apple Health nadat u erom hebt gevraagd, en schrijft niets naar Health (§2.1). Het gebruikt de camera alleen
@@ -51,7 +55,8 @@ lichaamscheck maakt (§2.2).
 
 ## 2. Wat op uw apparaat blijft
 
-Opgeslagen in de eigen database van de app op uw telefoon en nooit verzonden:
+Opgeslagen in de eigen database van de app op uw telefoon en niet verzonden, behalve waar dit onderdeel
+dat vermeldt:
 
 - Elke training, set, herhaling, houdduur en extra gewicht die u registreert (bij oefeningen met
   gewichten het gewicht dat u tilt)
@@ -60,7 +65,7 @@ Opgeslagen in de eigen database van de app op uw telefoon en nooit verzonden:
   antwoorden in de krachttest (oefening, gewicht en herhalingen)
 - Uw lichaamsmaten (leeftijd, geslacht, lengte, lichaamsgewicht), of u ze nu zelf hebt ingevoerd of
   uit Apple Health hebt overgenomen (§2.1). Alleen uw geslacht kan worden verzonden, met de foto's van een
-  lichaamscheck (§3.7).
+  lichaamscheck (§3.7); zie voor het aandeel van uw lichaamsgewicht in het getilde gewicht §3.8.
 - Uw doel, inclusief het begin- en streefniveau van het lichaamsvet en het activiteitsniveau dat u hebt gekozen.
   Als u het beginniveau hebt overgenomen uit een lichaamscheck, bevat het doel het niveau dat u hebt
   bevestigd; het resultaat van de check zelf wordt bewaard zoals hieronder beschreven.
@@ -73,6 +78,10 @@ Opgeslagen in de eigen database van de app op uw telefoon en nooit verzonden:
   en, als u **Verbrande calorieën meetellen** inschakelt, uit de actieve energie uit Apple Health (§2.1).
 - Uw trainingsnotities
 
+Als u in een groep zit, verstuurt Ranked waarden die het op uw telefoon berekent uit uw trainingen en
+uw plan, bijvoorbeeld het aantal van uw trainingen en het getilde gewicht als totaal. De afzonderlijke
+trainingen, oefeningen, sets en notities worden ook dan niet verzonden (§3.8).
+
 De app sluit deze database niet uit van de back-up van uw apparaat. Gebruikt u iCloud Backup of een
 computerback-up, dan maken uw trainings-, lichaamswaarden- en voedingsgegevens daar deel van uit en keren
 ze terug wanneer u de back-up herstelt — onder de voorwaarden van Apple, niet die van ons.
@@ -83,7 +92,9 @@ lichaamsvetniveau, de sterke punten en focusgebieden, de scores per regio en de 
 trainingsrang en Power Level op dat moment)
 worden gescheiden van die database bewaard, alleen op dit apparaat: met de sterkste bestandsbescherming van
 iOS (alleen leesbaar terwijl het apparaat is ontgrendeld), uitgesloten van iCloud- en computerback-ups, en
-nooit gesynchroniseerd of geüpload. Elke foto wordt bij het opslaan opnieuw gecodeerd, zodat
+nooit gesynchroniseerd of geüpload. Voor de naam geldt één uitzondering: als u een groep maakt of eraan
+gaat meedoen, verstuurt Ranked de naam die u daarvoor bevestigt; de naam uit de inrichting wordt
+voorgesteld (§3.8). Elke foto wordt bij het opslaan opnieuw gecodeerd, zodat
 locatiegegevens en andere metagegevens van het origineel niet worden bewaard. Omdat ze niet in een back-up
 zitten, keren deze foto's en resultaten niet terug wanneer u de back-up herstelt of naar een nieuw apparaat
 overstapt. De voornaam die u tijdens de inrichting typt, staat eerst samen met uw andere antwoorden
@@ -112,7 +123,7 @@ het aantal sets, de duur en uw rang. Ook deze Live-activiteit maakt de app aan o
 zonder pushdienst, en niets ervan verlaat het apparaat.
 
 Als u de app verwijdert, worden al deze gegevens van het apparaat gewist. Wij kunnen ze niet herstellen,
-omdat we ze nooit hebben gehad.
+omdat we ze nooit hebben gehad. Voor de groepsgegevens op de server gelden de termijnen in §7.
 
 ### 2.1 Apple Health (alleen lezen)
 
@@ -139,7 +150,9 @@ schrijft niets naar Apple Health.
   trainingsgegevens verwijderen* en het verwijderen van de app verwijderen ze.
 
 Ranked stuurt geen gegevens uit Apple Health naar ons, naar de analysedienst of naar anderen, en slaat ze
-niet op in iCloud. U kunt de toegang op elk moment intrekken in de Gezondheid-app
+niet op in iCloud. Er is één indirecte uitzondering: als u uw gewicht
+uit Apple Health hebt overgenomen en in een groep zit, kan een deel ervan worden meegeteld in het totaal
+van uw getilde gewicht dat Ranked verstuurt (§3.8). U kunt de toegang op elk moment intrekken in de Gezondheid-app
 (Profiel ▸ Apps ▸ Ranked; Profile ▸ Apps ▸ Ranked), en u kunt het lezen uitschakelen bij Instellingen ▸ Gezondheid-app en, voor actieve energie, met
 **Verbrande calorieën meetellen**.
 
@@ -230,7 +243,11 @@ app stuurt een vaste lijst gebeurtenissen:
   Tijdens een proefperiode ook wanneer een van de twee herinneringen daarvan (eerste training, einde van
   de proefperiode) is gepland of geopend, en op welke dag van de proefperiode u uw eerste training hebt
   afgerond. Tot de vaste soorten behoren ook de dagelijkse berichten die u krijgt als u na de
-  inrichting geen abonnement hebt, en de herinnering om uw eten te registreren.
+  inrichting geen abonnement hebt, en de herinnering om uw eten te registreren;
+- hoe u groepen gebruikt (§3.8): wanneer u een groep maakt, wanneer u aan een groep gaat meedoen
+  (alleen of dat met een getypte code of via een uitnodigingslink gebeurt), wanneer u een groep opent
+  (alleen hoeveel leden die heeft) en wanneer u de rechtstreekse vergelijking met een lid opent —
+  nooit een naam, een code, om welke groep het gaat of een waarde daaruit.
 
 De PostHog-software in de app voegt aan elke gebeurtenis ook gebruikelijke technische gegevens toe — zoals
 uw apparaatmodel, iOS-versie, appversie, taal en tijdzone. De app voegt de taal toe die u in Ranked hebt gekozen, of de app uit de App Store of uit een testversie is geïnstalleerd en aan welke versie van de inrichting u bent toegewezen (een test van twee inrichtingsvolgordes). De PostHog-software registreert zelf niets: de automatische registratie van tikken, schermen en appstarts, inclusief de detectie van herhaalde tikken op dezelfde plek ("rage clicks"), is uitgeschakeld. De app zelf verzendt de hierboven genoemde gebeurtenissen, en alleen die.
@@ -252,7 +269,7 @@ Account-ID, geen leeftijd, geslacht, lengte of lichaamsgewicht, geen Apple Healt
 geen schatting van het lichaamsvet, geen scores, sterke punten, focusgebieden of opmerkingen uit een
 lichaamscheck, geen maaltijdbeschrijvingen, geen voedingsregistraties en geen afzonderlijke
 trainingsregistraties (een bevestigde rangtest verzendt het ene getal dat u ervoor hebt getypt, zoals
-hierboven vermeld). Over uw naam verstuurt Ranked alleen of u er tijdens de inrichting een hebt
+hierboven vermeld). Over uw naam verstuurt Ranked aan PostHog alleen of u er tijdens de inrichting een hebt
 opgegeven.
 
 **Hoe gebeurtenissen worden gegroepeerd:** Nadat u ervoor hebt gekozen gebruiksgegevens te delen, genereert
@@ -285,6 +302,15 @@ wanneer het afloopt — samen met standaard technische informatie zoals uw iOS-v
 herkent uw installatie via een willekeurige code die het zelf aanmaakt en op uw apparaat opslaat. Wij
 verstrekken RevenueCat niet uw naam, uw e-mailadres of enige andere identiteit, en omdat Ranked geen
 accounts heeft, is er ook geen identiteit om te verstrekken.
+
+Om te weten te komen welke van twee versies van de inrichting en van het aankoopscherm makkelijker te
+begrijpen is en vaker tot een abonnement leidt, slaan wij bij RevenueCat onder deze willekeurige code
+drie gegevens op: aan welke versie van de inrichting uw installatie is toegewezen, of die willekeurig
+is toegewezen en welke versie van het aankoopscherm (A of B) u is toegewezen. Deze gegevens bevatten
+noch uw naam, noch uw antwoorden. Ranked verstuurt ze ongeacht of u gebruiksstatistieken deelt. Ze
+worden samen met uw aankoopgegevens bij RevenueCat bewaard (§7); *Lokale trainingsgegevens
+verwijderen* verwijdert ze daar niet. De rechtsgrond is ons gerechtvaardigd belang om de app te
+verbeteren (artikel 6, lid 1, onder f, AVG).
 
 Wanneer u op **Aankopen herstellen** tikt, vraagt de app Apple om de aankopen die zijn gedaan met het
 Apple Account dat op het apparaat is aangemeld en geeft het resultaat op dezelfde manier door aan RevenueCat.
@@ -533,13 +559,68 @@ PostHog over de lichaamscheck alleen wat u op de inrichtingspagina hebt gekozen,
 lichaamsvetniveau hebt ingesteld, wanneer een check wordt gestart, voltooid (en of er scores uit kwamen, niet de scores), niet kon worden afgerond of verwijderd (§3.1) en, zoals voor elk onderdeel van de app, welke schermen ervan u
 opent.
 
+### 3.8 Vergelijken met vrienden: groepen (Supabase)
+
+Onder **Vrienden** kunt u een kleine groep maken, of met een uitnodigingscode aan een groep meedoen, en
+uw training vergelijken met die van de andere leden. Dit is vrijwillig: zolang u geen groep maakt en
+niet aan een groep meedoet, verstuurt Ranked hiervoor niets. Een groep heeft hooguit tien leden, en u
+kunt in hooguit drie groepen zitten. Het enige doel is de vergelijking binnen de groep.
+
+- **Anonieme gebruikers-ID.** Wanneer u een groep maakt of eraan gaat meedoen, meldt de app zich
+  anoniem aan bij **Supabase**, met een willekeurige gebruikers-ID die alleen voor groepen is, los van
+  die voor maaltijden (§3.6) en voor de lichaamscheck (§3.7). U hebt geen account en geen e-mailadres
+  nodig. De app maakt ook een willekeurige sleutel aan waarmee ze uw plaats kan terughalen als de
+  aanmelding verloren gaat; de server slaat er alleen een hash van op. De aanmelding en de sleutel
+  worden bewaard in de sleutelhanger van de iPhone en kunnen daar blijven staan nadat de app is
+  verwijderd.
+- **Wat op de server wordt opgeslagen.** Over de groep: de naam, de uitnodigingscode, wanneer zij is
+  gemaakt en wie haar beheert. Over u: de naam die u voor de groep invoert, uw rangletter, wanneer u
+  bent gaan meedoen en ongeveer wanneer de app voor het laatst waarden heeft verzonden. Daarbij komen
+  waarden voor de huidige week, de vorige week, de huidige maand en in totaal: het aantal voltooide en
+  geplande trainingen, uw reeks, de verandering van uw Power Level, het aantal nieuwe records en het
+  getilde gewicht in kilogram; voor de weken ook op welke dagen u hebt getraind en welke dagen gepland,
+  gemist of rustdagen waren. Uw naam voor de groep en de namen van uw groepen worden ook bewaard in de
+  instellingen van de app op uw telefoon, die deel uitmaken van de back-up van uw apparaat.
+- **Wat niet wordt verzonden.** Uw lichaamsgewicht, foto's, voedingsregistraties, uw
+  **Lichaamswaarden** en afzonderlijke trainingsregistraties worden niet verzonden. De app berekent het
+  getilde gewicht op uw telefoon en verstuurt alleen het totaal per periode. Bij oefeningen met het
+  eigen lichaamsgewicht telt daarbij voor elke herhaling een deel van uw lichaamsgewicht mee. Iemand die
+  uw oefeningen en herhalingen kent, zou daarom uit het totaal bij benadering uw lichaamsgewicht kunnen
+  afleiden.
+- **Wie het ziet.** De leden van uw groepen zien uw naam, uw rang en deze waarden. Iedereen die de
+  uitnodigingscode heeft, kan meedoen zolang de groep plaats heeft. Wie de groep beheert, kan leden
+  verwijderen en een nieuwe code aanmaken. Een uitnodiging of het resultaat van de week, waarin namen
+  van leden kunnen staan, verlaat de telefoon alleen via het deelmenu van iOS, naar waar degene die
+  deelt kiest.
+- **Wanneer het wordt verzonden.** Wanneer u een groep maakt of eraan gaat meedoen, wanneer u de
+  groepspagina opent of vernieuwt, wanneer u daar uw naam wijzigt en na een voltooide live training;
+  trainingswaarden alleen zolang u in ten minste één groep zit. De startpagina laadt de stand van uw
+  groepen zonder trainingswaarden te versturen.
+- **Bescherming tegen het raden van codes.** Wanneer iemand een code invoert die bij geen enkele groep
+  hoort, slaat Supabase de anonieme gebruikers-ID en het tijdstip van deze mislukte poging om mee te
+  doen op, om het aantal pogingen te beperken. De dagelijkse run verwijdert deze vermeldingen zodra ze
+  ouder zijn dan 1 dag.
+- **Route en plaats.** De verzoeken komen eerst binnen in het netwerk van **Cloudflare**; de database
+  van Supabase staat in **Frankfurt, Duitsland (EU)**. Wat Supabase bij de anonieme aanmelding opslaat
+  (IP-adres en user agent), en dat zijn platform technische logboeken van verzoeken bijhoudt, is
+  beschreven in §3.6 en geldt ook hier. Groepsgegevens worden niet naar Anthropic, PostHog of
+  RevenueCat verzonden; PostHog leert alleen wat §3.1 over groepen vermeldt, en alleen als u
+  gebruiksstatistieken deelt.
+- **Hoe lang het wordt bewaard.** Wanneer u een groep verlaat, eruit wordt verwijderd of de groep wordt
+  verwijderd, verdwijnen uw gegevens er direct uit. Was het uw laatste groep, dan verwijdert de server
+  ook direct al uw groepswaarden en de anonieme gebruikers-ID. Als de app geen waarden meer verstuurt,
+  verwijdert de server uw groepsgegevens en de ID uiterlijk 92 dagen nadat voor het laatst waarden zijn
+  verzonden. Weekwaarden worden verwijderd zodra het begin van de week meer dan 21 dagen geleden is,
+  maandwaarden zodra het begin van de maand meer dan 62 dagen geleden is. Een groep zonder leden wordt
+  verwijderd. Meer hierover staat in §7.
+
 ---
 
 ## 4. Wat Ranked niet doet
 
 - **Geen appaccounts.** U maakt nooit een account aan en meldt zich nooit aan. Als u ervoor kiest, houdt
   PostHog een pseudoniem gebruiksprofiel bij; voor maaltijdfoto's en maaltijdbeschrijvingen, en afzonderlijk
-  voor de lichaamscheck, houdt Supabase een anonieme willekeurige gebruikers-ID bij (§3.6, §3.7). Ranked houdt geen account met uw naam of contactgegevens bij.
+  voor de lichaamscheck en voor groepen, houdt Supabase telkens een anonieme willekeurige gebruikers-ID bij (§3.6, §3.7, §3.8). De naam die u voor de groep invoert, hoort bij de ID voor groepen. Ranked houdt geen account met uw contactgegevens bij.
 - **Niets schrijven naar Apple Health.** Ranked leest alleen de gegevens die in §2.1 staan, alleen nadat u
   erom hebt gevraagd, en bewaart niets van de slaap- en hartwaarden.
 - **Geen upload van uw opgeslagen foto's.** Uw profielfoto, startfoto en voortgangsfoto's en de foto's van
@@ -569,12 +650,14 @@ opent.
 | Wat | Rechtsgrond |
 |---|---|
 | Aankopen, verificatie van abonnementen en hulp bij abonnementen (§3.2) | Uitvoering van een overeenkomst |
+| Vergelijking van twee versies van de inrichting en van het aankoopscherm bij RevenueCat (§3.2) | Ons gerechtvaardigd belang om de app te verbeteren (artikel 6, lid 1, onder f, AVG) |
 | Gebruiksstatistieken (§3.1) | Uw toestemming, die u op elk moment in Instellingen kunt intrekken, zie §8 |
 | Barcode opzoeken en producten zoeken (§3.5) | Uitvoering van een overeenkomst: het opzoeken of zoeken waarom u vraagt |
-| Apple Health-gegevens (§2.1) | Uw toestemming, die u geeft in de iOS-toestemmingsvraag en daar op elk moment kunt intrekken. De gegevens worden uitsluitend op uw apparaat verwerkt. |
+| Apple Health-gegevens (§2.1) | Uw toestemming, die u geeft in de iOS-toestemmingsvraag en daar op elk moment kunt intrekken. De gegevens worden uitsluitend op uw apparaat verwerkt; zie voor het aandeel van een overgenomen lichaamsgewicht in het getilde gewicht §3.8. |
 | Camera (§2.2) | Uw verzoek: u start de camera zelf en staat dit toe in iOS. Een barcodebeeld wordt uitsluitend op uw apparaat verwerkt. |
 | Maaltijdfoto en maaltijdbeschrijving (§3.6) | Uw toestemming, die u geeft vóór de eerste foto en op elk moment in Instellingen kunt intrekken, zie §8 |
 | Lichaamscheck: schatting van het lichaamsvet op basis van foto's (§3.7) | Uw uitdrukkelijke toestemming, die u geeft met **Foto’s naar Claude sturen** voordat er foto's worden verzonden: tijdens de inrichting in de vraag voordat de camera of uw bibliotheek opengaat; in de app op de pagina vóór uw eerste check (tenzij u die al tijdens de inrichting hebt gegeven). U kunt die op elk moment intrekken in Instellingen, zie §8. Omdat de foto's, de schatting, de scores, de sterke punten en focusgebieden en de trainingsopmerkingen uw lichaam betreffen, behandelen wij ze als gezondheidsgegevens: artikel 9, lid 2, onder a, AVG; onder de revDSG als bijzondere persoonsgegevens (artikel 6, lid 7, onder a, revDSG). |
+| Vergelijken met vrienden: groepen (§3.8) | Uitvoering van een overeenkomst (artikel 6, lid 1, onder b, AVG): de vergelijking binnen de groep die u maakt of waaraan u meedoet |
 
 **Hier gelden twee wetten, niet één.** Ranked wordt vanuit Zwitserland beheerd; daarom valt deze verwerking
 onder de herziene Zwitserse federale wet inzake gegevensbescherming (**revDSG**, van kracht sinds september
@@ -592,9 +675,10 @@ dezelfde kernrechten die in §8 staan, op grond van artikel 25 en volgende van d
 - **Open Food Facts** ontvangt barcodeverzoeken en productzoekopdrachten (§3.5) op zijn eigen servers.
 - **Supabase, Inc.** is gevestigd in de Verenigde Staten. Het draait de serverfuncties voor maaltijdfoto's
   en maaltijdbeschrijvingen (§3.6) en voor de lichaamscheck (§3.7) in zijn regio in Frankfurt, Duitsland
-  (EU); de database met de tellers en de anonieme gebruikers-ID's bevindt zich ook in Frankfurt.
+  (EU); de database met de tellers en de anonieme gebruikers-ID's bevindt zich ook in Frankfurt, evenals de
+  groepsgegevens (§3.8).
 - **Cloudflare** is waar elk verzoek aan Supabase het eerst binnenkomt; het geeft het verzoek door aan
-  Supabase (§3.6, §3.7).
+  Supabase (§3.6, §3.7, §3.8).
 - **Anthropic** analyseert maaltijdfoto's en maaltijdbeschrijvingen (§3.6) en de foto's van een
   lichaamscheck met het geslacht dat ermee wordt verzonden (§3.7), die het ontvangt van de regio van
   Supabase in Frankfurt. Onze contractpartner is Anthropic Ireland, Limited; de verwerking vindt plaats
@@ -637,7 +721,16 @@ dag plaatsvindt:
   ermee is verzonden; een anonieme gebruikers-ID die er nooit een heeft verzonden, wordt 90 tot 91 dagen
   nadat hij is aangemaakt verwijderd;
 - de anonieme gebruikers-ID voor de lichaamscheck, samen met zijn aanmeldingen en zijn tellers, 90 tot
-  91 dagen nadat hij is aangemaakt. De volgende lichaamscheck meldt zich dan aan met een nieuwe.
+  91 dagen nadat hij is aangemaakt. De volgende lichaamscheck meldt zich dan aan met een nieuwe;
+- voor groepen (§3.8): uw lidmaatschappen, al uw groepswaarden en de anonieme gebruikers-ID, samen met
+  zijn aanmeldingen, uiterlijk 92 dagen nadat de app voor het laatst waarden heeft verzonden;
+  weekwaarden zodra het begin van de week meer dan 21 dagen geleden is; maandwaarden zodra het begin van
+  de maand meer dan 62 dagen geleden is; mislukte pogingen om mee te doen zodra ze ouder zijn dan 1 dag;
+  en een anonieme gebruikers-ID die in geen enkele groep zit, bijvoorbeeld na een verkeerde code, 90 tot
+  91 dagen nadat hij is aangemaakt. De totaalwaarden blijven zolang u in een groep zit, maar niet langer dan de hierboven genoemde termijn van 92 dagen. Als u uw laatste
+  groep verlaat, eruit wordt verwijderd of de groep wordt verwijderd, verwijdert de server uw
+  groepsgegevens en de ID direct, en niet pas met de dagelijkse run. Een nog niet verwijderde poging om
+  mee te doen blijft dan zonder ID bestaan.
 
 Deze termijnen gaan ervan uit dat de dagelijkse run slaagt; mislukt er een, dan verwijdert de volgende run
 wat aan de beurt is. Als u *Lokale trainingsgegevens verwijderen* kiest, probeert Ranked de anonieme
@@ -687,6 +780,10 @@ U kunt op elk moment:
   verwijdert die, en Ranked vraagt het dan opnieuw vóór de volgende check. U kunt een lichaamscheck
   in de app verwijderen, waarmee ook het resultaat en de bewaarde foto's ervan worden verwijderd, of
   alleen de foto's ervan verwijderen.
+- **Een groep verlaten**, of uw naam daarin wijzigen, op de groepspagina onder **Groep beheren**. Uw
+  gegevens verdwijnen dan direct uit deze groep; was het uw laatste, dan verwijdert de server al uw
+  groepsgegevens (§3.8). Als u de groep beheert, kunt u haar daar ook voor iedereen verwijderen; als u
+  haar alleen verlaat, beheert daarna het lid dat er het langst in zit de groep.
 - **De toegang tot Apple Health stopzetten** bij Instellingen ▸ Gezondheid-app of in de Gezondheid-app (§2.1),
   en **de cameratoegang stopzetten** in de iOS-instellingen.
 - **Lokale trainingsgegevens verwijderen** bij Instellingen ▸ Account en gegevens ▸ *Lokale trainingsgegevens verwijderen*,
@@ -700,7 +797,14 @@ U kunt op elk moment:
   verwijderen. Lukt dat niet, bijvoorbeeld zonder netwerkverbinding, dan gelden de termijnen in §7. De
   anonieme gebruikers-ID voor de lichaamscheck wordt niet meteen verwijderd; hij wordt
   verwijderd na de termijn in §7. Als u alleen de app verwijdert, worden beide anonieme gebruikers-ID's bij
-  Supabase verwijderd na de termijnen in §7.
+  Supabase verwijderd na de termijnen in §7. Als u in groepen zit, stopt *Lokale trainingsgegevens
+  verwijderen* het verzenden direct en vraagt het de server om uw lidmaatschappen, groepswaarden en de
+  anonieme gebruikers-ID voor groepen te verwijderen; lukt dat niet, bijvoorbeeld zonder
+  netwerkverbinding, dan probeert Ranked het bij elke start van de app opnieuw. De aanmelding voor
+  groepen en de bijbehorende sleutel worden van het apparaat verwijderd zodra de server de verwijdering
+  heeft bevestigd of de aanmelding niet meer accepteert. Als de server de
+  aanmelding niet meer accepteert, of als u alleen de app verwijdert, gelden voor de groepsgegevens de
+  termijnen in §7.
 - **Ons vragen naar gegevens die al naar PostHog zijn gestuurd.** Ranked heeft geen gebruikersaccount in de
   app, maar de optionele stabiele aankoopreferentie kan gebeurtenissen aan hetzelfde abonnement koppelen.
   Een geschatte datum of apparaatmodel alleen stelt ons mogelijk niet in staat uw profiel betrouwbaar te

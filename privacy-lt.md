@@ -8,7 +8,7 @@ permalink: /privacy/lt/
 
 # Privatumo politika · Calisthenics & Gym – Ranked
 
-**Paskutinį kartą atnaujinta: 2026-12-26**
+**Paskutinį kartą atnaujinta: 2027-01-02**
 
 Ši politika aprašo, ką „Ranked“ renka, kur tai keliauja ir ką Jūs galite dėl to padaryti.
 
@@ -20,14 +20,16 @@ kontaktas **dylan.schmid538@gmail.com**. Monica Dede Schmid yra čia aprašyto t
 ## 1. Trumpai
 
 **Jūsų amžius, ūgis ir kūno svoris niekada nepalieka Jūsų įrenginio.** Reitingo formulė juos
-naudoja Jūsų telefone. Jie nesiunčiami nei mums, nei analitikos paslaugai. Jūsų lytis taip pat
+naudoja Jūsų telefone. Jie nesiunčiami nei mums, nei analitikos paslaugai. Jei esate
+grupėje, dalis Jūsų kūno svorio gali būti įskaičiuota į bendrą Jūsų pakelto svorio sumą, kurią „Ranked“
+siunčia; pats kūno svoris nesiunčiamas (§3.8). Jūsų lytis taip pat
 lieka Jūsų įrenginyje, nebent pradėtumėte kūno analizę („Body check“): tada ji siunčiama kartu su
 tos analizės nuotraukomis (§3.7). Jūsų **Body values** (Kūno vertės) įrašai, Jūsų kūno analizių rezultatai, Jūsų
 išsaugotos nuotraukos (profilio, pradinės ir pažangos nuotraukos, taip pat kūno analizės
 nuotraukos, kurias nusprendžiate palikti), Jūsų mitybos įrašai ir viskas, ką „Ranked“ nuskaito iš
 „Apple Health“ (§2), taip pat lieka Jūsų įrenginyje.
 
-Jūsų įrenginį gali palikti septynių rūšių duomenys:
+Jūsų įrenginį gali palikti aštuonių rūšių duomenys:
 
 1. **Naudojimo statistika**, tik jei pasirenkate ja dalytis. Dalijimasis išjungtas, kol
    nepasirenkate kitaip, o savo pasirinkimą galite bet kada atšaukti (§3.1).
@@ -45,6 +47,8 @@ Jūsų įrenginį gali palikti septynių rūšių duomenys:
    jei ją nurodėte, tik kai sąrankos metu arba programėlėje pradedate kūno analizę ir
    nufotografuojate ar pasirenkate nuotraukas; prieš pirmąją Jūsų analizę tai paaiškina puslapis
    (§3.7).
+8. **Vardas ir treniruočių reikšmės grupėms**, tik kai sukuriate grupę arba prie jos prisijungiate, kad
+   palygintumėte save su draugais (§3.8).
 
 „Ranked“ neseka Jūsų kitose programėlėse ar svetainėse ir nerodo reklamos. Duomenis iš „Apple
 Health“ ji nuskaito tik Jums paprašius ir nieko į „Health“ neįrašo (§2.1). Kamerą ji naudoja tik
@@ -55,7 +59,8 @@ fotografuojate kūno analizės nuotraukas (§2.2).
 
 ## 2. Kas lieka Jūsų įrenginyje
 
-Saugoma pačios programėlės duomenų bazėje Jūsų telefone ir niekada neperduodama:
+Saugoma pačios programėlės duomenų bazėje Jūsų telefone ir neperduodama, išskyrus atvejus, kai šiame
+skyriuje tai nurodyta:
 
 - Kiekviena treniruotė, serija, pakartojimas, išlaikymas ir papildomas svoris, kurį
   užregistruojate (pratimuose su svoriais – svoris, kurį keliate)
@@ -65,7 +70,8 @@ Saugoma pačios programėlės duomenų bazėje Jūsų telefone ir niekada neperd
   pat Jūsų atsakymai jėgos teste (pratimas, svoris ir pakartojimai)
 - Jūsų kūno matmenys (amžius, lytis, ūgis, kūno svoris), nesvarbu, ar juos įvedėte patys, ar
   paėmėte iš „Apple Health“ (§2.1). Gali būti išsiųsta tik Jūsų lytis, su kūno analizės
-  nuotraukomis (§3.7).
+  nuotraukomis (§3.7); dėl
+  Jūsų kūno svorio dalies pakeltame svoryje žr. §3.8.
 - Jūsų tikslas, įskaitant pradinį ir siekiamą kūno riebalų lygį bei Jūsų pasirinktą aktyvumo
   lygį. Jei pradinį lygį paėmėte iš kūno analizės, tiksle saugomas Jūsų patvirtintas lygis; pats
   analizės rezultatas saugomas, kaip aprašyta toliau.
@@ -79,6 +85,10 @@ Saugoma pačios programėlės duomenų bazėje Jūsų telefone ir niekada neperd
   energiją iš „Apple Health“ (§2.1).
 - Jūsų treniruočių užrašai
 
+Jei esate grupėje, „Ranked“ siunčia reikšmes, kurias Jūsų telefone apskaičiuoja iš Jūsų treniruočių ir
+Jūsų plano, pavyzdžiui, Jūsų treniruočių skaičių ir pakeltą svorį kaip bendrą sumą. Atskiros
+treniruotės, pratimai, serijos ir užrašai net ir tada nesiunčiami (§3.8).
+
 Programėlė neišskiria šios duomenų bazės iš Jūsų įrenginio atsarginės kopijos. Jei naudojate
 „iCloud Backup“ arba kopiją kompiuteryje, Jūsų treniruočių, kūno verčių ir mitybos duomenys yra
 jos dalis ir grįžta atkuriant — „Apple“ sąlygomis, ne mūsų.
@@ -88,8 +98,9 @@ nuotraukos, kurias nusprendžiate palikti, ir Jūsų kūno analizių rezultatai 
 procentas ir intervalas, kūno riebalų lygis, stipriosios pusės ir dėmesio sritys, sričių balai ir bendra vertė, taip pat Jūsų
 treniruočių reitingas ir Power Level tuo metu) laikomi atskirai nuo tos duomenų bazės, tik šiame
 įrenginyje: su stipriausia „iOS“ failų apsauga (skaitomi tik kol įrenginys atrakintas), neįtraukti
-į „iCloud“ ir kompiuterio atsargines kopijas ir niekada nesinchronizuojami bei neįkeliami.
-Kiekviena nuotrauka išsaugant perkoduojama, todėl originalo vietos ir kiti metaduomenys nesaugomi.
+į „iCloud“ ir kompiuterio atsargines kopijas ir niekada nesinchronizuojami bei neįkeliami. Vardui
+taikoma viena išimtis: jei sukuriate grupę arba prie jos prisijungiate, „Ranked“ siunčia vardą, kurį
+jai patvirtinate; siūlomas sąrankoje nurodytas vardas (§3.8). Kiekviena nuotrauka išsaugant perkoduojama, todėl originalo vietos ir kiti metaduomenys nesaugomi.
 Kadangi jų nėra atsarginėje kopijoje, šios nuotraukos ir rezultatai negrįžta atkuriant ar
 perkeliant į naują įrenginį. Vardas, kurį įrašote sąrankos metu, iš pradžių laikomas kartu su kitais
 sąrankos atsakymais programėlės duomenų bazėje, taigi ir įrenginio atsarginėje kopijoje; kai sąranka
@@ -116,7 +127,7 @@ pavadinimu, serijų skaičiumi, trukme ir Jūsų reitingu. Šią „Live Activit
 sukuria Jūsų telefone, be „push“ paslaugos, ir niekas apie ją įrenginio nepalieka.
 
 Programėlės ištrynimas ištrina visa tai iš įrenginio. Mes to atkurti negalime, nes niekada to
-neturėjome.
+neturėjome. Serveryje esantiems grupių duomenims taikomi §7 nurodyti terminai.
 
 ### 2.1 „Apple Health“ (tik skaitymas)
 
@@ -144,7 +155,8 @@ leidimo ir nieko neįrašo į „Apple Health“.
   neištrina jau laikomų sumų; *Delete local training data* ir programėlės ištrynimas jas pašalina.
 
 „Ranked“ nesiunčia jokių „Apple Health“ duomenų nei mums, nei analitikos paslaugai, nei kam nors
-kitam ir nelaiko jų „iCloud“. Prieigą galite bet kada atšaukti programėlėje „Health“ (Health app)
+kitam ir nelaiko jų „iCloud“. Yra viena netiesioginė išimtis: jei savo svorį paėmėte iš „Apple Health“ ir esate grupėje, jo dalis
+gali būti įskaičiuota į bendrą Jūsų pakelto svorio sumą, kurią „Ranked“ siunčia (§3.8). Prieigą galite bet kada atšaukti programėlėje „Health“ (Health app)
 (Profile ▸ Apps ▸ Ranked), o skaitymą galite išjungti Settings ▸ Apple Health ir, kalbant apie aktyviąją energiją, per **Count burned calories**.
 
 ### 2.2 Kamera
@@ -234,7 +246,11 @@ Sąjungoje**. Programėlė siunčia jai nustatytą įvykių sąrašą:
   Nemokamo bandomojo laikotarpio metu taip pat kada vienas iš dviejų jo priminimų (pirmoji treniruotė, bandomojo
   laikotarpio pabaiga) buvo suplanuotas ar atidarytas ir kurią bandomojo laikotarpio dieną baigėte pirmąją treniruotę.
   Fiksuoti tipai taip pat apima kasdienius pranešimus, kuriuos gaunate, jei po sąrankos neturite
-  prenumeratos, ir priminimą užregistruoti maistą.
+  prenumeratos, ir priminimą užregistruoti maistą;
+- kaip naudojatės grupėmis (§3.8): kada sukuriate grupę, kada prie jos prisijungiate (tik ar įvedę
+  kodą, ar per pakvietimo nuorodą), kada atidarote grupę (tik kiek joje narių) ir kada atidarote
+  tiesioginį palyginimą su nariu — niekada ne vardas, ne kodas, ne tai, kuri tai grupė, ir ne jokia
+  reikšmė iš jos.
 
 Programėlės viduje esanti „PostHog“ programinė įranga prie kiekvieno įvykio prideda ir įprastą
 techninę informaciją — pavyzdžiui, Jūsų įrenginio modelį, „iOS“ versiją, programėlės versiją,
@@ -257,7 +273,7 @@ identifikatoriaus, jokio amžiaus, lyties, ūgio ar kūno svorio, jokių „Appl
 jokių nuotraukų, jokio kūno riebalų įvertinimo, jokių balų, kūno analizės stipriųjų pusių, dėmesio
 sričių ar pastabų, jokių valgių aprašymų, jokių mitybos įrašų ir jokių atskirų treniruočių įrašų (patvirtintas reitingo
 testas siunčia vieną skaičių, kurį jam įvedėte, kaip išvardyta pirmiau). Apie Jūsų vardą „Ranked“
-siunčia tik tai, ar sąrankos metu jį nurodėte.
+siunčia „PostHog“ tik tai, ar sąrankos metu jį nurodėte.
 
 **Kaip įvykiai grupuojami:** Jums pasirinkus dalytis naudojimo duomenimis, „PostHog“ sukuria
 nuolatinį atsitiktinį identifikatorių Jūsų įrenginyje ir pagal jį grupuoja įvykius. Jei taip pat
@@ -289,6 +305,14 @@ kada jis prasidėjo ir kada baigiasi — kartu su įprasta technine informacija,
 versija ir programėlės versija. Jūsų diegimą jis atpažįsta pagal atsitiktinį identifikatorių,
 kurį pats sukuria ir įrašo Jūsų įrenginyje. „RevenueCat“ neperduodame Jūsų vardo, el. pašto adreso
 ar jokios kitos tapatybės, o kadangi „Ranked“ neturi paskyrų, tokios tapatybės nėra ką ir perduoti.
+
+Kad sužinotume, kuri iš dviejų sąrankos ir pirkimo ekrano versijų yra lengviau suprantama ir dažniau
+paskatina užsisakyti prenumeratą, pagal šį atsitiktinį identifikatorių „RevenueCat“ saugome tris
+duomenis: kuri sąrankos versija priskirta Jūsų diegimui, ar ji priskirta atsitiktine tvarka ir kuri
+pirkimo ekrano versija (A ar B) priskirta Jums. Juose nėra nei Jūsų vardo, nei Jūsų atsakymų. „Ranked“
+juos siunčia nepriklausomai nuo to, ar dalijatės naudojimo statistika. Jie saugomi kartu su Jūsų
+pirkimo duomenimis „RevenueCat“ (§7); *Delete local training data* jų ten nepašalina. Teisinis
+pagrindas – mūsų teisėtas interesas tobulinti programėlę (BDAR 6 straipsnio 1 dalies f punktas).
 
 Kai bakstelite **Restore purchases** (Atkurti pirkinius), programėlė paklausia „Apple“ apie
 pirkinius, atliktus įrenginyje prisijungusia „Apple“ paskyra, ir rezultatą tuo pačiu būdu perduoda
@@ -546,14 +570,68 @@ sritys bei pastabos nesiunčiami „PostHog“ ar „RevenueCat“. Jei dalijat�
 kūno analizę sužino tik tai, ką pasirinkote sąrankos puslapyje, kaip nustatėte savo kūno riebalų
 lygį, kada kūno analizė pradėta, baigta (ir ar ji davė balus, ne pačius balus), negalėjo būti užbaigta ar ištrinta (§3.1) ir, kaip ir apie bet kurią programėlės dalį, kuriuos jos ekranus atidarote.
 
+### 3.8 Lyginimasis su draugais: grupės („Supabase“)
+
+Skiltyje **Friends** (Draugai) galite sukurti nedidelę grupę arba prisijungti prie jos pakvietimo kodu
+ir palyginti savo treniruotes su kitų narių treniruotėmis. Tai neprivaloma: kol nesukuriate grupės ir
+prie jos neprisijungiate, „Ranked“ tam nieko nesiunčia. Grupėje yra ne daugiau kaip dešimt narių, o Jūs
+galite būti ne daugiau kaip trijose grupėse. Vienintelis tikslas – palyginimas grupės viduje.
+
+- **Anoniminis naudotojo identifikatorius.** Kai sukuriate grupę arba prie jos prisijungiate,
+  programėlė anonimiškai prisijungia prie **„Supabase“** su atsitiktiniu naudotojo identifikatoriumi,
+  skirtu tik grupėms ir atskiru nuo identifikatorių, skirtų valgiams (§3.6) ir kūno analizei (§3.7).
+  Jums nereikia nei paskyros, nei el. pašto adreso. Programėlė taip pat sukuria atsitiktinį raktą, su
+  kuriuo ji gali susigrąžinti Jūsų vietą, jei prisijungimas prarandamas; serveris saugo tik jo maišą.
+  Prisijungimas ir raktas laikomi „iPhone“ raktų pakabuke („keychain“) ir gali ten likti ištrynus
+  programėlę.
+- **Kas saugoma serveryje.** Apie grupę: jos pavadinimas, pakvietimo kodas, kada ji sukurta ir kas jai
+  vadovauja. Apie Jus: vardas, kurį įrašote grupei, Jūsų reitingo raidė, kada prisijungėte ir
+  apytiksliai kada programėlė paskutinį kartą siuntė reikšmes. Be to, saugomos einamosios savaitės,
+  praėjusios savaitės, einamojo mėnesio ir viso laikotarpio reikšmės: atliktų ir suplanuotų treniruočių
+  skaičius, Jūsų nenutrūkstama serija, Jūsų Power Level pokytis, naujų rekordų skaičius ir pakeltas
+  svoris kilogramais; savaičių atveju taip pat – kuriomis dienomis treniravotės ir kurios dienos buvo
+  suplanuotos, praleistos ar poilsio dienos. Jūsų grupei skirtas vardas ir Jūsų grupių pavadinimai taip
+  pat laikomi programėlės nustatymuose Jūsų telefone, kurie yra Jūsų įrenginio atsarginės kopijos
+  dalis.
+- **Kas nesiunčiama.** Jūsų kūno svoris, nuotraukos, mitybos įrašai, Jūsų **Body values** (Kūno vertės)
+  ir atskiri treniruočių įrašai nesiunčiami. Pakeltą svorį programėlė apskaičiuoja Jūsų telefone ir
+  siunčia tik kiekvieno laikotarpio bendrą sumą. Pratimuose su savo kūno svoriu į ją už kiekvieną
+  pakartojimą įskaičiuojama dalis Jūsų kūno svorio. Todėl tas, kas žino Jūsų pratimus ir pakartojimus,
+  iš bendros sumos galėtų apytiksliai nustatyti Jūsų kūno svorį.
+- **Kas tai mato.** Jūsų grupių nariai mato Jūsų vardą, Jūsų reitingą ir šias reikšmes. Prisijungti gali
+  kiekvienas, turintis pakvietimo kodą, kol grupėje yra vietos. Grupei vadovaujantis asmuo gali šalinti
+  narius ir sukurti naują kodą. Pakvietimas ar savaitės rezultatas, kuriame gali būti narių vardų,
+  palieka telefoną tik per „iOS“ bendrinimo langą, ten, kur pasirenka juo besidalijantis asmuo.
+- **Kada siunčiama.** Kai sukuriate grupę arba prie jos prisijungiate, kai atidarote ar atnaujinate
+  grupės puslapį, kai jame pakeičiate savo vardą ir po užbaigtos tiesioginės treniruotės; treniruočių
+  reikšmės – tik kol esate bent vienoje grupėje. Pradžios puslapis įkelia Jūsų grupių būseną
+  nesiųsdamas treniruočių reikšmių.
+- **Apsauga nuo kodų spėliojimo.** Kai kas nors įveda kodą, kuris nepriklauso jokiai grupei, „Supabase“
+  išsaugo anoniminį naudotojo identifikatorių ir šio nepavykusio bandymo prisijungti laiką, kad būtų
+  apribotas bandymų skaičius. Kasdienė procedūra šiuos įrašus ištrina, kai jie tampa senesni nei
+  1 diena.
+- **Kelias ir vieta.** Užklausos pirmiausia patenka į **„Cloudflare“** tinklą; „Supabase“ duomenų bazė
+  yra **Frankfurte, Vokietijoje (ES)**. Tai, ką „Supabase“ saugo kartu su anoniminiu prisijungimu (IP
+  adresą ir naudotojo agentą), ir tai, kad jos platforma saugo techninius užklausų žurnalus, aprašyta
+  §3.6 ir taikoma ir čia. Grupių duomenys nesiunčiami „Anthropic“, „PostHog“ ar „RevenueCat“; „PostHog“
+  sužino tik tai, ką apie grupes išvardija §3.1, ir tik jei dalijatės naudojimo statistika.
+- **Kiek laiko saugoma.** Kai išeinate iš grupės, esate iš jos pašalinami arba grupė ištrinama, Jūsų
+  duomenys iš jos dingsta iš karto. Jei tai buvo paskutinė Jūsų grupė, serveris taip pat iš karto
+  ištrina visas Jūsų grupių reikšmes ir anoniminį naudotojo identifikatorių. Jei programėlė nebesiunčia
+  reikšmių, serveris ištrina Jūsų grupių duomenis ir identifikatorių ne vėliau kaip praėjus 92 dienoms
+  po paskutinio reikšmių siuntimo. Savaitės reikšmės ištrinamos, kai nuo savaitės pradžios praėjo
+  daugiau nei 21 diena, mėnesio reikšmės – kai nuo mėnesio pradžios praėjo daugiau nei 62 dienos.
+  Grupė be narių ištrinama. Daugiau apie tai nurodyta §7.
+
 ---
 
 ## 4. Ko „Ranked“ nedaro
 
 - **Jokių programėlės paskyrų.** Jūs niekada nesukuriate paskyros ir neprisijungiate. Jei
   sutinkate, „PostHog“ laiko pseudoniminį naudojimo profilį; dėl maisto nuotraukų ir valgių
-  aprašymų, o atskirai ir dėl kūno analizės, „Supabase“ laiko anoniminį atsitiktinį naudotojo
-  identifikatorių (§3.6, §3.7). „Ranked“ nelaiko paskyros su Jūsų vardu ar kontaktiniais duomenimis.
+  aprašymų, o atskirai ir dėl kūno analizės bei dėl grupių, „Supabase“ laiko po anoniminį atsitiktinį
+  naudotojo identifikatorių (§3.6, §3.7, §3.8). Vardas, kurį įrašote grupei, priklauso grupėms skirtam
+  identifikatoriui. „Ranked“ nelaiko paskyros su Jūsų kontaktiniais duomenimis.
 - **Jokio rašymo į „Apple Health“.** „Ranked“ skaito tik §2.1 išvardytus duomenis, tik Jums
   paprašius, ir nesaugo jokių miego ar širdies reikšmių.
 - **Jokio išsaugotų nuotraukų įkėlimo.** Jūsų profilio, pradinė ir pažangos nuotraukos bei Jūsų
@@ -582,12 +660,14 @@ lygį, kada kūno analizė pradėta, baigta (ir ar ji davė balus, ne pačius ba
 | Kas | Pagrindas |
 |---|---|
 | Pirkiniai, prenumeratos patikrinimas ir pagalba dėl prenumeratos (§3.2) | Sutarties vykdymas |
+| Dviejų sąrankos ir pirkimo ekrano versijų palyginimas „RevenueCat“ (§3.2) | Mūsų teisėtas interesas tobulinti programėlę (BDAR 6 straipsnio 1 dalies f punktas) |
 | Naudojimo statistika (§3.1) | Jūsų sutikimas, kurį galite bet kada atšaukti Settings (Nustatymuose), žr. §8 |
 | Brūkšninio kodo paieška ir gaminių paieška (§3.5) | Sutarties vykdymas: paieška, kurios prašote |
-| „Apple Health“ duomenys (§2.1) | Jūsų sutikimas, kurį duodate „iOS“ leidime ir kurį ten galite bet kada atšaukti. Duomenys tvarkomi tik Jūsų įrenginyje. |
+| „Apple Health“ duomenys (§2.1) | Jūsų sutikimas, kurį duodate „iOS“ leidime ir kurį ten galite bet kada atšaukti. Duomenys tvarkomi tik Jūsų įrenginyje; dėl perimto kūno svorio dalies pakeltame svoryje žr. §3.8. |
 | Kamera (§2.2) | Jūsų prašymas: kamerą paleidžiate patys ir leidžiate ją „iOS“. Brūkšninio kodo vaizdas apdorojamas tik Jūsų įrenginyje. |
 | Maisto nuotrauka ir valgio aprašymas (§3.6) | Jūsų sutikimas, kurį duodate prieš pirmąją nuotrauką ir kurį galite bet kada atšaukti Settings (Nustatymuose), žr. §8 |
 | Kūno analizė: kūno riebalų įvertinimas pagal nuotraukas (§3.7) | Jūsų aiškus sutikimas, kurį duodate bakstelėdami **Send photos to Claude** (Siųsti nuotraukas „Claude“) prieš išsiunčiant bet kokias nuotraukas: sąrankos metu — klausime, prieš atidarant kamerą ar Jūsų biblioteką; programėlėje — puslapyje prieš pirmąją analizę (nebent jį jau davėte sąrankos metu). Jį galite bet kada atšaukti Settings (Nustatymuose), žr. §8. Kadangi nuotraukos, įvertinimas, balai, stipriosios pusės ir dėmesio sritys bei treniruočių pastabos susiję su Jūsų kūnu, juos traktuojame kaip duomenis apie sveikatą: BDAR 9 straipsnio 2 dalies a punktas; pagal revDSG — kaip neskelbtinus asmens duomenis (revDSG 6 straipsnio 7 dalies a punktas). |
+| Lyginimasis su draugais: grupės (§3.8) | Sutarties vykdymas (BDAR 6 straipsnio 1 dalies b punktas): palyginimas grupėje, kurią sukuriate arba prie kurios prisijungiate |
 
 **Čia taikomos dvi teisės sistemos, ne viena.** „Ranked“ valdoma iš Šveicarijos, todėl šį tvarkymą
 reglamentuoja peržiūrėtas Šveicarijos federalinis duomenų apsaugos įstatymas (**revDSG**, galiojantis
@@ -607,9 +687,9 @@ asmenys turi tas pačias pagrindines teises, išvardytas §8, pagal revDSG 25 ir
 - **„Supabase, Inc.“** įsikūrusi Jungtinėse Valstijose. Ji vykdo maisto nuotraukų ir valgių
   aprašymų (§3.6) bei kūno analizės (§3.7) serverio funkcijas savo regione Frankfurte,
   Vokietijoje (ES); duomenų bazė su skaitikliais ir anoniminiais naudotojo identifikatoriais taip
-  pat yra Frankfurte.
+  pat yra Frankfurte, kaip ir grupių duomenys (§3.8).
 - **„Cloudflare“** yra vieta, kurioje pirmiausia atsiduria kiekviena užklausa „Supabase“; ji
-  perduoda užklausą „Supabase“ (§3.6, §3.7).
+  perduoda užklausą „Supabase“ (§3.6, §3.7, §3.8).
 - **„Anthropic“** analizuoja maisto nuotraukas bei valgių aprašymus (§3.6) ir kūno analizės
   nuotraukas su kartu siunčiama lytimi (§3.7), kuriuos gauna iš „Supabase“ Frankfurto regiono.
   Mūsų sutarties šalis yra „Anthropic Ireland, Limited“; duomenys tvarkomi „Anthropic, PBC“
@@ -653,7 +733,16 @@ aprašyta §2 ir §3.7. „Supabase“ kartą per dieną automatiškai paleidži
   nieko niekada nebuvo išsiųsta, ištrinamas praėjus 90–91 dienai po jo sukūrimo;
 - kūno analizės anoniminį naudotojo identifikatorių kartu su jo prisijungimais ir skaitikliais
   praėjus 90–91 dienai po jo sukūrimo. Kita kūno analizė tada prisijungia su nauju
-  identifikatoriumi.
+  identifikatoriumi;
+- grupių atveju (§3.8): Jūsų narystes, visas Jūsų grupių reikšmes ir anoniminį naudotojo identifikatorių
+  kartu su jo prisijungimais – ne vėliau kaip praėjus 92 dienoms po to, kai programėlė paskutinį kartą
+  siuntė reikšmes; savaitės reikšmes – kai nuo savaitės pradžios praėjo daugiau nei 21 diena; mėnesio
+  reikšmes – kai nuo mėnesio pradžios praėjo daugiau nei 62 dienos; nepavykusius bandymus prisijungti –
+  kai jie tampa senesni nei 1 diena; o anoniminį naudotojo identifikatorių, kuris nėra jokioje grupėje,
+  pavyzdžiui, po neteisingo kodo, – praėjus 90–91 dienai po jo sukūrimo. Viso laikotarpio reikšmės
+  išlieka tol, kol esate grupėje, bet ne ilgiau kaip pirmiau nurodytą 92 dienų laikotarpį. Jei išeinate iš paskutinės savo grupės, esate iš jos pašalinami arba
+  ji ištrinama, serveris Jūsų grupių duomenis ir identifikatorių ištrina iš karto, ne tik per kasdienę
+  procedūrą. Dar neištrintas bandymas prisijungti tada lieka be identifikatoriaus.
 
 Šie terminai grindžiami prielaida, kad kasdienė procedūra pavyksta; jei ji nepavyksta, kita
 procedūra ištrina tai, ko terminas jau suėjo. Jei pasirenkate *Delete local training data*, „Ranked“ bando maisto nuotraukų ir valgių aprašymų anoniminį naudotojo identifikatorių
@@ -699,6 +788,10 @@ Galite bet kada:
   **Later** (Vėliau) arba **No** (Ne). Jūsų sutikimas pažymimas tik Jūsų telefone; *Delete local training data* jį pašalina, ir tada „Ranked“ prieš kitą analizę paklausia vėl.
   Programėlėje galite ištrinti kūno analizę — kartu ištrinami ir jos rezultatas bei paliktos
   nuotraukos — arba pašalinti tik jos nuotraukas.
+- **Išeiti iš grupės** arba pakeisti joje savo vardą grupės puslapyje, skiltyje **Manage group**
+  (Tvarkyti grupę). Tada Jūsų duomenys iš šios grupės dingsta iš karto; jei tai buvo paskutinė Jūsų
+  grupė, serveris ištrina visus Jūsų grupių duomenis (§3.8). Jei vadovaujate grupei, ten taip pat galite
+  ją ištrinti visiems; jei tik iš jos išeinate, nuo tada jai vadovauja joje ilgiausiai esantis narys.
 - **Nutraukti prieigą prie „Apple Health“** Settings ▸ Apple Health arba programėlėje
   „Health“ (§2.1) ir **nutraukti prieigą prie kameros** „iOS“ nustatymuose.
 - **Ištrinti vietinius treniruočių duomenis** Settings ▸ Account and data ▸ *Delete local training data* (Ištrinti vietinius treniruočių duomenis) arba ištrinti programėlę. Tai
@@ -712,7 +805,11 @@ Galite bet kada:
   „Supabase“. Jei tai nepavyksta, pavyzdžiui, nesant tinklo ryšio, taikomi §7 nurodyti terminai.
   Kūno analizės anoniminis naudotojo identifikatorius nedelsiant neištrinamas;
   jis ištrinamas praėjus §7 nurodytam terminui. Jei ištrinate tik programėlę, abu anoniminiai
-  naudotojo identifikatoriai „Supabase“ ištrinami praėjus §7 nurodytiems terminams.
+  naudotojo identifikatoriai „Supabase“ ištrinami praėjus §7 nurodytiems terminams. Jei esate grupėse,
+  *Delete local training data* iš karto sustabdo siuntimą ir paprašo serverio ištrinti Jūsų narystes,
+  grupių reikšmes ir grupėms skirtą anoniminį naudotojo identifikatorių; jei tai nepavyksta, pavyzdžiui,
+  nesant tinklo ryšio, „Ranked“ bando dar kartą kaskart paleidus programėlę. Grupėms skirtas prisijungimas ir jo raktas pašalinami iš įrenginio, kai tik serveris patvirtina ištrynimą arba nebepriima prisijungimo. Jei serveris nebepriima
+  prisijungimo arba jei tik ištrinate programėlę, grupių duomenims taikomi §7 nurodyti terminai.
 - **Kreiptis į mus dėl jau „PostHog“ išsiųstų duomenų.** „Ranked“ neturi programėlės vartotojo
   paskyros, tačiau neprivaloma pastovi pirkimo nuoroda gali susieti įvykius su ta pačia
   prenumerata. Vien apytikrė data ar įrenginio modelis gali neleisti mums patikimai nustatyti

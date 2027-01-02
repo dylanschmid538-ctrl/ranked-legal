@@ -7,7 +7,7 @@ permalink: /privacy/ro/
 
 # Politica de confidențialitate · Calisthenics & Gym – Ranked
 
-**Ultima actualizare: 2026-12-26**
+**Ultima actualizare: 2027-01-02**
 
 Această politică descrie ce date colectează Ranked, unde ajung și ce puteți face în privința lor.
 
@@ -20,13 +20,15 @@ descrise aici.
 ## 1. Pe scurt
 
 **Vârsta, înălțimea și greutatea dvs. nu părăsesc niciodată dispozitivul.** Formula de calcul al rangului le folosește
-pe telefon. Nu sunt trimise nouă și nu sunt trimise serviciului de analiză. Nici sexul dvs. nu părăsește dispozitivul,
+pe telefon. Nu sunt trimise nouă și nu sunt trimise serviciului de analiză. Dacă sunteți într-un
+grup, o parte din greutatea dvs. corporală poate fi inclusă în totalul greutății ridicate pe care Ranked
+îl trimite; greutatea corporală în sine nu este trimisă (§3.8). Nici sexul dvs. nu părăsește dispozitivul,
 cu excepția cazului în care porniți o verificare corporală: atunci este trimis împreună cu fotografiile acesteia (§3.7).
 Intrările dvs. **Valori corporale**, rezultatele verificărilor dvs. corporale, fotografiile dvs. salvate (de profil, de început și de
 progres, precum și fotografiile din verificările corporale pe care alegeți să le păstrați), înregistrările de nutriție și tot ce citește
 Ranked din Apple Health (§2) rămân, de asemenea, pe dispozitivul dvs.
 
-Șapte tipuri de date pot părăsi dispozitivul:
+Opt tipuri de date pot părăsi dispozitivul:
 
 1. **Statistici de utilizare**, numai dacă alegeți să le partajați. Partajarea este dezactivată, cu excepția cazului în care o alegeți,
    iar alegerea o puteți retrage oricând (§3.1).
@@ -42,6 +44,8 @@ Ranked din Apple Health (§2) rămân, de asemenea, pe dispozitivul dvs.
 7. **Fotografii corporale** — una din față și, dacă doriți, una din spate — împreună cu sexul dvs., dacă l-ați indicat, numai
    atunci când porniți o verificare corporală în timpul configurării sau în aplicație și faceți sau alegeți fotografiile; o pagină
    explică acest lucru înaintea primei dvs. verificări corporale (§3.7).
+8. **Un nume și valori de antrenament pentru grupuri**, numai atunci când creați un grup sau intrați
+   într-unul pentru a vă compara cu prietenii (§3.8).
 
 Ranked nu vă urmărește între alte aplicații sau site-uri și nu afișează reclame. Citește date
 din Apple Health numai după ce îi cereți acest lucru și nu scrie nimic în Health (§2.1). Folosește
@@ -52,7 +56,8 @@ unei verificări corporale (§2.2).
 
 ## 2. Ce rămâne pe dispozitiv
 
-Stocate în baza de date proprie a aplicației, pe telefon, și niciodată transmise:
+Stocate în baza de date proprie a aplicației, pe telefon, și netransmise, cu excepția cazurilor în care
+această secțiune precizează acest lucru:
 
 - Fiecare antrenament, serie, repetare, menținere și greutate suplimentară pe care le înregistrați
   (la exercițiile cu greutăți, greutatea pe care o ridicați)
@@ -61,7 +66,8 @@ Stocate în baza de date proprie a aplicației, pe telefon, și niciodată trans
 - Răspunsurile dvs. din configurare, cum ar fi obiectivul, experiența, echipamentul și zilele de
   antrenament, precum și răspunsurile dvs. la testul de forță (exercițiu, greutate și repetări)
 - Măsurile dvs. corporale (vârsta, sexul, înălțimea, greutatea), indiferent dacă le-ați introdus sau le-ați preluat
-  din Apple Health (§2.1). Numai sexul dvs. poate fi trimis, împreună cu fotografiile unei verificări corporale (§3.7).
+  din Apple Health (§2.1). Numai sexul dvs. poate fi trimis, împreună cu fotografiile unei verificări corporale (§3.7); pentru
+  partea din greutatea dvs. corporală inclusă în greutatea ridicată, a se vedea §3.8.
 - Obiectivul dvs., inclusiv nivelul de grăsime corporală de pornire și cel țintă, precum și nivelul de activitate pe care l-ați ales. Dacă
   ați preluat nivelul de pornire dintr-o verificare corporală, obiectivul conține nivelul pe care l-ați confirmat; rezultatul
   verificării corporale în sine este păstrat așa cum este descris mai jos.
@@ -74,6 +80,10 @@ Stocate în baza de date proprie a aplicației, pe telefon, și niciodată trans
   active din Apple Health (§2.1).
 - Notele dvs. de antrenament
 
+Dacă sunteți într-un grup, Ranked trimite valori pe care le calculează pe telefonul dvs. din
+antrenamentele și planul dvs., de exemplu numărul antrenamentelor dvs. și greutatea ridicată ca total.
+Antrenamentele, exercițiile, seriile și notele individuale nu sunt trimise nici atunci (§3.8).
+
 Aplicația nu exclude această bază de date din copia de rezervă a dispozitivului. Dacă folosiți iCloud Backup sau o
 copie de rezervă pe computer, datele dvs. de antrenament, de valori corporale și de nutriție fac parte din acea copie și
 revin atunci când o restaurați — în condițiile Apple, nu ale noastre.
@@ -83,7 +93,8 @@ care alegeți să le păstrați și rezultatele verificărilor dvs. corporale (�
 corporală, punctele forte și zonele prioritare, scorurile pe regiuni și valoarea globală, precum și rangul de antrenament și Power Level-ul dvs. din acel moment) sunt păstrate
 separat de această bază de date, numai pe acest dispozitiv: cu cea mai puternică protecție a fișierelor din iOS (pot fi citite numai cât timp
 dispozitivul este deblocat), excluse din copiile de rezervă iCloud și de pe computer și niciodată sincronizate sau încărcate.
-Fiecare fotografie este recodificată la salvare, astfel încât locația și celelalte metadate ale originalului nu
+Există o singură excepție pentru nume: dacă creați un grup sau intrați într-unul, Ranked trimite numele
+pe care îl confirmați pentru acesta; este propus numele din configurare (§3.8). Fiecare fotografie este recodificată la salvare, astfel încât locația și celelalte metadate ale originalului nu
 sunt păstrate. Deoarece nu se află într-o copie de rezervă, aceste fotografii și rezultate nu revin atunci când restaurați sau treceți
 pe un dispozitiv nou. Prenumele pe care îl scrieți în timpul configurării se află mai întâi,
 împreună cu celelalte răspunsuri din configurare, în baza de date a aplicației și, prin urmare, și
@@ -111,7 +122,7 @@ numărul de serii, durata și rangul dvs. Și această Activitate live este crea
 telefonul dvs., fără serviciu push, și nimic din ea nu părăsește dispozitivul.
 
 Ștergerea aplicației șterge toate acestea de pe dispozitiv. Nu le putem recupera, deoarece nu le-am avut
-niciodată.
+niciodată. Pentru datele de grup de pe server se aplică perioadele de la §7.
 
 ### 2.1 Apple Health (numai citire)
 
@@ -138,7 +149,9 @@ nu scrie nimic în Apple Health.
   locale de antrenament* și ștergerea aplicației le elimină.
 
 Ranked nu trimite date din Apple Health nouă, serviciului de analiză sau altcuiva
-și nu le stochează în iCloud. Puteți retrage accesul oricând în aplicația Health
+și nu le stochează în iCloud. Există o excepție indirectă: dacă ați preluat greutatea dvs.
+din Apple Health și sunteți într-un grup, o parte din ea poate fi inclusă în totalul greutății ridicate
+pe care Ranked îl trimite (§3.8). Puteți retrage accesul oricând în aplicația Health
 (Profile ▸ Apps ▸ Ranked) și puteți dezactiva citirea în Setări ▸ Apple Health și, pentru energia activă, cu
 **Include caloriile arse**.
 
@@ -227,7 +240,11 @@ Folosim **PostHog**, găzduit în **Uniunea Europeană**, pentru a înțelege cu
   cele două mementouri ale ei (primul antrenament, sfârșitul perioadei de probă) a fost programat sau deschis și în ce zi a
   perioadei de probă ați terminat primul antrenament. Tipurile fixe includ și mesajele zilnice pe
   care le primiți dacă nu aveți un abonament după configurare, precum și mementoul de a vă
-  înregistra mâncarea.
+  înregistra mâncarea;
+- cum folosiți grupurile (§3.8): când creați un grup, când intrați într-unul (numai dacă ați făcut-o cu
+  un cod tastat sau printr-un link de invitație), când deschideți un grup (numai câți membri are) și
+  când deschideți comparația directă cu un membru — niciodată un nume, un cod, despre ce grup este
+  vorba sau o valoare din el.
 
 Software-ul PostHog din aplicație atașează, de asemenea, informații tehnice standard fiecărui eveniment —
 cum ar fi modelul dispozitivului, versiunea iOS, versiunea aplicației, limba și fusul orar. Aplicația adaugă
@@ -247,7 +264,7 @@ antrenament* (§8) elimină răspunsul stocat.
 nicio vârstă, niciun sex, nicio înălțime sau greutate, nicio dată din Apple Health, nicio fotografie, nicio estimare a grăsimii
 corporale, niciun scor, niciun punct forte, nicio zonă prioritară sau nicio notă dintr-o verificare corporală, nicio descriere de masă, nicio
 înregistrare de nutriție și nicio înregistrare individuală de antrenament (un test de rang confirmat trimite numărul unic
-pe care l-ați tastat pentru el, așa cum este enumerat mai sus). Despre numele dvs., Ranked trimite
+pe care l-ați tastat pentru el, așa cum este enumerat mai sus). Despre numele dvs., Ranked trimite către PostHog
 numai dacă ați indicat unul în timpul configurării.
 
 **Cum sunt grupate evenimentele:** După ce alegeți să partajați datele de utilizare, PostHog generează pe dispozitivul dvs. un
@@ -278,6 +295,15 @@ primește înregistrarea cumpărării din App Store pentru abonamentul dvs. — 
 versiunea aplicației. Identifică instalarea dvs. printr-un identificator aleatoriu pe care îl generează singur și
 îl stochează pe dispozitivul dvs. Nu transmitem către RevenueCat numele dvs., adresa de e-mail sau vreo altă
 identitate și, deoarece Ranked nu are conturi, nu există nicio identitate de transmis.
+
+Pentru a afla care dintre două versiuni ale configurării și ale ecranului de cumpărare este mai ușor
+de înțeles și duce mai des la un abonament, stocăm la RevenueCat, sub acest identificator aleatoriu,
+trei informații: cărei versiuni a configurării îi este atribuită instalarea dvs., dacă a fost atribuită
+aleatoriu și ce versiune a ecranului de cumpărare (A sau B) v-a fost atribuită. Acestea nu conțin nici
+numele dvs., nici răspunsurile dvs. Ranked le trimite indiferent dacă partajați sau nu statisticile de
+utilizare. Sunt păstrate împreună cu datele dvs. despre cumpărături la RevenueCat (§7); *Șterge datele
+locale de antrenament* nu le elimină de acolo. Temeiul juridic este interesul nostru legitim de a
+îmbunătăți aplicația (art. 6 alin. (1) lit. (f) GDPR).
 
 Când atingeți **Restaurează cumpărăturile**, aplicația cere de la Apple cumpărăturile făcute cu Contul
 Apple conectat pe dispozitiv și transmite rezultatul către RevenueCat în același mod.
@@ -499,13 +525,67 @@ trimise către PostHog sau RevenueCat. Dacă partajați statisticile de utilizar
 pagina de configurare, cum ați stabilit nivelul de grăsime corporală, când o verificare corporală este începută sau finalizată (și dacă a adus scoruri, nu scorurile), nu a putut fi încheiată sau este ștearsă (§3.1) și, ca pentru orice parte a aplicației, ce ecrane ale
 acestuia deschideți.
 
+### 3.8 Comparația cu prietenii: grupuri (Supabase)
+
+La **Prieteni** puteți să creați un grup mic sau să intrați într-unul cu un cod de invitație și să vă
+comparați antrenamentul cu cel al celorlalți membri. Acest lucru este opțional: cât timp nu creați un
+grup și nu intrați într-unul, Ranked nu trimite nimic în acest scop. Un grup are cel mult zece membri,
+iar dvs. puteți fi în cel mult trei grupuri. Singurul scop este comparația în cadrul grupului.
+
+- **ID de utilizator anonim.** Când creați un grup sau intrați într-unul, aplicația se conectează anonim
+  la **Supabase**, cu un ID de utilizator aleatoriu numai pentru grupuri, separat de cele pentru mese
+  (§3.6) și pentru verificarea corporală (§3.7). Nu aveți nevoie de un cont și nici de o adresă de
+  e-mail. Aplicația creează, de asemenea, o cheie aleatorie cu care vă poate recupera locul dacă
+  autentificarea se pierde; serverul stochează numai o valoare hash a acesteia. Autentificarea și cheia
+  sunt păstrate în keychain-ul iPhone-ului și pot rămâne acolo după ștergerea aplicației.
+- **Ce se stochează pe server.** Despre grup: numele său, codul de invitație, când a fost creat și cine
+  îl administrează. Despre dvs.: numele pe care îl introduceți pentru grup, litera rangului dvs., când
+  ați intrat și aproximativ când a trimis aplicația ultima dată valori. La acestea se adaugă valori
+  pentru săptămâna curentă, săptămâna precedentă, luna curentă și în total: numărul de antrenamente
+  făcute și planificate, seria dvs. de zile, modificarea Power Level-ului dvs., numărul de recorduri
+  noi și greutatea ridicată în kilograme; pentru săptămâni, de asemenea, în ce zile v-ați antrenat și
+  care zile au fost planificate, ratate sau zile de pauză. Numele dvs. pentru grup și numele grupurilor
+  dvs. sunt păstrate și în setările aplicației de pe telefonul dvs., care fac parte din copia de rezervă
+  a dispozitivului.
+- **Ce nu se trimite.** Greutatea dvs. corporală, fotografiile, înregistrările de nutriție, **Valorile
+  corporale** și înregistrările individuale de antrenament nu sunt trimise. Aplicația calculează
+  greutatea ridicată pe telefonul dvs. și trimite numai totalul pentru fiecare perioadă. La exercițiile
+  cu greutatea corporală proprie, o parte din greutatea dvs. corporală se ia în calcul în total pentru
+  fiecare repetare. De aceea, cineva care vă cunoaște exercițiile și repetările ar putea deduce
+  aproximativ greutatea dvs. corporală din total.
+- **Cine vede datele.** Membrii grupurilor dvs. văd numele dvs., rangul dvs. și aceste valori. Oricine
+  are codul de invitație poate intra cât timp grupul mai are loc. Persoana care administrează grupul
+  poate elimina membri și poate crea un cod nou. O invitație sau rezultatul săptămânii, care pot
+  conține numele unor membri, părăsesc telefonul numai prin foaia de partajare iOS, către destinația
+  aleasă de persoana care partajează.
+- **Când se trimite.** Când creați un grup sau intrați într-unul, când deschideți sau reîmprospătați
+  pagina grupului, când vă modificați acolo numele și după un antrenament în timp real finalizat;
+  valorile de antrenament numai cât timp sunteți în cel puțin un grup. Pagina de pornire încarcă starea
+  grupurilor dvs. fără a trimite valori de antrenament.
+- **Protecție împotriva ghicirii codurilor.** Când cineva introduce un cod care nu aparține niciunui
+  grup, Supabase stochează ID-ul de utilizator anonim și ora acestei încercări eșuate de intrare, pentru
+  a limita numărul de încercări. Rularea zilnică șterge aceste înregistrări după ce depășesc 1 zi.
+- **Traseu și loc.** Solicitările ajung mai întâi în rețeaua **Cloudflare**; baza de date a Supabase se
+  află în **Frankfurt, Germania (UE)**. Ceea ce stochează Supabase la autentificarea anonimă (adresa IP
+  și user agent-ul) și faptul că platforma sa păstrează jurnale tehnice ale solicitărilor sunt descrise
+  la §3.6 și se aplică și aici. Datele de grup nu sunt trimise către Anthropic, PostHog sau RevenueCat;
+  PostHog află numai ceea ce enumeră §3.1 despre grupuri și numai dacă partajați statisticile de
+  utilizare.
+- **Cât timp sunt păstrate datele.** Când ieșiți dintr-un grup, sunteți eliminat din el sau grupul este
+  șters, datele dvs. dispar imediat din el. Dacă acesta era ultimul dvs. grup, serverul șterge imediat și
+  toate valorile dvs. de grup și ID-ul de utilizator anonim. Dacă aplicația nu mai trimite valori,
+  serverul șterge datele dvs. de grup și ID-ul cel târziu la 92 de zile după ultima trimitere de valori.
+  Valorile săptămânale sunt șterse după ce de la începutul săptămânii au trecut mai mult de 21 de zile,
+  iar valorile lunare după ce de la începutul lunii au trecut mai mult de 62 de zile. Un grup fără
+  membri este șters. Mai multe detalii se găsesc la §7.
+
 ---
 
 ## 4. Ce nu face Ranked
 
 - **Fără conturi în aplicație.** Nu creați niciodată un cont și nu vă conectați. Dacă vă dați acordul, PostHog păstrează un profil
-  de utilizare pseudonim; pentru fotografiile meselor și descrierile meselor, și separat pentru verificarea corporală, Supabase păstrează
-  un ID de utilizator aleatoriu anonim (§3.6, §3.7). Ranked nu deține un cont cu numele sau datele dvs. de contact.
+  de utilizare pseudonim; pentru fotografiile meselor și descrierile meselor, și separat pentru verificarea corporală și pentru grupuri, Supabase păstrează
+  câte un ID de utilizator aleatoriu anonim (§3.6, §3.7, §3.8). Numele pe care îl introduceți pentru grup ține de ID-ul pentru grupuri. Ranked nu deține un cont cu datele dvs. de contact.
 - **Fără scriere în Apple Health.** Ranked citește numai datele enumerate la §2.1, numai după ce le cereți,
   și nu păstrează nicio valoare de somn sau de puls.
 - **Fără încărcarea fotografiilor dvs. salvate.** Fotografiile dvs. de profil, de început și de progres și fotografiile din
@@ -531,12 +611,14 @@ acestuia deschideți.
 | Prelucrare | Temei |
 |---|---|
 | Cumpărături, verificarea abonamentului și asistența pentru abonamente (§3.2) | Executarea unui contract |
+| Compararea a două versiuni ale configurării și ale ecranului de cumpărare la RevenueCat (§3.2) | Interesul nostru legitim de a îmbunătăți aplicația (art. 6 alin. (1) lit. (f) GDPR) |
 | Statistici de utilizare (§3.1) | Consimțământul dvs., pe care îl puteți retrage oricând în Setări, a se vedea §8 |
 | Căutarea codului de bare și căutarea de produse (§3.5) | Executarea unui contract: căutarea pe care o solicitați |
-| Date din Apple Health (§2.1) | Consimțământul dvs., pe care îl dați în permisiunea iOS și pe care îl puteți retrage acolo oricând. Datele sunt prelucrate numai pe dispozitivul dvs. |
+| Date din Apple Health (§2.1) | Consimțământul dvs., pe care îl dați în permisiunea iOS și pe care îl puteți retrage acolo oricând. Datele sunt prelucrate numai pe dispozitivul dvs.; pentru partea dintr-o greutate corporală preluată inclusă în greutatea ridicată, a se vedea §3.8. |
 | Camera (§2.2) | Solicitarea dvs.: porniți camera dvs. înșivă și o permiteți în iOS. Imaginea unui cod de bare este prelucrată numai pe dispozitivul dvs. |
 | Fotografia unei mese și descrierea unei mese (§3.6) | Consimțământul dvs., pe care îl dați înainte de prima fotografie și pe care îl puteți retrage oricând în Setări, a se vedea §8 |
 | Verificarea corporală: estimarea grăsimii corporale din fotografii (§3.7) | Consimțământul dvs. explicit, pe care îl dați cu **Trimite fotografiile către Claude** înainte de a fi trimise fotografii: în timpul configurării, în întrebarea dinaintea deschiderii camerei sau a bibliotecii dvs.; în aplicație, pe pagina dinaintea primei dvs. verificări corporale (cu excepția cazului în care l-ați dat deja în timpul configurării). Îl puteți retrage oricând în Setări, a se vedea §8. Deoarece fotografiile, estimarea, scorurile, punctele forte și zonele prioritare, precum și notele de antrenament privesc corpul dvs., le tratăm ca date privind sănătatea: art. 9 alin. (2) lit. (a) GDPR; potrivit revDSG, ca date personale sensibile (art. 6 alin. 7 lit. a revDSG). |
+| Comparația cu prietenii: grupuri (§3.8) | Executarea unui contract (art. 6 alin. (1) lit. (b) GDPR): comparația în cadrul grupului pe care îl creați sau în care intrați |
 
 **Se aplică două legi, nu una.** Ranked este operată din Elveția, deci Legea federală elvețiană
 revizuită privind protecția datelor (**revDSG**, în vigoare din septembrie 2023) guvernează această
@@ -554,9 +636,9 @@ aceleași drepturi de bază enumerate la §8 potrivit art. 25 și următoarele d
 - **Open Food Facts** primește căutările de coduri de bare și căutările de produse (§3.5) pe propriile servere.
 - **Supabase, Inc.** are sediul în Statele Unite. Rulează funcțiile de server pentru fotografiile meselor
   și descrierile meselor (§3.6) și pentru verificarea corporală (§3.7) în regiunea sa din Frankfurt, Germania (UE); baza de date cu
-  contoarele și ID-urile de utilizator anonime se află, de asemenea, în Frankfurt.
+  contoarele și ID-urile de utilizator anonime se află, de asemenea, în Frankfurt, la fel ca datele de grup (§3.8).
 - **Cloudflare** este locul în care ajunge mai întâi fiecare solicitare către Supabase; transmite solicitarea
-  către Supabase (§3.6, §3.7).
+  către Supabase (§3.6, §3.7, §3.8).
 - **Anthropic** analizează fotografiile meselor și descrierile meselor (§3.6) și fotografiile unei verificări corporale împreună cu
   sexul trimis odată cu ele (§3.7), pe care le primește din regiunea Frankfurt a Supabase. Partenerul nostru contractual este
   Anthropic Ireland, Limited; prelucrarea are loc la Anthropic, PBC în Statele Unite.
@@ -595,7 +677,16 @@ automată o dată pe zi șterge:
   agent-ul), cel târziu la 91 de zile după ultima fotografie sau descriere a unei mese trimisă cu acesta; un ID de utilizator
   anonim care nu a trimis niciodată una este șters la 90 până la 91 de zile după crearea sa;
 - ID-ul de utilizator anonim pentru verificarea corporală, împreună cu conectările și contoarele sale, la 90 până la 91
-  de zile după crearea sa. Următoarea verificare corporală se conectează apoi cu unul nou.
+  de zile după crearea sa. Următoarea verificare corporală se conectează apoi cu unul nou;
+- pentru grupuri (§3.8): calitatea dvs. de membru în grupuri, toate valorile dvs. de grup și ID-ul de
+  utilizator anonim, împreună cu conectările sale, cel târziu la 92 de zile după ce aplicația a trimis
+  ultima dată valori; valorile săptămânale după ce de la începutul săptămânii au trecut mai mult de 21
+  de zile; valorile lunare după ce de la începutul lunii au trecut mai mult de 62 de zile; încercările
+  eșuate de intrare după ce depășesc 1 zi; și un ID de utilizator anonim care nu este în niciun grup, de
+  exemplu după un cod greșit, la 90 până la 91 de zile după crearea sa. Valorile totale rămân cât timp
+  sunteți într-un grup, dar nu mai mult decât perioada de 92 de zile menționată mai sus. Dacă ieșiți din ultimul dvs. grup, sunteți eliminat din el sau acesta este
+  șters, serverul șterge datele dvs. de grup și ID-ul imediat, nu abia la rularea zilnică. O încercare
+  de intrare care nu a fost încă ștearsă rămâne atunci fără ID.
 
 Aceste perioade presupun că rularea zilnică reușește; dacă una eșuează, următoarea rulare șterge ce este scadent.
 Dacă alegeți *Șterge datele locale de antrenament*, Ranked încearcă să șteargă mai devreme ID-ul de utilizator anonim
@@ -642,6 +733,10 @@ Puteți, oricând:
   pe telefonul dvs.; *Șterge datele locale de antrenament* îl elimină, iar Ranked vă întreabă apoi
   din nou înaintea următoarei verificări corporale. Puteți șterge o verificare corporală în aplicație, ceea ce șterge
   și rezultatul și fotografiile păstrate ale acestuia, sau puteți elimina numai fotografiile sale.
+- **Să ieșiți dintr-un grup** sau să vă modificați numele în el, pe pagina grupului, la **Gestionează
+  grupul**. Datele dvs. dispar atunci imediat din acest grup; dacă era ultimul, serverul șterge toate
+  datele dvs. de grup (§3.8). Dacă administrați grupul, îl puteți și șterge acolo pentru toți; dacă doar
+  ieșiți din el, îl administrează de atunci membrul care face parte din el de cel mai mult timp.
 - **Să opriți accesul la Apple Health** în Setări ▸ Apple Health sau în aplicația Health (§2.1) și
   **să opriți accesul la cameră** în Setări iOS.
 - **Șterge datele locale de antrenament** în Setări ▸ Cont și date ▸ *Șterge datele locale de antrenament*,
@@ -653,6 +748,12 @@ Puteți, oricând:
   Dacă aceasta nu reușește, de exemplu fără conexiune la rețea, se aplică perioadele de la §7. ID-ul de utilizator anonim
   pentru verificarea corporală nu este șters imediat; este șters după perioada de la §7. Dacă
   ștergeți doar aplicația, ambele ID-uri de utilizator anonime de la Supabase sunt șterse după perioadele de la §7.
+  Dacă sunteți în grupuri, *Șterge datele locale de antrenament* oprește imediat trimiterea și cere
+  serverului să șteargă calitatea dvs. de membru în grupuri, valorile de grup și ID-ul de utilizator
+  anonim pentru grupuri; dacă aceasta nu reușește, de exemplu fără conexiune la rețea, Ranked încearcă
+  din nou la fiecare pornire a aplicației. Autentificarea pentru grupuri și cheia acesteia sunt eliminate
+  de pe dispozitiv de îndată ce serverul a confirmat ștergerea sau nu mai acceptă autentificarea. Dacă serverul nu mai acceptă autentificarea sau dacă ștergeți
+  doar aplicația, pentru datele de grup se aplică perioadele de la §7.
 - **Să ne întrebați despre datele deja trimise către PostHog.** Ranked nu are un cont de utilizator în aplicație, dar
   referința stabilă opțională de cumpărare poate lega evenimentele de același abonament. O dată
   aproximativă sau modelul dispozitivului singure pot să nu ne permită să identificăm profilul dvs. în mod sigur. Contactați-ne și

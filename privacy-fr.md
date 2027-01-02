@@ -8,7 +8,7 @@ permalink: /privacy/fr/
 
 # Politique de confidentialité · Calisthenics & Gym – Ranked
 
-**Dernière mise à jour : 2026-12-26**
+**Dernière mise à jour : 2027-01-02**
 
 La présente politique décrit ce que Ranked collecte, où cela va et ce que vous pouvez y faire.
 
@@ -22,13 +22,14 @@ traitement décrit ici.
 
 **Votre âge, votre taille et votre poids ne quittent jamais votre appareil.** La formule de rang
 les utilise sur votre téléphone. Ils ne nous sont pas envoyés, et ils ne sont pas envoyés au service
-d’analyse. Votre sexe reste lui aussi sur votre appareil, sauf si vous lancez un bilan corporel : il est
+d’analyse. Si vous êtes dans un groupe, une part de votre poids corporel peut être comptée dans le total
+de votre poids soulevé que Ranked envoie ; le poids corporel lui-même n’est pas envoyé (§3.8). Votre sexe reste lui aussi sur votre appareil, sauf si vous lancez un bilan corporel : il est
 alors envoyé avec ses photos (§3.7). Vos entrées **Mesures corporelles**, les résultats de vos bilans corporels, vos
 photos enregistrées (photo de profil, photo de départ et photos de progression, ainsi que les photos
 de bilan corporel que vous choisissez de conserver), vos saisies nutritionnelles et tout ce que Ranked
 lit dans Apple Santé (§2) restent eux aussi sur votre appareil.
 
-Sept types de données peuvent quitter votre appareil :
+Huit types de données peuvent quitter votre appareil :
 
 1. **Statistiques d’utilisation**, uniquement si vous choisissez de les partager. Le partage est
    désactivé tant que vous ne l’activez pas, et vous pouvez retirer votre choix à tout moment (§3.1).
@@ -49,6 +50,8 @@ Sept types de données peuvent quitter votre appareil :
    sexe si vous l’avez indiqué, uniquement lorsque vous lancez un bilan corporel pendant la
    configuration ou dans l’application et que vous prenez ou choisissez les photos ; une page
    l’explique avant votre premier bilan corporel (§3.7).
+8. **Un nom et des valeurs d’entraînement pour les groupes**, uniquement lorsque vous créez un groupe
+   ou en rejoignez un pour vous comparer à vos amis (§3.8).
 
 Ranked ne vous suit pas à travers d’autres applications ou sites web et n’affiche aucune publicité.
 Elle ne lit des données d’Apple Santé qu’après que vous le lui avez demandé, et n’écrit rien dans
@@ -59,7 +62,8 @@ photo de progression, photographiez un repas ou prenez les photos d’un bilan c
 
 ## 2. Ce qui reste sur votre appareil
 
-Stocké dans la base de données propre à l’application sur votre téléphone et jamais transmis :
+Stocké dans la base de données propre à l’application sur votre téléphone et non transmis, sauf lorsque
+la présente section l’indique :
 
 - Chaque séance, série, répétition, maintien et charge additionnelle que vous enregistrez (pour les
   exercices avec poids, le poids que vous soulevez)
@@ -69,7 +73,8 @@ Stocké dans la base de données propre à l’application sur votre téléphone
   équipement et vos jours d’entraînement, ainsi que vos réponses au test de force (exercice, poids
   et répétitions)
 - Vos mensurations (âge, sexe, taille, poids), que vous les ayez saisies ou reprises
-  d’Apple Santé (§2.1). Seul votre sexe peut être envoyé, avec les photos d’un bilan corporel (§3.7).
+  d’Apple Santé (§2.1). Seul votre sexe peut être envoyé, avec les photos d’un bilan corporel (§3.7) ; pour
+  la part de votre poids corporel dans le poids soulevé, voir le §3.8.
 - Votre objectif, y compris le niveau de masse grasse de départ et le niveau visé, ainsi que le
   niveau d’activité que vous avez choisis. Si vous avez repris le niveau de départ d’un bilan corporel,
   l’objectif contient le niveau que vous avez confirmé ; le résultat du bilan corporel lui-même est
@@ -84,6 +89,11 @@ Stocké dans la base de données propre à l’application sur votre téléphone
   **Compter les calories brûlées**, de l’énergie active issue d’Apple Santé (§2.1).
 - Vos notes d’entraînement
 
+Si vous êtes dans un groupe, Ranked envoie des valeurs qu’elle calcule sur votre téléphone à partir de
+vos entraînements et de votre plan, par exemple le nombre de vos entraînements et le poids soulevé sous
+forme de total. Les entraînements, exercices, séries et notes individuels ne sont pas envoyés, même dans
+ce cas (§3.8).
+
 L’application n’exclut pas cette base de données de la sauvegarde de votre appareil. Si vous
 utilisez la sauvegarde iCloud ou une sauvegarde sur ordinateur, vos données d’entraînement, de
 mesures corporelles et de nutrition font partie de cette sauvegarde et reviennent lors d’une
@@ -96,7 +106,9 @@ prioritaires, les scores par région et la valeur globale, ainsi que votre rang 
 Power Level à ce moment-là) sont
 conservés à part de cette base de données, uniquement sur cet appareil : avec la protection de
 fichiers la plus forte d’iOS (lisibles seulement lorsque l’appareil est déverrouillé), exclus des
-sauvegardes iCloud et sur ordinateur, et jamais synchronisés ni envoyés. Chaque photo est
+sauvegardes iCloud et sur ordinateur, et jamais synchronisés ni envoyés. Il y a une exception pour le nom : si vous créez ou rejoignez un
+groupe, Ranked envoie le nom que vous confirmez pour ce groupe ; le nom saisi lors de la configuration
+est proposé (§3.8). Chaque photo est
 réencodée lors de son enregistrement, de sorte que la localisation et les autres métadonnées de
 l’original ne sont pas conservées. Comme ils ne figurent dans aucune sauvegarde, ces photos et ces
 résultats ne reviennent pas lorsque vous restaurez ou passez à un nouvel appareil. Le prénom que
@@ -129,7 +141,8 @@ aussi cette Live Activity sur votre téléphone, sans service push, et rien à s
 l’appareil.
 
 Supprimer l’application supprime tout cela de l’appareil. Nous ne pouvons rien récupérer, parce que
-nous ne l’avons jamais eu.
+nous ne l’avons jamais eu. Pour les données de groupe sur le serveur, les durées prévues au §7
+s’appliquent.
 
 ### 2.1 Apple Santé (lecture seule)
 
@@ -160,7 +173,8 @@ et elle n’écrit rien dans Apple Santé.
   l’application les suppriment.
 
 Ranked n’envoie aucune donnée d’Apple Santé ni à nous, ni au service d’analyse, ni à quiconque, et
-ne la stocke pas dans iCloud. Vous pouvez retirer l’accès à tout moment dans l’app Santé
+ne la stocke pas dans iCloud. Il existe une exception indirecte : si vous avez repris votre poids d’Apple Santé et que vous êtes dans un
+groupe, une part de ce poids peut être comptée dans le total de votre poids soulevé que Ranked envoie (§3.8). Vous pouvez retirer l’accès à tout moment dans l’app Santé
 (Profil ▸ Apps ▸ Ranked), et vous pouvez désactiver la lecture dans Réglages ▸ Apple Santé et, pour l’énergie active, avec
 **Compter les calories brûlées**.
 
@@ -260,7 +274,11 @@ l’application est utilisée. L’application lui envoie une liste fixe d’év
   compté. Pendant un essai gratuit, aussi quand l’un de ses deux rappels (premier entraînement, fin de
   l’essai) a été programmé ou ouvert, et quel jour de l’essai vous avez terminé votre premier
   entraînement. Les types fixes comprennent aussi les messages quotidiens que vous recevez si vous
-  n’avez pas d’abonnement après la configuration, et le rappel de noter vos repas.
+  n’avez pas d’abonnement après la configuration, et le rappel de noter vos repas ;
+- la manière dont vous utilisez les groupes (§3.8) : quand vous créez un groupe, quand vous en rejoignez
+  un (uniquement si c’est avec un code saisi ou par un lien d’invitation), quand vous ouvrez un groupe
+  (uniquement le nombre de ses membres) et quand vous ouvrez la comparaison directe avec un membre —
+  jamais un nom, un code, de quel groupe il s’agit ni une valeur qui en provient.
 
 Le logiciel PostHog intégré à l’application joint aussi à chaque événement des informations
 techniques standard — telles que le modèle de votre appareil, la version d’iOS, la version de
@@ -283,7 +301,7 @@ identifiant de compte Apple, aucun âge, sexe, taille ni poids, aucune donnée d
 photo, aucune estimation de la masse grasse, aucun score, aucun point fort, aucune zone prioritaire ni aucune
 note issus d’un bilan corporel, aucune description de repas, aucune saisie nutritionnelle et aucune entrée de séance
 individuelle (un test de rang confirmé envoie le seul nombre que vous avez saisi pour lui, comme
-énuméré ci-dessus). À propos de votre nom, Ranked envoie seulement si vous en avez indiqué un
+énuméré ci-dessus). À propos de votre nom, Ranked envoie à PostHog seulement si vous en avez indiqué un
 pendant la configuration.
 
 **Comment les événements sont regroupés :** Après que vous avez choisi de partager des données
@@ -319,6 +337,15 @@ votre version d’iOS et la version de l’application. Il identifie votre insta
 identifiant aléatoire qu’il génère lui-même et stocke sur votre appareil. Nous ne donnons à
 RevenueCat ni votre nom, ni votre adresse e-mail, ni aucune autre identité, et comme Ranked n’a pas
 de comptes, il n’y en a aucune à donner.
+
+Pour savoir laquelle de deux versions de la configuration et de l’écran d’achat est la plus facile à
+comprendre et mène plus souvent à un abonnement, nous enregistrons chez RevenueCat, sous cet
+identifiant aléatoire, trois informations : à quelle version de la configuration votre installation est
+attribuée, si elle a été attribuée au hasard, et quelle version de l’écran d’achat (A ou B) vous a été
+attribuée. Elles ne contiennent ni votre nom ni vos réponses. Ranked les envoie que vous partagiez ou
+non des statistiques d’utilisation. Elles sont conservées avec vos données d’achat chez RevenueCat
+(§7) ; *Supprimer les données d’entraînement locales* ne les y supprime pas. La base légale est notre
+intérêt légitime à améliorer l’application (art. 6, par. 1, let. f RGPD).
 
 Lorsque vous touchez **Restaurer les achats**, l’application demande à Apple les achats effectués
 avec le compte Apple connecté sur l’appareil et transmet le résultat à RevenueCat de la même manière.
@@ -592,15 +619,74 @@ configuration, la manière dont vous avez fixé votre niveau de masse grasse, qu
 lancé ou terminé (et s’il a donné des scores, pas les scores), n’a pas pu être mené à terme ou a été supprimé (§3.1) et, comme pour toute partie de l’application, ceux de ses
 écrans que vous ouvrez.
 
+### 3.8 Se comparer à ses amis : les groupes (Supabase)
+
+Sous **Amis**, vous pouvez créer un petit groupe, ou en rejoindre un avec un code d’invitation, et
+comparer votre entraînement avec celui des autres membres. C’est facultatif : tant que vous ne créez ni
+ne rejoignez de groupe, Ranked n’envoie rien à ce titre. Un groupe compte au maximum dix membres, et
+vous pouvez faire partie d’au maximum trois groupes. La seule finalité est la comparaison au sein du
+groupe.
+
+- **Identifiant d’utilisateur anonyme.** Lorsque vous créez ou rejoignez un groupe, l’application se
+  connecte à **Supabase** de manière anonyme, avec un identifiant d’utilisateur aléatoire réservé aux
+  groupes, distinct de ceux pour les repas (§3.6) et pour le bilan corporel (§3.7). Vous n’avez besoin ni
+  d’un compte ni d’une adresse e-mail. L’application crée aussi une clé aléatoire avec laquelle elle peut
+  récupérer votre place si la connexion est perdue ; le serveur n’en enregistre qu’une empreinte. La
+  connexion et la clé sont conservées dans le trousseau de l’iPhone et peuvent y rester après la
+  suppression de l’application.
+- **Ce qui est enregistré sur le serveur.** Au sujet du groupe : son nom, son code d’invitation, la date
+  de sa création et la personne qui le gère. Au sujet de vous : le nom que vous saisissez pour le groupe,
+  la lettre de votre rang, le moment où vous l’avez rejoint et approximativement le moment où
+  l’application a envoyé des valeurs pour la dernière fois. S’y ajoutent des valeurs pour la semaine en
+  cours, la semaine précédente, le mois en cours et au total : le nombre d’entraînements faits et prévus,
+  votre séquence, l’évolution de votre Power Level, le nombre de nouveaux records et le poids soulevé en
+  kilogrammes ; pour les semaines, en outre, les jours où vous vous êtes entraîné et ceux qui étaient
+  prévus, manqués ou des jours de repos. Votre nom pour le groupe et les noms de vos groupes sont aussi
+  conservés dans les réglages de l’application sur votre téléphone, qui font partie de la sauvegarde de
+  votre appareil.
+- **Ce qui n’est pas envoyé.** Votre poids corporel, les photos, les saisies nutritionnelles, vos
+  **Mesures corporelles** et les entrées d’entraînement individuelles ne sont pas envoyés. L’application
+  calcule le poids soulevé sur votre téléphone et n’envoie que le total par période. Pour les exercices au
+  poids du corps, une part de votre poids corporel y est comptée pour chaque répétition. Une personne qui
+  connaît vos exercices et vos répétitions pourrait donc déduire approximativement votre poids corporel à
+  partir du total.
+- **Qui le voit.** Les membres de vos groupes voient votre nom, votre rang et ces valeurs. Toute personne
+  qui a le code d’invitation peut rejoindre le groupe tant qu’il reste de la place. La personne qui gère
+  le groupe peut retirer des membres et créer un nouveau code. Une invitation ou le résultat de la
+  semaine, qui peuvent contenir des noms de membres, ne quittent le téléphone que par la feuille de
+  partage d’iOS, vers la destination choisie par la personne qui partage.
+- **Quand l’envoi a lieu.** Lorsque vous créez ou rejoignez un groupe, lorsque vous ouvrez ou actualisez
+  la page du groupe, lorsque vous y changez votre nom, et après une séance en direct terminée ; des
+  valeurs d’entraînement uniquement tant que vous êtes dans au moins un groupe. La page d’accueil charge
+  l’état de vos groupes sans envoyer de valeurs d’entraînement.
+- **Protection contre la découverte de codes par essais.** Lorsqu’une personne saisit un code qui ne
+  correspond à aucun groupe, Supabase enregistre l’identifiant d’utilisateur anonyme et l’heure de cette
+  tentative d’adhésion échouée, afin de limiter le nombre de tentatives. L’exécution quotidienne supprime
+  ces entrées dès qu’elles datent de plus de 1 jour.
+- **Acheminement et lieu.** Les requêtes arrivent d’abord dans le réseau de **Cloudflare** ; la base de
+  données de Supabase se trouve à **Francfort, Allemagne (UE)**. Ce que Supabase enregistre avec la
+  connexion anonyme (adresse IP et agent utilisateur), et le fait que sa plateforme conserve des journaux
+  techniques des requêtes, est décrit au §3.6 et s’applique également ici. Les données de groupe ne sont
+  envoyées ni à Anthropic, ni à PostHog, ni à RevenueCat ; PostHog n’apprend que ce que le §3.1 énumère
+  au sujet des groupes, et seulement si vous partagez des statistiques d’utilisation.
+- **Durée de conservation.** Lorsque vous quittez un groupe, en êtes retiré ou que le groupe est
+  supprimé, vos informations en disparaissent immédiatement. S’il s’agissait de votre dernier groupe, le
+  serveur supprime aussi immédiatement toutes vos valeurs de groupe et l’identifiant d’utilisateur
+  anonyme. Si l’application n’envoie plus de valeurs, le serveur supprime vos données de groupe et
+  l’identifiant au plus tard 92 jours après le dernier envoi de valeurs. Les valeurs hebdomadaires sont
+  supprimées dès que le début de la semaine remonte à plus de 21 jours, les valeurs mensuelles dès que le
+  début du mois remonte à plus de 62 jours. Un groupe sans membres est supprimé. Le §7 en dit davantage.
+
 ---
 
 ## 4. Ce que Ranked ne fait pas
 
 - **Aucun compte dans l’application.** Vous ne créez jamais de compte et ne vous connectez jamais.
   Si vous y consentez, PostHog détient un profil d’utilisation pseudonyme ; pour les photos de repas
-  et les descriptions de repas, et séparément pour le bilan corporel, Supabase détient un
-  identifiant d’utilisateur aléatoire anonyme (§3.6, §3.7). Ranked ne détient aucun compte comportant
-  votre nom ou vos coordonnées.
+  et les descriptions de repas, et séparément pour le bilan corporel et pour les groupes, Supabase détient
+  à chaque fois un identifiant d’utilisateur aléatoire anonyme (§3.6, §3.7, §3.8). Le nom que vous
+  saisissez pour le groupe est rattaché à l’identifiant pour les groupes. Ranked ne détient aucun compte
+  comportant vos coordonnées.
 - **Aucune écriture dans Apple Santé.** Ranked ne lit que les données énumérées au §2.1, uniquement
   après que vous l’avez demandé, et ne conserve aucune des valeurs de sommeil et de fréquence
   cardiaque.
@@ -631,12 +717,14 @@ lancé ou terminé (et s’il a donné des scores, pas les scores), n’a pas pu
 | Quoi | Base |
 |---|---|
 | Achats, vérification de l’abonnement et aide relative aux abonnements (§3.2) | Exécution d’un contrat |
+| Comparaison de deux versions de la configuration et de l’écran d’achat chez RevenueCat (§3.2) | Notre intérêt légitime à améliorer l’application (art. 6, par. 1, let. f RGPD) |
 | Statistiques d’utilisation (§3.1) | Votre consentement, que vous pouvez retirer à tout moment dans Réglages, voir §8 |
 | Recherche de code-barres et recherche de produits (§3.5) | Exécution d’un contrat : la recherche que vous demandez |
-| Données d’Apple Santé (§2.1) | Votre consentement, que vous donnez dans l’autorisation iOS et pouvez y retirer à tout moment. Les données ne sont traitées que sur votre appareil. |
+| Données d’Apple Santé (§2.1) | Votre consentement, que vous donnez dans l’autorisation iOS et pouvez y retirer à tout moment. Les données ne sont traitées que sur votre appareil ; pour la part d’un poids corporel importé dans le poids soulevé, voir le §3.8. |
 | Appareil photo (§2.2) | Votre demande : vous lancez vous-même l’appareil photo et l’autorisez dans iOS. Une image de code-barres n’est traitée que sur votre appareil. |
 | Photo de repas et description de repas (§3.6) | Votre consentement, que vous donnez avant la première photo et pouvez retirer à tout moment dans Réglages, voir §8 |
 | Bilan corporel : estimation de la masse grasse à partir de photos (§3.7) | Votre consentement explicite, que vous donnez avec **Envoyer les photos à Claude** avant l’envoi de toute photo : pendant la configuration, dans la question posée avant l’ouverture de l’appareil photo ou de votre photothèque ; dans l’application, sur la page avant votre premier bilan corporel (sauf si vous l’avez déjà donné pendant la configuration). Vous pouvez le retirer à tout moment dans les Réglages, voir §8. Comme les photos, l’estimation, les scores, les points forts et les zones prioritaires ainsi que les notes d’entraînement concernent votre corps, nous les traitons comme des données concernant la santé : art. 9, par. 2, let. a RGPD ; au regard de la nLPD, comme des données personnelles sensibles (art. 6 al. 7 let. a nLPD). |
+| Se comparer à ses amis : les groupes (§3.8) | Exécution d’un contrat (art. 6, par. 1, let. b RGPD) : la comparaison au sein du groupe que vous créez ou rejoignez |
 
 **Deux droits s’appliquent ici, pas un.** Ranked est exploitée depuis la Suisse, de sorte que la loi
 fédérale révisée sur la protection des données (**nLPD**, en vigueur depuis septembre 2023) régit ce
@@ -657,9 +745,10 @@ art. 25 ss nLPD.
 - **Supabase, Inc.** est établie aux États-Unis. Elle exploite les fonctions serveur pour les photos
   de repas et les descriptions de repas (§3.6) et pour le bilan corporel (§3.7) dans sa région
   de Francfort, Allemagne (UE) ; la base de données contenant les compteurs et les identifiants
-  d’utilisateur anonymes se trouve elle aussi à Francfort.
+  d’utilisateur anonymes se trouve elle aussi à Francfort, de même que les
+  données de groupe (§3.8).
 - **Cloudflare** est l’endroit où arrive d’abord chaque requête adressée à Supabase ; il la
-  transmet à Supabase (§3.6, §3.7).
+  transmet à Supabase (§3.6, §3.7, §3.8).
 - **Anthropic** analyse les photos de repas et les descriptions de repas (§3.6) ainsi que les
   photos d’un bilan corporel avec le sexe envoyé avec elles (§3.7), qu’elle reçoit de la région de
   Francfort de Supabase. Notre partenaire contractuel est Anthropic Ireland, Limited ; le
@@ -707,7 +796,18 @@ quotidienne supprime :
   qui n’en a jamais envoyé est supprimé 90 à 91 jours après sa création ;
 - l’identifiant d’utilisateur anonyme pour le bilan corporel, avec ses connexions et ses compteurs,
   90 à 91 jours après sa création. Le bilan corporel suivant se connecte alors avec un nouvel
-  identifiant.
+  identifiant ;
+- pour les groupes (§3.8) : vos adhésions, toutes vos valeurs de groupe et l’identifiant d’utilisateur
+  anonyme, avec ses connexions, au plus tard 92 jours après que l’application a envoyé des valeurs pour
+  la dernière fois ; les valeurs hebdomadaires dès que le début de la semaine remonte à plus de 21 jours ;
+  les valeurs mensuelles dès que le début du mois remonte à plus de 62 jours ; les tentatives d’adhésion
+  échouées dès qu’elles datent de plus de 1 jour ; et un identifiant d’utilisateur anonyme qui n’est dans
+  aucun groupe, par exemple après un code erroné, 90 à 91 jours après sa création. Les valeurs au total
+  restent tant que vous êtes dans un groupe, mais pas au-delà de la durée de 92 jours indiquée
+  ci-dessus. Si vous quittez votre dernier groupe, en êtes retiré ou
+  qu’il est supprimé, le serveur supprime vos données de groupe et l’identifiant immédiatement, et pas
+  seulement lors de l’exécution quotidienne. Une tentative d’adhésion qui n’a pas encore été supprimée
+  subsiste alors sans l’identifiant.
 
 Ces durées supposent que l’exécution quotidienne réussisse ; si l’une échoue, la suivante supprime
 ce qui est dû. Si vous choisissez *Supprimer les données d’entraînement locales*, Ranked essaie de
@@ -758,6 +858,11 @@ Vous pouvez, à tout moment :
   redemande alors avant le bilan corporel suivant. Vous pouvez supprimer un bilan corporel dans
   l’application, ce qui supprime aussi son résultat et ses photos conservées, ou n’en retirer que
   les photos.
+- **Quitter un groupe**, ou y changer votre nom, sur la page du groupe sous **Gérer le groupe**. Vos
+  informations disparaissent alors immédiatement de ce groupe ; s’il s’agissait de votre dernier, le
+  serveur supprime toutes vos données de groupe (§3.8). Si vous gérez le groupe, vous pouvez aussi l’y
+  supprimer pour tous ; si vous le quittez seulement, le membre qui en fait partie depuis le plus
+  longtemps le gère ensuite.
 - **Arrêter l’accès à Apple Santé** dans Réglages ▸ Apple Santé ou dans l’app Santé (§2.1), et
   **arrêter l’accès à l’appareil photo** dans les réglages d’iOS.
 - **Supprimer les données d’entraînement locales** dans Réglages ▸ Compte et données ▸
@@ -773,7 +878,13 @@ Vous pouvez, à tout moment :
   pas, par exemple sans connexion réseau, les durées prévues au §7 s’appliquent. L’identifiant
   d’utilisateur anonyme pour le bilan corporel n’est pas supprimé immédiatement ; il est supprimé
   après la durée prévue au §7. Si vous supprimez seulement l’application, les deux identifiants
-  d’utilisateur anonymes chez Supabase sont supprimés après les durées prévues au §7.
+  d’utilisateur anonymes chez Supabase sont supprimés après les durées prévues au §7. Si vous êtes dans
+  des groupes, *Supprimer les données d’entraînement locales* arrête immédiatement l’envoi et demande au
+  serveur de supprimer vos adhésions, vos valeurs de groupe et l’identifiant d’utilisateur anonyme pour
+  les groupes ; si cela n’aboutit pas, par exemple sans connexion réseau, Ranked réessaie à chaque
+  démarrage de l’application. La connexion pour les groupes et sa clé sont supprimées de l’appareil dès que le serveur a confirmé la
+  suppression ou n’accepte plus la connexion. Si le serveur n’accepte plus la connexion, ou si vous supprimez seulement
+  l’application, les durées prévues au §7 s’appliquent aux données de groupe.
 - **Nous interroger sur les données déjà envoyées à PostHog.** Ranked n’a pas de compte utilisateur
   dans l’application, mais la référence d’achat stable facultative peut relier des événements à un
   même abonnement. Une date approximative ou un modèle d’appareil seuls peuvent ne pas nous permettre

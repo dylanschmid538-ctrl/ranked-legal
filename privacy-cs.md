@@ -7,7 +7,7 @@ permalink: /privacy/cs/
 
 # Zásady ochrany osobních údajů · Calisthenics & Gym – Ranked
 
-**Poslední aktualizace: 2026-12-26**
+**Poslední aktualizace: 2027-01-02**
 
 Tyto zásady popisují, jaké údaje Ranked shromažďuje, kam putují a co s tím můžete udělat.
 
@@ -19,14 +19,16 @@ kontakt **dylan.schmid538@gmail.com**. Monica Dede Schmid je správcem osobních
 ## 1. Stručně
 
 **Váš věk, výška a tělesná hmotnost nikdy neopouštějí zařízení.** Výpočet hodnosti je používá
-ve vašem telefonu. Neodesílají se nám a neodesílají se ani analytické službě. Vaše pohlaví rovněž
+ve vašem telefonu. Neodesílají se nám a neodesílají se ani analytické službě. Pokud jste ve skupině,
+může být část vaší tělesné hmotnosti započítána do součtu vaší zvednuté váhy, který Ranked odesílá;
+samotná tělesná hmotnost se neodesílá (§3.8). Vaše pohlaví rovněž
 zůstává ve vašem zařízení, pokud nespustíte kontrolu postavy: pak se odešle společně s jejími
 fotografiemi (§3.7). Vaše záznamy **Tělesné hodnoty**, výsledky vašich kontrol postavy, vaše uložené fotografie
 (profilová fotografie, úvodní fotografie a fotografie pokroku a fotografie z kontroly postavy, které se
 rozhodnete ponechat), vaše záznamy o výživě a vše, co Ranked čte z Apple Health (§2), rovněž zůstávají
 ve vašem zařízení.
 
-Zařízení může opustit sedm druhů údajů:
+Zařízení může opustit osm druhů údajů:
 
 1. **Statistiky používání**, pouze pokud se rozhodnete je sdílet. Sdílení je vypnuté, dokud
    se pro ně nerozhodnete, a své rozhodnutí můžete kdykoli odvolat (§3.1).
@@ -43,6 +45,8 @@ Zařízení může opustit sedm druhů údajů:
 7. **Fotografie těla** — jedna zepředu a, pokud chcete, jedna zezadu — spolu s vaším pohlavím, pokud
    jste je uvedli, pouze když spustíte kontrolu postavy během nastavení nebo v aplikaci a fotografie
    pořídíte nebo vyberete; stránka to vysvětluje před vaší první kontrolou (§3.7).
+8. **Jméno a tréninkové hodnoty pro skupiny**, pouze když vytvoříte skupinu nebo se k nějaké
+   přidáte, abyste se porovnali s přáteli (§3.8).
 
 Ranked vás nesleduje v jiných aplikacích ani na webových stránkách a nezobrazuje reklamy. Data
 z Apple Health čte teprve poté, co o to požádáte, a do Health nic nezapisuje (§2.1). Fotoaparát
@@ -53,7 +57,8 @@ pořizujete fotografie kontroly postavy (§2.2).
 
 ## 2. Co zůstává ve vašem zařízení
 
-Uloženo ve vlastní databázi aplikace ve vašem telefonu a nikdy se nepřenáší:
+Uloženo ve vlastní databázi aplikace ve vašem telefonu a nepřenáší se, s výjimkou případů, kdy to
+tento oddíl uvádí:
 
 - Každý zaznamenaný trénink, série, opakování, výdrž a přidaná zátěž (u cviků se závažím váha,
   kterou zvedáte)
@@ -61,7 +66,8 @@ Uloženo ve vlastní databázi aplikace ve vašem telefonu a nikdy se nepřená�
 - Vaše odpovědi z úvodního nastavení, například cíl, zkušenosti, vybavení a tréninkové dny a také
   vaše odpovědi v silovém testu (cvik, váha a opakování)
 - Vaše tělesné údaje (věk, pohlaví, výška, tělesná hmotnost), ať už jste je zadali, nebo převzali
-  z Apple Health (§2.1). Odeslat lze pouze vaše pohlaví, a to s fotografiemi kontroly postavy (§3.7).
+  z Apple Health (§2.1). Odeslat lze pouze vaše pohlaví, a to s fotografiemi kontroly postavy (§3.7); k
+  podílu vaší tělesné hmotnosti na zvednuté váze viz §3.8.
 - Váš cíl, včetně počáteční a cílové úrovně tělesného tuku a úrovně aktivity, které jste zvolili.
   Pokud jste počáteční úroveň převzali z kontroly postavy, cíl obsahuje úroveň, kterou jste
   potvrdili; samotný výsledek kontroly se uchovává, jak je popsáno níže.
@@ -74,6 +80,10 @@ Uloženo ve vlastní databázi aplikace ve vašem telefonu a nikdy se nepřená�
   zapnete **Započítat spálené kalorie**, z aktivní energie z Apple Health (§2.1).
 - Vaše tréninkové poznámky
 
+Pokud jste ve skupině, Ranked odesílá hodnoty, které ve vašem telefonu vypočítá z vašich tréninků a
+vašeho plánu, například počet vašich tréninků a zvednutou váhu jako součet. Jednotlivé tréninky,
+cviky, série ani poznámky se neodesílají ani tehdy (§3.8).
+
 Aplikace tuto databázi nevylučuje ze zálohy zařízení. Pokud používáte zálohu na iCloudu (iCloud Backup)
 nebo zálohu v počítači, vaše tréninkové údaje, tělesné hodnoty a údaje o výživě jsou součástí této zálohy
 a po jejím obnovení se vrátí — za podmínek Applu, nikoli našich.
@@ -83,7 +93,9 @@ postavy, které se rozhodnete ponechat, a výsledky vašich kontrol postavy (§3
 a rozmezí, úroveň tělesného tuku, silné stránky a prioritní oblasti, skóre pro jednotlivé oblasti a
 celková hodnota a vaše tréninková hodnost a Power Level v daném okamžiku) jsou uchovávány odděleně od této databáze, pouze v tomto zařízení: s nejsilnější
 ochranou souborů v iOS (čitelné jen při odemčeném zařízení), vyloučené ze záloh na iCloudu i v počítači
-a nikdy se nesynchronizují ani nenahrávají. Každá fotografie se při uložení překóduje, takže se neuchová
+a nikdy se nesynchronizují ani nenahrávají. U jména existuje jedna výjimka: pokud vytvoříte skupinu
+nebo se k nějaké přidáte, Ranked odešle jméno, které pro ni potvrdíte; navrhne se jméno z úvodního
+nastavení (§3.8). Každá fotografie se při uložení překóduje, takže se neuchová
 poloha ani jiná metadata originálu. Protože nejsou v záloze, tyto fotografie a výsledky se po obnovení
 nebo přenesení do nového zařízení nevrátí. Křestní jméno, které zadáte při úvodním nastavení, je
 nejprve uloženo s vašimi ostatními odpověďmi z nastavení v databázi aplikace, a tedy i v záloze
@@ -111,7 +123,8 @@ Po skončení zůstane na zamčené obrazovce až 15 minut s názvem tréninku, 
 hodností. Také tuto živou aktivitu aplikace vytvoří ve vašem telefonu, bez služby push, a nic o ní
 neopouští zařízení.
 
-Odstranění aplikace smaže to vše ze zařízení. Nemůžeme to obnovit, protože jsme to nikdy neměli.
+Odstranění aplikace smaže to vše ze zařízení. Nemůžeme to obnovit, protože jsme to nikdy neměli. Pro
+údaje o skupinách na serveru platí lhůty uvedené v §7.
 
 ### 2.1 Apple Health (pouze čtení)
 
@@ -137,7 +150,9 @@ a do Apple Health nic nezapisuje.
   Vypnutí již uchované součty nesmaže; smažou je *Smazat místní tréninková data* a smazání aplikace.
 
 Ranked neodesílá žádná data z Apple Health nám, analytické službě ani nikomu jinému
-a neukládá je do iCloudu. Přístup můžete kdykoli odvolat v aplikaci Health
+a neukládá je do iCloudu. Existuje jedna nepřímá výjimka: pokud jste svou hmotnost převzali z Apple
+Health a jste ve skupině, může být její část započítána do součtu vaší zvednuté váhy, který Ranked
+odesílá (§3.8). Přístup můžete kdykoli odvolat v aplikaci Health
 (Profil ▸ Aplikace ▸ Ranked (Profile ▸ Apps ▸ Ranked)) a čtení můžete vypnout v Nastavení ▸ Aplikace Zdraví a, pro
 aktivní energii, pomocí **Započítat spálené kalorie**.
 
@@ -227,7 +242,10 @@ mu odesílá pevně stanovený seznam událostí:
   kdy byla jedna z jeho dvou připomínek (první trénink, konec zkušebního období) naplánována nebo
   otevřena a který den zkušebního období jste dokončili svůj první trénink. K pevně daným druhům
   patří také denní zprávy, které dostáváte, pokud po nastavení nemáte předplatné, a připomínka,
-  abyste si zapsali jídlo.
+  abyste si zapsali jídlo;
+- jak používáte skupiny (§3.8): kdy vytvoříte skupinu, kdy se k nějaké přidáte (pouze zda napsaným
+  kódem, nebo přes odkaz s pozvánkou), kdy skupinu otevřete (pouze kolik má členů) a kdy otevřete
+  přímé porovnání s některým členem — nikdy jméno, kód, o kterou skupinu jde, ani hodnotu z ní.
 
 Software PostHog uvnitř aplikace k jednotlivým událostem také připojuje běžné technické informace —
 například model zařízení, verzi iOS, verzi aplikace, jazyk a časové pásmo. Aplikace přidává jazyk, který jste zvolili v Ranked, zda byla nainstalována z App Store nebo jde o testovací verzi, a k jaké verzi nastavení jste byli přiřazeni (test dvou pořadí nastavení). Software PostHog sám nic nezaznamenává: jeho automatické zaznamenávání klepnutí, obrazovek a spuštění aplikace, včetně rozpoznávání opakovaných klepnutí na stejné místo („rage clicks“), je vypnuto. Výše uvedené události odesílá sama aplikace, a pouze je.
@@ -247,7 +265,7 @@ nenastavuje jako vlastnost profilu. *Smazat místní tréninková data* (§8) ul
 účtu Apple, žádný věk, pohlaví, výška ani tělesná hmotnost, žádná data z Apple Health, žádné fotografie, žádný odhad
 tělesného tuku, žádná skóre, silné stránky, prioritní oblasti ani poznámky z kontroly postavy, žádné popisy jídel, žádné
 záznamy o výživě a žádné jednotlivé záznamy tréninků (potvrzený test hodnosti odešle jediné číslo,
-které jste pro něj napsali, jak je uvedeno výše). O vašem jménu Ranked odesílá jen to, zda jste při
+které jste pro něj napsali, jak je uvedeno výše). O vašem jménu Ranked odesílá PostHogu jen to, zda jste při
 nastavení nějaké uvedli.
 
 **Jak se události seskupují:** Poté, co se rozhodnete sdílet údaje o používání, PostHog ve vašem zařízení vytvoří
@@ -278,6 +296,14 @@ a kdy vyprší — spolu s běžnými technickými informacemi, například verz
 verzí aplikace. Vaši instalaci identifikuje náhodným identifikátorem, který sám vytvoří a
 uloží ve vašem zařízení. RevenueCat nepředáváme vaše jméno, e-mailovou adresu ani jinou
 totožnost, a protože Ranked nemá účty, žádná taková totožnost neexistuje.
+
+Abychom zjistili, která ze dvou verzí úvodního nastavení a nákupní obrazovky je srozumitelnější a
+častěji vede k předplatnému, ukládáme u RevenueCat pod tímto náhodným identifikátorem tři údaje: ke
+které verzi úvodního nastavení je vaše instalace přiřazena, zda byla přiřazena náhodně a která verze
+nákupní obrazovky (A nebo B) vám byla přiřazena. Neobsahují vaše jméno ani vaše odpovědi. Ranked je
+odesílá bez ohledu na to, zda sdílíte statistiky používání. Uchovávají se společně s vašimi údaji o
+nákupech u RevenueCat (§7); *Smazat místní tréninková data* je tam neodstraní. Právním základem je
+náš oprávněný zájem na zlepšování aplikace (čl. 6 odst. 1 písm. f) GDPR).
 
 Když klepnete na **Obnovit nákupy**, aplikace požádá Apple o nákupy provedené účtem Apple
 přihlášeným v zařízení a výsledek stejným způsobem předá RevenueCat.
@@ -494,14 +520,65 @@ postavy dozví pouze to, co jste zvolili na stránce nastavení, jak jste nastav
 tuku, kdy je kontrola postavy zahájena, dokončena (a zda přinesla skóre, nikoli samotná skóre), nemohla být dokončena nebo je smazána (§3.1) a, stejně jako u každé
 části aplikace, které její obrazovky otevíráte.
 
+### 3.8 Porovnání s přáteli: skupiny (Supabase)
+
+V části **Přátelé** můžete vytvořit malou skupinu, nebo se k nějaké přidat pomocí kódu pozvánky, a
+porovnávat svůj trénink s tréninkem ostatních členů. Je to nepovinné: dokud nevytvoříte skupinu ani
+se k žádné nepřidáte, Ranked pro tento účel nic neodesílá. Skupina má nejvýše deset členů a vy
+můžete být nejvýše ve třech skupinách. Jediným účelem je porovnání v rámci skupiny.
+
+- **Anonymní ID uživatele.** Když vytvoříte skupinu nebo se k nějaké přidáte, aplikace se u
+  **Supabase** přihlásí anonymně, s náhodným ID uživatele pouze pro skupiny, odděleným od ID pro
+  jídla (§3.6) a pro kontrolu postavy (§3.7). Nepotřebujete žádný účet ani e-mailovou adresu.
+  Aplikace také vytvoří náhodný klíč, pomocí něhož může vaše místo získat zpět, pokud se přihlášení
+  ztratí; server ukládá pouze jeho hash. Přihlášení a klíč se uchovávají v klíčence iPhonu a mohou
+  tam zůstat i po smazání aplikace.
+- **Co se ukládá na serveru.** O skupině: její název, její kód pozvánky, kdy byla vytvořena a kdo ji
+  vede. O vás: jméno, které pro skupinu zadáte, písmeno vaší hodnosti, kdy jste se přidali a
+  přibližně kdy aplikace naposledy odeslala hodnoty. K tomu se přidávají hodnoty za aktuální týden,
+  předchozí týden, aktuální měsíc a celkem: počet odcvičených a naplánovaných tréninků, vaše šňůra,
+  změna vašeho Power Level, počet nových rekordů a zvednutá váha v kilogramech; u týdnů také, ve
+  které dny jste trénovali a které dny byly naplánované, zameškané nebo dny volna. Vaše jméno pro
+  skupinu a názvy vašich skupin se uchovávají také v nastavení aplikace ve vašem telefonu, která
+  jsou součástí zálohy vašeho zařízení.
+- **Co se neodesílá.** Vaše tělesná hmotnost, fotografie, záznamy o výživě, vaše **Tělesné hodnoty**
+  a jednotlivé záznamy tréninků se neodesílají. Zvednutou váhu vypočítává aplikace ve vašem telefonu
+  a odesílá pouze součet za každé období. U cviků s vlastní tělesnou hmotností se do něj za každé
+  opakování započítává část vaší tělesné hmotnosti. Někdo, kdo zná vaše cviky a opakování, by proto
+  mohl ze součtu přibližně odvodit vaši tělesnou hmotnost.
+- **Kdo to vidí.** Členové vašich skupin vidí vaše jméno, vaši hodnost a tyto hodnoty. Kdokoli, kdo
+  má kód pozvánky, se může přidat, dokud je ve skupině místo. Ten, kdo skupinu vede, může odebírat
+  členy a vytvořit nový kód. Pozvánka nebo výsledek týdne, které mohou obsahovat jména členů,
+  opouštějí telefon pouze přes nabídku sdílení iOS, tam, kam zvolí osoba, která je sdílí.
+- **Kdy se odesílá.** Když vytvoříte skupinu nebo se k nějaké přidáte, když otevřete nebo obnovíte
+  stránku skupiny, když tam změníte své jméno a po dokončeném živém tréninku; tréninkové hodnoty
+  pouze po dobu, kdy jste alespoň v jedné skupině. Úvodní stránka načítá stav vašich skupin, aniž by
+  odesílala tréninkové hodnoty.
+- **Ochrana proti hádání kódů.** Když někdo zadá kód, který nepatří žádné skupině, Supabase uloží
+  anonymní ID uživatele a čas tohoto neúspěšného pokusu o přidání, aby bylo možné omezit počet
+  pokusů. Denní běh tyto záznamy maže, jakmile jsou starší než 1 den.
+- **Cesta a místo.** Požadavky nejprve dorazí do sítě **Cloudflare**; databáze Supabase je ve
+  **Frankfurtu, Německo (EU)**. Co Supabase ukládá při anonymním přihlášení (IP adresu a user agent)
+  a že jeho platforma vede technické logy požadavků, je popsáno v §3.6 a platí to i zde. Údaje o
+  skupinách se neodesílají společnosti Anthropic, PostHogu ani RevenueCat; PostHog se dozví pouze
+  to, co o skupinách uvádí §3.1, a pouze pokud sdílíte statistiky používání.
+- **Jak dlouho se uchovávají.** Když skupinu opustíte, jste z ní odebráni nebo je skupina smazána,
+  vaše údaje z ní okamžitě zmizí. Byla-li to vaše poslední skupina, server okamžitě smaže také
+  všechny vaše skupinové hodnoty a anonymní ID uživatele. Pokud aplikace již žádné hodnoty
+  neodesílá, server smaže vaše údaje o skupinách a ID nejpozději 92 dnů po posledním odeslání
+  hodnot. Týdenní hodnoty se mažou, jakmile je začátek týdne více než 21 dnů v minulosti, měsíční
+  hodnoty, jakmile je začátek měsíce více než 62 dnů v minulosti. Skupina bez členů se smaže. Více
+  uvádí §7.
+
 ---
 
 ## 4. Co Ranked nedělá
 
 - **Žádné účty v aplikaci.** Nikdy si nezakládáte účet ani se nepřihlašujete. Pokud se rozhodnete, PostHog
   uchovává pseudonymní profil používání; u fotografií jídel a popisů jídel, a odděleně u kontroly
-  postavy, Supabase uchovává anonymní náhodné ID uživatele (§3.6, §3.7). Ranked nevede účet s vaším
-  jménem nebo kontaktními údaji.
+  postavy a u skupin, Supabase uchovává po jednom anonymním náhodném ID uživatele (§3.6, §3.7,
+  §3.8). K ID pro skupiny patří jméno, které pro skupinu zadáte. Ranked nevede účet s vašimi
+  kontaktními údaji.
 - **Žádné zapisování do Apple Health.** Ranked pouze čte údaje uvedené v §2.1, pouze poté, co o to požádáte,
   a žádné hodnoty spánku a srdce neuchovává.
 - **Žádné nahrávání vašich uložených fotografií.** Vaše profilová fotografie, úvodní fotografie a fotografie
@@ -531,12 +608,14 @@ tuku, kdy je kontrola postavy zahájena, dokončena (a zda přinesla skóre, nik
 | Co | Právní základ |
 |---|---|
 | Nákupy, ověřování předplatného a podpora předplatného (§3.2) | Plnění smlouvy |
+| Porovnání dvou verzí úvodního nastavení a nákupní obrazovky u RevenueCat (§3.2) | Náš oprávněný zájem na zlepšování aplikace (čl. 6 odst. 1 písm. f) GDPR) |
 | Statistiky používání (§3.1) | Váš souhlas, který můžete kdykoli odvolat v Nastavení, viz §8 |
 | Vyhledání čárového kódu a vyhledávání produktů (§3.5) | Plnění smlouvy: vyhledání nebo hledání, o které požádáte |
-| Data z Apple Health (§2.1) | Váš souhlas, který udělujete v oprávnění iOS a můžete jej tam kdykoli odvolat. Data se zpracovávají pouze ve vašem zařízení. |
+| Data z Apple Health (§2.1) | Váš souhlas, který udělujete v oprávnění iOS a můžete jej tam kdykoli odvolat. Data se zpracovávají pouze ve vašem zařízení; k podílu převzaté tělesné hmotnosti na zvednuté váze viz §3.8. |
 | Fotoaparát (§2.2) | Váš požadavek: fotoaparát spouštíte sami a povolujete jej v iOS. Obraz čárového kódu se zpracovává pouze ve vašem zařízení. |
 | Fotografie jídla a popis jídla (§3.6) | Váš souhlas, který udělujete před první fotografií a můžete jej kdykoli odvolat v Nastavení, viz §8 |
 | Kontrola postavy: odhad tělesného tuku z fotografií (§3.7) | Váš výslovný souhlas, který udělujete tlačítkem **Odeslat fotky do Claude** před odesláním jakýchkoli fotografií: během nastavení v otázce před otevřením fotoaparátu nebo vaší knihovny; v aplikaci na stránce před vaší první kontrolou (pokud jste jej již neudělili během nastavení). Můžete jej kdykoli odvolat v Nastavení, viz §8. Protože fotografie, odhad, skóre, silné stránky a prioritní oblasti a tréninkové poznámky se týkají vašeho těla, považujeme je za údaje o zdravotním stavu: čl. 9 odst. 2 písm. a) GDPR; podle revDSG za citlivé osobní údaje (čl. 6 odst. 7 písm. a) revDSG). |
+| Porovnání s přáteli: skupiny (§3.8) | Plnění smlouvy (čl. 6 odst. 1 písm. b) GDPR): porovnání v rámci skupiny, kterou vytvoříte nebo ke které se přidáte |
 
 **Zde se uplatňují dva právní předpisy, nikoli jeden.** Ranked se provozuje ze Švýcarska, takže se toto
 zpracování řídí revidovaným švýcarským federálním zákonem o ochraně osobních údajů
@@ -554,9 +633,10 @@ stejná základní práva uvedená v §8 podle článku 25 a násl. revDSG.
 - **Open Food Facts** přijímá vyhledávání čárových kódů a vyhledávání produktů (§3.5) na svých vlastních serverech.
 - **Supabase, Inc.** sídlí ve Spojených státech. Provozuje serverové funkce pro fotografie jídel
   a popisy jídel (§3.6) a pro kontrolu postavy (§3.7) ve svém regionu ve Frankfurtu, Německo (EU);
-  databáze s počítadly a anonymními ID uživatele je rovněž ve Frankfurtu.
+  databáze s počítadly a anonymními ID uživatele je rovněž ve Frankfurtu, stejně jako údaje o
+  skupinách (§3.8).
 - **Cloudflare** je místo, kam každý požadavek na Supabase dorazí jako první; předá jej dál
-  Supabase (§3.6, §3.7).
+  Supabase (§3.6, §3.7, §3.8).
 - **Anthropic** analyzuje fotografie jídel a popisy jídel (§3.6) a fotografie kontroly postavy
   s pohlavím odeslaným spolu s nimi (§3.7), které obdrží z regionu Supabase ve Frankfurtu. Naším
   smluvním partnerem je Anthropic Ireland, Limited; zpracování probíhá u společnosti Anthropic, PBC
@@ -598,7 +678,16 @@ U Supabase automatický běh jednou denně maže:
   a user agent) nejpozději 91 dnů po poslední fotografii jídla nebo popisu jídla odeslaných s ním;
   anonymní ID uživatele, které nikdy žádnou neodeslalo, se maže 90 až 91 dnů po svém vytvoření;
 - anonymní ID uživatele pro kontrolu postavy spolu s jeho přihlášeními a jeho počítadly 90 až 91
-  dnů po svém vytvoření. Další kontrola postavy se pak přihlásí s novým.
+  dnů po svém vytvoření. Další kontrola postavy se pak přihlásí s novým;
+- pro skupiny (§3.8): vaše členství, všechny vaše skupinové hodnoty a anonymní ID uživatele spolu s
+  jeho přihlášeními nejpozději 92 dnů poté, co aplikace naposledy odeslala hodnoty; týdenní hodnoty,
+  jakmile je začátek týdne více než 21 dnů v minulosti; měsíční hodnoty, jakmile je začátek měsíce
+  více než 62 dnů v minulosti; neúspěšné pokusy o přidání, jakmile jsou starší než 1 den; a anonymní
+  ID uživatele, které není v žádné skupině, například po chybném kódu, 90 až 91 dnů po svém
+  vytvoření. Celkové hodnoty zůstávají, dokud jste ve skupině, nejdéle však po výše uvedenou lhůtu
+  92 dnů. Pokud opustíte svou poslední skupinu, jste z ní odebráni nebo je smazána, server smaže
+  vaše údaje o skupinách a ID okamžitě, nikoli až při denním běhu. Pokus o přidání, který ještě
+  nebyl smazán, pak zůstává bez ID.
 
 Tyto lhůty předpokládají, že denní běh proběhne úspěšně; pokud některý selže, další běh smaže
 to, co je splatné ke smazání. Pokud zvolíte *Smazat místní tréninková data*, Ranked se pokusí anonymní
@@ -641,6 +730,10 @@ Můžete kdykoli:
   souhlas se zaznamená pouze ve vašem telefonu; *Smazat místní tréninková data* jej odstraní a
   Ranked se pak před další kontrolou zeptá znovu. Kontrolu postavy můžete v aplikaci smazat, čímž se
   smaže i její výsledek a ponechané fotografie, nebo odstranit pouze její fotografie.
+- **Opustit skupinu**, nebo v ní změnit své jméno, na stránce skupiny v části **Spravovat skupinu**.
+  Vaše údaje pak z této skupiny okamžitě zmizí; byla-li vaše poslední, server smaže všechny vaše
+  údaje o skupinách (§3.8). Pokud skupinu vedete, můžete ji tam také smazat pro všechny; pokud ji
+  pouze opustíte, od té chvíle ji vede člen, který je v ní nejdéle.
 - **Ukončit přístup k Apple Health** v Nastavení ▸ Aplikace Zdraví nebo v aplikaci Health (§2.1) a
   **ukončit přístup k fotoaparátu** v Nastavení iOS.
 - **Smazat místní tréninková data** v Nastavení ▸ Účet a data ▸ *Smazat místní tréninková data*,
@@ -652,7 +745,13 @@ Můžete kdykoli:
   pokusí anonymní ID uživatele pro jídla u Supabase smazat okamžitě.
   Pokud se to nepodaří, například bez připojení k síti, platí lhůty uvedené v §7. Anonymní ID uživatele
   pro kontrolu postavy se nemaže okamžitě; maže se po lhůtě uvedené v §7. Pokud pouze smažete
-  aplikaci, obě anonymní ID uživatele u Supabase se smažou po lhůtách uvedených v §7.
+  aplikaci, obě anonymní ID uživatele u Supabase se smažou po lhůtách uvedených v §7. Pokud jste ve
+  skupinách, *Smazat místní tréninková data* okamžitě zastaví odesílání a požádá server o smazání
+  vašich členství, skupinových hodnot a anonymního ID uživatele pro skupiny; pokud se to nepodaří,
+  například bez připojení k síti, Ranked to zkouší znovu při každém spuštění aplikace. Přihlášení
+  pro skupiny a jeho klíč se ze zařízení odstraní, jakmile server potvrdí smazání nebo přihlášení
+  již nepřijímá. Pokud server již přihlášení nepřijímá, nebo pokud pouze smažete aplikaci, platí pro
+  údaje o skupinách lhůty uvedené v §7.
 - **Obrátit se na nás ohledně údajů již odeslaných PostHogu.** Ranked nemá v aplikaci uživatelský účet, ale
   volitelná stabilní reference nákupu může propojit události s týmž předplatným. Přibližné
   datum nebo model zařízení samy o sobě nemusí umožnit spolehlivě identifikovat váš profil. Kontaktujte nás a
