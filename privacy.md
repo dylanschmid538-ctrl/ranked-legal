@@ -32,8 +32,9 @@ Eight kinds of data can leave your device:
 
 1. **Usage statistics**, only if you choose to share them. Sharing is off unless you choose it,
    and you can withdraw your choice at any time (§3.1).
-2. **Purchase data**, so the App Store subscription can be verified, and the choices you make in
-   the subscription help if you open it. Apple handles the payment; we never see your payment
+2. **Purchase data**, so the App Store subscription can be verified, the choices you make in
+   the subscription help if you open it, and three details of a test of two versions of the setup
+   and of the purchase screen. Apple handles the payment; we never see your payment
    details (§3.2).
 3. **Feedback and support messages**, only when you choose to send one. You may also give an
    email address or phone number with consent for a reply (§3.3).
@@ -245,13 +246,16 @@ sends it a fixed list of events:
   reminders (first training, end of the trial) was planned or opened, and on which day of the
   trial you finished your first training. The fixed kinds also include the daily messages you get if
   you have no subscription after setup, and the reminder to log your food;
+- when the app shows you a new figure for your lifted weight after a workout: only which figure (its
+  name and its number in the collection), never your lifted weight. Each figure stands for a fixed
+  weight that you have reached in total;
 - how you use groups (§3.8): when you create a group, when you join one (only whether with a typed
   code or through an invite link), when you open a group (only how many members it has) and when you
   open the direct comparison with a member — never a name, a code, which group it is or a value from
   it.
 
 The PostHog software inside the app also attaches standard technical information to each event —
-such as your device model, iOS version, app version, language and time zone. The app adds the language you chose in Ranked, whether it was installed from the App Store or a test version, and which version of the setup you were assigned to (a test of two setup orders). The PostHog software records nothing on its own: its automatic recording of taps, screens and app starts, including the detection of repeated taps on the same spot ("rage clicks"), is turned off. The app itself sends the events listed above, and only those.
+such as your device model, iOS version, app version, language and time zone. The app adds the language you chose in Ranked, whether it was installed from the App Store or a test version, which of two different versions of the setup you were assigned to and whether it was assigned at random, and, once you have seen the purchase screen, which version of it (A or B) you were assigned (the test described in §3.2). The PostHog software records nothing on its own: its automatic recording of taps, screens and app starts, including the detection of repeated taps on the same spot ("rage clicks"), is turned off. The app itself sends the events listed above, and only those.
 
 **Approximate location:** Like any internet service, PostHog receives the IP address of each
 request. PostHog derives an approximate location from it — country, region and city, never your
@@ -579,6 +583,9 @@ groups. The only purpose is the comparison within the group.
   the invite code can join as long as the group has room. The person who runs the group can remove
   members and create a new code. An invitation or the result of the week, which can contain names of
   members, leaves the phone only through the iOS share sheet, to where the person sharing it chooses.
+  **Report group** under **Manage group** opens the form for messages to us (§3.3). If no draft is
+  saved there, the app fills in the group's name and invite code as the first line; you can change
+  that line, and it is only sent when you send the message.
 - **When it is sent.** When you create or join a group, when you open or refresh the group page, when
   you change your name there, and after a completed live workout; training values only while you are in
   at least one group. The home page loads the state of your groups without sending training values.

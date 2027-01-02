@@ -7,7 +7,7 @@ permalink: /terms/
 
 # Terms of Use · Calisthenics & Gym – Ranked
 
-**Last updated: 26 December 2026**
+**Last updated: 2 January 2027**
 
 Ranked is operated by **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Switzerland**,
 contact **dylan.schmid538@gmail.com**.
@@ -24,8 +24,10 @@ skill progressions and lifts, and shows you where each region of your body stand
 log what you eat against a calorie and protein guide and, if you are 18 or older and choose to,
 estimates your body fat and body areas from photos (the "body check").
 
-Ranked has no account and no sign-in, and it does not compare you with other users. Your training
-history stays on your phone. What can leave your device, and when, is set out in the
+Ranked has no account and no sign-in, and it does not compare you with other users, unless
+you choose to create or join a group: its members then see your name in the group, your rank and
+summarised training values (Privacy Policy, §3.8). Apart from these values, your training history
+stays on your phone. What can leave your device, and when, is set out in the
 [Privacy Policy](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/).
 
 **Ranked is not a coach, a physiotherapist, a dietitian or a doctor**, and nothing in it is medical
@@ -49,7 +51,8 @@ because the rank formula depends on it; if you are younger than 16, do not use t
 check with photos and a calorie target below your needs are only available from the age of **18**.
 
 Ranked has no user accounts and you do not sign in. A first name or a profile photo you add stays
-on your device. You are responsible for the device the app runs on and for what is entered there.
+on your device. The exception: if you create or join a group, the name you use there is sent to our
+server; the app suggests your first name for it, and you can change it (Privacy Policy, §3.8). You are responsible for the device the app runs on and for what is entered there.
 
 ## 3. Subscriptions and purchases
 

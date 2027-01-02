@@ -31,8 +31,9 @@ Acht soorten gegevens kunnen uw apparaat verlaten:
 
 1. **Gebruiksstatistieken**, alleen als u ervoor kiest ze te delen. Delen staat uit, tenzij u het zelf
    inschakelt, en u kunt uw keuze op elk moment intrekken (§3.1).
-2. **Aankoopgegevens**, zodat het App Store-abonnement kan worden geverifieerd, en de keuzes die u maakt
-   in de abonnementshulp als u die opent. Apple verwerkt de betaling; wij zien uw betaalgegevens nooit (§3.2).
+2. **Aankoopgegevens**, zodat het App Store-abonnement kan worden geverifieerd, de keuzes die u maakt
+   in de abonnementshulp als u die opent, en drie gegevens over een test van twee versies van de inrichting
+   en van het aankoopscherm. Apple verwerkt de betaling; wij zien uw betaalgegevens nooit (§3.2).
 3. **Feedback- en supportberichten**, alleen wanneer u zelf besluit er een te versturen. U kunt ook met
    toestemming een e-mailadres of telefoonnummer opgeven voor een antwoord (§3.3).
 4. **Een videoverzoek aan YouTube**, alleen wanneer u een instructievideo start (§3.4).
@@ -244,13 +245,16 @@ app stuurt een vaste lijst gebeurtenissen:
   de proefperiode) is gepland of geopend, en op welke dag van de proefperiode u uw eerste training hebt
   afgerond. Tot de vaste soorten behoren ook de dagelijkse berichten die u krijgt als u na de
   inrichting geen abonnement hebt, en de herinnering om uw eten te registreren;
+- wanneer de app u na een training een nieuwe figuur voor uw getilde gewicht toont: alleen welke figuur
+  (de naam en het nummer ervan in de collectie), nooit uw getilde gewicht. Elke figuur staat voor een vast
+  gewicht dat u in totaal hebt bereikt;
 - hoe u groepen gebruikt (§3.8): wanneer u een groep maakt, wanneer u aan een groep gaat meedoen
   (alleen of dat met een getypte code of via een uitnodigingslink gebeurt), wanneer u een groep opent
   (alleen hoeveel leden die heeft) en wanneer u de rechtstreekse vergelijking met een lid opent —
   nooit een naam, een code, om welke groep het gaat of een waarde daaruit.
 
 De PostHog-software in de app voegt aan elke gebeurtenis ook gebruikelijke technische gegevens toe — zoals
-uw apparaatmodel, iOS-versie, appversie, taal en tijdzone. De app voegt de taal toe die u in Ranked hebt gekozen, of de app uit de App Store of uit een testversie is geïnstalleerd en aan welke versie van de inrichting u bent toegewezen (een test van twee inrichtingsvolgordes). De PostHog-software registreert zelf niets: de automatische registratie van tikken, schermen en appstarts, inclusief de detectie van herhaalde tikken op dezelfde plek ("rage clicks"), is uitgeschakeld. De app zelf verzendt de hierboven genoemde gebeurtenissen, en alleen die.
+uw apparaatmodel, iOS-versie, appversie, taal en tijdzone. De app voegt de taal toe die u in Ranked hebt gekozen, of de app uit de App Store of uit een testversie is geïnstalleerd en aan welke van twee verschillende versies van de inrichting u bent toegewezen, of dat willekeurig is gebeurd en, zodra u het aankoopscherm hebt gezien, welke versie daarvan (A of B) u is toegewezen (de test uit §3.2). De PostHog-software registreert zelf niets: de automatische registratie van tikken, schermen en appstarts, inclusief de detectie van herhaalde tikken op dezelfde plek ("rage clicks"), is uitgeschakeld. De app zelf verzendt de hierboven genoemde gebeurtenissen, en alleen die.
 
 **Globale locatie:** Zoals elke internetdienst ontvangt PostHog het IP-adres van elk verzoek. PostHog
 leidt daaruit een globale locatie af — land, regio en stad, nooit uw exacte positie — en slaat die,
@@ -592,6 +596,9 @@ kunt in hooguit drie groepen zitten. Het enige doel is de vergelijking binnen de
   verwijderen en een nieuwe code aanmaken. Een uitnodiging of het resultaat van de week, waarin namen
   van leden kunnen staan, verlaat de telefoon alleen via het deelmenu van iOS, naar waar degene die
   deelt kiest.
+  **Groep melden** onder **Groep beheren** opent het formulier voor berichten aan ons (§3.3). Is daar geen
+  concept opgeslagen, dan vult de app de naam en de uitnodigingscode van de groep als eerste regel in; u
+  kunt die regel wijzigen, en hij wordt pas verzonden wanneer u het bericht verstuurt.
 - **Wanneer het wordt verzonden.** Wanneer u een groep maakt of eraan gaat meedoen, wanneer u de
   groepspagina opent of vernieuwt, wanneer u daar uw naam wijzigt en na een voltooide live training;
   trainingswaarden alleen zolang u in ten minste één groep zit. De startpagina laadt de stand van uw

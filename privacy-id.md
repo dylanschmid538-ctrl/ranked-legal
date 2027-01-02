@@ -31,8 +31,9 @@ Delapan jenis data dapat meninggalkan perangkat Anda:
 
 1. **Statistik penggunaan**, hanya jika Anda memilih untuk membagikannya. Berbagi nonaktif kecuali Anda memilihnya,
    dan Anda dapat menarik pilihan Anda kapan saja (§3.1).
-2. **Data pembelian**, agar langganan App Store dapat diverifikasi, dan pilihan yang Anda buat di
-   bantuan langganan jika Anda membukanya. Apple menangani pembayaran; kami tidak pernah melihat
+2. **Data pembelian**, agar langganan App Store dapat diverifikasi, pilihan yang Anda buat di
+   bantuan langganan jika Anda membukanya, dan tiga keterangan dari uji coba dua versi penyiapan
+   dan layar pembelian. Apple menangani pembayaran; kami tidak pernah melihat
    rincian pembayaran Anda (§3.2).
 3. **Pesan masukan dan dukungan**, hanya jika Anda memilih untuk mengirimnya. Anda juga dapat memberikan
    alamat email atau nomor telepon dengan persetujuan untuk balasan (§3.3).
@@ -240,13 +241,16 @@ mengirimkan daftar peristiwa yang tetap kepadanya:
   pengingatnya (latihan pertama, akhir masa uji coba) dijadwalkan atau dibuka, dan pada hari ke berapa masa
   uji coba Anda menyelesaikan latihan pertama. Jenis tetap ini juga mencakup pesan harian yang Anda
   terima jika tidak memiliki langganan setelah penyiapan, dan pengingat untuk mencatat makanan Anda;
+- saat aplikasi menampilkan figur baru untuk beban yang Anda angkat setelah suatu latihan: hanya figur
+  yang mana (namanya dan nomornya dalam koleksi), tidak pernah beban yang Anda angkat. Setiap figur
+  mewakili bobot tetap yang telah Anda capai secara total;
 - cara Anda menggunakan grup (§3.8): saat Anda membuat grup, saat Anda bergabung dengan grup (hanya apakah
   dengan kode yang diketik atau melalui tautan undangan), saat Anda membuka grup (hanya berapa jumlah
   anggotanya) dan saat Anda membuka perbandingan langsung dengan seorang anggota — tidak pernah nama, kode,
   grup yang mana, atau nilai darinya.
 
 Perangkat lunak PostHog di dalam aplikasi juga menyertakan informasi teknis standar pada setiap peristiwa —
-seperti model perangkat, versi iOS, versi aplikasi, bahasa, dan zona waktu Anda. Aplikasi menambahkan bahasa yang Anda pilih di Ranked, apakah aplikasi dipasang dari App Store atau versi uji coba, dan versi penyiapan mana yang ditetapkan untuk Anda (uji coba dua urutan penyiapan). Perangkat lunak PostHog tidak merekam apa pun dengan sendirinya: perekaman otomatis ketukan, layar, dan peluncuran aplikasi, termasuk deteksi ketukan berulang di tempat yang sama ("rage clicks"), dinonaktifkan. Aplikasi sendiri yang mengirim peristiwa yang tercantum di atas, dan hanya itu.
+seperti model perangkat, versi iOS, versi aplikasi, bahasa, dan zona waktu Anda. Aplikasi menambahkan bahasa yang Anda pilih di Ranked, apakah aplikasi dipasang dari App Store atau versi uji coba, versi mana dari dua versi penyiapan yang berbeda yang ditetapkan untuk Anda dan apakah versi itu ditetapkan secara acak, serta, setelah Anda melihat layar pembelian, versi mana dari layar itu (A atau B) yang ditetapkan untuk Anda (uji coba yang dijelaskan pada §3.2). Perangkat lunak PostHog tidak merekam apa pun dengan sendirinya: perekaman otomatis ketukan, layar, dan peluncuran aplikasi, termasuk deteksi ketukan berulang di tempat yang sama ("rage clicks"), dinonaktifkan. Aplikasi sendiri yang mengirim peristiwa yang tercantum di atas, dan hanya itu.
 
 **Perkiraan lokasi:** Seperti layanan internet lainnya, PostHog menerima alamat IP dari setiap permintaan. PostHog
 menurunkan perkiraan lokasi darinya — negara, daerah, dan kota, tidak pernah posisi tepat Anda — dan menyimpannya,
@@ -559,6 +563,9 @@ Anda dapat berada di paling banyak tiga grup. Satu-satunya tujuan adalah perband
   dapat mengeluarkan anggota dan membuat kode baru. Undangan atau hasil minggu itu, yang dapat memuat nama
   anggota, meninggalkan ponsel hanya melalui lembar berbagi iOS, ke tujuan yang dipilih oleh orang yang
   membagikannya.
+  **Laporkan grup** di bawah **Kelola grup** membuka formulir untuk pesan kepada kami (§3.3). Jika tidak ada
+  draf yang tersimpan di sana, aplikasi mengisi nama dan kode undangan grup sebagai baris pertama; Anda dapat
+  mengubah baris itu, dan baris itu baru dikirim saat Anda mengirim pesan.
 - **Kapan dikirim.** Saat Anda membuat atau bergabung dengan grup, saat Anda membuka atau menyegarkan halaman
   grup, saat Anda mengubah nama Anda di sana, dan setelah latihan langsung selesai; nilai latihan hanya selama
   Anda berada di setidaknya satu grup. Halaman utama memuat keadaan grup-grup Anda tanpa mengirim nilai

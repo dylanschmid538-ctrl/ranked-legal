@@ -7,7 +7,7 @@ permalink: /terms/fr/
 
 # Conditions d'utilisation · Calisthenics & Gym – Ranked
 
-**Dernière mise à jour : 26 décembre 2026**
+**Dernière mise à jour : 2 janvier 2027**
 
 Ranked est exploitée par **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Suisse**, contact **dylan.schmid538@gmail.com**.
 
@@ -26,8 +26,11 @@ d'enregistrer ce que vous mangez au regard d'un repère de calories et de proté
 18 ans ou plus et que vous le choisissez, d'estimer votre masse grasse et les zones de votre corps à
 partir de photos (le « bilan corporel »).
 
-Ranked n'a ni compte ni connexion, et ne vous compare pas à d'autres utilisateurs. Votre historique
-d'entraînement reste sur votre téléphone. Ce qui peut quitter votre appareil, et à quel moment, est
+Ranked n'a ni compte ni connexion, et ne vous compare pas à d'autres utilisateurs, sauf si vous
+choisissez de créer ou de rejoindre un groupe : ses membres voient alors votre nom dans le groupe, votre
+rang et des valeurs d'entraînement résumées
+(Politique de confidentialité, §3.8).
+Hormis ces valeurs, votre historique d'entraînement reste sur votre téléphone. Ce qui peut quitter votre appareil, et à quel moment, est
 exposé dans la
 [Politique de confidentialité](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/fr/).
 
@@ -55,7 +58,9 @@ pas l'application. Le bilan corporel avec photos et un objectif calorique infér
 sont disponibles qu'à partir de **18** ans.
 
 Ranked n'a pas de comptes utilisateur et vous ne vous connectez pas. Un prénom ou une photo de profil
-que vous ajoutez reste sur votre appareil. Vous êtes responsable de l'appareil sur lequel
+que vous ajoutez reste sur votre appareil. Exception : si vous créez ou rejoignez un groupe, le nom que
+vous y utilisez est envoyé à notre serveur ; l'application vous propose votre prénom à cet effet, et
+vous pouvez le modifier (Politique de confidentialité, §3.8). Vous êtes responsable de l'appareil sur lequel
 l'application fonctionne et de ce qui y est saisi.
 
 ## 3. Abonnements et achats

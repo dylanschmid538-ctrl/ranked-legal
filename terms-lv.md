@@ -7,7 +7,7 @@ permalink: /terms/lv/
 
 # Lietošanas noteikumi · Calisthenics & Gym – Ranked
 
-**Pēdējoreiz atjaunināts: 2026. gada 26. decembris**
+**Pēdējoreiz atjaunināts: 2027. gada 2. janvāris**
 
 Lietotni Ranked nodrošina **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Šveice**, kontaktinformācija **dylan.schmid538@gmail.com**.
 
@@ -24,7 +24,9 @@ arī ļauj reģistrēt, ko ēdat, salīdzinot to ar kaloriju un olbaltumvielu or
 18 gadi vai vairāk un Jūs tā izvēlaties, pēc fotoattēliem aplēš Jūsu ķermeņa tauku daudzumu un
 ķermeņa daļas (“ķermeņa pārbaude”, angliski “Body check”).
 
-Ranked nav ne konta, ne pieteikšanās, un tā nesalīdzina Jūs ar citiem lietotājiem. Jūsu treniņu
+Ranked nav ne konta, ne pieteikšanās, un tā nesalīdzina Jūs ar citiem lietotājiem, ja vien
+Jūs neizvēlaties izveidot grupu vai pievienoties tai: tad tās dalībnieki redz Jūsu vārdu grupā, Jūsu
+rangu un apkopotas treniņu vērtības (Privātuma politika, §3.8). Izņemot šīs vērtības, Jūsu treniņu
 vēsture paliek Jūsu tālrunī. Kas un kad var atstāt Jūsu ierīci, ir izklāstīts
 [Privātuma politikā](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/lv/).
 
@@ -50,7 +52,9 @@ vecumu, jo no tā ir atkarīga ranga formula; ja esat jaunāks par 16 gadiem, li
 tikai no **18** gadu vecuma.
 
 Ranked nav lietotāju kontu, un Jūs nepieteicaties. Vārds vai profila fotoattēls, ko pievienojat,
-paliek Jūsu ierīcē. Jūs esat atbildīgs par ierīci, kurā lietotne darbojas, un par to, kas tajā tiek
+paliek Jūsu ierīcē. Izņēmums: ja izveidojat grupu vai pievienojaties tai, tur izmantotais vārds tiek
+nosūtīts uz mūsu serveri; lietotne tam ierosina Jūsu vārdu, un Jūs to varat mainīt (Privātuma
+politika, §3.8). Jūs esat atbildīgs par ierīci, kurā lietotne darbojas, un par to, kas tajā tiek
 ievadīts.
 
 ## 3. Abonementi un pirkumi

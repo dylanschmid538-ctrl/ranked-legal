@@ -5,7 +5,8 @@ permalink: /support/
 
 # Support · Calisthenics & Gym – Ranked
 
-Ranked is a training app for calisthenics and gym training, with a nutrition log and a body check.
+Ranked is a training app for calisthenics and gym training, with a nutrition log, a body check
+and optional groups for comparing your training with friends.
 
 ## Get in touch
 
@@ -92,7 +93,9 @@ subscription stays active until you cancel it in your Apple Account.
 ### Can I sign in or transfer my training history?
 
 Ranked currently has no account or in-app sign-in. Its training data stays on your device
-and may be included in your device backup. Restoring a purchase restores subscription access,
+and may be included in your device backup. The exception is groups, which are optional: if you create
+or join one, your name in the group, your rank and summarised training values are sent to our server
+and shown to its members (Privacy Policy, §3.8). Restoring a purchase restores subscription access,
 not training history.
 
 ## Privacy and terms

@@ -7,7 +7,7 @@ permalink: /terms/sl/
 
 # Pogoji uporabe · Calisthenics & Gym – Ranked
 
-**Zadnja posodobitev: 26. december 2026**
+**Zadnja posodobitev: 2. januar 2027**
 
 Aplikacijo Ranked upravlja **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Švica**, kontakt **dylan.schmid538@gmail.com**.
 
@@ -23,7 +23,9 @@ in dvige ter vam pokaže, kje je vsako področje vašega telesa. Omogoča vam tu
 jeste, glede na smernico za kalorije in beljakovine, in če ste stari 18 let ali več ter se za to
 odločite, iz fotografij oceni vašo telesno maščobo in področja telesa (analiza telesa, „body check“).
 
-Ranked nima računa in ne zahteva prijave ter vas ne primerja z drugimi uporabniki. Vaša zgodovina
+Ranked nima računa in ne zahteva prijave ter vas ne primerja z drugimi uporabniki, razen če se
+odločite ustvariti skupino ali se kateri pridružiti: njeni člani potem vidijo vaše ime v skupini,
+vaš rang in povzete vrednosti vadbe (Politika zasebnosti, §3.8). Razen teh vrednosti vaša zgodovina
 vadbe ostane na vašem telefonu. Kaj lahko zapusti vašo napravo in kdaj, je določeno v
 [Politiki zasebnosti](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/sl/).
 
@@ -49,7 +51,9 @@ uporabljajte. Analiza telesa s fotografijami in cilj za kalorije pod vašimi pot
 šele od **18.** leta starosti.
 
 Ranked nima uporabniških računov in se ne prijavljate. Ime ali profilna fotografija, ki ju dodate,
-ostaneta v vaši napravi. Odgovorni ste za napravo, na kateri aplikacija teče, in za to, kar se
+ostaneta v vaši napravi. Izjema: če ustvarite skupino ali se ji pridružite, se ime, ki ga
+tam uporabljate, pošlje na naš strežnik; aplikacija zanj predlaga vaše ime, ki ga lahko spremenite
+(Politika zasebnosti, §3.8). Odgovorni ste za napravo, na kateri aplikacija teče, in za to, kar se
 vanjo vnese.
 
 ## 3. Naročnine in nakupi

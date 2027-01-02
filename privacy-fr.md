@@ -33,8 +33,9 @@ Huit types de données peuvent quitter votre appareil :
 
 1. **Statistiques d’utilisation**, uniquement si vous choisissez de les partager. Le partage est
    désactivé tant que vous ne l’activez pas, et vous pouvez retirer votre choix à tout moment (§3.1).
-2. **Données d’achat**, afin que l’abonnement App Store puisse être vérifié, ainsi que les choix que
-   vous faites dans l’aide relative aux abonnements si vous l’ouvrez. Apple traite le paiement ;
+2. **Données d’achat**, afin que l’abonnement App Store puisse être vérifié, les choix que
+   vous faites dans l’aide relative aux abonnements si vous l’ouvrez, et trois informations sur un test
+   de deux versions de la configuration et de l’écran d’achat. Apple traite le paiement ;
    nous ne voyons jamais vos données de paiement (§3.2).
 3. **Messages de commentaires et d’assistance**, uniquement lorsque vous choisissez d’en envoyer
    un. Vous pouvez aussi fournir une adresse e-mail ou un numéro de téléphone, avec votre
@@ -275,6 +276,9 @@ l’application est utilisée. L’application lui envoie une liste fixe d’év
   l’essai) a été programmé ou ouvert, et quel jour de l’essai vous avez terminé votre premier
   entraînement. Les types fixes comprennent aussi les messages quotidiens que vous recevez si vous
   n’avez pas d’abonnement après la configuration, et le rappel de noter vos repas ;
+- quand l’application vous montre, après un entraînement, une nouvelle figure pour votre poids soulevé :
+  uniquement quelle figure (son nom et son numéro dans la collection), jamais votre poids soulevé. Chaque
+  figure correspond à un poids fixe que vous avez atteint au total ;
 - la manière dont vous utilisez les groupes (§3.8) : quand vous créez un groupe, quand vous en rejoignez
   un (uniquement si c’est avec un code saisi ou par un lien d’invitation), quand vous ouvrez un groupe
   (uniquement le nombre de ses membres) et quand vous ouvrez la comparaison directe avec un membre —
@@ -282,7 +286,7 @@ l’application est utilisée. L’application lui envoie une liste fixe d’év
 
 Le logiciel PostHog intégré à l’application joint aussi à chaque événement des informations
 techniques standard — telles que le modèle de votre appareil, la version d’iOS, la version de
-l’application, la langue et le fuseau horaire. L’application ajoute la langue que vous avez choisie dans Ranked, indique si elle a été installée depuis l’App Store ou une version de test, et la version de la configuration qui vous a été attribuée (un test de deux ordres de configuration). Le logiciel PostHog n’enregistre rien de lui-même : son enregistrement automatique des touchers, des écrans et des lancements de l’application, y compris la détection des touchers répétés au même endroit (« rage clicks »), est désactivé. L’application envoie elle-même les événements énumérés ci-dessus, et seulement ceux-là.
+l’application, la langue et le fuseau horaire. L’application ajoute la langue que vous avez choisie dans Ranked, indique si elle a été installée depuis l’App Store ou une version de test, laquelle de deux versions différentes de la configuration vous a été attribuée et si elle l’a été au hasard, ainsi que, une fois que vous avez vu l’écran d’achat, quelle version de celui-ci (A ou B) vous a été attribuée (le test décrit au §3.2). Le logiciel PostHog n’enregistre rien de lui-même : son enregistrement automatique des touchers, des écrans et des lancements de l’application, y compris la détection des touchers répétés au même endroit (« rage clicks »), est désactivé. L’application envoie elle-même les événements énumérés ci-dessus, et seulement ceux-là.
 
 **Localisation approximative :** Comme tout service internet, PostHog reçoit l’adresse IP de chaque
 requête. PostHog en déduit une localisation approximative — pays, région et ville, jamais votre
@@ -655,6 +659,10 @@ groupe.
   le groupe peut retirer des membres et créer un nouveau code. Une invitation ou le résultat de la
   semaine, qui peuvent contenir des noms de membres, ne quittent le téléphone que par la feuille de
   partage d’iOS, vers la destination choisie par la personne qui partage.
+  **Signaler le groupe** sous **Gérer le groupe** ouvre le formulaire pour les messages qui nous sont
+  adressés (§3.3). Si aucun brouillon n’y est enregistré, l’application inscrit le nom et le code
+  d’invitation du groupe comme première ligne ; vous pouvez modifier cette ligne, et elle n’est envoyée
+  que lorsque vous envoyez le message.
 - **Quand l’envoi a lieu.** Lorsque vous créez ou rejoignez un groupe, lorsque vous ouvrez ou actualisez
   la page du groupe, lorsque vous y changez votre nom, et après une séance en direct terminée ; des
   valeurs d’entraînement uniquement tant que vous êtes dans au moins un groupe. La page d’accueil charge

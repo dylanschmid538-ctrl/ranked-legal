@@ -32,8 +32,9 @@ Opt tipuri de date pot părăsi dispozitivul:
 
 1. **Statistici de utilizare**, numai dacă alegeți să le partajați. Partajarea este dezactivată, cu excepția cazului în care o alegeți,
    iar alegerea o puteți retrage oricând (§3.1).
-2. **Date despre cumpărături**, pentru ca abonamentul App Store să poată fi verificat, și alegerile pe care le faceți în
-   asistența pentru abonamente, dacă o deschideți. Apple procesează plata; noi nu vedem niciodată detaliile dvs. de plată (§3.2).
+2. **Date despre cumpărături**, pentru ca abonamentul App Store să poată fi verificat, alegerile pe care le faceți în
+   asistența pentru abonamente, dacă o deschideți, și trei informații privind un test cu două versiuni ale
+   configurării și ale ecranului de cumpărare. Apple procesează plata; noi nu vedem niciodată detaliile dvs. de plată (§3.2).
 3. **Mesaje de feedback și asistență**, numai atunci când alegeți să trimiteți unul. Puteți furniza, de asemenea, o
    adresă de e-mail sau un număr de telefon, cu consimțământ, pentru un răspuns (§3.3).
 4. **O solicitare de videoclip către YouTube**, numai atunci când porniți un videoclip de instruire (§3.4).
@@ -241,6 +242,9 @@ Folosim **PostHog**, găzduit în **Uniunea Europeană**, pentru a înțelege cu
   perioadei de probă ați terminat primul antrenament. Tipurile fixe includ și mesajele zilnice pe
   care le primiți dacă nu aveți un abonament după configurare, precum și mementoul de a vă
   înregistra mâncarea;
+- când aplicația vă arată, după un antrenament, o figură nouă pentru greutatea ridicată: numai ce figură
+  (numele ei și numărul ei în colecție), niciodată greutatea dvs. ridicată. Fiecare figură reprezintă o
+  greutate fixă pe care ați atins-o în total;
 - cum folosiți grupurile (§3.8): când creați un grup, când intrați într-unul (numai dacă ați făcut-o cu
   un cod tastat sau printr-un link de invitație), când deschideți un grup (numai câți membri are) și
   când deschideți comparația directă cu un membru — niciodată un nume, un cod, despre ce grup este
@@ -248,7 +252,7 @@ Folosim **PostHog**, găzduit în **Uniunea Europeană**, pentru a înțelege cu
 
 Software-ul PostHog din aplicație atașează, de asemenea, informații tehnice standard fiecărui eveniment —
 cum ar fi modelul dispozitivului, versiunea iOS, versiunea aplicației, limba și fusul orar. Aplicația adaugă
-limba pe care ați ales-o în Ranked, dacă a fost instalată din App Store sau dintr-o versiune de test și care versiune a configurării v-a fost atribuită (un test cu două ordini de configurare). Software-ul PostHog nu înregistrează nimic singur: înregistrarea sa automată a atingerilor, ecranelor și pornirilor aplicației, inclusiv detectarea atingerilor repetate în același loc („rage clicks”), este dezactivată. Aplicația însăși trimite evenimentele enumerate mai sus, și numai pe acestea.
+limba pe care ați ales-o în Ranked, dacă a fost instalată din App Store sau dintr-o versiune de test și care dintre două versiuni diferite ale configurării v-a fost atribuită, dacă aceasta s-a întâmplat aleatoriu și, după ce ați văzut ecranul de cumpărare, ce versiune a acestuia (A sau B) v-a fost atribuită (testul descris la §3.2). Software-ul PostHog nu înregistrează nimic singur: înregistrarea sa automată a atingerilor, ecranelor și pornirilor aplicației, inclusiv detectarea atingerilor repetate în același loc („rage clicks”), este dezactivată. Aplicația însăși trimite evenimentele enumerate mai sus, și numai pe acestea.
 
 **Locație aproximativă:** Ca orice serviciu de internet, PostHog primește adresa IP a fiecărei solicitări. PostHog deduce din
 aceasta o locație aproximativă — țara, regiunea și orașul, niciodată poziția dvs. exactă — și o stochează, împreună cu adresa IP,
@@ -558,6 +562,9 @@ iar dvs. puteți fi în cel mult trei grupuri. Singurul scop este comparația î
   poate elimina membri și poate crea un cod nou. O invitație sau rezultatul săptămânii, care pot
   conține numele unor membri, părăsesc telefonul numai prin foaia de partajare iOS, către destinația
   aleasă de persoana care partajează.
+  **Raportează grupul** de la **Gestionează grupul** deschide formularul pentru mesaje către noi (§3.3).
+  Dacă acolo nu este salvată nicio ciornă, aplicația completează numele grupului și codul de invitație ca
+  prim rând; puteți modifica acest rând, iar el este trimis numai când trimiteți mesajul.
 - **Când se trimite.** Când creați un grup sau intrați într-unul, când deschideți sau reîmprospătați
   pagina grupului, când vă modificați acolo numele și după un antrenament în timp real finalizat;
   valorile de antrenament numai cât timp sunteți în cel puțin un grup. Pagina de pornire încarcă starea

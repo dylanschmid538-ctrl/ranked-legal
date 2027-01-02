@@ -33,8 +33,9 @@ Jūsu ierīci var atstāt astoņi datu veidi:
 
 1. **Lietojuma statistika**, tikai tad, ja izvēlaties to kopīgot. Kopīgošana ir izslēgta, ja to
    neizvēlaties, un Jūs varat savu izvēli jebkurā brīdī atsaukt (§3.1).
-2. **Pirkuma dati**, lai varētu pārbaudīt App Store abonementu, un izvēles, ko veicat atbalstā
-   saistībā ar abonementu, ja to atverat. Maksājumu apstrādā Apple; Jūsu maksājumu datus mēs nekad
+2. **Pirkuma dati**, lai varētu pārbaudīt App Store abonementu, izvēles, ko veicat atbalstā
+   saistībā ar abonementu, ja to atverat, un trīs ziņas par divu iestatīšanas un pirkuma ekrāna versiju
+   testu. Maksājumu apstrādā Apple; Jūsu maksājumu datus mēs nekad
    neredzam (§3.2).
 3. **Atsauksmju un atbalsta ziņojumi**, tikai tad, ja izvēlaties tādu nosūtīt. Ar piekrišanu varat
    arī norādīt e-pasta adresi vai tālruņa numuru, lai saņemtu atbildi (§3.3).
@@ -246,13 +247,16 @@ tiek lietota. Lietotne tam sūta fiksētu notikumu sarakstu:
   izmēģinājuma beigas) tika ieplānots vai atvērts, un kurā izmēģinājuma dienā pabeidzāt savu pirmo
   treniņu. Fiksētie veidi ietver arī ikdienas ziņojumus, ko saņemat, ja pēc iestatīšanas Jums nav
   abonementa, un atgādinājumu reģistrēt ēdienu;
+- kad lietotne pēc treniņa parāda Jums jaunu figūru par pacelto svaru: tikai to, kura figūra tā ir
+  (tās nosaukums un numurs kolekcijā), nekad ne Jūsu pacelto svaru. Katra figūra apzīmē noteiktu
+  svaru, ko kopumā esat sasnieguši;
 - kā izmantojat grupas (§3.8): kad izveidojat grupu, kad pievienojaties grupai (tikai tas, vai ar
   ierakstītu kodu vai caur uzaicinājuma saiti), kad atverat grupu (tikai tas, cik tajā ir dalībnieku)
   un kad atverat tiešo salīdzinājumu ar kādu dalībnieku — nekad ne vārds, ne kods, ne tas, kura grupa
   tā ir, un ne kāda vērtība no tās.
 
 PostHog programmatūra lietotnē katram notikumam pievieno arī standarta tehnisko informāciju —
-piemēram, Jūsu ierīces modeli, iOS versiju, lietotnes versiju, valodu un laika joslu. Lietotne pievieno valodu, ko izvēlējāties Ranked, to, vai tā tika instalēta no App Store vai testa versijas, un to, kura iestatīšanas versija Jums tika piešķirta (divu iestatīšanas secību tests). PostHog programmatūra pati neko nereģistrē: tās automātiskā pieskārienu, ekrānu un lietotnes palaišanas reižu reģistrēšana, tostarp atkārtotu pieskārienu vienā un tajā pašā vietā noteikšana (“rage clicks”), ir izslēgta. Iepriekš uzskaitītos notikumus, un tikai tos, sūta pati lietotne.
+piemēram, Jūsu ierīces modeli, iOS versiju, lietotnes versiju, valodu un laika joslu. Lietotne pievieno valodu, ko izvēlējāties Ranked, to, vai tā tika instalēta no App Store vai testa versijas, to, kura no divām atšķirīgām iestatīšanas versijām Jums tika piešķirta un vai tas notika pēc nejaušības principa, un, kad esat redzējuši pirkuma ekrānu, – kura tā versija (A vai B) Jums tika piešķirta (§3.2 aprakstītais tests). PostHog programmatūra pati neko nereģistrē: tās automātiskā pieskārienu, ekrānu un lietotnes palaišanas reižu reģistrēšana, tostarp atkārtotu pieskārienu vienā un tajā pašā vietā noteikšana (“rage clicks”), ir izslēgta. Iepriekš uzskaitītos notikumus, un tikai tos, sūta pati lietotne.
 
 **Aptuvena atrašanās vieta:** Tāpat kā jebkurš interneta pakalpojums, PostHog saņem katra
 pieprasījuma IP adresi. PostHog no tās iegūst aptuvenu atrašanās vietu — valsti, reģionu un
@@ -590,6 +594,10 @@ un Jūs varat būt ne vairāk kā trijās grupās. Vienīgais mērķis ir salīd
   ikviens, kam ir uzaicinājuma kods, kamēr grupā ir vieta. Persona, kas vada grupu, var noņemt
   dalībniekus un izveidot jaunu kodu. Uzaicinājums vai nedēļas rezultāts, kurā var būt dalībnieku
   vārdi, atstāj tālruni tikai caur iOS kopīgošanas lapu, uz vietu, ko izvēlas persona, kas kopīgo.
+  **Report group** (Ziņot par grupu) sadaļā **Manage group** (Pārvaldīt grupu) atver veidlapu
+  ziņojumiem mums (§3.3). Ja tajā nav saglabāta melnraksta, lietotne kā pirmo rindu ieraksta grupas
+  nosaukumu un uzaicinājuma kodu; šo rindu varat mainīt, un tā tiek nosūtīta tikai tad, kad nosūtāt
+  ziņojumu.
 - **Kad tiek sūtīts.** Kad izveidojat grupu vai pievienojaties tai, kad atverat vai atsvaidzināt grupas
   lapu, kad tajā maināt savu vārdu un pēc pabeigta tiešsaistes treniņa; treniņu vērtības tikai tad,
   kamēr esat vismaz vienā grupā. Sākuma lapa ielādē Jūsu grupu stāvokli, nenosūtot treniņu vērtības.

@@ -23,7 +23,7 @@ elérhetősége: **dylan.schmid538@gmail.com**. Monica Dede Schmid az itt leírt
 Nyolcféle adat hagyhatja el az eszközét:
 
 1. **Használati statisztikák**, csak ha Ön úgy dönt, hogy megosztja őket. A megosztás alapértelmezés szerint ki van kapcsolva, amíg Ön be nem kapcsolja, és döntését bármikor visszavonhatja (§3.1).
-2. **Vásárlási adatok**, hogy az App Store-előfizetés ellenőrizhető legyen, valamint az előfizetéssel kapcsolatos segítségnyújtásban hozott döntései, ha megnyitja azt. A fizetést az Apple kezeli; fizetési adatait mi soha nem látjuk (§3.2).
+2. **Vásárlási adatok**, hogy az App Store-előfizetés ellenőrizhető legyen, az előfizetéssel kapcsolatos segítségnyújtásban hozott döntései, ha megnyitja azt, valamint a beállítás és a vásárlási képernyő két változatát vizsgáló teszt három adata. A fizetést az Apple kezeli; fizetési adatait mi soha nem látjuk (§3.2).
 3. **Visszajelzések és támogatási üzenetek**, csak ha Ön úgy dönt, hogy elküld egyet. Válaszhoz hozzájárulással e-mail-címet vagy telefonszámot is megadhat (§3.3).
 4. **Videókérés a YouTube felé**, csak ha Ön elindít egy oktatóvideót (§3.4).
 5. **Termék vonalkódja vagy termékkeresés**, csak ha Ön olyan vonalkódot olvas be vagy ír be, amelynek a terméke még nincs elmentve az eszközén, vagy ha termékeket keres (§3.5).
@@ -131,12 +131,15 @@ Az **Európai Unióban** üzemelő **PostHogot** használjuk annak megértésér
 - az alkalmazás rögzített emlékeztetőfajtái közül melyiket ütemezték be a telefonján (például egy befejezetlen beállítás, a 24 órás ajánlat, az első edzése, az étrend-kiegészítői vagy egy ingyenes próbaidőszak végének emlékeztetőjét), és mikor nyit meg egyet ráérintéssel — csak a fajtáját, soha a szövegét; a következő testellenőrzés emlékeztetőjét nem számolják. Ingyenes próbaidőszak alatt ezenkívül azt, hogy két emlékeztetője közül (első edzés, a próbaidőszak vége) mikor ütemezték be vagy nyitották meg valamelyiket, és a próbaidőszak melyik napján fejezte be az első edzését.
   A rögzített fajták közé tartoznak azok a napi üzenetek is, amelyeket akkor kap, ha a beállítás
   után nincs előfizetése, valamint az étkezés rögzítésére szóló emlékeztető;
+- mikor mutat Önnek az alkalmazás egy edzés után új figurát a megemelt súlyhoz: csak azt, hogy melyik
+  figurát (a nevét és a gyűjteményben elfoglalt sorszámát), a megemelt súlyát soha. Minden figura egy
+  rögzített súlyt jelöl, amelyet Ön összesen elért;
 - hogyan használja a csoportokat (§3.8): mikor hoz létre csoportot, mikor csatlakozik egyhez (csak az,
   hogy beírt kóddal vagy meghívólinken keresztül), mikor nyit meg egy csoportot (csak az, hogy hány tagja
   van), és mikor nyitja meg a közvetlen összehasonlítást egy taggal — soha nem egy név, egy kód, az, hogy
   melyik csoportról van szó, vagy egy abból származó érték.
 
-Az alkalmazásban lévő PostHog-szoftver minden eseményhez szokásos technikai adatokat is csatol — például az eszközmodellt, az iOS-verziót, az alkalmazás verzióját, a nyelvet és az időzónát. Az alkalmazás hozzáteszi a Rankedben választott nyelvet, azt, hogy az App Store-ból vagy tesztverzióból telepítették-e, és hogy a beállítás melyik változatához sorolták be (két beállítási sorrend tesztje). A PostHog-szoftver magától semmit sem rögzít: a koppintások, képernyők és alkalmazásindítások automatikus rögzítése, beleértve az ugyanarra a helyre történő ismételt koppintások felismerését („rage clicks”), ki van kapcsolva. A fent felsorolt eseményeket maga az alkalmazás küldi el, és csak azokat.
+Az alkalmazásban lévő PostHog-szoftver minden eseményhez szokásos technikai adatokat is csatol — például az eszközmodellt, az iOS-verziót, az alkalmazás verzióját, a nyelvet és az időzónát. Az alkalmazás hozzáteszi a Rankedben választott nyelvet, azt, hogy az App Store-ból vagy tesztverzióból telepítették-e, hogy a beállítás két különböző változata közül melyikhez sorolták be, és hogy ez véletlenszerűen történt-e, valamint, miután látta a vásárlási képernyőt, hogy annak melyik változatát (A vagy B) kapta (a §3.2-ben leírt teszt). A PostHog-szoftver magától semmit sem rögzít: a koppintások, képernyők és alkalmazásindítások automatikus rögzítése, beleértve az ugyanarra a helyre történő ismételt koppintások felismerését („rage clicks”), ki van kapcsolva. A fent felsorolt eseményeket maga az alkalmazás küldi el, és csak azokat.
 
 **Hozzávetőleges hely:** Mint minden internetes szolgáltatás, a PostHog is megkapja minden kérés IP-címét. A PostHog ebből hozzávetőleges helyet származtat — országot, régiót és várost, soha nem az Ön pontos helyzetét —, és ezt az IP-címmel együtt, az eseményekkel tárolja. A Ranked nem kéri el az Ön helyadatait, és nem használja az iPhone helymeghatározási szolgáltatásait.
 
@@ -257,6 +260,9 @@ legfeljebb három csoportban lehet. Az egyetlen cél a csoporton belüli összeh
   meghívókóddal, csatlakozhat, amíg van hely a csoportban. A csoport vezetője eltávolíthat tagokat, és új
   kódot hozhat létre. Egy meghívás vagy a heti eredmény, amely a tagok neveit is tartalmazhatja, csak az
   iOS megosztási lapján keresztül hagyja el a telefont, oda, ahová a megosztó személy választja.
+  A **Csoport kezelése** alatt a **Csoport jelentése** megnyitja a nekünk szóló üzenetek űrlapját
+  (§3.3). Ha ott nincs mentett piszkozat, az alkalmazás első sorként beírja a csoport nevét és
+  meghívókódját; ezt a sort módosíthatja, és csak akkor kerül elküldésre, amikor Ön elküldi az üzenetet.
 - **Mikor kerül elküldésre.** Amikor csoportot hoz létre, vagy csatlakozik egyhez, amikor megnyitja vagy
   frissíti a csoport oldalát, amikor ott módosítja a nevét, és egy befejezett élő edzés után; edzési
   értékek csak addig, amíg legalább egy csoport tagja. A kezdőlap edzési értékek küldése nélkül tölti be a

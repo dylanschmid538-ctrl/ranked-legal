@@ -7,7 +7,7 @@ permalink: /terms/lt/
 
 # Naudojimo sąlygos · Calisthenics & Gym – Ranked
 
-**Paskutinį kartą atnaujinta: 2026 m. gruodžio 26 d.**
+**Paskutinį kartą atnaujinta: 2027 m. sausio 2 d.**
 
 „Ranked“ valdo **Monica Dede Schmid, Fluhmattstrasse 40, 6004 Luzern, Šveicarija**, kontaktai **dylan.schmid538@gmail.com**.
 
@@ -25,8 +25,10 @@ taip pat leidžia registruoti, ką valgote, pagal kalorijų ir baltymų orientyr
 metų ar daugiau ir Jūs taip nusprendžiate, iš nuotraukų įvertina Jūsų kūno riebalus ir kūno sritis
 (kūno analizė, „body check“).
 
-„Ranked“ neturi paskyros ir prisijungimo ir nelygina Jūsų su kitais naudotojais. Jūsų treniruočių
-istorija lieka Jūsų telefone. Kas gali palikti Jūsų įrenginį ir kada, nurodyta
+„Ranked“ neturi paskyros ir prisijungimo ir nelygina Jūsų su kitais naudotojais, nebent
+nuspręstumėte sukurti grupę arba prie jos prisijungti: tada jos nariai mato Jūsų vardą grupėje, Jūsų
+reitingą ir apibendrintas treniruočių reikšmes (Privatumo politika, §3.8). Išskyrus šias reikšmes,
+Jūsų treniruočių istorija lieka Jūsų telefone. Kas gali palikti Jūsų įrenginį ir kada, nurodyta
 [Privatumo politikoje](https://dylanschmid538-ctrl.github.io/ranked-legal/privacy/lt/).
 
 **„Ranked“ nėra treneris, kineziterapeutas, dietologas ar gydytojas**, ir jokia jos turinio dalis
@@ -52,7 +54,9 @@ nesinaudokite. Kūno analizė su nuotraukomis ir Jūsų poreikių nesiekiantis k
 tik nuo **18** metų.
 
 „Ranked“ neturi naudotojų paskyrų, ir Jūs neprisijungiate. Jūsų pridėtas vardas ar profilio nuotrauka
-lieka Jūsų įrenginyje. Jūs atsakote už įrenginį, kuriame veikia programėlė, ir už tai, kas jame
+lieka Jūsų įrenginyje. Išimtis: jei sukuriate grupę arba prie jos prisijungiate, vardas, kurį ten
+naudojate, siunčiamas į mūsų serverį; programėlė tam pasiūlo Jūsų vardą, ir Jūs galite jį pakeisti
+(Privatumo politika, §3.8). Jūs atsakote už įrenginį, kuriame veikia programėlė, ir už tai, kas jame
 įvedama.
 
 ## 3. Prenumeratos ir pirkiniai

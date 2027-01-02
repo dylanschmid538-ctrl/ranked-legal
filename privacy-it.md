@@ -32,8 +32,9 @@ Otto tipi di dati possono lasciare il tuo dispositivo:
 
 1. **Statistiche d'uso**, solo se scegli di condividerle. La condivisione è disattivata, a meno che tu
    non la scelga, e puoi revocare la tua scelta in qualsiasi momento (§3.1).
-2. **Dati di acquisto**, affinché l'abbonamento all'App Store possa essere verificato, e le scelte che
-   fai nell'assistenza per gli abbonamenti, se la apri. Il pagamento è gestito da Apple; noi non
+2. **Dati di acquisto**, affinché l'abbonamento all'App Store possa essere verificato, le scelte che
+   fai nell'assistenza per gli abbonamenti, se la apri, e tre informazioni di un test di due versioni
+   della configurazione e della schermata di acquisto. Il pagamento è gestito da Apple; noi non
    vediamo mai i tuoi dati di pagamento (§3.2).
 3. **Messaggi di feedback e di assistenza**, solo quando scegli di inviarne uno. Puoi anche indicare
    un indirizzo email o un numero di telefono, con il tuo consenso, per ricevere una risposta (§3.3).
@@ -250,12 +251,15 @@ gli invia un elenco fisso di eventi:
   programmato o aperto, e in quale giorno della prova hai completato il tuo primo allenamento. I
   tipi fissi comprendono anche i messaggi giornalieri che ricevi se non hai un abbonamento dopo la
   configurazione, e il promemoria per registrare il cibo;
+- quando l'app ti mostra, dopo un allenamento, una nuova figura per il tuo peso sollevato: solo quale
+  figura (il suo nome e il suo numero nella collezione), mai il tuo peso sollevato. Ogni figura
+  corrisponde a un peso fisso che hai raggiunto in totale;
 - come usi i gruppi (§3.8): quando crei un gruppo, quando ti unisci a uno (solo se con un codice digitato
   o tramite un link d'invito), quando apri un gruppo (solo quanti membri ha) e quando apri il confronto
   diretto con un membro — mai un nome, un codice, di quale gruppo si tratta o un valore che ne proviene.
 
 Il software PostHog all'interno dell'app associa inoltre a ogni evento informazioni tecniche standard,
-come il modello del tuo dispositivo, la versione di iOS, la versione dell'app, la lingua e il fuso orario. L'app aggiunge la lingua che hai scelto in Ranked, se è stata installata dall'App Store o da una versione di test e quale versione della configurazione ti è stata assegnata (un test di due ordini di configurazione). Il software PostHog non registra nulla da solo: la sua registrazione automatica di tocchi, schermate e avvii dell'app, compreso il rilevamento di tocchi ripetuti nello stesso punto («rage clicks»), è disattivata. È l'app stessa a inviare gli eventi elencati sopra, e solo quelli.
+come il modello del tuo dispositivo, la versione di iOS, la versione dell'app, la lingua e il fuso orario. L'app aggiunge la lingua che hai scelto in Ranked, se è stata installata dall'App Store o da una versione di test e quale di due diverse versioni della configurazione ti è stata assegnata e se è stata assegnata a caso, e, una volta che hai visto la schermata di acquisto, quale sua versione (A o B) ti è stata assegnata (il test descritto al §3.2). Il software PostHog non registra nulla da solo: la sua registrazione automatica di tocchi, schermate e avvii dell'app, compreso il rilevamento di tocchi ripetuti nello stesso punto («rage clicks»), è disattivata. È l'app stessa a inviare gli eventi elencati sopra, e solo quelli.
 
 **Posizione approssimativa:** Come qualsiasi servizio internet, PostHog riceve l'indirizzo IP di ogni
 richiesta. PostHog ne ricava una posizione approssimativa — paese, regione e città, mai la tua
@@ -592,6 +596,9 @@ massimo tre gruppi. L'unico scopo è il confronto all'interno del gruppo.
   membri e creare un nuovo codice. Un invito o il risultato della settimana, che possono contenere nomi di
   membri, lasciano il telefono solo tramite il foglio di condivisione di iOS, verso la destinazione scelta
   da chi condivide.
+  **Segnala gruppo** in **Gestisci gruppo** apre il modulo per i messaggi rivolti a noi (§3.3). Se lì non
+  è salvata alcuna bozza, l'app inserisce il nome e il codice d'invito del gruppo come prima riga; puoi
+  modificare quella riga, che viene inviata solo quando invii il messaggio.
 - **Quando viene inviato.** Quando crei un gruppo o ti unisci a uno, quando apri o aggiorni la pagina del
   gruppo, quando vi cambi il tuo nome e dopo un allenamento dal vivo completato; i valori di allenamento
   solo finché sei in almeno un gruppo. La pagina iniziale carica lo stato dei tuoi gruppi senza inviare

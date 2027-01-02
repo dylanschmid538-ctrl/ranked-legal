@@ -31,8 +31,9 @@ Vaše zariadenie môže opustiť osem druhov údajov:
 
 1. **Štatistiky používania**, iba ak sa rozhodnete ich zdieľať. Zdieľanie je vypnuté, kým sa
    nerozhodnete inak, a svoje rozhodnutie môžete kedykoľvek odvolať (§3.1).
-2. **Údaje o nákupe**, aby sa dalo overiť predplatné z App Store, a voľby, ktoré urobíte v pomoci
-   k predplatnému, ak ju otvoríte. Platbu spracúva Apple; vaše platobné údaje nikdy nevidíme
+2. **Údaje o nákupe**, aby sa dalo overiť predplatné z App Store, voľby, ktoré urobíte v pomoci
+   k predplatnému, ak ju otvoríte, a tri údaje o teste dvoch verzií nastavenia a nákupnej
+   obrazovky. Platbu spracúva Apple; vaše platobné údaje nikdy nevidíme
    (§3.2).
 3. **Správy so spätnou väzbou a žiadosti o podporu**, len ak sa rozhodnete ich odoslať. S vaším
    súhlasom môžete uviesť aj e-mailovú adresu alebo telefónne číslo na odpoveď (§3.3).
@@ -244,12 +245,15 @@ používa. Aplikácia mu odosiela pevný zoznam udalostí:
   naplánovaná alebo otvorená, a ktorý deň skúšobného obdobia ste dokončili svoj prvý tréning. K
   pevným druhom patria aj denné správy, ktoré dostávate, ak po nastavení nemáte predplatné, a
   pripomienka, aby ste si zapísali jedlo;
+- kedy vám aplikácia po tréningu ukáže novú figúru k zdvihnutej váhe: len ktorá figúra to je (jej
+  názov a jej číslo v zbierke), nikdy vaša zdvihnutá váha. Každá figúra predstavuje pevne danú
+  váhu, ktorú ste celkovo dosiahli;
 - ako používate skupiny (§3.8): kedy vytvoríte skupinu, kedy sa k nejakej pridáte (len či napísaným
   kódom, alebo cez pozývací odkaz), kedy skupinu otvoríte (len koľko má členov) a kedy otvoríte
   priame porovnanie s niektorým členom — nikdy meno, kód, o ktorú skupinu ide, ani hodnotu z nej.
 
 Softvér PostHog vo vnútri aplikácie k každej udalosti pripája aj bežné technické údaje — napríklad
-model vášho zariadenia, verziu iOS, verziu aplikácie, jazyk a časové pásmo. Aplikácia pridáva jazyk, ktorý ste zvolili v Ranked, údaj, či bola nainštalovaná z App Store alebo ako testovacia verzia, a ktorá verzia nastavenia vám bola pridelená (test dvoch poradí nastavenia). Softvér PostHog sám nezaznamenáva nič: jeho automatické zaznamenávanie klepnutí, obrazoviek a spustení aplikácie, vrátane rozpoznávania opakovaných klepnutí na to isté miesto („rage clicks“), je vypnuté. Samotná aplikácia odosiela udalosti uvedené vyššie, a len tie.
+model vášho zariadenia, verziu iOS, verziu aplikácie, jazyk a časové pásmo. Aplikácia pridáva jazyk, ktorý ste zvolili v Ranked, údaj, či bola nainštalovaná z App Store alebo ako testovacia verzia, ktorá z dvoch rozdielnych verzií nastavenia vám bola pridelená a či sa tak stalo náhodne, a keď ste už videli nákupnú obrazovku, ktorá jej verzia (A alebo B) vám bola pridelená (test opísaný v §3.2). Softvér PostHog sám nezaznamenáva nič: jeho automatické zaznamenávanie klepnutí, obrazoviek a spustení aplikácie, vrátane rozpoznávania opakovaných klepnutí na to isté miesto („rage clicks“), je vypnuté. Samotná aplikácia odosiela udalosti uvedené vyššie, a len tie.
 
 **Približná poloha:** Ako každá internetová služba aj PostHog dostáva IP adresu každej požiadavky.
 PostHog z nej odvodí približnú polohu — krajinu, región a mesto, nikdy nie vašu presnú polohu —
@@ -579,6 +583,9 @@ skupinu ani sa k žiadnej nepridáte, Ranked na tento účel nič neodosiela. Sk
   odstraňovať členov a vytvoriť nový kód. Pozvánka alebo výsledok týždňa, ktoré môžu obsahovať mená
   členov, opúšťajú telefón len cez ponuku zdieľania systému iOS, tam, kam zvolí osoba, ktorá ich
   zdieľa.
+  **Nahlásiť skupinu** v časti **Správa skupiny** otvorí formulár na správy pre nás (§3.3). Ak v ňom
+  nie je uložený žiadny koncept, aplikácia ako prvý riadok vyplní názov skupiny a jej pozývací kód;
+  tento riadok môžete zmeniť a odošle sa, až keď správu odošlete.
 - **Kedy sa odosiela.** Keď vytvoríte skupinu alebo sa k nejakej pridáte, keď otvoríte alebo
   obnovíte stránku skupiny, keď tam zmeníte svoje meno a po dokončenom živom tréningu; tréningové
   hodnoty len dovtedy, kým ste aspoň v jednej skupine. Úvodná stránka načítava stav vašich skupín

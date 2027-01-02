@@ -33,8 +33,9 @@ Osiem rodzajów danych może opuścić urządzenie:
 
 1. **Statystyki użycia**, tylko jeśli zdecydujesz się je udostępniać. Udostępnianie jest wyłączone,
    dopóki go nie wybierzesz, a swój wybór możesz w każdej chwili wycofać (§3.1).
-2. **Dane zakupu**, żeby można było zweryfikować subskrypcję App Store, oraz wybory dokonane w
-   pomocy dotyczącej subskrypcji, jeśli ją otworzysz. Płatność obsługuje Apple; my nigdy nie
+2. **Dane zakupu**, żeby można było zweryfikować subskrypcję App Store, wybory dokonane w
+   pomocy dotyczącej subskrypcji, jeśli ją otworzysz, oraz trzy informacje o teście dwóch wersji
+   konfiguracji i ekranu zakupu. Płatność obsługuje Apple; my nigdy nie
    widzimy danych płatniczych (§3.2).
 3. **Wiadomości z opinią i prośby o pomoc**, tylko wtedy, gdy zdecydujesz się je wysłać. Za zgodą
    możesz też podać adres e-mail lub numer telefonu, aby otrzymać odpowiedź (§3.3).
@@ -253,6 +254,9 @@ używana. Aplikacja wysyła do niego ustaloną listę zdarzeń:
   próbnego ukończyłeś(-aś) pierwszy trening. Ustalone rodzaje obejmują też codzienne wiadomości,
   które otrzymujesz, jeśli po konfiguracji nie masz subskrypcji, oraz przypomnienie o zapisaniu
   jedzenia;
+- kiedy aplikacja po treningu pokazuje Ci nową figurę dotyczącą podniesionego ciężaru: tylko to, która to
+  figura (jej nazwa i numer w kolekcji), nigdy Twój podniesiony ciężar. Każda figura oznacza ustalony
+  ciężar, który udało Ci się łącznie osiągnąć;
 - jak korzystasz z grup (§3.8): kiedy tworzysz grupę, kiedy dołączasz do grupy (tylko to, czy za
   pomocą wpisanego kodu, czy przez link z zaproszeniem), kiedy otwierasz grupę (tylko ilu ma członków)
   oraz kiedy otwierasz bezpośrednie porównanie z członkiem grupy — nigdy imię, kod, to, o którą grupę
@@ -260,7 +264,7 @@ używana. Aplikacja wysyła do niego ustaloną listę zdarzeń:
 
 Oprogramowanie PostHog wewnątrz aplikacji dołącza też do każdego zdarzenia standardowe informacje
 techniczne — takie jak model urządzenia, wersja iOS, wersja aplikacji, język i strefa czasowa.
-Aplikacja dodaje język wybrany w Ranked, informację, czy została zainstalowana z App Store, czy jest wersją testową, oraz to, do której wersji konfiguracji zostałeś(-aś) przypisany(-a) (test dwóch kolejności konfiguracji). Oprogramowanie PostHog samo niczego nie zapisuje: jego automatyczne rejestrowanie dotknięć, ekranów i uruchomień aplikacji, w tym wykrywanie powtarzanych dotknięć w tym samym miejscu („rage clicks”), jest wyłączone. Sama aplikacja wysyła zdarzenia wymienione powyżej i tylko je.
+Aplikacja dodaje język wybrany w Ranked, informację, czy została zainstalowana z App Store, czy jest wersją testową, oraz to, do której z dwóch różnych wersji konfiguracji zostałeś(-aś) przypisany(-a), czy nastąpiło to losowo, a gdy już zobaczysz ekran zakupu, także to, którą jego wersję (A czy B) Ci przypisano (test opisany w §3.2). Oprogramowanie PostHog samo niczego nie zapisuje: jego automatyczne rejestrowanie dotknięć, ekranów i uruchomień aplikacji, w tym wykrywanie powtarzanych dotknięć w tym samym miejscu („rage clicks”), jest wyłączone. Sama aplikacja wysyła zdarzenia wymienione powyżej i tylko je.
 
 **Przybliżona lokalizacja:** Jak każda usługa internetowa, PostHog otrzymuje adres IP każdego
 żądania. PostHog wywodzi z niego przybliżoną lokalizację — kraj, region i miasto, nigdy Twoje
@@ -602,6 +606,9 @@ członków, a Ty możesz należeć najwyżej do trzech grup. Jedynym celem jest 
   kod zaproszenia, może dołączyć, dopóki w grupie jest miejsce. Osoba zarządzająca grupą może usuwać
   członków i utworzyć nowy kod. Zaproszenie lub wynik tygodnia, które mogą zawierać imiona członków,
   opuszczają telefon wyłącznie przez arkusz udostępniania iOS, tam, gdzie wybierze osoba udostępniająca.
+  **Zgłoś grupę** w sekcji **Zarządzaj grupą** otwiera formularz wiadomości do nas (§3.3). Jeśli nie ma
+  tam zapisanej wersji roboczej, aplikacja wpisuje nazwę grupy i kod zaproszenia jako pierwszy wiersz;
+  możesz ten wiersz zmienić, a zostanie on wysłany dopiero wtedy, gdy wyślesz wiadomość.
 - **Kiedy dane są wysyłane.** Gdy tworzysz grupę lub do niej dołączasz, gdy otwierasz lub odświeżasz
   stronę grupy, gdy zmieniasz tam swoje imię oraz po ukończonym treningu na żywo; wartości treningowe
   tylko wtedy, gdy należysz do co najmniej jednej grupy. Strona główna wczytuje stan Twoich grup bez

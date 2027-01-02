@@ -33,8 +33,9 @@ Jūsų įrenginį gali palikti aštuonių rūšių duomenys:
 
 1. **Naudojimo statistika**, tik jei pasirenkate ja dalytis. Dalijimasis išjungtas, kol
    nepasirenkate kitaip, o savo pasirinkimą galite bet kada atšaukti (§3.1).
-2. **Pirkimo duomenys**, kad būtų galima patikrinti „App Store“ prenumeratą, ir pasirinkimai,
-   kuriuos atliekate prenumeratos pagalboje, jei ją atidarote. Mokėjimą tvarko „Apple“; Jūsų
+2. **Pirkimo duomenys**, kad būtų galima patikrinti „App Store“ prenumeratą, pasirinkimai,
+   kuriuos atliekate prenumeratos pagalboje, jei ją atidarote, ir trys duomenys apie dviejų sąrankos ir
+   pirkimo ekrano versijų bandymą. Mokėjimą tvarko „Apple“; Jūsų
    mokėjimo duomenų mes niekada nematome (§3.2).
 3. **Atsiliepimų ir pagalbos pranešimai**, tik kai patys nusprendžiate juos siųsti. Atsakymui
    galite pateikti ir el. pašto adresą ar telefono numerį, jei sutinkate (§3.3).
@@ -247,6 +248,9 @@ Sąjungoje**. Programėlė siunčia jai nustatytą įvykių sąrašą:
   laikotarpio pabaiga) buvo suplanuotas ar atidarytas ir kurią bandomojo laikotarpio dieną baigėte pirmąją treniruotę.
   Fiksuoti tipai taip pat apima kasdienius pranešimus, kuriuos gaunate, jei po sąrankos neturite
   prenumeratos, ir priminimą užregistruoti maistą;
+- kada programėlė po treniruotės parodo Jums naują figūrą už pakeltą svorį: tik kuri tai figūra (jos
+  pavadinimas ir numeris kolekcijoje), niekada ne Jūsų pakeltas svoris. Kiekviena figūra atitinka
+  nustatytą svorį, kurį iš viso pasiekėte;
 - kaip naudojatės grupėmis (§3.8): kada sukuriate grupę, kada prie jos prisijungiate (tik ar įvedę
   kodą, ar per pakvietimo nuorodą), kada atidarote grupę (tik kiek joje narių) ir kada atidarote
   tiesioginį palyginimą su nariu — niekada ne vardas, ne kodas, ne tai, kuri tai grupė, ir ne jokia
@@ -254,7 +258,7 @@ Sąjungoje**. Programėlė siunčia jai nustatytą įvykių sąrašą:
 
 Programėlės viduje esanti „PostHog“ programinė įranga prie kiekvieno įvykio prideda ir įprastą
 techninę informaciją — pavyzdžiui, Jūsų įrenginio modelį, „iOS“ versiją, programėlės versiją,
-kalbą ir laiko juostą. Programėlė prideda kalbą, kurią pasirinkote „Ranked“, ar ji įdiegta iš „App Store“, ar iš bandomosios versijos, ir kurią sąrankos versiją Jums paskyrė (dviejų sąrankos tvarkų bandymas). „PostHog“ programinė įranga pati nieko neįrašo: jos automatinis bakstelėjimų, ekranų ir programėlės paleidimų įrašymas, įskaitant pakartotinų bakstelėjimų toje pačioje vietoje aptikimą („rage clicks“), yra išjungtas. Aukščiau išvardytus įvykius, ir tik juos, siunčia pati programėlė.
+kalbą ir laiko juostą. Programėlė prideda kalbą, kurią pasirinkote „Ranked“, ar ji įdiegta iš „App Store“, ar iš bandomosios versijos, kuri iš dviejų skirtingų sąrankos versijų Jums paskirta ir ar ji paskirta atsitiktine tvarka, o kai jau matėte pirkimo ekraną – kuri jo versija (A ar B) Jums paskirta (§3.2 aprašytas bandymas). „PostHog“ programinė įranga pati nieko neįrašo: jos automatinis bakstelėjimų, ekranų ir programėlės paleidimų įrašymas, įskaitant pakartotinų bakstelėjimų toje pačioje vietoje aptikimą („rage clicks“), yra išjungtas. Aukščiau išvardytus įvykius, ir tik juos, siunčia pati programėlė.
 
 **Apytikrė vieta:** Kaip ir bet kuri interneto paslauga, „PostHog“ gauna kiekvienos užklausos IP
 adresą. Iš jo „PostHog“ nustato apytikrę vietą — šalį, regioną ir miestą, niekada ne tikslią Jūsų
@@ -602,6 +606,10 @@ galite būti ne daugiau kaip trijose grupėse. Vienintelis tikslas – palyginim
   kiekvienas, turintis pakvietimo kodą, kol grupėje yra vietos. Grupei vadovaujantis asmuo gali šalinti
   narius ir sukurti naują kodą. Pakvietimas ar savaitės rezultatas, kuriame gali būti narių vardų,
   palieka telefoną tik per „iOS“ bendrinimo langą, ten, kur pasirenka juo besidalijantis asmuo.
+  **Report group** (Pranešti apie grupę) skiltyje **Manage group** (Tvarkyti grupę) atveria formą
+  pranešimams mums (§3.3). Jei joje nėra išsaugoto juodraščio, programėlė pirmoje eilutėje įrašo grupės
+  pavadinimą ir pakvietimo kodą; šią eilutę galite pakeisti, o išsiunčiama ji tik tada, kai išsiunčiate
+  pranešimą.
 - **Kada siunčiama.** Kai sukuriate grupę arba prie jos prisijungiate, kai atidarote ar atnaujinate
   grupės puslapį, kai jame pakeičiate savo vardą ir po užbaigtos tiesioginės treniruotės; treniruočių
   reikšmės – tik kol esate bent vienoje grupėje. Pradžios puslapis įkelia Jūsų grupių būseną

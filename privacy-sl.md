@@ -33,8 +33,9 @@ Vašo napravo lahko zapusti osem vrst podatkov:
 
 1. **Statistika uporabe**, samo če se odločite, da jo delite. Deljenje je izklopljeno, dokler se
    zanj ne odločite, in svojo odločitev lahko kadar koli umaknete (§3.1).
-2. **Podatki o nakupu**, da je mogoče preveriti naročnino iz trgovine App Store, in izbire, ki jih
-   naredite v pomoči pri naročnini, če jo odprete. Plačilo izvede Apple; vaših plačilnih podatkov
+2. **Podatki o nakupu**, da je mogoče preveriti naročnino iz trgovine App Store, izbire, ki jih
+   naredite v pomoči pri naročnini, če jo odprete, in trije podatki o preizkusu dveh različic
+   nastavitve in plačilnega zaslona. Plačilo izvede Apple; vaših plačilnih podatkov
    nikoli ne vidimo (§3.2).
 3. **Sporočila s povratnimi informacijami in prošnjami za podporo**, samo kadar se odločite, da
    jih pošljete. Za odgovor lahko s soglasjem navedete tudi e-poštni naslov ali telefonsko številko
@@ -245,6 +246,9 @@ Aplikacija mu pošilja stalen seznam dogodkov:
   preizkusnega obdobja) načrtovan ali odprt in kateri dan preizkusnega obdobja ste zaključili svojo
   prvo vadbo. Med stalne vrste spadajo tudi dnevna sporočila, ki jih prejmete, če po nastavitvi
   nimate naročnine, in opomnik, da zabeležite hrano;
+- kdaj vam aplikacija po vadbi pokaže novo figuro za dvignjeno težo: samo za katero figuro gre
+  (njeno ime in njena številka v zbirki), nikoli vaša dvignjena teža. Vsaka figura pomeni določeno
+  težo, ki ste jo skupno dosegli;
 - kako uporabljate skupine (§3.8): kdaj ustvarite skupino, kdaj se kateri pridružite (samo ali z
   vneseno kodo ali prek povezave s povabilom), kdaj odprete skupino (samo koliko članov ima) in kdaj
   odprete neposredno primerjavo s članom — nikoli imena, kode, za katero skupino gre, ali vrednosti
@@ -252,7 +256,7 @@ Aplikacija mu pošilja stalen seznam dogodkov:
 
 Programska oprema PostHog v aplikaciji vsakemu dogodku doda tudi običajne tehnične podatke — na
 primer model vaše naprave, različico sistema iOS, različico aplikacije, jezik in časovni pas.
-Aplikacija doda jezik, ki ste ga izbrali v aplikaciji Ranked, podatek, ali je bila nameščena iz trgovine App Store ali iz preizkusne različice, in katera različica nastavitve vam je bila dodeljena (preizkus dveh zaporedij nastavitve). Programska oprema PostHog sama ne beleži ničesar: njeno samodejno beleženje dotikov, zaslonov in zagonov aplikacije, vključno z zaznavanjem ponavljajočih se dotikov na istem mestu („rage clicks"), je izklopljeno. Zgoraj navedene dogodke in samo te pošilja sama aplikacija.
+Aplikacija doda jezik, ki ste ga izbrali v aplikaciji Ranked, podatek, ali je bila nameščena iz trgovine App Store ali iz preizkusne različice, katera od dveh različnih različic nastavitve vam je bila dodeljena in ali je bila dodeljena naključno, ter, ko ste že videli plačilni zaslon, katera njegova različica (A ali B) vam je bila dodeljena (preizkus, opisan v §3.2). Programska oprema PostHog sama ne beleži ničesar: njeno samodejno beleženje dotikov, zaslonov in zagonov aplikacije, vključno z zaznavanjem ponavljajočih se dotikov na istem mestu („rage clicks"), je izklopljeno. Zgoraj navedene dogodke in samo te pošilja sama aplikacija.
 
 **Približna lokacija:** Kot vsaka internetna storitev PostHog prejme naslov IP vsake zahteve.
 PostHog iz njega izpelje približno lokacijo — državo, regijo in mesto, nikoli vašega natančnega
@@ -589,6 +593,10 @@ največ treh skupinah. Edini namen je primerjava znotraj skupine.
   povabila, se lahko pridruži, dokler ima skupina prostor. Kdor vodi skupino, lahko odstrani člane
   in ustvari novo kodo. Povabilo ali rezultat tedna, ki lahko vsebujeta imena članov, zapustita
   telefon samo prek lista za deljenje sistema iOS, tja, kamor izbere oseba, ki ju deli.
+  **Report group** (Prijavi skupino) pod **Manage group** (Upravljaj skupino) odpre obrazec za
+  sporočila nam (§3.3). Če v njem ni shranjenega osnutka, aplikacija kot prvo vrstico vpiše ime
+  skupine in njeno kodo povabila; to vrstico lahko spremenite, pošlje pa se šele, ko pošljete
+  sporočilo.
 - **Kdaj se pošilja.** Ko ustvarite skupino ali se ji pridružite, ko odprete ali osvežite stran
   skupine, ko tam spremenite svoje ime in po zaključeni vadbi v živo; vrednosti vadbe samo, dokler
   ste v vsaj eni skupini. Domača stran naloži stanje vaših skupin, ne da bi pošiljala vrednosti

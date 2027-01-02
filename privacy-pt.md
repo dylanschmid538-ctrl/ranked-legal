@@ -32,8 +32,9 @@ Oito tipos de dados podem sair do dispositivo:
 
 1. **Estatísticas de utilização**, apenas se optar por partilhá-las. A partilha está desativada,
    a menos que a escolha, e pode retirar a sua escolha a qualquer momento (§3.1).
-2. **Dados de compra**, para que a assinatura da App Store possa ser verificada, e as escolhas que
-   fizer no apoio relativo a assinaturas, se o abrir. A Apple processa o pagamento; nunca vemos os
+2. **Dados de compra**, para que a assinatura da App Store possa ser verificada, as escolhas que
+   fizer no apoio relativo a assinaturas, se o abrir, e três informações de um teste de duas versões da
+   configuração e do ecrã de compra. A Apple processa o pagamento; nunca vemos os
    seus dados de pagamento (§3.2).
 3. **Mensagens de opinião e de apoio**, apenas quando optar por enviar uma. Pode também indicar,
    com consentimento, um endereço de e-mail ou número de telefone para receber resposta (§3.3).
@@ -251,6 +252,9 @@ aplicação envia-lhe uma lista fixa de eventos:
   aberto, e em que dia do período de teste concluiu o seu primeiro treino. Os tipos fixos incluem
   também as mensagens diárias que recebe se não tiver uma subscrição depois da configuração, e o
   lembrete para registar a sua alimentação;
+- quando a aplicação lhe mostra uma nova figura do seu peso levantado depois de um treino: apenas que
+  figura (o nome e o número dela na coleção), nunca o seu peso levantado. Cada figura representa um
+  peso fixo que atingiu no total;
 - como usa os grupos (§3.8): quando cria um grupo, quando entra num (apenas se com um código
   escrito ou através de uma ligação de convite), quando abre um grupo (apenas quantos membros tem) e
   quando abre a comparação direta com um membro — nunca um nome, um código, de que grupo se trata ou
@@ -258,7 +262,7 @@ aplicação envia-lhe uma lista fixa de eventos:
 
 O software PostHog dentro da aplicação associa também a cada evento informação técnica habitual —
 como o modelo do dispositivo, a versão do iOS, a versão da aplicação, o idioma e o fuso horário. A
-aplicação acrescenta o idioma que escolheu no Ranked, se foi instalada a partir da App Store ou de uma versão de teste, e a que versão da configuração foi atribuído (um teste de duas ordens de configuração). O software PostHog não regista nada por si só: o seu registo automático de toques, ecrãs e arranques da aplicação, incluindo a deteção de toques repetidos no mesmo ponto (“rage clicks”), está desativado. A própria aplicação envia os eventos enumerados acima, e só esses.
+aplicação acrescenta o idioma que escolheu no Ranked, se foi instalada a partir da App Store ou de uma versão de teste, e a qual de duas versões diferentes da configuração foi atribuído, se isso aconteceu aleatoriamente e, depois de ter visto o ecrã de compra, que versão dele (A ou B) lhe foi atribuída (o teste descrito em §3.2). O software PostHog não regista nada por si só: o seu registo automático de toques, ecrãs e arranques da aplicação, incluindo a deteção de toques repetidos no mesmo ponto (“rage clicks”), está desativado. A própria aplicação envia os eventos enumerados acima, e só esses.
 
 **Localização aproximada:** Como qualquer serviço de internet, o PostHog recebe o endereço IP de
 cada pedido. O PostHog deduz dele uma localização aproximada — país, região e cidade, nunca a sua
@@ -610,6 +614,9 @@ três grupos. A única finalidade é a comparação dentro do grupo.
   grupo pode remover membros e criar um novo código. Um convite ou o resultado da semana, que podem
   conter nomes de membros, só saem do telemóvel através da folha de partilha do iOS, para onde a
   pessoa que partilha escolher.
+  **Denunciar grupo** em **Gerir grupo** abre o formulário das mensagens para nós (§3.3). Se não houver
+  aí nenhum rascunho guardado, a aplicação preenche o nome do grupo e o código de convite como primeira
+  linha; pode alterar essa linha, e ela só é enviada quando enviar a mensagem.
 - **Quando é enviado.** Quando cria um grupo ou entra num, quando abre ou atualiza a página do grupo,
   quando aí altera o seu nome e após um treino em direto concluído; os valores de treino apenas
   enquanto estiver em pelo menos um grupo. A página inicial carrega o estado dos seus grupos sem

@@ -32,8 +32,9 @@ Zařízení může opustit osm druhů údajů:
 
 1. **Statistiky používání**, pouze pokud se rozhodnete je sdílet. Sdílení je vypnuté, dokud
    se pro ně nerozhodnete, a své rozhodnutí můžete kdykoli odvolat (§3.1).
-2. **Údaje o nákupech**, aby bylo možné ověřit předplatné v App Store, a volby, které učiníte
-   v podpoře předplatného, pokud ji otevřete. Platbu zpracovává Apple; vaše platební údaje nikdy
+2. **Údaje o nákupech**, aby bylo možné ověřit předplatné v App Store, volby, které učiníte
+   v podpoře předplatného, pokud ji otevřete, a tři údaje o testu dvou verzí úvodního nastavení
+   a nákupní obrazovky. Platbu zpracovává Apple; vaše platební údaje nikdy
    nevidíme (§3.2).
 3. **Zprávy se zpětnou vazbou a žádosti o podporu**, pouze pokud se rozhodnete je odeslat. Se souhlasem
    můžete také uvést e-mailovou adresu nebo telefonní číslo pro odpověď (§3.3).
@@ -243,12 +244,15 @@ mu odesílá pevně stanovený seznam událostí:
   otevřena a který den zkušebního období jste dokončili svůj první trénink. K pevně daným druhům
   patří také denní zprávy, které dostáváte, pokud po nastavení nemáte předplatné, a připomínka,
   abyste si zapsali jídlo;
+- kdy vám aplikace po tréninku ukáže novou figuru ke zvednuté váze: pouze která figura to je (její
+  název a její číslo ve sbírce), nikdy vaše zvednutá váha. Každá figura představuje pevně danou
+  váhu, které jste celkem dosáhli;
 - jak používáte skupiny (§3.8): kdy vytvoříte skupinu, kdy se k nějaké přidáte (pouze zda napsaným
   kódem, nebo přes odkaz s pozvánkou), kdy skupinu otevřete (pouze kolik má členů) a kdy otevřete
   přímé porovnání s některým členem — nikdy jméno, kód, o kterou skupinu jde, ani hodnotu z ní.
 
 Software PostHog uvnitř aplikace k jednotlivým událostem také připojuje běžné technické informace —
-například model zařízení, verzi iOS, verzi aplikace, jazyk a časové pásmo. Aplikace přidává jazyk, který jste zvolili v Ranked, zda byla nainstalována z App Store nebo jde o testovací verzi, a k jaké verzi nastavení jste byli přiřazeni (test dvou pořadí nastavení). Software PostHog sám nic nezaznamenává: jeho automatické zaznamenávání klepnutí, obrazovek a spuštění aplikace, včetně rozpoznávání opakovaných klepnutí na stejné místo („rage clicks“), je vypnuto. Výše uvedené události odesílá sama aplikace, a pouze je.
+například model zařízení, verzi iOS, verzi aplikace, jazyk a časové pásmo. Aplikace přidává jazyk, který jste zvolili v Ranked, zda byla nainstalována z App Store nebo jde o testovací verzi, ke které ze dvou různých verzí úvodního nastavení jste byli přiřazeni a zda se tak stalo náhodně, a jakmile jste viděli nákupní obrazovku, která její verze (A nebo B) vám byla přiřazena (test popsaný v §3.2). Software PostHog sám nic nezaznamenává: jeho automatické zaznamenávání klepnutí, obrazovek a spuštění aplikace, včetně rozpoznávání opakovaných klepnutí na stejné místo („rage clicks“), je vypnuto. Výše uvedené události odesílá sama aplikace, a pouze je.
 
 **Přibližná poloha:** Jako každá internetová služba PostHog obdrží IP adresu každého
 požadavku. PostHog z ní odvodí přibližnou polohu — zemi, region a město, nikdy vaši přesnou
@@ -550,6 +554,9 @@ můžete být nejvýše ve třech skupinách. Jediným účelem je porovnání v
   má kód pozvánky, se může přidat, dokud je ve skupině místo. Ten, kdo skupinu vede, může odebírat
   členy a vytvořit nový kód. Pozvánka nebo výsledek týdne, které mohou obsahovat jména členů,
   opouštějí telefon pouze přes nabídku sdílení iOS, tam, kam zvolí osoba, která je sdílí.
+  **Nahlásit skupinu** v části **Spravovat skupinu** otevře formulář pro zprávy určené nám (§3.3).
+  Pokud v něm není uložený žádný koncept, aplikace jako první řádek vyplní název skupiny a její kód
+  pozvánky; tento řádek můžete změnit a odešle se, až když zprávu odešlete.
 - **Kdy se odesílá.** Když vytvoříte skupinu nebo se k nějaké přidáte, když otevřete nebo obnovíte
   stránku skupiny, když tam změníte své jméno a po dokončeném živém tréninku; tréninkové hodnoty
   pouze po dobu, kdy jste alespoň v jedné skupině. Úvodní stránka načítá stav vašich skupin, aniž by

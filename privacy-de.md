@@ -34,8 +34,9 @@ Acht Arten von Daten können Ihr Gerät verlassen:
 
 1. **Nutzungsstatistiken**, nur wenn Sie sie teilen wollen. Das Teilen ist aus, solange Sie es
    nicht wählen, und Sie können Ihre Wahl jederzeit widerrufen (§3.1).
-2. **Kaufdaten**, damit das App-Store-Abonnement überprüft werden kann, und Ihre Auswahl in der
-   Hilfe zu Abonnements, wenn Sie diese öffnen. Apple wickelt die Zahlung ab; wir sehen Ihre
+2. **Kaufdaten**, damit das App-Store-Abonnement überprüft werden kann, Ihre Auswahl in der
+   Hilfe zu Abonnements, wenn Sie diese öffnen, und drei Angaben zu einem Test zweier Fassungen der
+   Einrichtung und des Kaufbildschirms. Apple wickelt die Zahlung ab; wir sehen Ihre
    Zahlungsdaten nie (§3.2).
 3. **Nachrichten für Feedback und Support**, nur wenn Sie selbst eine senden. Mit Ihrer
    Einwilligung können Sie eine E-Mail-Adresse oder Telefonnummer für eine Antwort angeben (§3.3).
@@ -271,13 +272,16 @@ genutzt wird. Die App sendet eine feste Liste von Ereignissen:
   Ihr erstes Training abgeschlossen haben. Zu den festen Arten gehören auch die täglichen
   Mitteilungen, die Sie erhalten, wenn Sie nach der Einrichtung kein Abonnement haben, und die
   Erinnerung, Ihr Essen einzutragen;
+- wann Ihnen die App nach einem Training eine neue Figur zum gehobenen Gewicht zeigt: nur welche
+  Figur (ihr Name und ihre Nummer in der Sammlung), nie Ihr gehobenes Gewicht. Jede Figur steht für
+  ein festes Gewicht, das Sie insgesamt erreicht haben;
 - wie Sie Gruppen nutzen (§3.8): wann Sie eine Gruppe erstellen, wann Sie einer beitreten (nur ob mit
   eingetipptem Code oder über einen Einladungslink), wann Sie eine Gruppe öffnen (nur, wie viele
   Mitglieder sie hat) und wann Sie den direkten Vergleich mit einem Mitglied öffnen — nie ein Name,
   ein Code, welche Gruppe es ist oder ein Wert daraus.
 
 Die PostHog-Software in der App fügt jedem Ereignis ausserdem übliche technische Angaben hinzu —
-etwa Gerätemodell, iOS-Version, App-Version, Sprache und Zeitzone. Die App ergänzt die Sprache, die Sie in Ranked gewählt haben, ob sie aus dem App Store oder als Testversion installiert wurde und welcher Fassung der Einrichtung Sie zugeteilt wurden (ein Test zweier Reihenfolgen der Einrichtung). Die PostHog-Software zeichnet nichts von sich aus auf: Ihre automatische Aufzeichnung von Antippen, Bildschirmen und App-Starts, auch das Erkennen wiederholten Antippens derselben Stelle («Rage Clicks»), ist ausgeschaltet. Die App selbst sendet die oben genannten Ereignisse und nur diese.
+etwa Gerätemodell, iOS-Version, App-Version, Sprache und Zeitzone. Die App ergänzt die Sprache, die Sie in Ranked gewählt haben, ob sie aus dem App Store oder als Testversion installiert wurde, welcher von zwei verschiedenen Fassungen der Einrichtung Sie zugeteilt wurden, ob das zufällig geschah und, sobald Sie den Kaufbildschirm gesehen haben, welche Fassung davon (A oder B) Ihnen zugeteilt wurde (der Test aus §3.2). Die PostHog-Software zeichnet nichts von sich aus auf: Ihre automatische Aufzeichnung von Antippen, Bildschirmen und App-Starts, auch das Erkennen wiederholten Antippens derselben Stelle («Rage Clicks»), ist ausgeschaltet. Die App selbst sendet die oben genannten Ereignisse und nur diese.
 
 **Ungefährer Standort:** Wie jeder Internetdienst erhält PostHog die IP-Adresse jeder Anfrage.
 PostHog leitet daraus einen ungefähren Standort ab — Land, Region und Stadt, nie Ihre genaue
@@ -646,6 +650,9 @@ der Gruppe.
   Mitglieder entfernen und einen neuen Code erzeugen. Eine Einladung oder das Ergebnis der Woche, in
   dem Namen von Mitgliedern stehen können, verlässt das Telefon nur über das Teilen-Menü von iOS,
   dorthin, wohin die Person wählt, die teilt.
+  **Gruppe melden** unter **Gruppe verwalten** öffnet das Formular für Nachrichten an uns (§3.3). Ist
+  dort kein Entwurf gespeichert, füllt die App den Namen und den Einladungscode der Gruppe als erste
+  Zeile aus; Sie können die Zeile ändern, und gesendet wird sie erst, wenn Sie die Nachricht senden.
 - **Wann gesendet wird.** Beim Erstellen und Beitreten, beim Öffnen oder Aktualisieren der
   Gruppenseite, wenn Sie dort Ihren Namen ändern, und nach einem abgeschlossenen Live-Training;
   Trainingswerte nur, solange Sie in mindestens einer Gruppe sind. Die Startseite lädt den Stand Ihrer
