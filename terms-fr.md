@@ -117,7 +117,7 @@ pas méritée ne fait que le rendre mensonger. Saisissez ce que vous avez réell
 ## 7. Contenus et propriété
 
 L'application, son catalogue d'exercices, sa structure de progressions et son système de rangs nous
-appartiennent. Vos données d'entraînement vous appartiennent, restent sur votre appareil, et nous
+appartiennent. Vos données d'entraînement vous appartiennent, restent sur votre appareil (sauf les valeurs résumées des groupes facultatifs, qui se trouvent sur notre serveur ; Politique de confidentialité, §3.8), et nous
 ne revendiquons aucun droit sur elles.
 
 ## 8. Disponibilité
@@ -128,7 +128,7 @@ en ligne — la reconnaissance d'aliments à partir d'une photo ou d'une descrip
 produits et de codes-barres, et le bilan corporel avec photos — nécessitent une connexion à Internet
 et peuvent être parfois indisponibles ; la reconnaissance d'aliments et le bilan corporel sont en
 outre soumis à des limites quotidiennes. Nous pouvons mettre fin au service moyennant un
-préavis raisonnable. Comme vos données d'entraînement ne sont stockées que sur votre appareil, la
+préavis raisonnable. Comme vos données d'entraînement ne sont stockées que sur votre appareil (hormis ces valeurs de groupe), la
 fin du service ne vous les enlève pas — mais une version de l'application qui n'est plus maintenue
 peut cesser de fonctionner avec une future version d'iOS.
 

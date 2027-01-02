@@ -109,7 +109,7 @@ klamať vám. Zadávajte to, čo ste naozaj urobili.
 ## 7. Obsah a vlastníctvo
 
 Aplikácia, jej katalóg cvikov, jej štruktúra progresií a jej systém hodností patria nám. Vaše
-tréningové údaje patria vám, zostávajú vo vašom zariadení a nenárokujeme si k nim žiadne práva.
+tréningové údaje patria vám, zostávajú vo vašom zariadení (okrem súhrnných hodnôt dobrovoľných skupín, ktoré sú na našom serveri; Zásady ochrany osobných údajov, §3.8) a nenárokujeme si k nim žiadne práva.
 
 ## 8. Dostupnosť
 
@@ -117,7 +117,7 @@ Nesľubujeme, že Ranked bude vždy dostupná alebo bezchybná. Funkcie sa môž
 stiahnuté. Funkcie závislé od online služby — rozpoznávanie jedla z fotky alebo opisu, vyhľadávanie
 výrobkov a čiarových kódov a kontrola postavy s fotkami — vyžadujú internetové pripojenie a môžu byť
 niekedy nedostupné; rozpoznávanie jedla a kontrola postavy majú tiež denné limity. Službu môžeme s
-primeraným predstihom ukončiť. Keďže vaše tréningové údaje sú uložené len vo vašom zariadení,
+primeraným predstihom ukončiť. Keďže vaše tréningové údaje sú uložené len vo vašom zariadení (okrem týchto hodnôt skupín),
 ukončenie služby vám ich neberie — už neudržiavaná verzia aplikácie však môže s budúcou verziou
 systému iOS prestať fungovať.
 

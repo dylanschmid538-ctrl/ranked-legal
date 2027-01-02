@@ -107,7 +107,7 @@ da vam laže. Vnesite tisto, kar ste v resnici naredili.
 ## 7. Vsebina in lastništvo
 
 Aplikacija, njen katalog vaj, njena struktura progresij in njen sistem rangov pripadajo nam. Vaši
-podatki o vadbi pripadajo vam, ostanejo v vaši napravi in si v zvezi z njimi ne lastimo nobenih
+podatki o vadbi pripadajo vam, ostanejo v vaši napravi (razen povzetih vrednosti neobveznih skupin, ki so na našem strežniku; Politika zasebnosti, §3.8) in si v zvezi z njimi ne lastimo nobenih
 pravic.
 
 ## 8. Razpoložljivost
@@ -117,7 +117,7 @@ ukinejo. Funkcije, ki se opirajo na spletno storitev — prepoznavanje hrane iz 
 opisa, iskanje izdelkov in črtnih kod ter analiza telesa s fotografijami — potrebujejo internetno
 povezavo in včasih morda niso na voljo; za prepoznavanje hrane in analizo telesa veljajo tudi
 dnevne omejitve. Storitev lahko z razumnim odpovednim rokom ukinemo. Ker so vaši podatki o vadbi
-shranjeni samo v vaši napravi, vam jih konec storitve ne vzame — različica aplikacije, ki se ne
+shranjeni samo v vaši napravi (razen teh vrednosti skupin), vam jih konec storitve ne vzame — različica aplikacije, ki se ne
 vzdržuje več, pa lahko z bodočo različico sistema iOS preneha delovati.
 
 ## 9. Odgovornost

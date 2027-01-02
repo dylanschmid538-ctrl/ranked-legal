@@ -110,7 +110,7 @@ zapracowało, sprawia jedynie, że ranga kłamie. Należy wprowadzać to, co rze
 ## 7. Treści i własność
 
 Aplikacja, jej katalog ćwiczeń, struktura progresji oraz system rang należą do nas. Dane treningowe
-należą do użytkownika, pozostają na jego urządzeniu i nie zgłaszamy do nich żadnych praw.
+należą do użytkownika, pozostają na jego urządzeniu (z wyjątkiem zbiorczych wartości dobrowolnych grup, które znajdują się na naszym serwerze; Polityka prywatności, §3.8) i nie zgłaszamy do nich żadnych praw.
 
 ## 8. Dostępność
 
@@ -120,7 +120,7 @@ lub opisu, wyszukiwanie produktów i kodów kreskowych oraz Ocena sylwetki na po
 wymagają połączenia z internetem i mogą być czasami niedostępne; rozpoznawanie jedzenia i Ocena
 sylwetki mają ponadto dzienne limity. Możemy zakończyć świadczenie usługi z odpowiednim
 wyprzedzeniem. Ponieważ dane
-treningowe są przechowywane wyłącznie na urządzeniu, zakończenie usługi ich nie odbiera — jednak
+treningowe są przechowywane wyłącznie na urządzeniu (poza tymi wartościami grup), zakończenie usługi ich nie odbiera — jednak
 niewspierana już wersja aplikacji może przestać działać z przyszłą wersją systemu iOS.
 
 ## 9. Odpowiedzialność

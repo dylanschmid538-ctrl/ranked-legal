@@ -103,7 +103,7 @@ actually did.
 ## 7. Content and ownership
 
 The app, its exercise catalogue, its progression structure and its rank system belong to us. Your
-training data belongs to you, stays on your device, and we claim no rights over it.
+training data belongs to you, stays on your device (except the summarised values of optional groups, which are on our server; Privacy Policy, §3.8), and we claim no rights over it.
 
 ## 8. Availability
 
@@ -111,7 +111,7 @@ We do not promise Ranked will always be available or error-free. Features may ch
 withdrawn. Features that rely on an online service — recognising food from a photo or a
 description, looking up products and barcodes, and the body check with photos — need an internet
 connection and may be unavailable at times; recognising food and the body check also have daily
-limits. We may end the service with reasonable notice. Because your training data is stored only on your device, ending the service
+limits. We may end the service with reasonable notice. Because your training data is stored only on your device (apart from these group values), ending the service
 does not take it away from you — but a version of the app that is no longer maintained may stop
 working with a future version of iOS.
 

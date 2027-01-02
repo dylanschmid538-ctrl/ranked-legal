@@ -115,7 +115,7 @@ lässt ihn Sie bloss anlügen. Geben Sie ein, was Sie tatsächlich getan haben.
 ## 7. Inhalte und Eigentum
 
 Die App, ihr Übungskatalog, ihre Progressionsstruktur und ihr Rangsystem gehören uns. Ihre
-Trainingsdaten gehören Ihnen, bleiben auf Ihrem Gerät, und wir beanspruchen keinerlei Rechte
+Trainingsdaten gehören Ihnen, bleiben auf Ihrem Gerät (ausser den zusammengefassten Werten freiwilliger Gruppen, die auf unserem Server liegen; Datenschutzerklärung, §3.8), und wir beanspruchen keinerlei Rechte
 daran.
 
 ## 8. Verfügbarkeit
@@ -126,7 +126,7 @@ Essen aus einem Foto oder einer Beschreibung, die Suche nach Produkten und Barco
 Körper-Check mit Fotos —, benötigen eine Internetverbindung und können zeitweise nicht verfügbar
 sein; für das Erkennen von Essen und den Körper-Check gelten zudem Tageslimits. Wir können den
 Dienst mit angemessener Vorankündigung beenden. Da
-Ihre Trainingsdaten nur auf Ihrem Gerät liegen, nimmt Ihnen das Ende des Dienstes sie nicht weg —
+Ihre Trainingsdaten (abgesehen von diesen Gruppenwerten) nur auf Ihrem Gerät liegen, nimmt Ihnen das Ende des Dienstes sie nicht weg —
 eine nicht mehr gepflegte Version der App kann aber mit einer künftigen iOS-Version aufhören zu
 funktionieren.
 

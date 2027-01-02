@@ -111,7 +111,7 @@ neužsitarnavote, tik verčia jį Jums meluoti. Įveskite tai, ką iš tikrųjų
 ## 7. Turinys ir nuosavybė
 
 Programėlė, jos pratimų katalogas, jos progresijų struktūra ir jos reitingo sistema priklauso mums.
-Jūsų treniruočių duomenys priklauso Jums, lieka Jūsų įrenginyje, ir mes nepretenduojame į jokias
+Jūsų treniruočių duomenys priklauso Jums, lieka Jūsų įrenginyje (išskyrus neprivalomų grupių apibendrintas reikšmes, kurios yra mūsų serveryje; Privatumo politika, §3.8), ir mes nepretenduojame į jokias
 teises į juos.
 
 ## 8. Prieinamumas
@@ -121,7 +121,7 @@ panaikintos. Funkcijoms, kurios remiasi internetine paslauga, — maisto atpaži
 aprašymo, produktų ir brūkšninių kodų paieškai ir kūno analizei su nuotraukomis — reikia interneto
 ryšio, ir kartais jos gali būti neprieinamos; maisto atpažinimui ir kūno analizei taip pat taikomi
 dienos limitai. Mes galime nutraukti paslaugos teikimą, apie tai iš anksto per protingą terminą
-įspėję. Kadangi Jūsų treniruočių duomenys saugomi tik Jūsų įrenginyje, paslaugos nutraukimas jų iš
+įspėję. Kadangi Jūsų treniruočių duomenys saugomi tik Jūsų įrenginyje (išskyrus šias grupių reikšmes), paslaugos nutraukimas jų iš
 Jūsų neatima — tačiau nebepalaikoma programėlės versija su būsima „iOS“ versija gali nustoti
 veikti.
 
